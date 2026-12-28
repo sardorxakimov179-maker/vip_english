@@ -29,7 +29,7 @@ export interface TestContent {
 }
 export interface Test {
   id: string; title: string; skill: Skill; cefr: Cefr; level: string; minutes: number;
-  source: "seed" | "ai" | "own"; status: "draft" | "published" | "hidden"; content: TestContent;
+  source: "seed" | "ai" | "own"; status: "draft" | "published" | "hidden"; archived?: boolean; edited?: boolean; content: TestContent;
 }
 export interface Mark { given: string; ok: boolean; answer: string; explain: string }
 export interface AiReview {

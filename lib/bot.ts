@@ -23,6 +23,21 @@ export async function ensureBot(url: string): Promise<string | undefined> {
   return meta("bot_username");
 }
 
+const LOGO = "1"; // public/logo.jpg almashtirilsa, shu sonni oshiring
+/** Bot rasmini bir marta qo'yadi. Keyin qo'lda almashtirilgan rasmga tegmaydi. */
+export async function ensurePhoto(url: string) {
+  const today = new Date().toISOString().slice(0, 10), done = await meta("bot_photo");
+  if (!process.env.BOT_TOKEN || !url.startsWith("https") || done === LOGO || done === `${LOGO} ${today}`) return;
+  await setMeta("bot_photo", `${LOGO} ${today}`); // yiqilsa, ertaga yana uriniladi
+  try {
+    const form = new FormData();
+    form.set("photo", JSON.stringify({ type: "static", photo: "attach://logo" }));
+    form.set("logo", await (await fetch(`${url}/logo.jpg`)).blob(), "logo.jpg");
+    await tg("setMyProfilePhoto", form);
+    await setMeta("bot_photo", LOGO);
+  } catch (e) { console.error("Bot rasmi qo'yilmadi:", (e as Error).message); }
+}
+
 export function newCode() {
   const abc = "ABCDEFGHJKMNPQRSTUVWXYZ23456789";
   return Array.from({ length: 8 }, () => abc[randomInt(abc.length)]).join("");
@@ -35,8 +50,12 @@ export async function joinGroup(userId: string | number, code: string): Promise<
   return g.name;
 }
 
-export async function notifyAll(ids: string[], text: string, url: string) {
-  for (let i = 0; i < ids.length; i += 20) await Promise.all(ids.slice(i, i + 20).map((id) => notify(id, text, url)));
+/** Telegram sekundiga 30 tadan ortiq xabarni rad etadi, shuning uchun bo'lib-bo'lib yuboriladi */
+export async function notifyAll(ids: string[], text: string | ((id: string) => string), url: string) {
+  for (let i = 0; i < ids.length; i += 20) {
+    const part = ids.slice(i, i + 20);
+    await Promise.all([...part.map((id) => notify(id, typeof text === "string" ? text : text(id), url)), new Promise((r) => setTimeout(r, part.length * 45))]);
+  }
 }
 
 export const recipients = async (a: { group_id: number | null; user_id: string | null }): Promise<string[]> =>

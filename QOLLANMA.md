@@ -47,18 +47,25 @@ O'quvchilar orasida 18 yoshga to'lmaganlar bo'lsa, ota-onasidan rozilik oling: A
 3. **Testlar** dan test tanlab, **Uyga vazifa qilib berish** ni bosing.
 
 ## 8. Test va so'z qo'shish
-Bu qo'llanma ilovaning o'zida ham bor: **Testlar → Qanday qo'shish va yangilash kerak?**
+Bu qo'llanma ilovaning o'zida ham bor: **Testlar** bo'limining pastida **Qo'llanma**.
+
+**Mashq ustidagi amallar.** Testlar bo'limida test yoki unitni **bosib turing** (kompyuterda sichqonchaning o'ng tugmasi yoki yonidagi uch nuqta ham bo'ladi). Shunday menyu chiqadi:
+- **Tahrirlash**: nomi, savollari, javoblari yoki so'zlari o'zgaradi. Ilova bilan kelgan tayyor mashqlar ham tahrirlanadi. Ilova yangilansa ham, tahriringiz saqlanadi.
+- **Asl holiga qaytarish**: tayyor mashqni xato tahrirlab qo'ysangiz, eski holi tiklanadi.
+- **O'quvchilardan berkitish**: sizda ro'yxatda qoladi, o'quvchilar ko'rmaydi. Shu yerdan qayta ochasiz.
+- **Arxivga olish**: ro'yxatdan ham olinadi. **Testlar → Arxiv** dan istalgan payt qaytarasiz. Avval berilgan vazifalar davom etadi.
+- **O'chirish**: mashq va u bilan berilgan vazifalar o'chadi, topshirilgan ishlar natijasi qoladi. Tayyor mashqlarni Arxiv bo'limidan qaytarish mumkin, o'zingiz qo'shganini esa qaytarib bo'lmaydi.
 
 **So'zlar (unitlar)**
 1. **Testlar → So'zlar** ni oching, darajani tanlang va **yangi unit** ni bosing.
 2. Har qatorga bitta so'z yozing: `apple - olma - I eat an apple.` Misol shart emas. Excel'dan ikki ustunni nusxalab qo'ysangiz ham bo'ladi.
 3. AI ulangan bo'lsa, faqat inglizcha so'zlarni yozing: tarjima va misolni AI qo'shadi. Saqlashdan oldin tekshiring.
-4. Tayyor unitni ham ochib o'zgartirish mumkin. **Asl holiga qaytarish** tugmasi eskisini tiklaydi.
+4. Tayyor unitni ham ochib o'zgartirish mumkin.
 
 **Testlar**
 1. **Yangi test** ni bosing: AI tuzadi, o'z testingiz matnidan yoki qo'lda yozasiz. Darajani tanlang.
 2. Savollarni tekshirib, **Tasdiqlash** ni bosing. Shundan keyin o'quvchilar ko'radi.
-3. Tayyor testni yangilash: testni ochib, **Nusxa olib o'zgartirish** ni bosing. Eskisini **O'quvchilardan yashirish** mumkin.
+3. Tayyor testni yangilash: uni bosib turing va **Tahrirlash** ni tanlang. Asliga tegmay, shunga o'xshashini tuzmoqchi bo'lsangiz, **Nusxa olish** ni bosing.
 
 **Listening qo'shish**
 1. **Testlar → Yangi test → Qo'lda yozaman** ni bosing, Skill'dan **Listening** ni tanlang, nom va daraja bering.
@@ -68,11 +75,31 @@ Bu qo'llanma ilovaning o'zida ham bor: **Testlar → Qanday qo'shish va yangilas
 **Vazifaga izoh:** vazifa berayotganda "Vazifada nimalar bor?" joyiga ishlarni tartib bilan qo'shing. O'quvchi ularni raqamli ro'yxat qilib ko'radi.
 
 **O'chirish**
-- **Tozalash** bo'limida eski vazifa, unit va testlarni belgilab, birdan o'chirasiz.
+- Bittasini o'chirish: mashqni bosib turing va **O'chirish** ni tanlang.
+- Ko'pini birdan: **Tozalash** bo'limida eski vazifa, unit va testlarni belgilab o'chirasiz. Tayyor va o'quvchilar ishlagan mashqlar arxivga tushadi.
 - Topshirilganiga 3 oydan oshgan ishlar (javob, baho, ovoz) har kuni o'zi o'chadi, tekshirilmaganlari ham.
-- O'zingiz qo'shgan test va unitni ochib, o'chirasiz. O'quvchilar ishlagan test o'chmaydi, uni **O'quvchilardan yashirish** mumkin.
-- Tayyor test va unitlar ham shu tugma bilan yashiriladi.
 - O'quvchini chiqarish: **Guruhlar → guruh → o'quvchi → Guruhdan chiqarish**.
+
+**Bitta o'quvchiga vazifa:** **Guruhlar → guruh → o'quvchi → Alohida vazifa berish**. Vazifa faqat shu o'quvchiga boradi.
+
+**Guruh nomini o'zgartirish:** guruhni ochib, nomi yonidagi qalamchani bosing.
+
+## 9. So'z o'yini va haftalik reyting
+1. O'quvchi **Mashqlar → So'zlar va o'yin** ni ochib, unitni tanlaydi. So'zlarni yodlaydi, keyin **O'ynash** ni bosadi: 60 soniyada nechta so'z topsa, shuncha ball.
+2. Har unitning o'z reytingi bor: natija chiqqanda o'quvchi o'z o'rnini darhol ko'radi.
+3. **Haftalik reyting** hamma unitdagi eng yaxshi natijalarni qo'shadi. Ko'proq unit o'ynagan yuqoriga chiqadi.
+4. Reyting har dushanba noldan boshlanadi. Ertalab bot o'tgan hafta g'oliblarini qatnashganlarga va sizga yozadi.
+5. Siz reytingni **Guruhlar → Haftalik reyting** da, bitta unitnikini unit menyusidagi **O'yin natijalari** da ko'rasiz.
+
+Reytingda faqat guruhga qo'shilgan o'quvchilar qatnashadi. O'quvchilar bir-birining familiyasini to'liq ko'rmaydi: "Aziza K." bo'lib chiqadi.
+
+## 10. Bot logosi
+Logo ilova bilan birga keladi: `public/logo.jpg`. Yangi versiya chiqqach, siz ilovani ochganingizda bot rasmi o'zi almashadi. Bir necha daqiqada almashmasa, qo'lda qo'yasiz:
+1. **@BotFather** ga `/mybots` deb yozing va botingizni tanlang.
+2. **Edit Bot → Edit Botpic** ni bosing.
+3. Logoni fayl qilib emas, **rasm** qilib yuboring.
+
+Keyin boshqa rasm qo'ysangiz, ilova unga tegmaydi.
 
 ## Botni boshqa ustozga berish
 1. Ustoz botni ochib, **Profil** dagi Telegram ID raqamini sizga yuboradi.
@@ -81,14 +108,14 @@ Bu qo'llanma ilovaning o'zida ham bor: **Testlar → Qanday qo'shish va yangilas
 
 Kitobdan faqat foydalanishga haqqingiz bor so'z va testlarni kiriting. Ilovada kiritganlaringiz ochiq GitHub'ga chiqmaydi, bazada turadi.
 
-## 9. O'quvchi o'zi ishlayaptimi?
+## 11. O'quvchi o'zi ishlayaptimi?
 - O'quvchi ChatGPT'ga faqat test topshirilgandan keyin o'ta oladi. Boshlangan testi bor paytda **ChatGPT** bo'limi yopiq.
 - Javobga tayyor matn qo'yib bo'lmaydi.
 - Har bir ish yonida belgi turadi: **Shubha yo'q**, **Tekshiring** yoki **Shubhali**. Ishni ochsangiz, sababi yozilgan.
 - **Guruhlar → o'quvchi** sahifasida vaqt, ilovadan chiqishlar va **AI xulosasi** bor.
 - Belgi isbot emas. Boshqa telefondan qarab, qo'lda ko'chirilganini ilova ko'ra olmaydi. Shubha bo'lsa, AI taklif qilgan og'zaki savollarni bering.
 
-## 10. Nechta odam ishlata oladi?
+## 12. Nechta odam ishlata oladi?
 - Sinovda 200 ta o'quvchi bir vaqtda ishlaganda ilova xatosiz ishlagan (kompyuterda sinalgan, Vercel'da emas).
 - Bepul tarifda oylik chegaralar bor: Vercel'da 1 million so'rov, Neon'da 1 GB joy va taxminan 400 soat baza ishi.
 - Ko'proq o'quvchi uchun avval Vercel Pro, keyin Neon'ning pullik tarifiga o'tasiz. Kodni o'zgartirish shart emas.

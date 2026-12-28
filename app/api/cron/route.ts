@@ -1,7 +1,8 @@
-import { appUrl, fail } from "@/lib/auth";
+import { appUrl, fail, teacherIds } from "@/lib/auth";
 import { fmtDate, notifyAll } from "@/lib/bot";
 import { purgeOld } from "@/lib/clean";
 import { q } from "@/lib/db";
+import { announceWeek } from "@/lib/rating";
 
 export const maxDuration = 60;
 /** Har kuni Toshkent vaqti bilan soat 9 larda ishlaydi. Qayta chaqirilsa ham eslatma bir marta boradi. */
@@ -18,6 +19,7 @@ export async function GET(req: Request) {
         and not exists(select 1 from attempts where user_id=u.id and assignment_id=$3 and status<>'in_progress')`, [a.user_id, a.group_id, a.id]);
       await notifyAll(ids.map((r) => r.id), `⏰ Eslatma: "${a.title}" vazifasini ${fmtDate(a.due_at)} gacha topshiring.`, appUrl(req));
     }
+    await announceWeek(teacherIds(), appUrl(req));
     // Baza to'lib qolmasligi uchun tekshirilgan eski ovozlar o'chiriladi
     await q(`delete from recordings r using attempts a where a.id=r.attempt_id and a.status='graded' and r.created_at < now()-interval '60 days'`);
     return Response.json({ ok: true, purged: await purgeOld() });

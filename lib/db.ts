@@ -7,7 +7,13 @@ const g = globalThis as unknown as { vipPool?: Pool; vipReady?: Promise<void> };
 function pool() {
   const url = process.env.DATABASE_URL || process.env.POSTGRES_URL;
   if (!url) throw new AppError("Baza ulanmagan. Vercel'da DATABASE_URL kerak.", 503);
-  return (g.vipPool ??= new Pool({ connectionString: url, max: 5, idleTimeoutMillis: 10000 }));
+  if (!g.vipPool) {
+    g.vipPool = new Pool({ connectionString: url, max: 5, idleTimeoutMillis: 10000 });
+    // Baza uxlaganda bo'sh turgan ulanish uziladi. Bu xato ushlanmasa, butun server to'xtab qoladi.
+    g.vipPool.on("error", () => {});
+    g.vipPool.on("connect", (c) => { c.on("error", (e) => console.error("Baza ulanishi uzildi:", e.message)); });
+  }
+  return g.vipPool;
 }
 
 export class AppError extends Error {
@@ -64,6 +70,15 @@ alter table tests add column if not exists cefr text not null default 'B1';
 alter table attempts add column if not exists signals jsonb;
 create table if not exists units(id text primary key, level text not null, title text not null, words jsonb not null, created_at timestamptz not null default now());
 alter table units add column if not exists hidden boolean not null default false;
+alter table members add column if not exists joined_at timestamptz;
+alter table members alter column joined_at set default now();
+alter table tests add column if not exists archived boolean not null default false;
+alter table tests add column if not exists edited boolean not null default false;
+alter table units add column if not exists archived boolean not null default false;
+alter table units add column if not exists deleted boolean not null default false;
+create table if not exists scores(
+  week date not null, unit_id text not null, user_id bigint not null references users(id) on delete cascade,
+  best int not null, plays int not null default 1, at timestamptz not null default now(), primary key(week, unit_id, user_id));
 create table if not exists ai_usage(day date primary key, count int not null default 0);
 `;
 
@@ -83,7 +98,7 @@ async function init() {
     for (const [i, t] of tests.entries())
       await c.query(`insert into tests(id,title,skill,level,minutes,source,status,content,sort,cefr)
         values($1,$2,$3,$4,$5,'seed','published',$6,$7,$8)
-        on conflict(id) do update set title=$2,skill=$3,level=$4,minutes=$5,content=$6,sort=$7,cefr=$8`,
+        on conflict(id) do update set title=$2,skill=$3,level=$4,minutes=$5,content=$6,sort=$7,cefr=$8 where not tests.edited`,
         [t.id, t.title, t.skill, t.level, t.minutes, JSON.stringify(t.content), i, t.cefr]);
     await c.query("insert into meta values('version',$1) on conflict(key) do update set value=$1", [version]);
     await c.query("commit");
@@ -102,5 +117,5 @@ export async function tx<T>(fn: (c: PoolClient) => Promise<T>): Promise<T> {
   await ready();
   const c = await pool().connect();
   try { await c.query("begin"); const r = await fn(c); await c.query("commit"); return r; }
-  catch (e) { await c.query("rollback"); throw e; } finally { c.release(); }
+  catch (e) { await c.query("rollback").catch(() => {}); throw e; } finally { c.release(); }
 }

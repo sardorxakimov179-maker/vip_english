@@ -50,6 +50,6 @@ export function meter(stream: MediaStream, onLevel: (v: number) => void) {
     const ctx = new AudioContext(), an = ctx.createAnalyser(), buf = new Float32Array(1024);
     an.fftSize = 1024; ctx.createMediaStreamSource(stream).connect(an); void ctx.resume();
     const t = setInterval(() => { an.getFloatTimeDomainData(buf); onLevel(ctx.state === "running" ? Math.sqrt(buf.reduce((s, x) => s + x * x, 0) / buf.length) : -1); }, 100);
-    return () => { clearInterval(t); void ctx.close(); };
+    return () => { clearInterval(t); if (ctx.state !== "closed") void ctx.close().catch(() => {}); };
   } catch { return () => {}; }
 }

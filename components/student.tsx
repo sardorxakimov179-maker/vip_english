@@ -1,16 +1,17 @@
 "use client";
-import { Check, Languages, Timer } from "lucide-react";
+import { Check, Flame, Languages, Trophy } from "lucide-react";
 import { useState } from "react";
 import { SKILL, SKILL_LIST, api, when } from "@/lib/client";
 import { LEVELS, LEVEL_INFO, type Cefr } from "@/lib/levels";
 import type { Skill } from "@/lib/types";
-import { Item, LevelChips, Score, SkillTile, Stats, Steps, steps, useData, useRun, useShell } from "./ui";
+import { Item, LevelChips, Score, SkillTile, Stats, Steps, steps, useData, useKept, useRefresh, useRun, useShell } from "./ui";
 
 interface Homework { id: number; test_id: string; due_at: string; note: string; title: string; skill: Skill; minutes: number; attempt_id: number | null; status: string | null; band: number; correct: number; total: number }
 
-export function StudentHome() {
+export function StudentHome({ first }: { first?: unknown }) {
   const { go, tab } = useShell();
-  const { data, fallback, reload } = useData("home");
+  const { data, fallback, reload } = useData("home", {}, first);
+  useRefresh(reload);
   const [busy, run] = useRun();
   if (!data) return fallback;
   const start = (testId: string, assignmentId?: number) => run(async () => go({ name: "attempt", id: (await api("start", { testId, assignmentId })).id }));
@@ -20,7 +21,7 @@ export function StudentHome() {
   const late = (h: Homework) => new Date(h.due_at) < new Date();
   return (
     <>
-      <h1>Salom, {data.me.name.split(" ")[0]}!</h1>
+      <div className="row between wrap"><h1>Salom, {data.me.name.split(" ")[0]}!</h1>{data.streak > 1 && <span className="tag warn num"><Flame size={15} aria-hidden />{data.streak} kun ketma-ket</span>}</div>
       {!data.level && <section className="stack"><div className="tight"><h2>Darajangizni tanlang</h2><p className="small mute">Mashq va so&apos;zlar shunga qarab beriladi. Keyin Profil&apos;da o&apos;zgartirsa bo&apos;ladi.</p></div>
         <div className="list" aria-busy={busy}>{LEVELS.map((l) => <Item key={l} title={`${l}, ${LEVEL_INFO[l].name}`} sub={LEVEL_INFO[l].about} onClick={() => run(async () => { await api("level", { level: l }); await reload(); })} />)}</div></section>}
       {!data.groups.length && <Join onDone={reload} />}
@@ -38,9 +39,11 @@ export function StudentHome() {
         </section>
       )}
       <section className="stack"><h2>Bugungi reja</h2><div className="list">
-        <PlanItem done={data.plan.words >= data.plan.wordsGoal} icon={<span className="tile" style={{ background: "var(--main)" }} aria-hidden><Languages size={20} /></span>} title="10 ta so'z" sub={`${data.plan.words}/${data.plan.wordsGoal} takrorlandi`} onClick={() => go({ name: "words", mode: "learn" })} />
+        <PlanItem done={data.plan.words >= data.plan.wordsGoal} icon={<span className="tile" style={{ background: "var(--main)" }} aria-hidden><Languages size={20} /></span>} title="10 ta so'z" sub={`${data.plan.words}/${data.plan.wordsGoal} takrorlandi`} onClick={() => go({ name: "words" })} />
         {(data.plan.practiced || data.plan.test) && <PlanItem done={data.plan.practiced} icon={<SkillTile skill={data.plan.test?.skill ?? "reading"} />} title={data.plan.practiced ? "Bitta mashq" : data.plan.test.title}
           sub={data.plan.practiced ? "Bugun bajarildi" : `${SKILL[data.plan.test.skill as Skill]}, ${data.plan.test.minutes} daqiqa`} onClick={() => (data.plan.practiced ? tab("practice") : start(data.plan.test.id))} />}
+        <PlanItem tag={data.rating.place ? `${data.rating.place}-o'rin` : "Ko'rish"} icon={<span className="tile" style={{ background: "var(--gold)", color: "#151b2c" }} aria-hidden><Trophy size={20} /></span>} title="Haftalik reyting"
+          sub={data.rating.place ? `${data.rating.score} ta so'z, ${data.rating.total} ta o'quvchi ichida` : "60 soniyalik so'z o'yini"} onClick={() => go({ name: "rating" })} />
       </div></section>
       {rest.length > 0 && <section className="stack"><h2>Yana kutayotgan vazifalar</h2><div className="stack">{rest.map((h) => <HwRow key={h.id} note={h.note}>
         <Item skill={h.skill} title={h.title} sub={`Muddati: ${when(h.due_at)}`} right={late(h) ? <span className="tag bad">Kechikdi</span> : null} onClick={() => start(h.test_id, h.id)} /></HwRow>)}</div></section>}
@@ -58,8 +61,8 @@ function HwRow({ note, children }: { note: string; children: React.ReactNode }) 
   return <div className="list">{children}{n > 0 && <details style={{ padding: "0 16px 14px" }}><summary className="small" style={{ padding: "8px 0" }}>{n > 1 ? `Vazifada ${n} ta ish bor` : "Izoh"}</summary><Steps note={note} bare /></details>}</div>;
 }
 
-function PlanItem({ done, icon, title, sub, onClick }: { done: boolean; icon: React.ReactNode; title: string; sub: string; onClick(): void }) {
-  return <button className="item" onClick={onClick}>{icon}<span className="tight grow"><h3>{title}</h3><span className="small mute">{sub}</span></span>{done ? <span className="tag good"><Check size={14} aria-hidden />Bajarildi</span> : <span className="tag">Boshlash</span>}</button>;
+function PlanItem({ done, tag = "Boshlash", icon, title, sub, onClick }: { done?: boolean; tag?: string; icon: React.ReactNode; title: string; sub: string; onClick(): void }) {
+  return <button className="item" onClick={onClick}>{icon}<span className="tight grow"><h3>{title}</h3><span className="small mute">{sub}</span></span>{done ? <span className="tag good"><Check size={14} aria-hidden />Bajarildi</span> : <span className="tag num">{tag}</span>}</button>;
 }
 
 function Join({ onDone }: { onDone(): void }) {
@@ -79,8 +82,8 @@ export function Practice() {
   const { go } = useShell();
   const { data, fallback } = useData<TestRow[]>("tests");
   const home = useData("home");
-  const [picked, setLevel] = useState<Cefr>();
-  const [skill, setSkill] = useState<Skill | "all">("all");
+  const [picked, setLevel] = useKept<Cefr | undefined>("practice-level", undefined);
+  const [skill, setSkill] = useKept<Skill | "all">("practice-skill", "all");
   const [busy, run] = useRun();
   if (!home.data) return home.fallback;
   const level: Cefr = picked ?? home.data.level ?? "A1";
@@ -88,8 +91,8 @@ export function Practice() {
     <>
       <div className="tight"><h1>Mashqlar</h1><p className="mute">Istagan testni tanlang. Qayta ishlash ham mumkin.</p></div>
       <div className="list">
-        <Item title="So'zlarni o'rganish" sub="Har darajada alohida unitlar" onClick={() => go({ name: "units" })} right={<Languages size={20} color="var(--main)" aria-hidden />} />
-        <Item title="60 soniya o'yini" sub="Vaqt tugaguncha nechta so'z topasiz?" onClick={() => go({ name: "words", mode: "sprint" })} right={<Timer size={20} color="var(--main)" aria-hidden />} />
+        <Item title="So'zlar va o'yin" sub="Har unitni yodlang va 60 soniyada sinang" onClick={() => go({ name: "units" })} right={<Languages size={20} color="var(--main)" aria-hidden />} />
+        <Item title="Haftalik reyting" sub="Bu hafta kim ko'p so'z topdi?" onClick={() => go({ name: "rating" })} right={<Trophy size={20} color="var(--main)" aria-hidden />} />
       </div>
       <LevelChips value={level} onChange={setLevel} />
       <div className="chips">{(["all", ...SKILL_LIST] as const).map((s) => <button key={s} className="chip" aria-pressed={skill === s} onClick={() => setSkill(s)}>{s === "all" ? "Hammasi" : SKILL[s]}</button>)}</div>

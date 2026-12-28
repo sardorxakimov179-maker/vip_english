@@ -15,19 +15,21 @@ Egasi dasturlashni bilmaydi: u bilan o'zbekcha, sodda tilda, qadamma-qadam gapla
 Next.js (App Router), TypeScript, Postgres (`pg`), oddiy CSS. Ichki AI: OpenAI API (`lib/ai.ts`).
 
 - `content/*.json`: tayyor testlar (`cefr`: A1–C2) va so'z unitlari (`words.json`, 20 tadan).
-- `lib/words.ts`: unitlar. O'qituvchi qo'shgani yoki tahrirlagani `units` jadvalida, tayyor unitni ID bo'yicha almashtiradi.
+- `lib/words.ts`: unitlar. O'qituvchi qo'shgani yoki tahrirlagani `units` jadvalida, tayyor unitni ID bo'yicha almashtiradi. Holatlari: `hidden`, `archived`, `deleted` (faqat tayyor unitda, `restore` qaytaradi).
+- Test holatlari: `status` = `draft`, `published`, `hidden`, `deleted`; `archived` alohida ustun. O'quvchiga ochiqligi `lib/actions.ts` dagi `OPEN` bilan tekshiriladi. Tayyor test joyida tahrirlansa, `edited=true` bo'ladi va `content` yangilanganda ustidan yozilmaydi; `testReset` aslini tiklaydi.
+- `lib/rating.ts`, `components/rating.tsx`: haftalik reyting (dushanbadan, Toshkent vaqti). `scores` jadvalida har o'quvchining har unitdagi haftalik eng yaxshi natijasi. O'yin `components/words.tsx` da, ballni server qayta sanaydi. Ismlar faqat o'qituvchi va guruhdagi o'quvchilarga ko'rinadi, o'quvchiga familiya qisqartirilgan holda. Dushanba xabarini cron yuboradi (`announceWeek`).
 - `lib/audio.ts`: yozilgan ovozni eshitishda balandlatadi, yozishda balandlik ko'rsatkichi. `echoCancellation` o'chiq bo'lsin (iPhone'da ovozni pasaytiradi).
 - `lib/integrity.ts`: mustaqillik belgilari (ilovadan chiqish, matn qo'yish, yozish tezligi). Belgilar `attempts.signals` da.
-- `content` o'zgarsa, keyingi ishga tushishda bazaga o'zi yoziladi.
+- `content` o'zgarsa, keyingi ishga tushishda bazaga o'zi yoziladi (o'qituvchi tahrirlagan testlardan tashqari).
 - `public/audio`: Listening audiolari. `scripts/make-audio.py` bilan yaratiladi (Kokoro, Apache-2.0; sherpa-onnx **1.12.26**, chunki 2.x noma'lum so'zlarni jimgina tashlab ketadi; `silence_scale=1.0` shart, aks holda gaplar yopishadi).
 - `lib/actions.ts`: barcha server amallari va ruxsatlar. `student` va `teacher` ro'yxatlari alohida.
 - `lib/db.ts`: sxema. Jadvallar birinchi so'rovda yaratiladi. `create table if not exists` mavjud jadvalga ustun qo'shmaydi: yangi ustun uchun `alter table ... add column if not exists` yozing.
 - `lib/auth.ts`, `lib/telegram.ts`: Telegram imzosini tekshirish. O'qituvchi `TEACHER_ID` orqali aniqlanadi.
-- `lib/bot.ts`: o'qituvchi ilovani ochganda webhook va menyu tugmasi avtomatik sozlanadi.
-- `app/api/cron`: har kuni 09:00 (Toshkent) eslatma, 60 kundan eski baholangan ovozlarni o'chirish.
+- `lib/bot.ts`: o'qituvchi ilovani ochganda webhook, menyu tugmasi va bot rasmi (`public/logo.jpg`) avtomatik sozlanadi. Rasm almashtirilsa, `LOGO` sonini oshiring.
+- `app/api/cron`: har kuni 09:00 (Toshkent) eslatma, dushanba kuni reyting xabari, 60 kundan eski baholangan ovozlarni o'chirish.
 - `lib/clean.ts`: topshirilganiga 3 oydan oshgan ishlarni cron har kuni o'chiradi (egasi so'ragan, tekshirilmaganlari ham). `components/clean.tsx`: o'qituvchining Tozalash bo'limi.
 - Vazifa izohi (`assignments.note`): har qatorda bitta ish, o'quvchiga raqamli ro'yxat bo'lib chiqadi.
-- `components/`: ekranlar.
+- `components/`: ekranlar. `ui.tsx` da umumiy qismlar: `HoldItem` va `Menu` (bosib turilganda chiqadigan amallar), `Sheet`, `Unsaved` (saqlanmagan o'zgarishni so'raydi), `useKept` (filtrlar joyida turadi).
 
 Muhim: topshirilmagan testda to'g'ri javob, izoh va audio matni o'quvchiga yuborilmaydi (`hideAnswers`). Dars vaqtini server cheklaydi.
 

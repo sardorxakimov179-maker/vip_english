@@ -1,9 +1,10 @@
 import type { Cefr } from "./levels";
 import type { Mark, Question } from "./types";
 
+/** Farq qilmaydi: katta-kichik harf, tinish belgisi, artikl, 1,500 va 1500, part-time va part time, 7pm va 7 pm */
 export function normalize(s: string) {
-  return s.toLowerCase().replace(/[’‘`ʻʼ]/g, "'").replace(/[£$€%.,!?;:"“”]/g, " ")
-    .replace(/\s+/g, " ").trim().replace(/^(the|a|an) (?=.)/, "");
+  return s.toLowerCase().replace(/[’‘`ʻʼ]/g, "'").replace(/(\d)[, ](?=\d{3}(?!\d))/g, "$1").replace(/[£$€%.,!?;:"“”]/g, " ")
+    .replace(/(\w)[-–—](?=\w)/g, "$1 ").replace(/(\d)(?=[a-z])/g, "$1 ").replace(/\s+/g, " ").trim().replace(/^(the|a|an) (?=.)/, "");
 }
 
 export function gradeAnswers(questions: Question[], answers: Record<string, string>) {

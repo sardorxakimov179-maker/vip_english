@@ -2,7 +2,8 @@ import assert from "node:assert/strict";
 import { createHmac } from "node:crypto";
 import { existsSync } from "node:fs";
 import { test } from "node:test";
-import { estimateBand, gradeAnswers, wordCount } from "../lib/grade";
+import { estimateBand, gradeAnswers, normalize, wordCount } from "../lib/grade";
+import { shortName } from "../lib/rating";
 import { seedTests } from "../lib/seeds";
 import { addSignals, assess } from "../lib/integrity";
 import { LEVELS } from "../lib/levels";
@@ -43,6 +44,17 @@ test("javoblar: harf, tinish belgi va artikl farq qilmaydi", () => {
   assert.equal(estimateBand(10, 10, "B1"), 5);
   assert.equal(estimateBand(10, 10, "A1"), null);
   assert.equal(wordCount("Hello,  world - it's me"), 4);
+});
+
+test("javoblar: bir xil ma'nodagi yozilishlar teng, boshqa javoblar teng emas", () => {
+  for (const [a, b] of [["1,500", "1500"], ["1 500", "1500"], ["part-time", "part time"], ["7pm", "7 pm"], ["£3.50", "3.50"], ["it’s", "it's"], ["The  Park.", "park"]]) assert.equal(normalize(a), normalize(b), `${a} va ${b}`);
+  for (const [a, b] of [["15", "50"], ["1,50", "150"], ["cat", "cats"], ["there", "here"], ["a", ""]]) assert.notEqual(normalize(a), normalize(b), `${a} va ${b}`);
+});
+
+test("reytingda familiya qisqaradi", () => {
+  assert.equal(shortName("Aziza Karimova"), "Aziza K.");
+  assert.equal(shortName("  Ali "), "Ali");
+  assert.equal(shortName("Ali Valiyev Salimovich"), "Ali V.");
 });
 
 test("tayyor testlar to'liq va o'z javobi bilan to'g'ri baholanadi", () => {

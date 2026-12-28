@@ -30,9 +30,9 @@ export const webhookSecret = (token: string) =>
 export const secretMatches = (given: string | null, token: string) =>
   !!token && !!given && eq(given, webhookSecret(token));
 
-export async function tg<T = unknown>(method: string, body: object): Promise<T> {
+export async function tg<T = unknown>(method: string, body: object | FormData): Promise<T> {
   const r = await fetch(`https://api.telegram.org/bot${process.env.BOT_TOKEN}/${method}`, {
-    method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body),
+    method: "POST", ...(body instanceof FormData ? { body } : { headers: { "content-type": "application/json" }, body: JSON.stringify(body) }),
     signal: AbortSignal.timeout(10000),
   });
   const j = await r.json();

@@ -9,7 +9,7 @@ interface WebApp {
   enableClosingConfirmation(): void; disableClosingConfirmation(): void; disableVerticalSwipes?(): void;
   onEvent(e: string, f: () => void): void; offEvent(e: string, f: () => void): void;
   BackButton: { show(): void; hide(): void; onClick(f: () => void): void; offClick(f: () => void): void };
-  HapticFeedback: { notificationOccurred(t: string): void; selectionChanged(): void };
+  HapticFeedback: { notificationOccurred(t: string): void; impactOccurred(style: string): void };
 }
 export const wa = () => (typeof window === "undefined" ? undefined : (window as unknown as { Telegram?: { WebApp?: WebApp } }).Telegram?.WebApp);
 
@@ -35,8 +35,10 @@ async function request(url: string, init: RequestInit = {}) {
 export async function api<T = any>(action: string, input: object = {}, keepalive = false): Promise<T> {
   return (await request("/api/rpc", { method: "POST", keepalive, headers: { "content-type": "application/json" }, body: JSON.stringify({ action, ...input }) })).json();
 }
-export const upload = (url: string, blob: Blob) =>
-  request(url, { method: "POST", body: blob, headers: { "content-type": blob.type || "audio/mpeg" } });
+export async function upload(url: string, blob: Blob) {
+  if (blob.size > 4 * 1024 * 1024) throw new Error("Fayl 4 MB dan katta. Qisqaroq yoki siqilgan audio tanlang.");
+  return request(url, { method: "POST", body: blob, headers: { "content-type": blob.type || "audio/mpeg" } });
+}
 export const media = async (url: string) => (await request(url)).blob();
 
 export async function copy(text: string) {

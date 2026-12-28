@@ -6,13 +6,13 @@ import { louder, meter } from "@/lib/audio";
 import { wordCount } from "@/lib/grade";
 import type { AiReview, Integrity, Mark, Question, Role, Skill, TableData, TestContent } from "@/lib/types";
 import { AskChat } from "./chat";
-import { Confirm, FreeAi, IntegrityTag, buzz, useData, useRun, useShell } from "./ui";
+import { Confirm, FreeAi, IntegrityTag, Unsaved, buzz, useData, useRun, useShell } from "./ui";
 
 interface A {
   id: number; user_id: string; test_id: string; assignment_id: number | null; status: "in_progress" | "submitted" | "graded"; content: TestContent;
   answers: Record<string, string>; correct: number | null; total: number | null; marks: Mark[] | null; ai_review: AiReview | null;
   band: number | null; comment: string | null; seconds: number; submitted_at: string; title: string; skill: Skill; level: string; minutes: number;
-  student: string; late: boolean; integrity?: Integrity | null; recordings: number[];
+  student: string; late: boolean; integrity?: Integrity | null; recordings: number[]; ai?: boolean;
 }
 
 export function Attempt({ id, role }: { id: number; role: Role }) {
@@ -28,23 +28,30 @@ function DataTable({ t }: { t: TableData }) {
     <tbody>{t.rows.map((r) => <tr key={r[0]}>{r.map((c, i) => i ? <td key={i}>{c}</td> : <th key={i} scope="row">{c}</th>)}</tr>)}</tbody></table></div>;
 }
 
-function useMedia(url: string | null) {
+function useMedia(url: string) {
   const [src, setSrc] = useState<string>();
   const [error, setError] = useState("");
   useEffect(() => {
-    if (!url) return;
     if (url.startsWith("/audio/")) { setSrc(url); return; }
     let made = "", off = false;
     media(url).then((b) => (url.startsWith("/api/recording") ? louder(b) : b)).then((b) => { const u = URL.createObjectURL(b); made = u; if (off) URL.revokeObjectURL(u); else setSrc(u); }).catch((e) => setError(e.message));
     return () => { off = true; if (made) URL.revokeObjectURL(made); };
   }, [url]);
-  return { src, error };
+  return { src, error, setError };
 }
-export function Player({ url, label, sticky, onPlaying }: { url: string; label: string; sticky?: boolean; onPlaying?(v: boolean): void }) {
-  const { src, error } = useMedia(url);
-  if (error) return <p className="note bad">{error}</p>;
+interface PlayerProps { url: string; label: string; sticky?: boolean; onPlaying?(v: boolean): void }
+/** Audio ochilmasa yoki internet uzilsa, sababi va qayta urinish tugmasi chiqadi, eshitish to'xtagan joydan davom etadi */
+export function Player(p: PlayerProps) {
+  const [n, setN] = useState(0), at = useRef(0);
+  return <Sound key={n} {...p} at={at} retry={() => setN(n + 1)} />;
+}
+function Sound({ url, label, sticky, onPlaying, at, retry }: PlayerProps & { at: React.RefObject<number>; retry(): void }) {
+  const { src, error, setError } = useMedia(url);
+  if (error) return <div className="note bad stack" role="alert"><p>{error}</p><button className="btn plain" onClick={retry}>Qayta urinish</button></div>;
   return <div className={sticky ? "card audio" : ""}><audio controls controlsList="nodownload" preload="metadata" src={src} aria-label={label}
-    onPlay={() => onPlaying?.(true)} onPause={() => onPlaying?.(false)} onEnded={() => onPlaying?.(false)} /></div>;
+    onLoadedMetadata={(e) => { if (at.current) e.currentTarget.currentTime = at.current; }} onTimeUpdate={(e) => { at.current = e.currentTarget.currentTime; }}
+    onError={() => { onPlaying?.(false); setError(src?.startsWith("blob:") ? "Bu qurilma audioni ocha olmadi. Boshqa telefon yoki kompyuterda ochib ko'ring." : "Audio ochilmadi. Internetni tekshirib, qayta urinib ko'ring."); }}
+    onPlay={() => onPlaying?.(true)} onPause={() => onPlaying?.(false)} onEnded={() => { at.current = 0; onPlaying?.(false); }} /></div>;
 }
 const audioUrl = (a: { content: TestContent; test_id: string }) => a.content.audio === "db" ? `/api/audio?test=${encodeURIComponent(a.test_id)}` : a.content.audio!;
 
@@ -52,16 +59,23 @@ const audioUrl = (a: { content: TestContent; test_id: string }) => a.content.aud
 
 type Sig = Partial<Record<"away" | "awaySec" | "pastes" | "typed" | "bulk" | "uploads", number>>;
 const PASTE = "Tayyor matn qo'yib bo'lmaydi. Javobni o'zingiz yozing.";
+/** Eski va yangi matn orasida paydo bo'lgan bo'lak */
+function added(old: string, v: string) {
+  let a = 0, b = 0;
+  while (a < old.length && old[a] === v[a]) a++;
+  while (b < old.length - a && b < v.length - a && old[old.length - 1 - b] === v[v.length - 1 - b]) b++;
+  return v.slice(a, v.length - b);
+}
 
 function Runner({ a, onDone }: { a: A; onDone(): Promise<void> }) {
-  const { toast } = useShell();
+  const { toast, tab } = useShell();
   const key = `vip-answers-${a.id}`;
   const [answers, setAnswers] = useState<Record<string, string>>(() => {
     try { return { ...a.answers, ...JSON.parse(localStorage.getItem(key) ?? "{}") }; } catch { return a.answers; }
   });
   const [seconds, setSeconds] = useState(a.seconds);
   const [recorded, setRecorded] = useState<number[]>(a.recordings);
-  const [offline, setOffline] = useState(false);
+  const [fail, setFail] = useState<{ status?: number; message: string }>();
   const [confirm, setConfirm] = useState(false);
   const [recording, setRecording] = useState(false);
   const cur = useRef(answers), active = useRef(0), touched = useRef(0), playing = useRef(false), rec = useRef(false);
@@ -69,12 +83,16 @@ function Runner({ a, onDone }: { a: A; onDone(): Promise<void> }) {
   const c = a.content;
   // Ish qanday bajarilayotgani: yuborilmagan belgilar telefonda saqlanib turadi
   const sigKey = `vip-signs-${a.id}`;
-  const sig = useRef<Sig>({}), leftAt = useRef(0), picker = useRef(false), ownClip = useRef("");
+  const sig = useRef<Sig>({}), leftAt = useRef(0), picker = useRef(false), ownClip = useRef(""), before = useRef<string[]>([]), cutting = useRef(false);
   const note = useCallback((d: Sig) => {
     for (const [k, v] of Object.entries(d) as [keyof Sig, number][]) sig.current[k] = (sig.current[k] ?? 0) + v;
     try { localStorage.setItem(sigKey, JSON.stringify(sig.current)); } catch { /* xotira to'la */ }
   }, [sigKey]);
   useEffect(() => { try { sig.current = JSON.parse(localStorage.getItem(sigKey) ?? "{}"); } catch { sig.current = {}; } }, [sigKey]);
+
+  const end = useCallback(() => { done.current = true; clearTimeout(dirty.current); localStorage.removeItem(key); localStorage.removeItem(sigKey); }, [key, sigKey]);
+  const finished = useRef(onDone);
+  useEffect(() => { finished.current = onDone; });
 
   // Saqlashlar navbat bilan ketadi, eski javob yangisini bosib yubormaydi
   const save = useCallback((keepalive = false) => {
@@ -88,12 +106,17 @@ function Runner({ a, onDone }: { a: A; onDone(): Promise<void> }) {
         await api("save", { id: a.id, answers: snapshot, active: spent, signals: signs }, keepalive);
         if (Object.keys(sig.current).length) localStorage.setItem(sigKey, JSON.stringify(sig.current)); else localStorage.removeItem(sigKey);
         if (snapshot === cur.current) localStorage.removeItem(key);
-        setOffline(false);
-      } catch (e) { active.current += spent; note(signs); setOffline(true); throw e; }
+        setFail(undefined);
+      } catch (e) {
+        const { status, message } = e as Error & { status?: number };
+        // 409: ish allaqachon topshirilgan, natija ochiladi. 404: o'qituvchi vazifani bekor qilgan.
+        if (status === 409) { end(); void finished.current(); } else { if (status === 404) end(); else { active.current += spent; note(signs); } setFail({ status, message }); }
+        throw e;
+      }
     });
     chain.current = p; p.catch(() => {});
     return p;
-  }, [a.id, key, sigKey, note]);
+  }, [a.id, key, sigKey, note, end]);
 
   useEffect(() => {
     touched.current = Date.now();
@@ -134,25 +157,28 @@ function Runner({ a, onDone }: { a: A; onDone(): Promise<void> }) {
     clearTimeout(dirty.current); dirty.current = setTimeout(() => void save().catch(() => {}), 4000);
   };
   const refuse = () => { note({ pastes: 1 }); toast(PASTE); };
+  /** Matn o'quvchining o'zinikimi: javoblarida bor, o'zi nusxalagan yoki avval yozib o'chirgan (bekor qilish tugmasi) */
+  const isOwn = (t: string) => { const x = t.replace(/\r\n/g, "\n").trim(); return !!x && [ownClip.current, ...before.current, ...Object.values(cur.current)].some((y) => y.includes(x)); };
   /** Yozma javob: bir zumda paydo bo'lgan uzun matn qabul qilinmaydi */
   const type = (k: string, v: string) => {
-    const old = cur.current[k] ?? "", grow = v.length - old.length;
-    const moved = ownClip.current.length > 0 && v.includes(ownClip.current) && grow <= ownClip.current.length + 2;
-    if (grow > 60 && !moved) { refuse(); return; }
-    if (grow > 25 && !moved) note({ bulk: 1 }); else if (grow > 0) note({ typed: grow });
+    const old = cur.current[k] ?? "", grow = v.length - old.length, own = grow > 25 && isOwn(added(old, v));
+    if (grow > 60 && !own) { refuse(); return; }
+    if (grow > 25 && !own) note({ bulk: 1 }); else if (grow > 0 && !own) note({ typed: grow });
+    if (grow < 0 && !cutting.current) before.current = [...before.current.slice(-29), old];
+    cutting.current = grow < 0;
     set(k, v);
   };
   // O'zi yozgan gapning joyini almashtirish mumkin, chetdan matn qo'yish mumkin emas
   const guard = {
-    onPaste: (e: React.ClipboardEvent) => { if (!ownClip.current || e.clipboardData.getData("text") !== ownClip.current) { e.preventDefault(); refuse(); } },
-    onDrop: (e: React.DragEvent) => { e.preventDefault(); refuse(); },
+    onPaste: (e: React.ClipboardEvent) => { if (!isOwn(e.clipboardData.getData("text"))) { e.preventDefault(); refuse(); } },
+    onDrop: (e: React.DragEvent) => { if (!isOwn(e.dataTransfer.getData("text"))) { e.preventDefault(); refuse(); } },
     onCut: (e: React.ClipboardEvent<HTMLTextAreaElement | HTMLInputElement>) => { const t = e.currentTarget; ownClip.current = t.value.slice(t.selectionStart ?? 0, t.selectionEnd ?? 0); },
     onCopy: (e: React.ClipboardEvent<HTMLTextAreaElement | HTMLInputElement>) => { const t = e.currentTarget; ownClip.current = t.value.slice(t.selectionStart ?? 0, t.selectionEnd ?? 0); },
   };
   const submit = async () => {
     await save();
     await api("submit", { id: a.id });
-    done.current = true; localStorage.removeItem(key); localStorage.removeItem(sigKey); buzz("success");
+    end(); buzz("success");
     await onDone(); window.scrollTo(0, 0);
   };
 
@@ -163,13 +189,13 @@ function Runner({ a, onDone }: { a: A; onDone(): Promise<void> }) {
   const missing = isAuto && count < qs.length ? `${qs.length - count} ta savolga javob berilmagan. ` : a.skill === "speaking" && count < qs.length ? `${qs.length - count} ta savolga javob yozilmagan. `
     : a.skill === "writing" && words < (c.minWords ?? 0) ? `Matnda ${words} ta so'z bor, kamida ${c.minWords} ta kerak. ` : "";
 
+  if (fail?.status === 404) return <><h1>{a.title}</h1><p className="note warn" role="alert">{fail.message}</p><button className="btn full" onClick={() => tab("home")}>Bosh sahifaga</button></>;
   return (
     <>
       <div className="top row between">
         <span className="tight"><h3>{a.title}</h3><span className="small mute">{isAuto ? `${count}/${qs.length} javob` : a.skill === "writing" ? `${words} so'z` : `${count}/${qs.length} yozildi`}</span></span>
         <span className="tag num" aria-label="Sarflangan vaqt">{clock(seconds)} / {a.minutes}:00</span>
       </div>
-      {offline && <p className="note warn" role="alert">Internet yo&apos;q. Javoblar shu telefonda turibdi, ulanish tiklangach yuboriladi.</p>}
       <p className="small mute">Ishni o&apos;zingiz bajaring. Ilovadan chiqish va tayyor matn qo&apos;yishga urinish o&apos;qituvchiga ko&apos;rinadi.</p>
       {a.skill === "listening" && c.audio && <Player sticky url={audioUrl(a)} label={a.title} onPlaying={(v) => { playing.current = v; }} />}
       {!!c.tips?.length && <details className="card"><summary><b>Maslahatlar</b></summary><ul className="small" style={{ paddingLeft: 20, marginBottom: 0 }}>{c.tips.map((t) => <li key={t}>{t}</li>)}</ul></details>}
@@ -196,15 +222,11 @@ function Runner({ a, onDone }: { a: A; onDone(): Promise<void> }) {
           onSaved={() => setRecorded((r) => (r.includes(i) ? r : [...r, i]))} />
       </div>)}</div>}
 
+      {fail && <p className="note warn float" role="alert">{fail.status ? `${fail.message} Javoblaringiz shu telefonda saqlangan.` : "Internet yo'q. Javoblar shu telefonda turibdi, ulanish tiklangach yuboriladi."}</p>}
       <button className="btn full" disabled={recording} onClick={() => setConfirm(true)}>Topshirish</button>
-      {confirm && <SubmitSheet text={`${missing}Topshirgandan keyin javoblarni o'zgartirib bo'lmaydi.`} onYes={submit} onClose={() => setConfirm(false)} onError={toast} />}
+      {confirm && <Confirm safe title="Ishni topshirasizmi?" text={`${missing}Topshirgandan keyin javoblarni o'zgartirib bo'lmaydi.`} action="Topshirish" onYes={submit} onClose={() => setConfirm(false)} />}
     </>
   );
-}
-
-function SubmitSheet(p: { text: string; onYes(): Promise<void>; onClose(): void; onError(m: string): void }) {
-  return <Confirm safe title="Ishni topshirasizmi?" text={p.text} action="Topshirish" onClose={p.onClose}
-    onYes={async () => { try { await p.onYes(); } catch (e) { p.onClose(); throw e; } }} />;
 }
 
 function Recorder({ attempt, n, q, has, blocked, onActive, onPick, onUpload, onSaved }: { attempt: number; n: number; q: Question; has: boolean; blocked: boolean; onActive(v: boolean): void; onPick(): void; onUpload(): void; onSaved(): void }) {
@@ -214,7 +236,7 @@ function Recorder({ attempt, n, q, has, blocked, onActive, onPick, onUpload, onS
   const [version, setVersion] = useState(0);
   const [level, setLevel] = useState(0), [quiet, setQuiet] = useState(false);
   const stopMeter = useRef<() => void>(undefined);
-  const [failed, setFailed] = useState<Blob>();
+  const [failed, setFailed] = useState<{ blob: Blob; file: boolean }>();
   const mr = useRef<MediaRecorder>(undefined), timer = useRef<ReturnType<typeof setInterval>>(undefined), gone = useRef(false);
   const url = `/api/recording?attempt=${attempt}&question=${n}`;
   const limit = q.seconds ?? 60;
@@ -225,10 +247,10 @@ function Recorder({ attempt, n, q, has, blocked, onActive, onPick, onUpload, onS
     const stopAt = Date.now() + from * 1000;
     timer.current = setInterval(() => { const l = Math.ceil((stopAt - Date.now()) / 1000); setLeft(Math.max(0, l)); if (l <= 0) { clearInterval(timer.current); end(); } }, 250);
   };
-  const send = async (b: Blob) => {
+  const send = async (blob: Blob, file = false) => {
     setPhase("saving"); setFailed(undefined);
-    try { await upload(url, b); onSaved(); setVersion((v) => v + 1); }
-    catch (e) { setFailed(b); toast((e as Error).message); }
+    try { await upload(url, blob); if (file) onUpload(); onSaved(); setVersion((v) => v + 1); }
+    catch (e) { setFailed({ blob, file }); toast((e as Error).message); }
     setPhase("idle"); onActive(false);
   };
   const record = async () => {
@@ -265,10 +287,10 @@ function Recorder({ attempt, n, q, has, blocked, onActive, onPick, onUpload, onS
     <button className="btn danger full" onClick={() => mr.current?.state === "recording" && mr.current.stop()}><Square size={18} aria-hidden />To&apos;xtatish</button></div>;
   if (phase === "saving") return <p className="mute">Saqlanmoqda…</p>;
   return <div className="stack">
-    {failed && <button className="btn full" onClick={() => send(failed)}>Yozuvni qayta yuborish</button>}
+    {failed && <button className="btn full" disabled={blocked} onClick={() => { onActive(true); void send(failed.blob, failed.file); }}>Qayta yuborish</button>}
     {has && <Player key={version} url={url} label={`${n + 1}-javob yozuvi`} />}
     <button className={`btn full${has ? " plain" : " soft"}`} disabled={blocked} onClick={begin}><Mic size={18} aria-hidden />{has ? "Qayta yozish" : `Javobni yozish (${clock(limit)} gacha)`}</button>
-    {!has && <label className="link small file">Yoki tayyor audio fayl yuklash<input type="file" accept="audio/*" disabled={blocked} onClick={onPick} onChange={(e) => { const f = e.target.files?.[0]; if (f) { onUpload(); onActive(true); void send(f); } }} /></label>}
+    {!has && <label className="link small file">Yoki tayyor audio fayl yuklash<input type="file" accept="audio/*" disabled={blocked} onClick={onPick} onChange={(e) => { const f = e.target.files?.[0]; e.target.value = ""; if (f) { onActive(true); void send(f, true); } }} /></label>}
   </div>;
 }
 
@@ -284,6 +306,7 @@ function Result({ a, role, reload }: { a: A; role: Role; reload(): Promise<void>
   return (
     <>
       <div className="tight"><h1>{a.title}</h1><p className="mute">{teacher ? `${a.student}. ` : ""}{SKILL[a.skill]}{a.submitted_at ? `, ${when(a.submitted_at)}` : ""}</p>
+        {teacher && a.status !== "graded" && <p className="small mute">Sarflangan vaqt: {duration(a.seconds)}</p>}
         {a.late && <span><span className="tag bad">Muddatidan keyin topshirilgan</span></span>}</div>
 
       {a.status === "in_progress" && <p className="note">O&apos;quvchi bu ishni hali topshirmagan.</p>}
@@ -356,8 +379,8 @@ function Grading({ a, reload }: { a: A; reload(): Promise<void> }) {
   const [busy, run] = useRun();
   return <>
     {a.ai_review && <Review r={a.ai_review} />}
-    <button className="btn soft full" disabled={ai} onClick={() => runAi(async () => { const r = await api<AiReview>("aiReview", { id: a.id }); setBand((b) => b ?? r.band); await reload(); })}>
-      {ai ? "AI tekshirmoqda, bir daqiqagacha vaqt oladi…" : a.ai_review ? "AI bilan qayta tekshirish" : "AI bilan tekshirish"}</button>
+    {a.ai && <button className="btn soft full" disabled={ai} onClick={() => runAi(async () => { const r = await api<AiReview>("aiReview", { id: a.id }); setBand((b) => b ?? r.band); await reload(); })}>
+      {ai ? "AI tekshirmoqda, bir daqiqagacha vaqt oladi…" : a.ai_review ? "AI bilan qayta tekshirish" : "AI bilan tekshirish"}</button>}
     {a.skill === "writing" && <FreeAi action="attemptPrompt" id={a.id} />}
     <section className="card stack"><h2>Yakuniy baho</h2>
       <div className="bands" role="group" aria-label="Band">{[...BANDS.filter((b) => b <= 9)].map((b) => <button key={b} className="num" aria-pressed={band === b} onClick={() => setBand(b)}>{b.toFixed(1)}</button>)}</div>
@@ -365,5 +388,6 @@ function Grading({ a, reload }: { a: A; reload(): Promise<void> }) {
       <label className="field">Izoh<textarea value={comment} onChange={(e) => setComment(e.target.value)} placeholder="Nimasi yaxshi, nimani tuzatish kerak?" /></label>
       <button className="btn full" disabled={busy || band === null} onClick={() => run(async () => { await api("grade", { id: a.id, band, comment }); buzz("success"); toast("Baho saqlandi, o'quvchiga xabar yuborildi."); back(); })}>Bahoni yuborish</button>
     </section>
+    <Unsaved when={band !== a.band || comment.trim() !== (a.comment ?? "")} />
   </>;
 }

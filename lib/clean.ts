@@ -9,6 +9,9 @@ export async function purgeOld() {
   const works = await q(`delete from attempts where ${OLD} < now()-interval '${KEEP}' returning id`);
   const homework = await q(`delete from assignments a where due_at < now()-interval '${KEEP}'
     and not exists(select 1 from attempts x where x.assignment_id=a.id) returning id`);
+  await q(`delete from scores where week < now()-interval '${KEEP}'`);
+  // O'chirilgan testning natijalari ham tugagach, o'zi butunlay o'chadi
+  await q("delete from tests t where status='deleted' and source<>'seed' and not exists(select 1 from attempts where test_id=t.id)");
   return { works: works.length, homework: homework.length };
 }
 
