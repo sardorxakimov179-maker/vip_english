@@ -2,9 +2,10 @@
 import { Check, Mic, Square, X } from "lucide-react";
 import { Fragment, useCallback, useEffect, useRef, useState } from "react";
 import { SKILL, api, clock, duration, media, upload, wa, when } from "@/lib/client";
+import { louder, meter } from "@/lib/audio";
 import { wordCount } from "@/lib/grade";
 import type { AiReview, Integrity, Mark, Question, Role, Skill, TableData, TestContent } from "@/lib/types";
-import { Confirm, IntegrityTag, buzz, useData, useRun, useShell } from "./ui";
+import { Confirm, FreeAi, IntegrityTag, buzz, useData, useRun, useShell } from "./ui";
 
 interface A {
   id: number; user_id: string; test_id: string; assignment_id: number | null; status: "in_progress" | "submitted" | "graded"; content: TestContent;
@@ -33,7 +34,7 @@ function useMedia(url: string | null) {
     if (!url) return;
     if (url.startsWith("/audio/")) { setSrc(url); return; }
     let made = "", off = false;
-    media(url).then((u) => { made = u; if (off) URL.revokeObjectURL(u); else setSrc(u); }).catch((e) => setError(e.message));
+    media(url).then((b) => (url.startsWith("/api/recording") ? louder(b) : b)).then((b) => { const u = URL.createObjectURL(b); made = u; if (off) URL.revokeObjectURL(u); else setSrc(u); }).catch((e) => setError(e.message));
     return () => { off = true; if (made) URL.revokeObjectURL(made); };
   }, [url]);
   return { src, error };
@@ -103,7 +104,7 @@ function Runner({ a, onDone }: { a: A; onDone(): Promise<void> }) {
     const t = setInterval(() => {
       if (document.visibilityState !== "visible") return;
       if (playing.current || rec.current || Date.now() - touched.current < 90000) { active.current++; setSeconds((s) => s + 1); }
-      if (++n % 15 === 0 && active.current) void save().catch(() => {});
+      if (++n % 30 === 0 && active.current) void save().catch(() => {});
     }, 1000);
     // Ilovadan chiqish: audio fayl tanlash oynasi va 3 soniyadan qisqa chalg'ishlar sanalmaydi
     const leave = () => { if (!leftAt.current) leftAt.current = Date.now(); };
@@ -129,7 +130,7 @@ function Runner({ a, onDone }: { a: A; onDone(): Promise<void> }) {
     const next = { ...cur.current, [k]: v };
     cur.current = next; setAnswers(next);
     try { localStorage.setItem(key, JSON.stringify(next)); } catch { /* xotira to'la */ }
-    clearTimeout(dirty.current); dirty.current = setTimeout(() => void save().catch(() => {}), 1500);
+    clearTimeout(dirty.current); dirty.current = setTimeout(() => void save().catch(() => {}), 4000);
   };
   const refuse = () => { note({ pastes: 1 }); toast(PASTE); };
   /** Yozma javob: bir zumda paydo bo'lgan uzun matn qabul qilinmaydi */
@@ -210,12 +211,14 @@ function Recorder({ attempt, n, q, has, blocked, onActive, onPick, onUpload, onS
   const [phase, setPhase] = useState<"idle" | "prep" | "rec" | "saving">("idle");
   const [left, setLeft] = useState(0);
   const [version, setVersion] = useState(0);
+  const [level, setLevel] = useState(0), [quiet, setQuiet] = useState(false);
+  const stopMeter = useRef<() => void>(undefined);
   const [failed, setFailed] = useState<Blob>();
   const mr = useRef<MediaRecorder>(undefined), timer = useRef<ReturnType<typeof setInterval>>(undefined), gone = useRef(false);
   const url = `/api/recording?attempt=${attempt}&question=${n}`;
   const limit = q.seconds ?? 60;
 
-  useEffect(() => { gone.current = false; return () => { gone.current = true; clearInterval(timer.current); if (mr.current?.state === "recording") mr.current.stop(); }; }, []);
+  useEffect(() => { gone.current = false; return () => { gone.current = true; clearInterval(timer.current); stopMeter.current?.(); if (mr.current?.state === "recording") mr.current.stop(); }; }, []);
   const countdown = (from: number, end: () => void) => {
     clearInterval(timer.current); setLeft(from);
     const stopAt = Date.now() + from * 1000;
@@ -230,16 +233,25 @@ function Recorder({ attempt, n, q, has, blocked, onActive, onPick, onUpload, onS
   const record = async () => {
     onActive(true);
     let stream: MediaStream;
-    try { stream = await navigator.mediaDevices.getUserMedia({ audio: true }); }
+    // Aks-sado filtri o'chiq: u iPhone'da ovozni juda pasaytirib yuborishi mumkin
+    try { stream = await navigator.mediaDevices.getUserMedia({ audio: { channelCount: 1, echoCancellation: false, noiseSuppression: true, autoGainControl: true } }); }
     catch { onActive(false); setPhase("idle"); toast("Mikrofonga ruxsat berilmadi. Telefon sozlamasidan Telegram'ga mikrofon ruxsatini bering yoki audio fayl yuklang."); return; }
     if (gone.current) { stream.getTracks().forEach((t) => t.stop()); return; }
     try {
       const type = ["audio/webm;codecs=opus", "audio/mp4", "audio/ogg;codecs=opus"].find((t) => MediaRecorder.isTypeSupported(t));
-      const r = new MediaRecorder(stream, { mimeType: type, audioBitsPerSecond: 32000 });
+      const r = new MediaRecorder(stream, { mimeType: type, audioBitsPerSecond: 48000 });
       const parts: Blob[] = [];
       r.ondataavailable = (e) => { if (e.data.size) parts.push(e.data); };
-      r.onstop = () => { clearInterval(timer.current); stream.getTracks().forEach((t) => t.stop()); void send(new Blob(parts, { type: r.mimeType || type })); };
-      mr.current = r; r.start(1000); setPhase("rec");
+      r.onstop = () => { clearInterval(timer.current); stopMeter.current?.(); stream.getTracks().forEach((t) => t.stop()); void send(new Blob(parts, { type: r.mimeType || type })); };
+      mr.current = r; r.start(1000); setPhase("rec"); setQuiet(false); setLevel(0);
+      // Oxirgi 4 soniyada ovoz juda past bo'lsa, ogohlantiramiz
+      let last = 0; const recent: number[] = [];
+      stopMeter.current = meter(stream, (v) => {
+        if (v < 0) return;
+        recent.push(v); if (recent.length > 40) recent.shift();
+        if (Date.now() - last < 200) return;
+        last = Date.now(); setLevel(Math.min(1, Math.sqrt(v) * 2)); setQuiet(recent.length === 40 && Math.max(...recent) < 0.02);
+      });
       countdown(limit, () => r.state === "recording" && r.stop());
     } catch { stream.getTracks().forEach((t) => t.stop()); onActive(false); setPhase("idle"); toast("Bu telefonda ovoz yozib bo'lmadi. Audio fayl yuklang."); }
   };
@@ -247,6 +259,8 @@ function Recorder({ attempt, n, q, has, blocked, onActive, onPick, onUpload, onS
 
   if (phase === "prep") return <div className="note stack"><p>Tayyorlaning: <b className="num">{clock(left)}</b></p><button className="btn full" onClick={() => { clearInterval(timer.current); void record(); }}>Hoziroq gapirish</button></div>;
   if (phase === "rec") return <div className="stack"><div className="row"><span className="rec" aria-hidden /><span role="timer">Yozilmoqda, qoldi: <b className="num">{clock(left)}</b></span></div>
+    <div className="meter" aria-hidden><i style={{ width: `${level * 100}%`, background: quiet ? "var(--warn)" : "var(--good)", transition: "width .15s" }} /></div>
+    <p className="small mute" role="status">{quiet ? "Ovozingiz past chiqyapti. Telefonni yaqinroq tuting yoki balandroq gapiring." : "Telefonni og'zingizdan 15–20 sm uzoqda tuting."}</p>
     <button className="btn danger full" onClick={() => mr.current?.state === "recording" && mr.current.stop()}><Square size={18} aria-hidden />To&apos;xtatish</button></div>;
   if (phase === "saving") return <p className="mute">Saqlanmoqda…</p>;
   return <div className="stack">
@@ -337,6 +351,7 @@ function Grading({ a, reload }: { a: A; reload(): Promise<void> }) {
     {a.ai_review && <Review r={a.ai_review} />}
     <button className="btn soft full" disabled={ai} onClick={() => runAi(async () => { const r = await api<AiReview>("aiReview", { id: a.id }); setBand((b) => b ?? r.band); await reload(); })}>
       {ai ? "AI tekshirmoqda, bir daqiqagacha vaqt oladi…" : a.ai_review ? "AI bilan qayta tekshirish" : "AI bilan tekshirish"}</button>
+    {a.skill === "writing" && <FreeAi action="attemptPrompt" id={a.id} />}
     <section className="card stack"><h2>Yakuniy baho</h2>
       <div className="bands" role="group" aria-label="Band">{[...BANDS.filter((b) => b <= 9)].map((b) => <button key={b} className="num" aria-pressed={band === b} onClick={() => setBand(b)}>{b.toFixed(1)}</button>)}</div>
       <label className="field"><small>Pastroq band</small><select value={band !== null && band < 3.5 ? band : ""} onChange={(e) => e.target.value !== "" && setBand(Number(e.target.value))}><option value="">Tanlanmagan</option>{[0, 1, 1.5, 2, 2.5, 3].map((b) => <option key={b} value={b}>{b.toFixed(1)}</option>)}</select></label>

@@ -37,7 +37,7 @@ export async function api<T = any>(action: string, input: object = {}, keepalive
 }
 export const upload = (url: string, blob: Blob) =>
   request(url, { method: "POST", body: blob, headers: { "content-type": blob.type || "audio/mpeg" } });
-export const media = async (url: string) => URL.createObjectURL(await (await request(url)).blob());
+export const media = async (url: string) => (await request(url)).blob();
 
 export async function copy(text: string) {
   try { await navigator.clipboard.writeText(text); return true; } catch {
@@ -46,6 +46,7 @@ export async function copy(text: string) {
     const ok = document.execCommand("copy"); t.remove(); return ok;
   }
 }
+export const openLink = (url: string) => { const w = wa(); if (w?.initData) w.openLink(url); else window.open(url, "_blank", "noopener"); };
 export function share(url: string, text: string) {
   const link = `https://t.me/share/url?url=${encodeURIComponent(url)}&text=${encodeURIComponent(text)}`;
   const w = wa(); if (w?.initData) w.openTelegramLink(link); else window.open(link, "_blank", "noopener");

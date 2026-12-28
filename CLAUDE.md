@@ -16,6 +16,7 @@ Next.js (App Router), TypeScript, Postgres (`pg`), oddiy CSS. Ichki AI: OpenAI A
 
 - `content/*.json`: tayyor testlar (`cefr`: A1–C2) va so'z unitlari (`words.json`, 20 tadan).
 - `lib/words.ts`: unitlar. O'qituvchi qo'shgani yoki tahrirlagani `units` jadvalida, tayyor unitni ID bo'yicha almashtiradi.
+- `lib/audio.ts`: yozilgan ovozni eshitishda balandlatadi, yozishda balandlik ko'rsatkichi. `echoCancellation` o'chiq bo'lsin (iPhone'da ovozni pasaytiradi).
 - `lib/integrity.ts`: mustaqillik belgilari (ilovadan chiqish, matn qo'yish, yozish tezligi). Belgilar `attempts.signals` da.
 - `content` o'zgarsa, keyingi ishga tushishda bazaga o'zi yoziladi.
 - `public/audio`: Listening audiolari. `scripts/make-audio.py` bilan yaratiladi (Kokoro, Apache-2.0; sherpa-onnx **1.12.26**, chunki 2.x noma'lum so'zlarni jimgina tashlab ketadi; `silence_scale=1.0` shart, aks holda gaplar yopishadi).

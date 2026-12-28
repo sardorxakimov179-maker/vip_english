@@ -1,7 +1,7 @@
 "use client";
 import { BookOpen, Check, ChevronRight, Eye, Headphones, Mic, PenLine, TriangleAlert } from "lucide-react";
 import { createContext, useCallback, useContext, useEffect, useRef, useState, type ReactNode } from "react";
-import { DAYS, SKILL, SKILL_LIST, api, clock, duration, wa } from "@/lib/client";
+import { DAYS, SKILL, SKILL_LIST, api, clock, copy, duration, openLink, wa } from "@/lib/client";
 import { LEVELS, type Cefr } from "@/lib/levels";
 import type { Integrity, Skill } from "@/lib/types";
 
@@ -67,6 +67,22 @@ export function Confirm({ title, text, action, safe, onYes, onClose }: { safe?: 
 
 export function LevelChips({ value, onChange }: { value?: Cefr; onChange(l: Cefr): void }) {
   return <div className="chips" role="group" aria-label="Daraja">{LEVELS.map((l) => <button key={l} className="chip" aria-pressed={value === l} onClick={() => onChange(l)}>{l}</button>)}</div>;
+}
+
+/** Kalitsiz, bepul yo'l: savol nusxalanadi, o'qituvchi uni ChatGPT saytiga o'zi qo'yadi */
+export function FreeAi({ action, id }: { action: "attemptPrompt" | "studentPrompt"; id: string | number }) {
+  const { toast } = useShell();
+  const [busy, run] = useRun();
+  const [text, setText] = useState<string>();
+  return <>
+    <button className="btn plain full" disabled={busy} onClick={() => run(async () => setText((await api<{ text: string }>(action, { id })).text))}>Bepul ChatGPT&apos;da tekshirish</button>
+    {text && <Sheet title="Bepul tekshirish" onClose={() => setText(undefined)}>
+      <ol style={{ margin: 0, paddingLeft: 22 }} className="stack"><li>Pastdagi tugma matnni nusxalaydi va ChatGPT&apos;ni ochadi.</li><li>Matnni o&apos;sha yerga qo&apos;yib, yuboring.</li><li>Javobni o&apos;qib, Telegram&apos;ga qayting.</li></ol>
+      <textarea aria-label="Nusxalanadigan matn" rows={6} readOnly value={text} onFocus={(e) => e.target.select()} />
+      <p className="small mute">O&apos;quvchining ismi qo&apos;shilmagan, lekin matn ichida shaxsiy ma&apos;lumot yo&apos;qligini tekshiring.</p>
+      <button className="btn full" onClick={async () => { const ok = await copy(text); toast(ok ? "Nusxalandi. ChatGPT'ga qo'ying." : "Nusxalanmadi. Matnni belgilab, qo'lda nusxalang."); if (ok) openLink("https://chatgpt.com/"); }}>Nusxalash va ChatGPT&apos;ni ochish</button>
+    </Sheet>}
+  </>;
 }
 
 export function IntegrityTag({ i }: { i?: Integrity | null }) {

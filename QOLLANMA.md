@@ -37,6 +37,8 @@ AI'siz ham ilova ishlaydi: tayyor testlar, qo'lda test yozish va qo'lda baholash
 3. Vercel'ga Key `OPENAI_API_KEY`, Value o'sha kalit qilib kiriting va **Redeploy** qiling.
 4. Ilova kuniga ko'pi bilan 30 ta AI so'rovi yuboradi. O'zgartirish uchun `AI_DAILY_LIMIT` ga boshqa son kiriting.
 
+**Kalitsiz, bepul yo'l:** ish yoki o'quvchi sahifasida **Bepul ChatGPT'da tekshirish** ni bosing. Matn nusxalanadi, uni ChatGPT'ga o'zingiz qo'yasiz. Mustaqillik belgilari ham AI'siz ishlaydi.
+
 O'quvchilar orasida 18 yoshga to'lmaganlar bo'lsa, ota-onasidan rozilik oling: AI tekshiruvida insho va ovoz yozuvi OpenAI'ga yuboriladi. 13 yoshga to'lmaganlarning ishini AI bilan tekshirmang.
 
 ## 7. Boshlang
@@ -65,6 +67,11 @@ Kitobdan faqat foydalanishga haqqingiz bor so'z va testlarni kiriting. Ilovada k
 - Har bir ish yonida belgi turadi: **Shubha yo'q**, **Tekshiring** yoki **Shubhali**. Ishni ochsangiz, sababi yozilgan.
 - **Guruhlar → o'quvchi** sahifasida vaqt, ilovadan chiqishlar va **AI xulosasi** bor.
 - Belgi isbot emas. Boshqa telefondan qarab, qo'lda ko'chirilganini ilova ko'ra olmaydi. Shubha bo'lsa, AI taklif qilgan og'zaki savollarni bering.
+
+## 10. Nechta odam ishlata oladi?
+- Sinovda 200 ta o'quvchi bir vaqtda ishlaganda ilova xatosiz ishlagan (kompyuterda sinalgan, Vercel'da emas).
+- Bepul tarifda oylik chegaralar bor: Vercel'da 1 million so'rov, Neon'da 1 GB joy va taxminan 400 soat baza ishi.
+- Ko'proq o'quvchi uchun avval Vercel Pro, keyin Neon'ning pullik tarifiga o'tasiz. Kodni o'zgartirish shart emas.
 
 ## Muammo chiqsa
 - **"Baza ulanmagan"**: 3-qadamdagi Storage ulanmagan yoki Redeploy qilinmagan.

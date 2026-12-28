@@ -1,6 +1,6 @@
 import { after } from "next/server";
 import { randomUUID } from "node:crypto";
-import { aiStatus, makeTest, makeWords, reportStudent, reviewSpeaking, reviewWriting } from "./ai";
+import { aiStatus, freeReport, freeWriting, makeTest, makeWords, reportStudent, reviewSpeaking, reviewWriting } from "./ai";
 import type { Me } from "./auth";
 import { ensureBot, fmtDate, joinGroup, newCode, notifyAll, recipients } from "./bot";
 import { AppError, q, tx } from "./db";
@@ -79,6 +79,36 @@ async function independence(userId: string) {
   const sum = (k: "away" | "awaySec" | "pastes") => works.reduce((x, w) => x + (w.signals[k] ?? 0), 0);
   const [d] = await q(`select count(distinct day)::int as days from activity where user_id=$1 and day>${TODAY}-14 and seconds>=60`, [userId]);
   return { works, total: works.length, ok: n("ok"), check: n("check"), risk: n("risk"), away: sum("away"), awaySec: sum("awaySec"), pastes: sum("pastes"), activeDays: d.days };
+}
+
+/** O'quvchi haqida AI uchun ma'lumot. Ism qo'shilmaydi. */
+async function studentFacts(id: number) {
+  const [u] = await q("select id,level from users where id=$1", [int(id)]);
+  need(u);
+  const [st, ind, [hw], [w]] = await Promise.all([stats(u.id), independence(u.id),
+    q(`select count(*)::int as given, count(*) filter (where x.status is not null and x.status<>'in_progress')::int as done, count(*) filter (where x.submitted_at>a.due_at)::int as late
+       from assignments a left join attempts x on x.assignment_id=a.id and x.user_id=$1 where ${MINE}`, [u.id]),
+    q("select count(*)::int as seen, count(*) filter (where box>=3)::int as learned from words where user_id=$1", [u.id])]);
+  if (!st.done) throw new AppError("O'quvchi hali birorta ish topshirmagan. AI xulosasi uchun ma'lumot kerak.");
+  const facts = JSON.stringify({
+    level: u.level, secondsPerDayLast7Days: st.days, activeDaysLast14: ind.activeDays, homework: hw, vocabulary: w,
+    skills: st.skills.map((s: { skill: string }) => ({ ...s, unit: s.skill === "listening" || s.skill === "reading" ? "percent" : "IELTS band" })),
+    recentWorks: ind.works.map((w) => ({ skill: w.skill, level: w.cefr, seconds: w.seconds, correct: w.correct, total: w.total, band: w.band, signs: w.level, reasons: w.reasons, timesLeftApp: w.signals.away ?? 0, secondsAway: w.signals.awaySec ?? 0, pasteAttempts: w.signals.pastes ?? 0 })),
+    texts: ind.works.filter((w) => w.essay).slice(0, 3).map((w) => w.essay.slice(0, 1800)),
+  });
+  return facts;
+}
+
+async function writingData(id: number) {
+  const [a] = await q("select a.id,a.user_id,a.content,a.answers,a.signals,a.seconds,t.skill,t.cefr from attempts a join tests t on t.id=a.test_id where a.id=$1 and t.skill='writing' and a.status<>'in_progress'", [id]);
+  need(a);
+  const earlier = await q(`select a.answers->>'essay' as essay from attempts a join tests t on t.id=a.test_id
+    where a.user_id=$1 and t.skill='writing' and a.status<>'in_progress' and a.id<>$2 order by a.submitted_at desc limit 2`, [a.user_id, a.id]);
+  return {
+    content: a.content as TestContent, essay: (a.answers.essay ?? "") as string, cefr: a.cefr as Cefr,
+    facts: JSON.stringify({ activeSeconds: a.seconds, ...(a.signals ?? { note: "not recorded" }), signs: assess({ ...a, essay: a.answers.essay })?.reasons ?? [] }),
+    earlier: earlier.map((e) => (e.essay ?? "").slice(0, 1800)),
+  };
 }
 
 const both: Record<string, Action> = {
@@ -276,28 +306,18 @@ const teacher: Record<string, Action> = {
     need(u);
     const [st, ind, [w]] = await Promise.all([stats(u.id), independence(u.id),
       q("select count(*)::int as seen, count(*) filter (where box>=3)::int as learned from words where user_id=$1", [u.id])]);
-    return { ...u, words: w, stats: st, independence: { ...ind, works: ind.works.filter((w) => w.level !== "ok").map(({ id: wid, title, skill, level, reasons }) => ({ id: wid, title, skill, level, reasons })) } };
+    return { ...u, words: w, ai: (await aiStatus()).ready, stats: st, independence: { ...ind, works: ind.works.filter((w) => w.level !== "ok").map(({ id: wid, title, skill, level, reasons }) => ({ id: wid, title, skill, level, reasons })) } };
   },
   async studentLevel({ id, level }) { await q("update users set level=$2 where id=$1", [int(id), needLevel(level)]); return {}; },
-  /** AI o'quvchining hamma ma'lumotini ko'rib, o'qituvchiga xulosa yozadi. Ism AI'ga yuborilmaydi. */
+  /** AI o'quvchining hamma ma'lumotini ko'rib, o'qituvchiga xulosa yozadi */
   async aiStudent({ id }) {
-    const [u] = await q("select id,level from users where id=$1", [int(id)]);
-    need(u);
-    const [st, ind, [hw], [w]] = await Promise.all([stats(u.id), independence(u.id),
-      q(`select count(*)::int as given, count(*) filter (where x.status is not null and x.status<>'in_progress')::int as done, count(*) filter (where x.submitted_at>a.due_at)::int as late
-         from assignments a left join attempts x on x.assignment_id=a.id and x.user_id=$1 where ${MINE}`, [u.id]),
-      q("select count(*)::int as seen, count(*) filter (where box>=3)::int as learned from words where user_id=$1", [u.id])]);
-    if (!st.done) throw new AppError("O'quvchi hali birorta ish topshirmagan. AI xulosasi uchun ma'lumot kerak.");
-    const facts = JSON.stringify({
-      level: u.level, secondsPerDayLast7Days: st.days, activeDaysLast14: ind.activeDays, homework: hw, vocabulary: w,
-      skills: st.skills.map((s: { skill: string }) => ({ ...s, unit: s.skill === "listening" || s.skill === "reading" ? "percent" : "IELTS band" })),
-      recentWorks: ind.works.map((w) => ({ skill: w.skill, level: w.cefr, seconds: w.seconds, correct: w.correct, total: w.total, band: w.band, signs: w.level, reasons: w.reasons, timesLeftApp: w.signals.away ?? 0, secondsAway: w.signals.awaySec ?? 0, pasteAttempts: w.signals.pastes ?? 0 })),
-      texts: ind.works.filter((w) => w.essay).slice(0, 3).map((w) => w.essay.slice(0, 1800)),
-    });
-    const report = { ...(await reportStudent(facts)), at: new Date().toISOString() };
-    await q("update users set ai_report=$2 where id=$1", [u.id, JSON.stringify(report)]);
+    const report = { ...(await reportStudent(await studentFacts(int(id)))), at: new Date().toISOString() };
+    await q("update users set ai_report=$2 where id=$1", [int(id), JSON.stringify(report)]);
     return report;
   },
+  /** Kalitsiz yo'l: o'qituvchi shu matnni bepul ChatGPT'ga o'zi qo'yadi */
+  async studentPrompt({ id }) { return { text: freeReport(await studentFacts(int(id))) }; },
+  async attemptPrompt({ id }) { return { text: freeWriting(await writingData(int(id))) }; },
   async tests() {
     return q(`select id,title,skill,cefr,level,minutes,source,status,coalesce(jsonb_array_length(content->'questions'),0) as questions
       from tests order by (status='draft') desc, source<>'seed' desc, sort, created_at desc`);
@@ -395,15 +415,10 @@ const teacher: Record<string, Action> = {
     return {};
   },
   async aiReview({ id }) {
-    const [a] = await q("select a.id,a.user_id,a.content,a.answers,a.signals,a.seconds,t.skill,t.cefr from attempts a join tests t on t.id=a.test_id where a.id=$1 and a.status<>'in_progress'", [int(id)]);
+    const [a] = await q("select a.id,a.content,t.skill from attempts a join tests t on t.id=a.test_id where a.id=$1 and a.status<>'in_progress'", [int(id)]);
     need(a);
     let r;
-    if (a.skill === "writing") {
-      const earlier = await q(`select a.answers->>'essay' as essay from attempts a join tests t on t.id=a.test_id
-        where a.user_id=$1 and t.skill='writing' and a.status<>'in_progress' and a.id<>$2 order by a.submitted_at desc limit 2`, [a.user_id, a.id]);
-      const facts = JSON.stringify({ activeSeconds: a.seconds, ...(a.signals ?? { note: "not recorded" }), signs: assess({ ...a, essay: a.answers.essay })?.reasons ?? [] });
-      r = await reviewWriting(a.content, a.answers.essay ?? "", a.cefr, facts, earlier.map((e) => (e.essay ?? "").slice(0, 1800)));
-    }
+    if (a.skill === "writing") r = await reviewWriting(await writingData(a.id));
     else if (a.skill === "speaking") {
       const recs = await q("select question,mime,data from recordings where attempt_id=$1 order by question", [a.id]);
       if (!recs.length) throw new AppError("Ovozli javoblar saqlash muddati tugab, o'chirilgan.");

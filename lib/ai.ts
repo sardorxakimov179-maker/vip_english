@@ -121,10 +121,13 @@ async function review(system: string, data: string, schema: object = reviewSchem
   return { ...r, band: half(r.band), criteria: r.criteria.map((c) => ({ ...c, band: half(c.band) })) };
 }
 
-export const reviewWriting = (c: TestContent, essay: string, cefr: Cefr, facts: string, earlier: string[]) => withQuota(() => review(
-  "You are a strict but kind IELTS Writing examiner. Assess with the four public criteria: Task Response/Achievement, Coherence and Cohesion, Lexical Resource, Grammatical Range and Accuracy. " +
-  `The task was written for CEFR ${cefr}; explain corrections in words a ${cefr} learner understands. Then judge authorship for the teacher from the process data and by comparing level, errors and style with the learner's earlier texts. ${FAIR}`,
-  `<data>TASK:\n${c.prompt}\n${c.table ? JSON.stringify(c.table) : ""}\n\nLEARNER'S TEXT:\n${essay}\n\nPROCESS DATA:\n${facts}\n\nEARLIER TEXTS BY THE SAME LEARNER:\n${earlier.join("\n---\n") || "none"}</data>`, writingSchema));
+interface WritingData { content: TestContent; essay: string; cefr: Cefr; facts: string; earlier: string[] }
+const writingRole = (cefr: Cefr) => "You are a strict but kind IELTS Writing examiner. Assess with the four public criteria: Task Response/Achievement, Coherence and Cohesion, Lexical Resource, Grammatical Range and Accuracy. " +
+  `The task was written for CEFR ${cefr}; explain corrections in words a ${cefr} learner understands. Then judge authorship for the teacher from the process data and by comparing level, errors and style with the learner's earlier texts. ${FAIR}`;
+const writingInput = (d: WritingData) => `<data>TASK:\n${d.content.prompt}\n${d.content.table ? JSON.stringify(d.content.table) : ""}\n\nLEARNER'S TEXT:\n${d.essay}\n\nPROCESS DATA:\n${d.facts}\n\nEARLIER TEXTS BY THE SAME LEARNER:\n${d.earlier.join("\n---\n") || "none"}</data>`;
+export const reviewWriting = (d: WritingData) => withQuota(() => review(writingRole(d.cefr), writingInput(d), writingSchema));
+/** O'qituvchi bepul ChatGPT'ga o'zi qo'yadigan matnlar */
+export const freeWriting = (d: WritingData) => `${writingRole(d.cefr)} ${SAFE}\n\nAnswer in simple Uzbek (Latin) with these headings: Taxminiy band, Mezonlar, Xatolar va tuzatish (at most 8), O'zi yozganmi?, Og'zaki so'rash uchun 3 savol (in English).\n\n${writingInput(d)}`;
 
 export const reviewSpeaking = (c: TestContent, recs: { question: number; mime: string; data: Buffer }[]) => withQuota(async () => {
   const texts = await Promise.all(recs.map(async (r) => {
@@ -148,9 +151,9 @@ const reportSchema = obj({
   advice: { ...arr(str), description: "Concrete next steps for the teacher" },
   questions: { ...arr(str), description: "3 short oral questions in English to check that the learner's own texts are really theirs; empty if there are no texts" },
 });
-export const reportStudent = (facts: string) => withQuota(() => json<Omit<AiReport, "at">>(
-  `You help an English teacher in Uzbekistan understand one learner from app data. Write in simple Uzbek (Latin), addressed to the teacher, except the oral questions. Use only the data given; say so when it is too little. Lists: at most 4 short items. ${FAIR} Leaving the app can be innocent (a phone call), and copying by hand from another device is invisible to the app. ${SAFE}`,
-  `<data>${facts}</data>`, reportSchema));
+const REPORT = `You help an English teacher in Uzbekistan understand one learner from app data. Write in simple Uzbek (Latin), addressed to the teacher, except the oral questions. Use only the data given; say so when it is too little. Lists: at most 4 short items. ${FAIR} Leaving the app can be innocent (a phone call), and copying by hand from another device is invisible to the app. ${SAFE}`;
+export const reportStudent = (facts: string) => withQuota(() => json<Omit<AiReport, "at">>(REPORT, `<data>${facts}</data>`, reportSchema));
+export const freeReport = (facts: string) => `${REPORT}\n\nUse these headings: Xulosa, Mustaqillik, Kuchli tomonlari, Qiynalayotgan joylari, Maslahat, Og'zaki so'rash uchun 3 savol (in English).\n\n<data>${facts}</data>`;
 
 const wordsSchema = obj({ words: arr(obj({
   word: { type: "string", description: "English, dictionary form, no hyphens surrounded by spaces" },

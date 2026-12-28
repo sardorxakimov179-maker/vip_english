@@ -6,7 +6,7 @@ import { LEVELS, LEVEL_INFO, type Cefr } from "@/lib/levels";
 import type { AiReport, Integrity, Question, Skill, Test } from "@/lib/types";
 import { Player } from "./attempt";
 import { UnitList } from "./units";
-import { Confirm, IntegrityTag, Item, LevelChips, Score, Sheet, Stats, useData, useRun, useShell } from "./ui";
+import { Confirm, FreeAi, IntegrityTag, Item, LevelChips, Score, Sheet, Stats, useData, useRun, useShell } from "./ui";
 
 const AiLeft = ({ ai }: { ai: { ready: boolean; limit: number; used: number } }) => ai.ready
   ? <span className={`tag num${ai.used >= ai.limit ? " bad" : ""}`}>AI: bugun {Math.max(0, ai.limit - ai.used)}/{ai.limit} qoldi</span> : <span className="tag warn">AI ulanmagan</span>;
@@ -274,7 +274,7 @@ export function StudentPage({ id }: { id: string }) {
       <div className="tight"><h1>{data.name}</h1><p className="mute">Oxirgi marta {when(data.last_seen)} kirgan. So&apos;zlar: {data.words.seen} ta boshlagan, {data.words.learned} ta yodlagan.</p></div>
       <label className="field">Daraja<select value={data.level ?? ""} disabled={busy} onChange={(e) => run(async () => { await api("studentLevel", { id, level: e.target.value }); await reload(); toast("Daraja saqlandi."); })}>
         <option value="" disabled>Tanlanmagan</option>{LEVELS.map((l) => <option key={l} value={l}>{l}, {LEVEL_INFO[l].name}</option>)}</select></label>
-      <Honesty id={id} d={data.independence} report={data.ai_report} reload={reload} />
+      <Honesty id={id} d={data.independence} ai={data.ai} report={data.ai_report} reload={reload} />
       <Stats s={data.stats} target={data.target_band} onOpen={(a) => go({ name: "attempt", id: a })} />
       <button className="btn full" onClick={() => go({ name: "newTest", studentId: id, studentName: data.name })}>Xatolariga qarab qo&apos;shimcha vazifa</button>
     </>
@@ -282,7 +282,7 @@ export function StudentPage({ id }: { id: string }) {
 }
 
 interface Ind { total: number; ok: number; check: number; risk: number; away: number; awaySec: number; pastes: number; activeDays: number; works: ({ id: number; title: string; skill: Skill } & Integrity)[] }
-function Honesty({ id, d, report, reload }: { id: string; d: Ind; report: AiReport | null; reload(): Promise<void> }) {
+function Honesty({ id, d, ai, report, reload }: { ai: boolean; id: string; d: Ind; report: AiReport | null; reload(): Promise<void> }) {
   const { go } = useShell();
   const [busy, run] = useRun();
   const list = (title: string, items: string[], lang?: string) => items.length > 0 && <div className="tight"><h3>{title}</h3><ul lang={lang} style={{ margin: 0, paddingLeft: 20 }}>{items.map((x) => <li key={x}>{x}</li>)}</ul></div>;
@@ -297,7 +297,9 @@ function Honesty({ id, d, report, reload }: { id: string; d: Ind; report: AiRepo
       <div className="tight"><h2>AI xulosasi</h2><p className="small mute">{report ? `${when(report.at)} yozilgan. ` : ""}AI ham xato qilishi mumkin, belgilar isbot emas.</p></div>
       {report && <><p>{report.summary}</p><div className="note tight"><h3>Mustaqillik</h3><p>{report.independence}</p></div>
         {list("Kuchli tomonlari", report.strengths)}{list("Qiynalayotgan joylari", report.weaknesses)}{list("Sizga maslahat", report.advice)}{list("Og'zaki so'rab ko'ring", report.questions, "en")}</>}
-      <button className="btn soft full" disabled={busy} onClick={() => run(async () => { await api("aiStudent", { id }); await reload(); })}>{busy ? "AI o'rganmoqda, bir daqiqagacha vaqt oladi…" : report ? "Xulosani yangilash" : "AI xulosasini olish"}</button>
+      {!ai && <p className="small mute">Yuqoridagi belgilar AI&apos;siz, bepul ishlaydi. AI kaliti ulanmagan bo&apos;lsa ham, xulosani bepul ChatGPT&apos;dan olishingiz mumkin.</p>}
+      {ai && <button className="btn soft full" disabled={busy} onClick={() => run(async () => { await api("aiStudent", { id }); await reload(); })}>{busy ? "AI o'rganmoqda, bir daqiqagacha vaqt oladi…" : report ? "Xulosani yangilash" : "AI xulosasini olish"}</button>}
+      <FreeAi action="studentPrompt" id={id} />
     </section>
   </>;
 }
