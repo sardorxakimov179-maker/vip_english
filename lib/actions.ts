@@ -154,6 +154,11 @@ const student: Record<string, Action> = {
     await q("update users set target_band=$2 where id=$1", [me.id, band]);
     return {};
   },
+  /** ChatGPT'ga o'tish faqat boshlangan test bo'lmaganda ochiq. Tashlab qo'yilgan mashq bir kundan keyin to'smaydi. */
+  async chat(_, { me }) {
+    return { open: await q(`select a.id,t.title,t.skill from attempts a join tests t on t.id=a.test_id where a.user_id=$1 and a.status='in_progress'
+      and (a.assignment_id is not null or a.last_beat>now()-interval '24 hours') order by a.last_beat desc`, [me.id]) };
+  },
   async words({ level: want, unit }, { me }) {
     const [rows, units, [u]] = await Promise.all([
       q(`select word,box,due<=${TODAY} as due from words where user_id=$1 order by due, box`, [me.id]), allUnits(),

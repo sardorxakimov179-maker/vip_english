@@ -63,7 +63,8 @@ Bu qo'llanma ilovaning o'zida ham bor: **Testlar → Qanday qo'shish va yangilas
 Kitobdan faqat foydalanishga haqqingiz bor so'z va testlarni kiriting. Ilovada kiritganlaringiz ochiq GitHub'ga chiqmaydi, bazada turadi.
 
 ## 9. O'quvchi o'zi ishlayaptimi?
-- O'quvchida AI yo'q, javobga tayyor matn qo'yib bo'lmaydi.
+- O'quvchi ChatGPT'ga faqat test topshirilgandan keyin o'ta oladi. Boshlangan testi bor paytda **ChatGPT** bo'limi yopiq.
+- Javobga tayyor matn qo'yib bo'lmaydi.
 - Har bir ish yonida belgi turadi: **Shubha yo'q**, **Tekshiring** yoki **Shubhali**. Ishni ochsangiz, sababi yozilgan.
 - **Guruhlar → o'quvchi** sahifasida vaqt, ilovadan chiqishlar va **AI xulosasi** bor.
 - Belgi isbot emas. Boshqa telefondan qarab, qo'lda ko'chirilganini ilova ko'ra olmaydi. Shubha bo'lsa, AI taklif qilgan og'zaki savollarni bering.

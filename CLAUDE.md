@@ -7,7 +7,7 @@ Egasi dasturlashni bilmaydi: u bilan o'zbekcha, sodda tilda, qadamma-qadam gapla
 - Repo **ochiq**. Token, kalit, baza manzilini kodga, commitga yoki chatga yozmang va egasidan chatda so'ramang. Ular faqat Vercel → Settings → Environment Variables'da turadi.
 - Vercel token ishlatilmaydi. Deploy faqat GitHub repo Vercel'ga ulangani orqali bo'ladi.
 - Testlar original bo'lsin. Cambridge, 4000 Essential English Words kabi kitoblar yoki boshqa platformalardan matn, savol, so'z ro'yxati, audio ko'chirilmaydi. O'qituvchi o'zi haqqi bor materialni ilova ichida kiritadi.
-- O'quvchida AI umuman yo'q (egasi olib tashlashni so'ragan). AI faqat o'qituvchi amallari uchun, kunlik limit bilan. AI tahlili va kuzatuv belgilari o'quvchiga yuborilmaydi.
+- O'quvchida faqat ChatGPT'ga tashqi havola bor: alohida bo'limda va topshirilgan ish natijasida. Boshlangan test bor paytda u yopiq (`chat` amali serverda tekshiradi), test ekranida AI tugmasi bo'lmasin. Ichki AI faqat o'qituvchi amallari uchun, kunlik limit bilan. AI tahlili va kuzatuv belgilari o'quvchiga yuborilmaydi.
 - Mustaqillik belgilari isbot emas: matnlarda ayblov ohangi bo'lmasin.
 - O'quvchilar orasida 18 yoshga to'lmaganlar bo'lishi mumkin deb hisoblang. Shu sababli ichki AI uchun Gemini API ishlatilmaydi (shartlari taqiqlaydi).
 

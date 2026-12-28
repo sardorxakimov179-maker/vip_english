@@ -1,5 +1,5 @@
 "use client";
-import { BarChart3, ClipboardCheck, Home, Library, User, Users } from "lucide-react";
+import { BarChart3, ClipboardCheck, Home, Library, MessageCircleQuestion, User, Users } from "lucide-react";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { inTelegram, wa } from "@/lib/client";
 import { Practice, Profile, StudentHome, StudentStats } from "./student";
@@ -8,11 +8,12 @@ import { Guide, UnitPage } from "./units";
 import { Units, Words } from "./words";
 import type { Cefr } from "@/lib/levels";
 import { Attempt } from "./attempt";
+import { ChatScreen } from "./chat";
 import { ShellContext, useData, type View } from "./ui";
 import type { Role } from "@/lib/types";
 
 const TABS = {
-  student: [["home", "Bosh sahifa", Home], ["practice", "Mashqlar", Library], ["stats", "Natijalar", BarChart3], ["profile", "Profil", User]],
+  student: [["home", "Bosh sahifa", Home], ["practice", "Mashqlar", Library], ["stats", "Natijalar", BarChart3], ["chat", "ChatGPT", MessageCircleQuestion], ["profile", "Profil", User]],
   teacher: [["home", "Bosh sahifa", ClipboardCheck], ["tests", "Testlar", Library], ["groups", "Guruhlar", Users], ["profile", "Profil", User]],
 } as const;
 
@@ -73,7 +74,7 @@ function Main({ role }: { role: Role }) {
     unit: <UnitPage id={view.id as string | undefined} level={view.level as Cefr | undefined} />,
     editor: <Editor key={String(view.id)} id={String(view.id)} forStudent={view.forStudent as string | undefined} />, attempt: <Attempt id={id} role={role} />,
   }[view.name] : {
-    home: <StudentHome />, practice: <Practice />, stats: <StudentStats />, profile: <Profile />, units: <Units />, words: <Words key={`${view.mode}${view.unit}`} mode={view.mode as "learn" | "sprint"} unit={view.unit as string | undefined} />, attempt: <Attempt id={id} role={role} />,
+    home: <StudentHome />, practice: <Practice />, stats: <StudentStats />, chat: <ChatScreen />, profile: <Profile />, units: <Units />, words: <Words key={`${view.mode}${view.unit}`} mode={view.mode as "learn" | "sprint"} unit={view.unit as string | undefined} />, attempt: <Attempt id={id} role={role} />,
   }[view.name];
 
   return (

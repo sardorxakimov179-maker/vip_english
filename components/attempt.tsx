@@ -5,6 +5,7 @@ import { SKILL, api, clock, duration, media, upload, wa, when } from "@/lib/clie
 import { louder, meter } from "@/lib/audio";
 import { wordCount } from "@/lib/grade";
 import type { AiReview, Integrity, Mark, Question, Role, Skill, TableData, TestContent } from "@/lib/types";
+import { AskChat } from "./chat";
 import { Confirm, FreeAi, IntegrityTag, buzz, useData, useRun, useShell } from "./ui";
 
 interface A {
@@ -273,6 +274,9 @@ function Recorder({ attempt, n, q, has, blocked, onActive, onPick, onUpload, onS
 
 /* ---------- natija ---------- */
 
+/** Topshirilgan ish haqidagi savol matni */
+const about = (c: TestContent, ...lines: string[]) => ["Men ingliz tilini o'rganyapman. Bu testni topshirib bo'ldim, xatomni tushunmoqchiman.", ...lines, c.passage ?? c.transcript ? `Matn:\n${c.passage ?? c.transcript}` : ""].filter(Boolean).join("\n\n");
+
 function Result({ a, role, reload }: { a: A; role: Role; reload(): Promise<void> }) {
   const { back } = useShell();
   const [onlyWrong, setOnlyWrong] = useState(false);
@@ -315,8 +319,11 @@ function Result({ a, role, reload }: { a: A; role: Role; reload(): Promise<void>
           {!m.ok && <p className="opt wrong"><span>{teacher ? "Javobi" : "Javobingiz"}: <b lang="en">{m.given || "javob yo'q"}</b></span></p>}
           <p className="opt right"><span>To&apos;g&apos;ri javob: <b lang="en">{m.answer}</b></span></p>
           {m.explain && <p className="small">{m.explain}</p>}
+          {!teacher && !m.ok && <AskChat label="ChatGPT'dan so'rash" text={about(c, `Savol: ${q.prompt}`, q.options ? `Variantlar: ${q.options.join(" / ")}` : "", `Mening javobim: ${m.given || "javob bermadim"}\nTo'g'ri javob: ${m.answer}`)} />}
         </div>; })}
       </section>}
+      {!teacher && a.skill === "writing" && <AskChat className="btn soft full" label="Matnimni ChatGPT'da tekshirish" text={about(c, `Topshiriq:\n${c.prompt}${c.table ? `\n${JSON.stringify(c.table)}` : ""}`, `Mening matnim:\n${a.answers.essay ?? ""}`, "Xatolarimni ko'rsating.")} />}
+      {!teacher && a.skill === "speaking" && <AskChat className="btn soft full" label="Savollarni ChatGPT'dan so'rash" text={about(c, c.cue ?? "", `Savollar:\n${c.questions?.map((x) => x.prompt).join("\n") ?? ""}`, "Bu savollarga qanday yaxshi javob berish mumkin?")} />}
       {!teacher && <button className="btn plain full" onClick={back}>Tayyor</button>}
     </>
   );
