@@ -1,8 +1,9 @@
 "use client";
-import { BookOpen, ChevronRight, Headphones, Mic, PenLine } from "lucide-react";
+import { BookOpen, Check, ChevronRight, Eye, Headphones, Mic, PenLine, TriangleAlert } from "lucide-react";
 import { createContext, useCallback, useContext, useEffect, useRef, useState, type ReactNode } from "react";
-import { DAYS, SKILL, SKILL_LIST, api, clock, copy, duration, openLink, wa } from "@/lib/client";
-import type { Skill } from "@/lib/types";
+import { DAYS, SKILL, SKILL_LIST, api, clock, duration, wa } from "@/lib/client";
+import { LEVELS, type Cefr } from "@/lib/levels";
+import type { Integrity, Skill } from "@/lib/types";
 
 export type View = { name: string; [k: string]: unknown };
 interface Shell { go(v: View): void; back(): void; tab(name: string): void; toast(msg: string): void }
@@ -64,22 +65,14 @@ export function Confirm({ title, text, action, safe, onYes, onClose }: { safe?: 
     <button className={`btn full${safe ? "" : " danger"}`} disabled={busy} onClick={() => run(async () => { await onYes(); onClose(); })}>{action}</button></Sheet>;
 }
 
-export function AskAi({ text, onClose }: { text: string; onClose(): void }) {
-  const { toast } = useShell();
-  const [body, setBody] = useState(`${text}\n\nShuni o'zbek tilida, sodda qilib tushuntirib bering.`);
-  const open = async (url: string) => {
-    const ok = await copy(body);
-    toast(ok ? "Savol nusxalandi. Ochilgan oynaga qo'ying." : "Nusxalanmadi. Matnni qo'lda belgilab nusxalang.");
-    if (ok) openLink(url);
-  };
-  return (
-    <Sheet title="AI'dan so'rash" onClose={onClose}>
-      <label className="field">Savolingiz<textarea rows={7} value={body} onChange={(e) => setBody(e.target.value)} /></label>
-      <p className="small mute">Savol nusxalanadi va AI oynasi ochiladi. Matnni o&apos;sha yerga qo&apos;yib yuboring, keyin Telegram&apos;ga qayting. Ishingiz saqlanib turadi.</p>
-      <button className="btn full" onClick={() => open("https://chatgpt.com/")}>ChatGPT&apos;da ochish</button>
-      <button className="btn soft full" onClick={() => open("https://gemini.google.com/app")}>Gemini&apos;da ochish</button>
-    </Sheet>
-  );
+export function LevelChips({ value, onChange }: { value?: Cefr; onChange(l: Cefr): void }) {
+  return <div className="chips" role="group" aria-label="Daraja">{LEVELS.map((l) => <button key={l} className="chip" aria-pressed={value === l} onClick={() => onChange(l)}>{l}</button>)}</div>;
+}
+
+export function IntegrityTag({ i }: { i?: Integrity | null }) {
+  if (!i) return null;
+  return i.level === "risk" ? <span className="tag bad"><TriangleAlert size={14} aria-hidden />Shubhali</span>
+    : i.level === "check" ? <span className="tag warn"><Eye size={14} aria-hidden />Tekshiring</span> : <span className="tag good"><Check size={14} aria-hidden />Shubha yo&apos;q</span>;
 }
 
 export const Item = ({ skill, title, sub, right, onClick }: { skill?: Skill; title: string; sub?: ReactNode; right?: ReactNode; onClick?(): void }) => {
@@ -116,14 +109,15 @@ export function Stats({ s, target, onOpen }: { s: any; target?: number | null; o
         <p className="small">{day === 6 ? "Bugun" : label(s.days[day].day)}: <b>{duration(s.days[day].seconds)}</b></p>
       </section>
       <section className="card stack" style={{ gap: 18 }}>
-        <div><h2>Skill bo&apos;yicha natija</h2><p className="small mute">Oxirgi 3 ta ishning o&apos;rtacha bandi{target ? `. Maqsad: ${target.toFixed(1)}` : ""}</p></div>
+        <div><h2>Skill bo&apos;yicha natija</h2><p className="small mute">Oxirgi 3 ta ishning o&apos;rtachasi: Listening va Reading foizda, Writing va Speaking bandda{target ? `. Maqsad: ${target.toFixed(1)}` : ""}</p></div>
         {SKILL_LIST.map((k) => {
           const r = s.skills.find((x: { skill: string }) => x.skill === k);
-          const diff = r?.before != null ? r.band - r.before : null;
+          const pct = k === "listening" || k === "reading", show = (n: number) => pct ? `${Math.round(n)}%` : n.toFixed(1);
+          const diff = r?.before != null && r.value != null ? r.value - r.before : null;
           return <div key={k} className="tight" style={{ gap: 6 }}>
-            <div className="row between"><h3>{SKILL[k]}</h3><span className="num">{r ? <b>{r.band.toFixed(1)}</b> : <span className="small mute">hali natija yo&apos;q</span>}</span></div>
-            <div className="meter"><i style={{ width: `${r ? (r.band / 9) * 100 : 0}%`, background: `var(--${k})` }} /></div>
-            {r && <span className="small mute">{r.done} ta ish{r.total ? `, ${Math.round((r.correct / r.total) * 100)}% to'g'ri` : ""}{diff !== null && Math.abs(diff) >= 0.1 ? `, avvalgidan ${Math.abs(diff).toFixed(1)} ${diff > 0 ? "yuqori" : "past"}` : ""}</span>}
+            <div className="row between"><h3>{SKILL[k]}</h3><span className="num">{r?.value != null ? <b>{show(r.value)}</b> : <span className="small mute">hali natija yo&apos;q</span>}</span></div>
+            <div className="meter"><i style={{ width: `${r?.value != null ? (pct ? r.value : (r.value / 9) * 100) : 0}%`, background: `var(--${k})` }} /></div>
+            {r && <span className="small mute">{r.done} ta ish{diff !== null && Math.abs(diff) >= (pct ? 1 : 0.1) ? `, avvalgidan ${show(Math.abs(diff))} ${diff > 0 ? "yuqori" : "past"}` : ""}</span>}
           </div>;
         })}
       </section>

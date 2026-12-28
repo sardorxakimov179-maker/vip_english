@@ -2,8 +2,9 @@
 import { Check, Languages, Timer } from "lucide-react";
 import { useState } from "react";
 import { SKILL, SKILL_LIST, api, when } from "@/lib/client";
+import { LEVELS, LEVEL_INFO, type Cefr } from "@/lib/levels";
 import type { Skill } from "@/lib/types";
-import { Item, Score, SkillTile, Stats, useData, useRun, useShell } from "./ui";
+import { Item, LevelChips, Score, SkillTile, Stats, useData, useRun, useShell } from "./ui";
 
 interface Homework { id: number; test_id: string; due_at: string; note: string; title: string; skill: Skill; minutes: number; attempt_id: number | null; status: string | null; band: number; correct: number; total: number }
 
@@ -20,6 +21,8 @@ export function StudentHome() {
   return (
     <>
       <h1>Salom, {data.me.name.split(" ")[0]}!</h1>
+      {!data.level && <section className="stack"><div className="tight"><h2>Darajangizni tanlang</h2><p className="small mute">Mashq va so&apos;zlar shunga qarab beriladi. Keyin Profil&apos;da o&apos;zgartirsa bo&apos;ladi.</p></div>
+        <div className="list" aria-busy={busy}>{LEVELS.map((l) => <Item key={l} title={`${l}, ${LEVEL_INFO[l].name}`} sub={LEVEL_INFO[l].about} onClick={() => run(async () => { await api("level", { level: l }); await reload(); })} />)}</div></section>}
       {!data.groups.length && <Join onDone={reload} />}
       {next ? (
         <section className="hero">
@@ -65,25 +68,30 @@ function Join({ onDone }: { onDone(): void }) {
   );
 }
 
-interface TestRow { id: string; title: string; skill: Skill; level: string; minutes: number; source: string; questions: number; best: number | null; tries: number }
+interface TestRow { id: string; title: string; skill: Skill; cefr: Cefr; percent: number | null; level: string; minutes: number; source: string; questions: number; best: number | null; tries: number }
 export function Practice() {
   const { go } = useShell();
   const { data, fallback } = useData<TestRow[]>("tests");
+  const home = useData("home");
+  const [picked, setLevel] = useState<Cefr>();
   const [skill, setSkill] = useState<Skill | "all">("all");
   const [busy, run] = useRun();
+  if (!home.data) return home.fallback;
+  const level: Cefr = picked ?? home.data.level ?? "A1";
   return (
     <>
       <div className="tight"><h1>Mashqlar</h1><p className="mute">Istagan testni tanlang. Qayta ishlash ham mumkin.</p></div>
       <div className="list">
-        <Item title="So'zlarni o'rganish" sub="Kuniga 10 ta so'z, xato qilganlaringiz qaytadi" onClick={() => go({ name: "words", mode: "learn" })} right={<Languages size={20} color="var(--main)" aria-hidden />} />
+        <Item title="So'zlarni o'rganish" sub="Har darajada alohida unitlar" onClick={() => go({ name: "units" })} right={<Languages size={20} color="var(--main)" aria-hidden />} />
         <Item title="60 soniya o'yini" sub="Vaqt tugaguncha nechta so'z topasiz?" onClick={() => go({ name: "words", mode: "sprint" })} right={<Timer size={20} color="var(--main)" aria-hidden />} />
       </div>
+      <LevelChips value={level} onChange={setLevel} />
       <div className="chips">{(["all", ...SKILL_LIST] as const).map((s) => <button key={s} className="chip" aria-pressed={skill === s} onClick={() => setSkill(s)}>{s === "all" ? "Hammasi" : SKILL[s]}</button>)}</div>
       {!data ? fallback : SKILL_LIST.filter((s) => skill === "all" || s === skill).map((s) => {
-        const list = data.filter((t) => t.skill === s);
+        const list = data.filter((t) => t.skill === s && t.cefr === level);
         return <section key={s} className="stack"><h2>{SKILL[s]}</h2>{list.length ? <div className="list" aria-busy={busy}>{list.map((t) =>
           <Item key={t.id} skill={t.skill} title={t.title} sub={[t.level, t.questions && s !== "writing" ? `${t.questions} savol` : "", `${t.minutes} daqiqa`].filter(Boolean).join(", ")}
-            right={t.best != null ? <span className="tag good num">Band {t.best.toFixed(1)}</span> : t.tries ? <span className="tag warn">Tekshirilmoqda</span> : null}
+            right={t.percent != null ? <span className="tag good num">{t.percent}%</span> : t.best != null ? <span className="tag good num">Band {t.best.toFixed(1)}</span> : t.tries ? <span className="tag warn">Tekshirilmoqda</span> : null}
             onClick={() => run(async () => go({ name: "attempt", id: (await api("start", { testId: t.id })).id }))} />)}</div> : <p className="card mute">Bu bo&apos;limda hali test yo&apos;q.</p>}</section>;
       })}
     </>
@@ -104,6 +112,10 @@ export function Profile() {
   return (
     <>
       <div className="tight"><h1>{data.me.name}</h1><p className="mute">{data.groups.length ? `Guruh: ${data.groups.map((g: { name: string }) => g.name).join(", ")}` : "Hali guruhga qo'shilmagansiz"}</p></div>
+      <label className="field">Darajangiz
+        <select value={data.level ?? ""} disabled={busy} onChange={(e) => run(async () => { await api("level", { level: e.target.value }); await reload(); toast("Daraja saqlandi."); })}>
+          <option value="" disabled>Tanlang</option>{LEVELS.map((l) => <option key={l} value={l}>{l}, {LEVEL_INFO[l].name}</option>)}
+        </select></label>
       <label className="field">Maqsadingiz (IELTS band)
         <select value={data.target ?? ""} disabled={busy} onChange={(e) => run(async () => { await api("target", { band: Number(e.target.value) }); await reload(); toast("Maqsad saqlandi."); })}>
           <option value="" disabled>Tanlang</option>{[4, 4.5, 5, 5.5, 6, 6.5, 7, 7.5, 8, 8.5, 9].map((b) => <option key={b} value={b}>{b.toFixed(1)}</option>)}

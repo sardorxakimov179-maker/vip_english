@@ -1,3 +1,5 @@
+import type { Cefr } from "./levels";
+
 export type Skill = "listening" | "reading" | "writing" | "speaking";
 export type Role = "teacher" | "student";
 
@@ -26,8 +28,8 @@ export interface TestContent {
   tips?: string[];
 }
 export interface Test {
-  id: string; title: string; skill: Skill; level: string; minutes: number;
-  source: "seed" | "ai" | "own"; status: "draft" | "published"; content: TestContent;
+  id: string; title: string; skill: Skill; cefr: Cefr; level: string; minutes: number;
+  source: "seed" | "ai" | "own"; status: "draft" | "published" | "hidden"; content: TestContent;
 }
 export interface Mark { given: string; ok: boolean; answer: string; explain: string }
 export interface AiReview {
@@ -35,5 +37,12 @@ export interface AiReview {
   criteria: { name: string; band: number; comment: string }[];
   errors: { wrong: string; right: string; why: string }[];
   summary: string;
+  /** Faqat o'qituvchiga: mustaqillik haqida */
+  authorship?: string;
+  questions?: string[];
   transcript?: string;
 }
+/** Ish qanday bajarilgani haqidagi belgilar */
+export interface Signals { v: 1; away: number; awaySec: number; pastes: number; typed: number; bulk: number; uploads: number; resumed: number }
+export interface Integrity { level: "ok" | "check" | "risk"; reasons: string[] }
+export interface AiReport { at: string; summary: string; independence: string; strengths: string[]; weaknesses: string[]; advice: string[]; questions: string[] }

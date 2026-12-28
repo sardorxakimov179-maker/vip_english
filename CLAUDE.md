@@ -6,14 +6,18 @@ Egasi dasturlashni bilmaydi: u bilan o'zbekcha, sodda tilda, qadamma-qadam gapla
 ## Qat'iy qoidalar
 - Repo **ochiq**. Token, kalit, baza manzilini kodga, commitga yoki chatga yozmang va egasidan chatda so'ramang. Ular faqat Vercel → Settings → Environment Variables'da turadi.
 - Vercel token ishlatilmaydi. Deploy faqat GitHub repo Vercel'ga ulangani orqali bo'ladi.
-- Testlar original bo'lsin. Cambridge kitoblari yoki boshqa platformalardan matn, savol, audio ko'chirilmaydi.
-- O'quvchi AI'ga savolni tashqi havola (ChatGPT, Gemini) orqali beradi. Ilova ichidagi AI faqat o'qituvchi amallari uchun, kunlik limit bilan.
-- O'quvchilar orasida 18 yoshga to'lmaganlar bo'lishi mumkin deb hisoblang. Shu sababli ichki AI uchun Gemini API ishlatilmaydi (shartlari taqiqlaydi), Claude havolasi ham qo'yilmagan.
+- Testlar original bo'lsin. Cambridge, 4000 Essential English Words kabi kitoblar yoki boshqa platformalardan matn, savol, so'z ro'yxati, audio ko'chirilmaydi. O'qituvchi o'zi haqqi bor materialni ilova ichida kiritadi.
+- O'quvchida AI umuman yo'q (egasi olib tashlashni so'ragan). AI faqat o'qituvchi amallari uchun, kunlik limit bilan. AI tahlili va kuzatuv belgilari o'quvchiga yuborilmaydi.
+- Mustaqillik belgilari isbot emas: matnlarda ayblov ohangi bo'lmasin.
+- O'quvchilar orasida 18 yoshga to'lmaganlar bo'lishi mumkin deb hisoblang. Shu sababli ichki AI uchun Gemini API ishlatilmaydi (shartlari taqiqlaydi).
 
 ## Texnologiya
 Next.js (App Router), TypeScript, Postgres (`pg`), oddiy CSS. Ichki AI: OpenAI API (`lib/ai.ts`).
 
-- `content/*.json`: tayyor testlar va so'zlar (`words.json`). O'zgarsa, keyingi ishga tushishda bazaga o'zi yoziladi.
+- `content/*.json`: tayyor testlar (`cefr`: A1–C2) va so'z unitlari (`words.json`, 20 tadan).
+- `lib/words.ts`: unitlar. O'qituvchi qo'shgani yoki tahrirlagani `units` jadvalida, tayyor unitni ID bo'yicha almashtiradi.
+- `lib/integrity.ts`: mustaqillik belgilari (ilovadan chiqish, matn qo'yish, yozish tezligi). Belgilar `attempts.signals` da.
+- `content` o'zgarsa, keyingi ishga tushishda bazaga o'zi yoziladi.
 - `public/audio`: Listening audiolari. `scripts/make-audio.py` bilan yaratiladi (Kokoro, Apache-2.0; sherpa-onnx **1.12.26**, chunki 2.x noma'lum so'zlarni jimgina tashlab ketadi).
 - `lib/actions.ts`: barcha server amallari va ruxsatlar. `student` va `teacher` ro'yxatlari alohida.
 - `lib/db.ts`: sxema. Jadvallar birinchi so'rovda yaratiladi. `create table if not exists` mavjud jadvalga ustun qo'shmaydi: yangi ustun uchun `alter table ... add column if not exists` yozing.

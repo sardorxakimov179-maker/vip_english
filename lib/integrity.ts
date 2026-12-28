@@ -1,0 +1,48 @@
+import type { Integrity, Signals, Skill } from "./types";
+import { wordCount } from "./grade";
+
+const KEYS = ["away", "awaySec", "pastes", "typed", "bulk", "uploads", "resumed"] as const;
+
+/** Telefondan kelgan yangi belgilarni avvalgilariga qo'shadi */
+export function addSignals(old: Partial<Signals> | null, delta: unknown): Signals {
+  const d = (delta && typeof delta === "object" ? delta : {}) as Record<string, unknown>;
+  const out = { v: 1 } as Signals;
+  for (const k of KEYS) {
+    const n = Number(d[k]);
+    out[k] = Math.min(1e6, (old?.[k] ?? 0) + (n > 0 && Number.isFinite(n) ? Math.min(Math.round(n), 1e5) : 0));
+  }
+  return out;
+}
+
+interface Work { skill: Skill; seconds: number; signals: Partial<Signals> | null; essay?: string | null; correct?: number | null; total?: number | null }
+
+/**
+ * Ish mustaqil bajarilganini ko'rsatuvchi belgilar. Bu isbot emas: boshqa telefondan qarab
+ * yozilgan matnni ilova ko'rmaydi, qo'ng'iroq kelgani uchun chiqish esa aybsiz bo'lishi mumkin.
+ * Kuzatuvdan oldingi eski ishlar uchun null.
+ */
+export function assess(w: Work): Integrity | null {
+  const s = w.signals;
+  if (s?.v !== 1) return null;
+  const reasons: string[] = [];
+  let points = 0;
+  const flag = (p: number, text: string) => { points += p; reasons.push(text); };
+  const mins = Math.max(1, Math.round((s.awaySec ?? 0) / 60));
+
+  if (s.pastes) flag(s.pastes > 1 ? 3 : 2, `Tayyor matn qo'yishga ${s.pastes} marta uringan`);
+  if ((s.away ?? 0) >= 3 || (s.awaySec ?? 0) >= 60) flag((s.away ?? 0) >= 6 || (s.awaySec ?? 0) >= 300 ? 2 : 1, `Ish paytida ilovadan ${s.away} marta chiqqan, jami ${mins} daqiqacha`);
+  if (s.uploads) flag(1, `${s.uploads} ta javobni ilovada yozmay, tayyor fayl qilib yuklagan`);
+
+  if (w.skill === "writing") {
+    const text = w.essay ?? "", words = wordCount(text);
+    if (words >= 25) {
+      const wpm = Math.round(words / Math.max(w.seconds / 60, 0.25));
+      if (wpm > 50) flag(3, `Juda tez yozilgan: daqiqasiga ${wpm} so'z`);
+      else if (wpm > 35) flag(2, `Tez yozilgan: daqiqasiga ${wpm} so'z`);
+      if ((s.typed ?? 0) < text.length * 0.6) flag(3, "Matnning katta qismi harfma-harf terilmagan");
+    }
+  } else if ((w.skill === "reading" || w.skill === "listening") && w.total) {
+    if (w.seconds < w.total * 5 && (w.correct ?? 0) / w.total >= 0.8) flag(2, `Juda tez va deyarli xatosiz: ${w.total} savolga ${w.seconds} soniya`);
+  }
+  return { level: points >= 3 ? "risk" : points > 0 ? "check" : "ok", reasons };
+}

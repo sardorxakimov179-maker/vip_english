@@ -44,6 +44,28 @@ O'quvchilar orasida 18 yoshga to'lmaganlar bo'lsa, ota-onasidan rozilik oling: A
 2. **O'quvchilarni taklif qilish** orqali havolani yuboring. O'quvchi havolani bosib, **Start** bossa, guruhga qo'shiladi.
 3. **Testlar** dan test tanlab, **Uyga vazifa qilib berish** ni bosing.
 
+## 8. Test va so'z qo'shish
+Bu qo'llanma ilovaning o'zida ham bor: **Testlar → Qanday qo'shish va yangilash kerak?**
+
+**So'zlar (unitlar)**
+1. **Testlar → So'zlar** ni oching, darajani tanlang va **yangi unit** ni bosing.
+2. Har qatorga bitta so'z yozing: `apple - olma - I eat an apple.` Misol shart emas. Excel'dan ikki ustunni nusxalab qo'ysangiz ham bo'ladi.
+3. AI ulangan bo'lsa, faqat inglizcha so'zlarni yozing: tarjima va misolni AI qo'shadi. Saqlashdan oldin tekshiring.
+4. Tayyor unitni ham ochib o'zgartirish mumkin. **Asl holiga qaytarish** tugmasi eskisini tiklaydi.
+
+**Testlar**
+1. **Yangi test** ni bosing: AI tuzadi, o'z testingiz matnidan yoki qo'lda yozasiz. Darajani tanlang.
+2. Savollarni tekshirib, **Tasdiqlash** ni bosing. Shundan keyin o'quvchilar ko'radi.
+3. Tayyor testni yangilash: testni ochib, **Nusxa olib o'zgartirish** ni bosing. Eskisini **O'quvchilardan yashirish** mumkin.
+
+Kitobdan faqat foydalanishga haqqingiz bor so'z va testlarni kiriting. Ilovada kiritganlaringiz ochiq GitHub'ga chiqmaydi, bazada turadi.
+
+## 9. O'quvchi o'zi ishlayaptimi?
+- O'quvchida AI yo'q, javobga tayyor matn qo'yib bo'lmaydi.
+- Har bir ish yonida belgi turadi: **Shubha yo'q**, **Tekshiring** yoki **Shubhali**. Ishni ochsangiz, sababi yozilgan.
+- **Guruhlar → o'quvchi** sahifasida vaqt, ilovadan chiqishlar va **AI xulosasi** bor.
+- Belgi isbot emas. Boshqa telefondan qarab, qo'lda ko'chirilganini ilova ko'ra olmaydi. Shubha bo'lsa, AI taklif qilgan og'zaki savollarni bering.
+
 ## Muammo chiqsa
 - **"Baza ulanmagan"**: 3-qadamdagi Storage ulanmagan yoki Redeploy qilinmagan.
 - **"BOT_TOKEN kiritilmagan"**: token qo'shilmagan yoki Redeploy qilinmagan.

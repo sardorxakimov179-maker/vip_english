@@ -58,6 +58,11 @@ create table if not exists words(
   user_id bigint not null references users(id) on delete cascade, word text not null, box int not null default 0,
   due date not null, seen date not null, primary key(user_id, word));
 alter table users add column if not exists sprint_best int not null default 0;
+alter table users add column if not exists level text;
+alter table users add column if not exists ai_report jsonb;
+alter table tests add column if not exists cefr text not null default 'B1';
+alter table attempts add column if not exists signals jsonb;
+create table if not exists units(id text primary key, level text not null, title text not null, words jsonb not null, created_at timestamptz not null default now());
 create table if not exists ai_usage(day date primary key, count int not null default 0);
 `;
 
@@ -75,10 +80,10 @@ async function init() {
     await c.query("select pg_advisory_xact_lock(727274)");
     await c.query(SCHEMA);
     for (const [i, t] of tests.entries())
-      await c.query(`insert into tests(id,title,skill,level,minutes,source,status,content,sort)
-        values($1,$2,$3,$4,$5,'seed','published',$6,$7)
-        on conflict(id) do update set title=$2,skill=$3,level=$4,minutes=$5,content=$6,sort=$7`,
-        [t.id, t.title, t.skill, t.level, t.minutes, JSON.stringify(t.content), i]);
+      await c.query(`insert into tests(id,title,skill,level,minutes,source,status,content,sort,cefr)
+        values($1,$2,$3,$4,$5,'seed','published',$6,$7,$8)
+        on conflict(id) do update set title=$2,skill=$3,level=$4,minutes=$5,content=$6,sort=$7,cefr=$8`,
+        [t.id, t.title, t.skill, t.level, t.minutes, JSON.stringify(t.content), i, t.cefr]);
     await c.query("insert into meta values('version',$1) on conflict(key) do update set value=$1", [version]);
     await c.query("commit");
   } catch (e) { await c.query("rollback").catch(() => {}); throw e; } finally { c.release(); }

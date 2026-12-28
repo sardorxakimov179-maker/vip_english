@@ -10,7 +10,7 @@ tts = sherpa_onnx.OfflineTts(sherpa_onnx.OfflineTtsConfig(model=sherpa_onnx.Offl
 test = next(t for t in json.load(open(src)) if t['id'] == tid)
 parts = []
 for who, text in test['script']:
-    a = tts.generate(text, sid=VOICE[who], speed=0.92)
+    a = tts.generate(text, sid=VOICE[who], speed={'A1':0.78,'A2':0.85,'B1':0.92,'B2':0.95}.get(test['cefr'],1.0))
     parts += [np.array(a.samples, dtype='float32'), np.zeros(int(a.sample_rate*0.55), dtype='float32')]
 with tempfile.TemporaryDirectory() as t:
     w = os.path.join(t, 'a.wav'); sf.write(w, np.concatenate(parts), a.sample_rate)

@@ -46,7 +46,6 @@ export async function copy(text: string) {
     const ok = document.execCommand("copy"); t.remove(); return ok;
   }
 }
-export const openLink = (url: string) => { const w = wa(); if (w?.initData) w.openLink(url); else window.open(url, "_blank", "noopener"); };
 export function share(url: string, text: string) {
   const link = `https://t.me/share/url?url=${encodeURIComponent(url)}&text=${encodeURIComponent(text)}`;
   const w = wa(); if (w?.initData) w.openTelegramLink(link); else window.open(link, "_blank", "noopener");

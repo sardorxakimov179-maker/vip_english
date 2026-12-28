@@ -1,3 +1,4 @@
+import type { Cefr } from "./levels";
 import type { Mark, Question } from "./types";
 
 export function normalize(s: string) {
@@ -17,12 +18,15 @@ export function gradeAnswers(questions: Question[], answers: Record<string, stri
 }
 
 /** IELTS'da 40 savoldan olingan ball bo'yicha umumiy jadval. Qisqa testda faqat taxmin. */
-export function estimateBand(correct: number, total: number) {
-  if (!total) return null;
+// Oson testdan yuqori band chiqmasin: har daraja o'zi mos keladigan band bilan cheklanadi
+const TOP: Record<Cefr, number | null> = { A1: null, A2: null, B1: 5, B2: 6.5, C1: 8, C2: 9 };
+export function estimateBand(correct: number, total: number, cefr: Cefr) {
+  const top = TOP[cefr];
+  if (!total || top === null) return null;
   const raw = (correct / total) * 40;
   const table: [number, number][] = [[39, 9], [37, 8.5], [35, 8], [33, 7.5], [30, 7], [27, 6.5],
     [23, 6], [19, 5.5], [15, 5], [13, 4.5], [10, 4], [8, 3.5], [6, 3], [4, 2.5]];
-  return table.find(([min]) => raw >= min)?.[1] ?? 2;
+  return Math.min(top, table.find(([min]) => raw >= min)?.[1] ?? 2);
 }
 
 export const validBand = (n: unknown): n is number =>
