@@ -4,7 +4,7 @@ import { useState } from "react";
 import { SKILL, SKILL_LIST, api, when } from "@/lib/client";
 import { LEVELS, LEVEL_INFO, type Cefr } from "@/lib/levels";
 import type { Skill } from "@/lib/types";
-import { Item, LevelChips, Score, SkillTile, Stats, useData, useRun, useShell } from "./ui";
+import { Item, LevelChips, Score, SkillTile, Stats, Steps, steps, useData, useRun, useShell } from "./ui";
 
 interface Homework { id: number; test_id: string; due_at: string; note: string; title: string; skill: Skill; minutes: number; attempt_id: number | null; status: string | null; band: number; correct: number; total: number }
 
@@ -27,7 +27,7 @@ export function StudentHome() {
       {next ? (
         <section className="hero">
           <div className="row"><SkillTile skill={next.skill} /><div className="tight"><span className="small mute">Uyga vazifa, {SKILL[next.skill]}</span><h2>{next.title}</h2></div></div>
-          {next.note && <p className="pre">{next.note}</p>}
+          {next.note && <Steps note={next.note} />}
           <p className="small mute">{late(next) ? "Muddati o'tgan" : "Muddati"}: {when(next.due_at)}. Taxminan {next.minutes} daqiqa.</p>
           <button className="btn full" disabled={busy} onClick={() => start(next.test_id, next.id)}>{next.status ? "Davom ettirish" : "Boshlash"}</button>
         </section>
@@ -42,14 +42,20 @@ export function StudentHome() {
         {(data.plan.practiced || data.plan.test) && <PlanItem done={data.plan.practiced} icon={<SkillTile skill={data.plan.test?.skill ?? "reading"} />} title={data.plan.practiced ? "Bitta mashq" : data.plan.test.title}
           sub={data.plan.practiced ? "Bugun bajarildi" : `${SKILL[data.plan.test.skill as Skill]}, ${data.plan.test.minutes} daqiqa`} onClick={() => (data.plan.practiced ? tab("practice") : start(data.plan.test.id))} />}
       </div></section>
-      {rest.length > 0 && <section className="stack"><h2>Yana kutayotgan vazifalar</h2><div className="list">{rest.map((h) =>
-        <Item key={h.id} skill={h.skill} title={h.title} sub={`Muddati: ${when(h.due_at)}`} right={late(h) ? <span className="tag bad">Kechikdi</span> : null} onClick={() => start(h.test_id, h.id)} />)}</div></section>}
+      {rest.length > 0 && <section className="stack"><h2>Yana kutayotgan vazifalar</h2><div className="stack">{rest.map((h) => <HwRow key={h.id} note={h.note}>
+        <Item skill={h.skill} title={h.title} sub={`Muddati: ${when(h.due_at)}`} right={late(h) ? <span className="tag bad">Kechikdi</span> : null} onClick={() => start(h.test_id, h.id)} /></HwRow>)}</div></section>}
       {data.open.length > 0 && <section className="stack"><h2>Tugallanmagan mashqlar</h2><div className="list">{data.open.map((a: { id: number; title: string; skill: Skill; test_id: string }) =>
         <Item key={a.id} skill={a.skill} title={a.title} sub="Davom ettirish" onClick={() => start(a.test_id)} />)}</div></section>}
-      {done.length > 0 && <section className="stack"><h2>Topshirilgan vazifalar</h2><div className="list">{done.slice(0, 10).map((h) =>
-        <Item key={h.id} skill={h.skill} title={h.title} right={<Score a={h} />} onClick={() => go({ name: "attempt", id: h.attempt_id })} />)}</div></section>}
+      {done.length > 0 && <section className="stack"><h2>Topshirilgan vazifalar</h2><div className="stack">{done.slice(0, 10).map((h) => <HwRow key={h.id} note={h.note}>
+        <Item skill={h.skill} title={h.title} right={<Score a={h} />} onClick={() => go({ name: "attempt", id: h.attempt_id })} /></HwRow>)}</div></section>}
     </>
   );
+}
+
+/** Vazifa va uning ostida ochiladigan ro'yxat: test topshirilgach ham qolgan ishlar ko'rinib turadi */
+function HwRow({ note, children }: { note: string; children: React.ReactNode }) {
+  const n = note ? steps(note).length : 0;
+  return <div className="list">{children}{n > 0 && <details style={{ padding: "0 16px 14px" }}><summary className="small" style={{ padding: "8px 0" }}>{n > 1 ? `Vazifada ${n} ta ish bor` : "Izoh"}</summary><Steps note={note} bare /></details>}</div>;
 }
 
 function PlanItem({ done, icon, title, sub, onClick }: { done: boolean; icon: React.ReactNode; title: string; sub: string; onClick(): void }) {

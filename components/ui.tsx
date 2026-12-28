@@ -65,6 +65,13 @@ export function Confirm({ title, text, action, safe, onYes, onClose }: { safe?: 
     <button className={`btn full${safe ? "" : " danger"}`} disabled={busy} onClick={() => run(async () => { await onYes(); onClose(); })}>{action}</button></Sheet>;
 }
 
+/** Vazifa izohi: bir nechta qator bo'lsa, tartib raqamli ro'yxat */
+export const steps = (note: string) => note.split("\n").map((l) => l.trim()).filter(Boolean);
+export function Steps({ note, bare }: { note: string; bare?: boolean }) {
+  const l = steps(note);
+  return l.length > 1 ? <div className="tight">{!bare && <h3>Bu vazifada {l.length} ta ish bor</h3>}<ol style={{ margin: 0, paddingLeft: 24 }}>{l.map((x, i) => <li key={i} className="pre">{x}</li>)}</ol></div> : <p className="pre">{note}</p>;
+}
+
 export function LevelChips({ value, onChange }: { value?: Cefr; onChange(l: Cefr): void }) {
   return <div className="chips" role="group" aria-label="Daraja">{LEVELS.map((l) => <button key={l} className="chip" aria-pressed={value === l} onClick={() => onChange(l)}>{l}</button>)}</div>;
 }

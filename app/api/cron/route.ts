@@ -1,5 +1,6 @@
 import { appUrl, fail } from "@/lib/auth";
 import { fmtDate, notifyAll } from "@/lib/bot";
+import { purgeOld } from "@/lib/clean";
 import { q } from "@/lib/db";
 
 export const maxDuration = 60;
@@ -19,6 +20,6 @@ export async function GET(req: Request) {
     }
     // Baza to'lib qolmasligi uchun tekshirilgan eski ovozlar o'chiriladi
     await q(`delete from recordings r using attempts a where a.id=r.attempt_id and a.status='graded' and r.created_at < now()-interval '60 days'`);
-    return Response.json({ ok: true });
+    return Response.json({ ok: true, purged: await purgeOld() });
   } catch (e) { return fail(e); }
 }

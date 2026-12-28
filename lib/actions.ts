@@ -4,6 +4,7 @@ import { aiStatus, freeReport, freeWriting, makeTest, makeWords, reportStudent, 
 import type { Me } from "./auth";
 import { ensureBot, fmtDate, joinGroup, newCode, notifyAll, recipients } from "./bot";
 import { AppError, q, tx } from "./db";
+import { soonPurged } from "./clean";
 import { estimateBand, gradeAnswers, validBand } from "./grade";
 import { addSignals, assess } from "./integrity";
 import { isLevel, type Cefr } from "./levels";
@@ -394,14 +395,17 @@ const teacher: Record<string, Action> = {
     return { id };
   },
   async assign({ testId, groupId, userId, dueAt, note }, { url }) {
+    // Izoh: har qatorda bitta topshiriq
+    const steps = String(note ?? "").split("\n").map((l) => l.trim()).filter(Boolean), text = steps.join("\n");
+    if (text.length > 2100) throw new AppError("Izoh juda uzun: 2000 belgigacha yozing.");
     const due = new Date(dueAt);
     if (!(due.getTime() > Date.now())) throw new AppError("Muddat kelajakdagi vaqt bo'lishi kerak.");
     const [t] = await q("select title from tests where id=$1 and status='published'", [testId]);
     need(t, "Avval testni tasdiqlang.");
     if (!!groupId === !!userId) throw new AppError("Guruh yoki o'quvchini tanlang.");
     const [a] = await q("insert into assignments(test_id,group_id,user_id,due_at,note) values($1,$2,$3,$4,$5) returning id,group_id,user_id",
-      [testId, groupId ? int(groupId) : null, userId ? int(userId) : null, due, String(note ?? "").trim().slice(0, 1000)]);
-    after(async () => notifyAll(await recipients(a), `📚 Yangi uyga vazifa: ${t.title}\nMuddati: ${fmtDate(due)}`, url));
+      [testId, groupId ? int(groupId) : null, userId ? int(userId) : null, due, text]);
+    after(async () => notifyAll(await recipients(a), `📚 Yangi uyga vazifa: ${t.title}\nMuddati: ${fmtDate(due)}${steps.length > 1 ? `\n\nVazifada ${steps.length} ta ish bor:\n${steps.map((x, i) => `${i + 1}. ${x}`).join("\n")}` : text && `\n\n${text}`}`, url));
     return { id: a.id };
   },
   async assignment({ id }) {
@@ -419,6 +423,30 @@ const teacher: Record<string, Action> = {
     await q("delete from attempts where assignment_id=$1 and status='in_progress'", [int(id)]);
     await q("delete from assignments where id=$1", [int(id)]);
     return {};
+  },
+  async cleanList() {
+    const [homework, units, tests, soon] = await Promise.all([
+      q(`select a.id,a.due_at,t.title,coalesce(g.name,u.name) as target,
+         case when a.user_id is not null then 1 else (select count(*)::int from members where group_id=a.group_id) end as total,
+         (select count(*)::int from attempts where assignment_id=a.id and status<>'in_progress') as done
+         from assignments a join tests t on t.id=a.test_id left join groups g on g.id=a.group_id left join users u on u.id=a.user_id order by a.due_at limit 300`),
+      allUnits(),
+      q(`select id,title,cefr,skill,source from tests where status<>'hidden' order by source='seed', sort, created_at`), soonPurged()]);
+    return { homework, tests, soon, units: units.filter((u) => !u.hidden).sort((a, b) => Number(b.own) - Number(a.own)).map(({ words, ...u }) => ({ ...u, count: words.length })) };
+  },
+  /** Belgilanganlarni o'chiradi. Tayyor yoki o'quvchi ishlagan narsa o'chmaydi, yashiriladi. */
+  async clean({ kind, ids }, ctx) {
+    if (!Array.isArray(ids) || !ids.length || ids.length > 300) throw new AppError("O'chiriladigan narsani belgilang.");
+    let deleted = 0, hidden = 0;
+    if (kind === "homework") for (const id of ids) { await teacher.assignmentDelete({ id }, ctx); deleted++; }
+    else if (kind === "units") for (const id of ids.map(String)) {
+      if (isBuiltIn(id)) { await hideUnit(id, true); hidden++; } else { await teacher.unitDelete({ id }, ctx); deleted++; }
+    } else if (kind === "tests") {
+      const list = ids.map(String);
+      deleted = (await q("delete from tests t where id=any($1) and source<>'seed' and not exists(select 1 from attempts where test_id=t.id) returning id", [list])).length;
+      hidden = (await q("update tests set status='hidden' where id=any($1) and status='published' returning id", [list])).length;
+    } else throw new AppError("Noto'g'ri bo'lim.");
+    return { deleted, hidden };
   },
   async aiReview({ id }) {
     const [a] = await q("select a.id,a.content,t.skill from attempts a join tests t on t.id=a.test_id where a.id=$1 and a.status<>'in_progress'", [int(id)]);

@@ -6,7 +6,7 @@ import { LEVELS, LEVEL_INFO, type Cefr } from "@/lib/levels";
 import type { AiReport, Integrity, Question, Skill, Test } from "@/lib/types";
 import { Player } from "./attempt";
 import { UnitList } from "./units";
-import { Confirm, FreeAi, IntegrityTag, Item, LevelChips, Score, Sheet, Stats, useData, useRun, useShell } from "./ui";
+import { Confirm, FreeAi, IntegrityTag, Item, LevelChips, Score, Sheet, Stats, Steps, useData, useRun, useShell } from "./ui";
 
 const AiLeft = ({ ai }: { ai: { ready: boolean; limit: number; used: number } }) => ai.ready
   ? <span className={`tag num${ai.used >= ai.limit ? " bad" : ""}`}>AI: bugun {Math.max(0, ai.limit - ai.used)}/{ai.limit} qoldi</span> : <span className="tag warn">AI ulanmagan</span>;
@@ -40,7 +40,7 @@ export function Assignment({ id }: { id: number }) {
   return (
     <>
       <div className="tight"><h1>{data.title}</h1><p className="mute">{data.target}. Muddati: {when(data.due_at)}</p></div>
-      {data.note && <p className="card pre">{data.note}</p>}
+      {data.note && <section className="card"><Steps note={data.note} /></section>}
       <section className="stack"><h2>O&apos;quvchilar</h2>{data.students.length ? <div className="list">{data.students.map((s: { id: string; name: string; attempt_id: number; status: string; seconds: number; late: boolean; band: number; correct: number; total: number; integrity: Integrity | null }) =>
         <Item key={s.id} title={s.name} sub={s.status ? `${duration(s.seconds)} ishlagan${s.late ? ", kechikib topshirgan" : ""}` : "Boshlamagan"}
           right={s.status === "in_progress" ? <span className="tag">Ishlayapti</span> : s.status ? <span className="tags">{s.integrity?.level !== "ok" && <IntegrityTag i={s.integrity} />}<Score a={s} /></span> : <span className="tag bad">Bajarmagan</span>}
@@ -205,22 +205,33 @@ function AssignSheet({ testId, studentId, onClose }: { testId: string; studentId
   const { data, fallback } = useData<{ id: number; name: string; students: number }[] | { groups: { id: number; name: string; students: number }[] }>("home");
   const groups = data && "groups" in data ? data.groups : undefined;
   const [group, setGroup] = useState("");
-  const [due, setDue] = useState(tomorrow), [note, setNote] = useState("");
+  const [due, setDue] = useState(tomorrow), [note, setNote] = useState<string[]>([]);
   const [busy, run] = useRun();
   const target = group || String(groups?.[0]?.id ?? "");
   return (
     <Sheet title="Uyga vazifa berish" onClose={onClose}>
       {!groups ? fallback : !studentId && !groups.length ? <><p>Avval guruh oching.</p><button className="btn full" onClick={() => tab("groups")}>Guruh ochish</button></> :
         <form className="stack" style={{ gap: 16 }} onSubmit={(e) => { e.preventDefault(); void run(async () => {
-          await api("assign", { testId, ...(studentId ? { userId: studentId } : { groupId: target }), dueAt: new Date(due).toISOString(), note });
+          await api("assign", { testId, ...(studentId ? { userId: studentId } : { groupId: target }), dueAt: new Date(due).toISOString(), note: note.join("\n") });
           toast("Uyga vazifa yuborildi."); tab("home"); }); }}>
           {studentId ? <p>Vazifa faqat shu o&apos;quvchiga yuboriladi.</p> : <label className="field">Guruh<select value={target} onChange={(e) => setGroup(e.target.value)}>{groups.map((g) => <option key={g.id} value={g.id}>{g.name} ({g.students} o&apos;quvchi)</option>)}</select></label>}
           <label className="field">Muddati<input type="datetime-local" required value={due} onChange={(e) => setDue(e.target.value)} /></label>
-          <label className="field">Izoh (ixtiyoriy)<textarea style={{ minHeight: 80 }} maxLength={1000} value={note} onChange={(e) => setNote(e.target.value)} /></label>
+          <StepsInput value={note} onChange={setNote} />
           <button className="btn full" disabled={busy}>Yuborish</button>
         </form>}
     </Sheet>
   );
+}
+
+const READY = ["So'z yodlash", "Gap tuzish", "Qoidani daftarga ko'chirish", "Test yechish", "Listening", "Reading", "Writing", "Speaking"];
+/** Vazifada nimalar borligi: tartib bilan, har qatorda bitta ish */
+function StepsInput({ value, onChange }: { value: string[]; onChange(v: string[]): void }) {
+  return <fieldset className="stack" style={{ border: 0, margin: 0, padding: 0 }}><legend style={{ fontWeight: 600, padding: 0, marginBottom: 4 }}>Vazifada nimalar bor? (ixtiyoriy)</legend>
+    <p className="small mute">Bosib qo&apos;shing, keyin aniqlashtiring. O&apos;quvchi shu tartibda ko&apos;radi.</p>
+    <div className="chips">{READY.map((r) => <button key={r} type="button" className="chip" disabled={value.length >= 10} onClick={() => onChange([...value.filter((x) => x.trim()), r])}>{r}</button>)}</div>
+    {value.map((x, i) => <div key={i} className="row"><b className="num">{i + 1}.</b><input aria-label={`${i + 1}-ish`} maxLength={200} value={x} placeholder="Masalan: 3-unit so'zlarini yodlash" onChange={(e) => onChange(value.map((y, j) => (j === i ? e.target.value : y)))} />
+      <button type="button" className="link" aria-label={`${i + 1}-ishni olib tashlash`} onClick={() => onChange(value.filter((_, j) => j !== i))}><Trash2 size={20} aria-hidden /></button></div>)}
+    <button type="button" className="btn plain full" disabled={value.length >= 10} onClick={() => onChange([...value, ""])}><Plus size={18} aria-hidden />O&apos;zim yozaman</button></fieldset>;
 }
 
 /* ---------- guruhlar ---------- */
@@ -321,7 +332,7 @@ export function TeacherProfile() {
         <Item title="AI yordamchi" sub={data.ai.ready ? `Bugun ${data.ai.used} ta so'rov ishlatildi, limit ${data.ai.limit} ta` : "Vercel'ga OPENAI_API_KEY kiritilganda ishlaydi"} right={<AiLeft ai={data.ai} />} />
         <Item title="Qo'llanma" sub="Test va so'z qo'shish, ko'chirganini bilish" onClick={() => go({ name: "guide" })} />
       </section>
-      <p className="small mute">Tekshirilgan ovozli javoblar 60 kundan keyin o&apos;chiriladi. Baho va izohlar saqlanib qoladi.</p>
+      <p className="small mute">Tekshirilgan ovozli javoblar 60 kundan, topshirilgan ishlar esa 3 oydan keyin o&apos;zi o&apos;chadi.</p>
     </>
   );
 }

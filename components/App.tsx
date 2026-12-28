@@ -1,5 +1,5 @@
 "use client";
-import { BarChart3, ClipboardCheck, Home, Library, MessageCircleQuestion, User, Users } from "lucide-react";
+import { BarChart3, ClipboardCheck, Home, Library, MessageCircleQuestion, Trash2, User, Users } from "lucide-react";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { inTelegram, wa } from "@/lib/client";
 import { Practice, Profile, StudentHome, StudentStats } from "./student";
@@ -9,12 +9,13 @@ import { Units, Words } from "./words";
 import type { Cefr } from "@/lib/levels";
 import { Attempt } from "./attempt";
 import { ChatScreen } from "./chat";
+import { Clean } from "./clean";
 import { ShellContext, useData, type View } from "./ui";
 import type { Role } from "@/lib/types";
 
 const TABS = {
   student: [["home", "Bosh sahifa", Home], ["practice", "Mashqlar", Library], ["stats", "Natijalar", BarChart3], ["chat", "ChatGPT", MessageCircleQuestion], ["profile", "Profil", User]],
-  teacher: [["home", "Bosh sahifa", ClipboardCheck], ["tests", "Testlar", Library], ["groups", "Guruhlar", Users], ["profile", "Profil", User]],
+  teacher: [["home", "Bosh sahifa", ClipboardCheck], ["tests", "Testlar", Library], ["groups", "Guruhlar", Users], ["clean", "Tozalash", Trash2], ["profile", "Profil", User]],
 } as const;
 
 export default function App() {
@@ -69,7 +70,7 @@ function Main({ role }: { role: Role }) {
 
   const id = view.id as number;
   const page = role === "teacher" ? {
-    home: <TeacherHome />, tests: <Tests />, groups: <Groups />, profile: <TeacherProfile />, group: <Group id={id} />,
+    home: <TeacherHome />, tests: <Tests />, groups: <Groups />, clean: <Clean />, profile: <TeacherProfile />, group: <Group id={id} />,
     student: <StudentPage id={String(view.id)} group={view.group as { id: number; name: string } | undefined} />, assignment: <Assignment id={id} />, newTest: <NewTest studentId={view.studentId as string | undefined} studentName={view.studentName as string | undefined} />, guide: <Guide />,
     unit: <UnitPage id={view.id as string | undefined} level={view.level as Cefr | undefined} />,
     editor: <Editor key={String(view.id)} id={String(view.id)} forStudent={view.forStudent as string | undefined} />, attempt: <Attempt id={id} role={role} />,

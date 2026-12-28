@@ -25,6 +25,8 @@ Next.js (App Router), TypeScript, Postgres (`pg`), oddiy CSS. Ichki AI: OpenAI A
 - `lib/auth.ts`, `lib/telegram.ts`: Telegram imzosini tekshirish. O'qituvchi `TEACHER_ID` orqali aniqlanadi.
 - `lib/bot.ts`: o'qituvchi ilovani ochganda webhook va menyu tugmasi avtomatik sozlanadi.
 - `app/api/cron`: har kuni 09:00 (Toshkent) eslatma, 60 kundan eski baholangan ovozlarni o'chirish.
+- `lib/clean.ts`: topshirilganiga 3 oydan oshgan ishlarni cron har kuni o'chiradi (egasi so'ragan, tekshirilmaganlari ham). `components/clean.tsx`: o'qituvchining Tozalash bo'limi.
+- Vazifa izohi (`assignments.note`): har qatorda bitta ish, o'quvchiga raqamli ro'yxat bo'lib chiqadi.
 - `components/`: ekranlar.
 
 Muhim: topshirilmagan testda to'g'ri javob, izoh va audio matni o'quvchiga yuborilmaydi (`hideAnswers`). Dars vaqtini server cheklaydi.

@@ -65,7 +65,11 @@ Bu qo'llanma ilovaning o'zida ham bor: **Testlar → Qanday qo'shish va yangilas
 2. **Audio tanlash** orqali faylni yuklang (4 MB gacha).
 3. **Savol qo'shish** ni bosib, savol, variantlar va to'g'ri javobni yozing, keyin **Tasdiqlash**.
 
+**Vazifaga izoh:** vazifa berayotganda "Vazifada nimalar bor?" joyiga ishlarni tartib bilan qo'shing. O'quvchi ularni raqamli ro'yxat qilib ko'radi.
+
 **O'chirish**
+- **Tozalash** bo'limida eski vazifa, unit va testlarni belgilab, birdan o'chirasiz.
+- Topshirilganiga 3 oydan oshgan ishlar (javob, baho, ovoz) har kuni o'zi o'chadi, tekshirilmaganlari ham.
 - O'zingiz qo'shgan test va unitni ochib, o'chirasiz. O'quvchilar ishlagan test o'chmaydi, uni **O'quvchilardan yashirish** mumkin.
 - Tayyor test va unitlar ham shu tugma bilan yashiriladi.
 - O'quvchini chiqarish: **Guruhlar → guruh → o'quvchi → Guruhdan chiqarish**.
