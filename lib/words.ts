@@ -13,12 +13,12 @@ export const isBuiltIn = (id: string) => builtIn.has(id);
 export function parseWords(text: unknown): Word[] {
   const lines = String(text ?? "").slice(0, 20000).split("\n").map((l) => l.trim()).filter(Boolean);
   if (!lines.length) throw new AppError("Kamida bitta so'z yozing.");
-  if (lines.length > MAX) throw new AppError(`Bitta unitda ko'pi bilan ${MAX} ta so'z bo'ladi. Qolganini keyingi unitga yozing.`);
+  if (lines.length > MAX) throw new AppError("Bitta unitda ko'pi bilan {n} ta so'z bo'ladi. Qolganini keyingi unitga yozing.", 400, { n: MAX });
   const words = new Map<string, Word>();
   lines.forEach((line, i) => {
     const [word, uz, ...rest] = line.replace(/^\d+[.)]\s*/, "").split(/\s+[-–—]\s+|\s*[|=\t]\s*/).map((x) => x.trim());
-    if (!word || !uz) throw new AppError(`${i + 1}-qatorda tarjima yo'q: "${line.slice(0, 40)}". Namuna: apple - olma`);
-    if (word.length > 60 || uz.length > 120) throw new AppError(`${i + 1}-qator juda uzun.`);
+    if (!word || !uz) throw new AppError("{n}-qatorda tarjima yo'q: \"{line}\". Namuna: apple - olma", 400, { n: i + 1, line: line.slice(0, 40) });
+    if (word.length > 60 || uz.length > 120) throw new AppError("{n}-qator juda uzun.", 400, { n: i + 1 });
     words.set(word.toLowerCase(), { word, uz, example: rest.join(" - ").slice(0, 300) });
   });
   return [...words.values()];

@@ -28,7 +28,7 @@ Kompyuterdan qilish qulayroq. Tokenlarni hech kimga yubormang, GitHub'ga ham yoz
 1. O'qituvchi Telegram'da botni ochib, **Start** va **Ilova** tugmalarini bosadi. Ilova uni hozircha o'quvchi deb biladi.
 2. Ilovada **Profil** ni ochadi. Pastda **Telegram ID** raqami turadi.
 3. Vercel'da yana **Environment Variables** ga kiring: Key `TEACHER_ID`, Value o'sha raqam. Saqlab, **Redeploy** qiling.
-4. Ilovani yopib qayta oching. **Testlar** va **Guruhlar** bo'limlari chiqsa, tayyor. Shu paytda bot xabarlari ham o'zi sozlanadi: Profil'da "Bot: Ishlayapti" ko'rinadi.
+4. Ilovani yopib qayta oching. **Testlar** va **Guruhlar** bo'limlari chiqsa, tayyor. Shu paytda bot xabarlari ham o'zi sozlanadi: Profil'da "Bot: Ulangan" ko'rinadi.
 
 ## 6. AI'ni ulang (ixtiyoriy)
 AI'siz ham ilova ishlaydi: tayyor testlar, qo'lda test yozish va qo'lda baholash.
@@ -119,6 +119,19 @@ Kitobdan faqat foydalanishga haqqingiz bor so'z va testlarni kiriting. Ilovada k
 - Sinovda 200 ta o'quvchi bir vaqtda ishlaganda ilova xatosiz ishlagan (kompyuterda sinalgan, Vercel'da emas).
 - Bepul tarifda oylik chegaralar bor: Vercel'da 1 million so'rov, Neon'da 1 GB joy va taxminan 400 soat baza ishi.
 - Ko'proq o'quvchi uchun avval Vercel Pro, keyin Neon'ning pullik tarifiga o'tasiz. Kodni o'zgartirish shart emas.
+
+## 13. Til, tungi rejim va animatsiyalar
+**Til va ko'rinish.** Har kim o'zi uchun tanlaydi, boshqalarga ta'sir qilmaydi:
+- Yangi o'quvchi ilovani birinchi ochganda til, ko'rinish va darajani bitta ekranda tanlaydi.
+- Keyin **Profil → Sozlamalar** da o'zgartiriladi: **O'zbekcha** yoki **English**, **Yorug'**, **Tungi** yoki **Avto** (Telegram qanday bo'lsa, shunday).
+- Bosh sahifadagi oy yoki quyosh belgisi ham rejimni almashtiradi.
+- Bot xabarlari ham tanlangan tilda keladi. Siz yozgan matnlar (guruh nomi, izoh, o'zingiz qo'shgan testlar) tarjima qilinmaydi.
+
+**Darhol tekshirish.** Mashqlar bo'limidagi Listening va Reading'da o'quvchi javobni belgilab, **Tekshirish** ni bosadi va to'g'riligini darhol biladi. Tekshirilgan javob o'zgarmaydi. Uyga vazifada bu tugma yo'q: natija topshirgandan keyin ko'rinadi.
+
+**Animatsiyalar.** Daraja almashganda, javob to'g'ri chiqqanda, natija ochilganda va o'yinda ishlaydi. Telefonda "harakatni kamaytirish" yoqilgan bo'lsa, ular o'zi o'chadi.
+
+**Bot stikerlari** faqat uchta joyda chiqadi: botni ochib **Start** bosganda yoki guruhga qo'shilganda, o'qituvchi qo'ygan baho o'quvchining maqsadiga yetganda yoki rekord bo'lganda, haftalik reytingda birinchi uch o'rinni olganda.
 
 ## Muammo chiqsa
 - **"Baza ulanmagan"**: 3-qadamdagi Storage ulanmagan yoki Redeploy qilinmagan.

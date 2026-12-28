@@ -39,14 +39,3 @@ export async function tg<T = unknown>(method: string, body: object | FormData): 
   if (!j.ok) throw new Error(`Telegram ${method}: ${j.description}`);
   return j.result;
 }
-
-export const appButton = (url: string, text = "Ilovani ochish") =>
-  ({ inline_keyboard: [[{ text, web_app: { url } }]] });
-
-/** Xabar yuborilmasa ham asosiy amal to'xtamaydi (masalan, foydalanuvchi botni bloklagan). */
-export async function notify(chatId: string | number, text: string, url: string) {
-  try {
-    await tg("sendMessage", { chat_id: chatId, text, reply_markup: url.startsWith("https") ? appButton(url) : undefined });
-    return true;
-  } catch (e) { console.error((e as Error).message); return false; }
-}

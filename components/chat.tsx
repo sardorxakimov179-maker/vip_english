@@ -1,23 +1,24 @@
 "use client";
 import { MessageCircleQuestion } from "lucide-react";
 import { useState } from "react";
-import { api, copy, openLink } from "@/lib/client";
+import { api, copy, openLink, tr } from "@/lib/client";
+import { key } from "@/lib/i18n";
 import type { Skill } from "@/lib/types";
 import { Item, Sheet, useData, useRun, useShell } from "./ui";
 
 interface Open { id: number; title: string; skill: Skill }
-const TAIL = "\n\nShuni o'zbek tilida, sodda qilib tushuntirib bering.";
+const TAIL = key("Shuni o'zbek tilida, sodda qilib tushuntirib bering.");
 
 async function send(text: string, toast: (m: string) => void) {
   const ok = await copy(text);
-  toast(ok ? "Savol nusxalandi. ChatGPT'ga qo'yib yuboring." : "Nusxalanmadi. Savolni belgilab, qo'lda nusxalang.");
+  toast(ok ? tr("Savol nusxalandi. ChatGPT'ga qo'yib yuboring.") : tr("Nusxalanmadi. Savolni belgilab, qo'lda nusxalang."));
   if (ok) openLink("https://chatgpt.com/");
 }
 
 function Blocked({ open }: { open: Open[] }) {
   const { go } = useShell();
-  return <section className="stack"><p className="note warn">Boshlangan testingiz bor. ChatGPT&apos;dan so&apos;rash uchun avval uni o&apos;zingiz ishlab, topshiring.</p>
-    <div className="list">{open.map((a) => <Item key={a.id} skill={a.skill} title={a.title} sub="Davom ettirish" onClick={() => go({ name: "attempt", id: a.id })} />)}</div></section>;
+  return <section className="stack"><p className="note warn">{tr("Boshlangan testingiz bor. ChatGPT'dan so'rash uchun avval uni o'zingiz ishlab, topshiring.")}</p>
+    <div className="list">{open.map((a) => <Item key={a.id} skill={a.skill} title={a.title} sub={tr("Davom ettirish")} onClick={() => go({ name: "attempt", id: a.id })} />)}</div></section>;
 }
 
 /** Avval server tekshiradi: boshlangan test bo'lmasa, savol oynasi ochiladi */
@@ -27,12 +28,12 @@ export function AskChat({ text, label, className = "link small", disabled }: { t
   const [open, setOpen] = useState<Open[]>();
   const [body, setBody] = useState("");
   return <>
-    <button className={className} disabled={busy || disabled} onClick={() => run(async () => { const r = await api<{ open: Open[] }>("chat"); setBody(text + TAIL); setOpen(r.open); })}><MessageCircleQuestion size={18} aria-hidden />{label}</button>
-    {open && <Sheet title="ChatGPT'dan so'rash" onClose={() => setOpen(undefined)}>
+    <button className={className} disabled={busy || disabled} onClick={() => run(async () => { const r = await api<{ open: Open[] }>("chat"); setBody(`${text}\n\n${tr(TAIL)}`); setOpen(r.open); })}><MessageCircleQuestion size={18} aria-hidden />{label}</button>
+    {open && <Sheet title={tr("ChatGPT'dan so'rash")} onClose={() => setOpen(undefined)}>
       {open.length ? <Blocked open={open} /> : <>
-        <label className="field">Savolingiz<textarea rows={7} value={body} onChange={(e) => setBody(e.target.value)} /></label>
-        <p className="small mute">Savol nusxalanadi va ChatGPT ochiladi. Uni o&apos;sha yerga qo&apos;yib yuboring, keyin Telegram&apos;ga qayting.</p>
-        <button className="btn full" onClick={() => void send(body, toast)}>Nusxalash va ChatGPT&apos;ni ochish</button></>}
+        <label className="field">{tr("Savolingiz")}<textarea rows={7} value={body} onChange={(e) => setBody(e.target.value)} /></label>
+        <p className="small mute">{tr("Savol nusxalanadi va ChatGPT ochiladi. Uni o'sha yerga qo'yib yuboring, keyin Telegram'ga qayting.")}</p>
+        <button className="btn full" onClick={() => void send(body, toast)}>{tr("Nusxalash va ChatGPT'ni ochish")}</button></>}
     </Sheet>}
   </>;
 }
@@ -42,10 +43,10 @@ export function ChatScreen() {
   const { data, fallback } = useData<{ open: Open[] }>("chat");
   const [text, setText] = useState("");
   return <>
-    <div className="tight"><h1>ChatGPT&apos;dan so&apos;rash</h1><p className="mute">Tushunmagan qoida yoki so&apos;zni so&apos;rang. Test paytida bu bo&apos;lim yopiq bo&apos;ladi.</p></div>
+    <div className="tight"><h1>{tr("ChatGPT'dan so'rash")}</h1><p className="mute">{tr("Tushunmagan qoida yoki so'zni so'rang. Test paytida bu bo'lim yopiq bo'ladi.")}</p></div>
     {!data ? fallback : data.open.length ? <Blocked open={data.open} /> : <>
-      <label className="field">Savolingiz<textarea rows={6} value={text} onChange={(e) => setText(e.target.value)} placeholder="Masalan: Present Perfect va Past Simple farqi nimada?" /></label>
-      <AskChat className="btn full" text={text.trim()} disabled={!text.trim()} label="Davom etish" />
-      <p className="small mute">ChatGPT alohida xizmat. Undan foydalanish uchun kamida 13 yosh kerak, 18 yoshgacha ota-ona roziligi bilan.</p></>}
+      <label className="field">{tr("Savolingiz")}<textarea rows={6} value={text} onChange={(e) => setText(e.target.value)} placeholder={tr("Masalan: Present Perfect va Past Simple farqi nimada?")} /></label>
+      <AskChat className="btn full" text={text.trim()} disabled={!text.trim()} label={tr("Davom etish")} />
+      <p className="small mute">{tr("ChatGPT alohida xizmat. Undan foydalanish uchun kamida 13 yosh kerak, 18 yoshgacha ota-ona roziligi bilan.")}</p></>}
   </>;
 }

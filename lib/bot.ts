@@ -1,6 +1,7 @@
 import { createHash, randomInt } from "node:crypto";
 import { q } from "./db";
-import { notify, tg, webhookSecret } from "./telegram";
+import { dayMonth, say, type Lang, type Vars } from "./i18n";
+import { tg, webhookSecret } from "./telegram";
 
 const meta = async (key: string): Promise<string | undefined> => (await q("select value from meta where key=$1", [key]))[0]?.value;
 const setMeta = (key: string, value: string) =>
@@ -50,16 +51,58 @@ export async function joinGroup(userId: string | number, code: string): Promise<
   return g.name;
 }
 
-/** Telegram sekundiga 30 tadan ortiq xabarni rad etadi, shuning uchun bo'lib-bo'lib yuboriladi */
-export async function notifyAll(ids: string[], text: string | ((id: string) => string), url: string) {
+/* ---------- xabarlar ---------- */
+
+/** Bot xabaridagi matn: tanlangan tilda, qiymatlari HTML uchun xavfsiz */
+export const html = (lang: Lang, text: string, v: Vars = {}) =>
+  say(lang, text, Object.fromEntries(Object.entries(v).map(([k, x]) => [k, String(x).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")])));
+
+export type Sticker = "salom" | "zor" | "chempion";
+export interface Msg { text: string; sticker?: Sticker; party?: boolean }
+const STICKERS = "1"; // public/stickers dagi fayllar almashtirilsa, shu sonni oshiring
+const PARTY = "5046509860389126442"; // Telegram'ning konfetti effekti
+
+/** Telegram rad etgan bo'lsa, boshqa yo'l sinaladi. Bot bloklangan bo'lsa foydasi yo'q, internet uzilganda esa xabar ikki marta borib qolishi mumkin: unda takrorlanmaydi. */
+const refused = (e: unknown) => { if (!/^Telegram (?!.*(Forbidden|chat not found))/.test((e as Error).message)) throw e; };
+
+/** O'zimizning animatsion stiker. Birinchi marta fayl yuklanadi, keyin Telegram bergan file_id ishlatiladi. */
+async function sendSticker(chat: string | number, name: Sticker, url: string) {
+  const key = `sticker_${name}`, base = { chat_id: chat, disable_notification: true }, id = (await meta(key))?.split(" ");
+  if (id?.[0] === STICKERS) try { await tg("sendSticker", { ...base, sticker: id[1] }); return; } catch (e) { refused(e); } // bot almashgan bo'lsa, qayta yuklanadi
+  const form = new FormData(), file = await fetch(`${url}/stickers/${name}.tgs`);
+  if (!file.ok) throw new Error(`Stiker topilmadi: ${name}`);
+  for (const [k, v] of Object.entries(base)) form.set(k, String(v));
+  form.set("sticker", new Blob([await file.arrayBuffer()], { type: "application/x-tgsticker" }), `${name}.tgs`);
+  const r = await tg<{ sticker?: { file_id?: string } }>("sendSticker", form);
+  if (r.sticker?.file_id) await setMeta(key, `${STICKERS} ${r.sticker.file_id}`);
+}
+
+/** Xabar yuborilmasa ham asosiy amal to'xtamaydi (masalan, foydalanuvchi botni bloklagan). Stiker yoki effekt o'tmasa, matnning o'zi boradi. */
+export async function notify(chat: string | number, msg: string | Msg, url: string, lang: Lang) {
+  const { text, sticker, party } = typeof msg === "string" ? { text: msg } as Msg : msg, open = url.startsWith("https");
+  if (sticker && open) await sendSticker(chat, sticker, url).catch((e) => console.error((e as Error).message));
+  const body = { chat_id: chat, text, parse_mode: "HTML", reply_markup: open ? { inline_keyboard: [[{ text: say(lang, "Ilovani ochish"), web_app: { url } }]] } : undefined };
+  try {
+    if (party) try { await tg("sendMessage", { ...body, message_effect_id: PARTY }); return true; } catch (e) { refused(e); } // effektsiz yuboriladi
+    await tg("sendMessage", body);
+    return true;
+  } catch (e) { console.error((e as Error).message); return false; }
+}
+
+/** Har kimga o'z tilida. Telegram sekundiga 30 tadan ortiq xabarni rad etadi, shuning uchun bo'lib-bo'lib yuboriladi. */
+export async function notifyAll(ids: string[], make: (lang: Lang, id: string) => string | Msg, url: string) {
+  const langs = new Map((await q<{ id: string; lang: Lang }>("select id::text,lang from users where id::text=any($1)", [ids])).map((r) => [r.id, r.lang]));
   for (let i = 0; i < ids.length; i += 20) {
     const part = ids.slice(i, i + 20);
-    await Promise.all([...part.map((id) => notify(id, typeof text === "string" ? text : text(id), url)), new Promise((r) => setTimeout(r, part.length * 45))]);
+    await Promise.all([...part.map((id) => { const lang = langs.get(id) ?? "uz"; return notify(id, make(lang, id), url, lang); }), new Promise((r) => setTimeout(r, part.length * 45))]);
   }
 }
 
 export const recipients = async (a: { group_id: number | null; user_id: string | null }): Promise<string[]> =>
   a.user_id ? [a.user_id] : (await q("select user_id from members where group_id=$1", [a.group_id])).map((r) => r.user_id);
 
-export const fmtDate = (d: Date | string) => new Intl.DateTimeFormat("ru-RU", {
-  timeZone: "Asia/Tashkent", day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" }).format(new Date(d));
+/** Toshkent vaqti: 29-dekabr, 21:00 */
+export function fmtDate(d: Date | string, lang: Lang) {
+  const t = new Date(new Date(d).getTime() + 5 * 36e5), p = (n: number) => String(n).padStart(2, "0");
+  return `${dayMonth(lang, t.getUTCDate(), t.getUTCMonth())}, ${p(t.getUTCHours())}:${p(t.getUTCMinutes())}`;
+}

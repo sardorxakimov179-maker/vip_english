@@ -1,5 +1,6 @@
 import { Pool, type PoolClient } from "pg";
 import { createHash } from "node:crypto";
+import { say, type Vars } from "./i18n";
 import { seedTests } from "./seeds";
 
 const g = globalThis as unknown as { vipPool?: Pool; vipReady?: Promise<void> };
@@ -16,8 +17,9 @@ function pool() {
   return g.vipPool;
 }
 
+/** Foydalanuvchiga ko'rinadigan xato. Matni o'zbekcha, ekranda tanlangan tilga o'giriladi. */
 export class AppError extends Error {
-  constructor(message: string, public status = 400) { super(message); }
+  constructor(public key: string, public status = 400, public vars?: Vars) { super(say("uz", key, vars)); }
 }
 
 const SCHEMA = `
@@ -76,6 +78,9 @@ alter table tests add column if not exists archived boolean not null default fal
 alter table tests add column if not exists edited boolean not null default false;
 alter table units add column if not exists archived boolean not null default false;
 alter table units add column if not exists deleted boolean not null default false;
+alter table users add column if not exists lang text not null default 'uz';
+alter table users add column if not exists theme text not null default 'auto';
+alter table attempts add column if not exists checked jsonb not null default '{}';
 create table if not exists scores(
   week date not null, unit_id text not null, user_id bigint not null references users(id) on delete cascade,
   best int not null, plays int not null default 1, at timestamptz not null default now(), primary key(week, unit_id, user_id));

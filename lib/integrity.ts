@@ -1,5 +1,6 @@
-import type { Integrity, Signals, Skill } from "./types";
 import { wordCount } from "./grade";
+import { say, type Lang, type Vars } from "./i18n";
+import type { Integrity, Signals, Skill } from "./types";
 
 const KEYS = ["away", "awaySec", "pastes", "typed", "bulk", "uploads", "resumed"] as const;
 
@@ -21,28 +22,28 @@ interface Work { skill: Skill; seconds: number; signals: Partial<Signals> | null
  * yozilgan matnni ilova ko'rmaydi, qo'ng'iroq kelgani uchun chiqish esa aybsiz bo'lishi mumkin.
  * Kuzatuvdan oldingi eski ishlar uchun null.
  */
-export function assess(w: Work): Integrity | null {
+export function assess(w: Work, lang: Lang = "uz"): Integrity | null {
   const s = w.signals;
   if (s?.v !== 1) return null;
   const reasons: string[] = [];
   let points = 0;
-  const flag = (p: number, text: string) => { points += p; reasons.push(text); };
+  const flag = (p: number, text: string, v?: Vars) => { points += p; reasons.push(say(lang, text, v)); };
   const mins = Math.max(1, Math.round((s.awaySec ?? 0) / 60));
 
-  if (s.pastes) flag(s.pastes > 1 ? 3 : 2, `Tayyor matn qo'yishga ${s.pastes} marta uringan`);
-  if ((s.away ?? 0) >= 3 || (s.awaySec ?? 0) >= 60) flag((s.away ?? 0) >= 6 || (s.awaySec ?? 0) >= 300 ? 2 : 1, `Ish paytida ilovadan ${s.away} marta chiqqan, jami ${mins} daqiqacha`);
-  if (s.uploads) flag(1, `${s.uploads} ta javobni ilovada yozmay, tayyor fayl qilib yuklagan`);
+  if (s.pastes) flag(s.pastes > 1 ? 3 : 2, "Tayyor matn qo'yishga {n} marta uringan", { n: s.pastes });
+  if ((s.away ?? 0) >= 3 || (s.awaySec ?? 0) >= 60) flag((s.away ?? 0) >= 6 || (s.awaySec ?? 0) >= 300 ? 2 : 1, "Ish paytida ilovadan {n} marta chiqqan, jami {mins} daqiqacha", { n: s.away ?? 0, mins });
+  if (s.uploads) flag(1, "{n} ta javobni ilovada yozmay, tayyor fayl qilib yuklagan", { n: s.uploads });
 
   if (w.skill === "writing") {
     const text = w.essay ?? "", words = wordCount(text);
     if (words >= 25) {
       const wpm = Math.round(words / Math.max(w.seconds / 60, 0.25));
-      if (wpm > 50) flag(3, `Juda tez yozilgan: daqiqasiga ${wpm} so'z`);
-      else if (wpm > 35) flag(2, `Tez yozilgan: daqiqasiga ${wpm} so'z`);
+      if (wpm > 50) flag(3, "Juda tez yozilgan: daqiqasiga {n} so'z", { n: wpm });
+      else if (wpm > 35) flag(2, "Tez yozilgan: daqiqasiga {n} so'z", { n: wpm });
       if ((s.typed ?? 0) < text.length * 0.6) flag(3, "Matnning katta qismi harfma-harf terilmagan");
     }
   } else if ((w.skill === "reading" || w.skill === "listening") && w.total) {
-    if (w.seconds < w.total * 5 && (w.correct ?? 0) / w.total >= 0.8) flag(2, `Juda tez va deyarli xatosiz: ${w.total} savolga ${w.seconds} soniya`);
+    if (w.seconds < w.total * 5 && (w.correct ?? 0) / w.total >= 0.8) flag(2, "Juda tez va deyarli xatosiz: {total} savolga {n} soniya", { total: w.total, n: w.seconds });
   }
   return { level: points >= 3 ? "risk" : points > 0 ? "check" : "ok", reasons };
 }

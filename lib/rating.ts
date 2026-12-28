@@ -1,6 +1,7 @@
 import type { Me } from "./auth";
-import { notifyAll } from "./bot";
+import { html, notifyAll } from "./bot";
 import { q } from "./db";
+import type { Lang } from "./i18n";
 
 /** Hafta dushanbadan boshlanadi, Toshkent vaqti bilan */
 export const WEEK = "date_trunc('week', now() at time zone 'Asia/Tashkent')::date";
@@ -35,10 +36,13 @@ export async function announceWeek(teachers: string[], url: string) {
   const [fresh] = await q(`insert into meta select 'rating_sent', ${WEEK}::text on conflict(key) do update set value=excluded.value where meta.value<>excluded.value returning key`);
   const rows = fresh ? await ranking(true) : [];
   if (!rows.length) return 0;
-  const top = rows.slice(0, 3).map((r, i) => `${["🥇", "🥈", "🥉"][i]} ${shortName(r.name)}: ${r.score} ta so'z`).join("\n"), of = new Map(rows.map((r) => [r.id, r]));
-  await notifyAll([...new Set([...rows.map((r) => r.id), ...teachers])], (id) => {
-    const r = of.get(id);
-    return `🏆 O'tgan hafta reytingi\n\n${top}\n\n${r ? `Siz ${r.place}-o'rindasiz: ${r.score} ta so'z. Yangi hafta boshlandi, hamma noldan boshlaydi!` : `Jami ${rows.length} ta o'quvchi qatnashdi. To'liq ro'yxat ilovada: Guruhlar, Haftalik reyting.`}`;
+  const of = new Map(rows.map((r) => [r.id, r]));
+  const top = (lang: Lang) => rows.slice(0, 3).map((r, i) => `${["🥇", "🥈", "🥉"][i]} ${html(lang, "{name}: {n} ta so'z", { name: shortName(r.name), n: r.score })}`).join("\n");
+  await notifyAll([...new Set([...rows.map((r) => r.id), ...teachers])], (lang, id) => {
+    const r = of.get(id), text = `${html(lang, "🏆 <b>O'tgan hafta reytingi</b>")}\n\n${top(lang)}\n\n`;
+    if (!r) return text + html(lang, "Jami {n} ta o'quvchi qatnashdi. To'liq ro'yxat ilovada: Guruhlar, Haftalik reyting.", { n: rows.length });
+    // Stiker va konfetti faqat birinchi uch o'ringa
+    return { text: text + html(lang, "Siz {place}-o'rindasiz: {n} ta so'z. Yangi hafta boshlandi, hamma noldan boshlaydi!", { place: r.place, n: r.score }), ...(r.place <= 3 ? { sticker: "chempion" as const, party: true } : {}) };
   }, url);
   return rows.length;
 }

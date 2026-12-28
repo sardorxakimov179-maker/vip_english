@@ -1,13 +1,16 @@
 "use client";
 import { BookOpen, Check, ChevronRight, EllipsisVertical, Eye, Headphones, Mic, PenLine, TriangleAlert, type LucideIcon } from "lucide-react";
-import { createContext, useCallback, useContext, useEffect, useRef, useState, type ReactNode } from "react";
-import { DAYS, SKILL, SKILL_LIST, api, clock, copy, duration, openLink, wa } from "@/lib/client";
+import { createContext, useCallback, useContext, useEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
+import { SKILL, SKILL_LIST, api, buzz, cache, changes, clock, copy, duration, openLink, tr, wa, weekday } from "@/lib/client";
 import { LEVELS, type Cefr } from "@/lib/levels";
 import type { Integrity, Skill } from "@/lib/types";
+import { Count, Meter, levelColor } from "./fx";
 
 export type View = { name: string; [k: string]: unknown };
 interface Shell {
   go(v: View): void; back(): void; tab(name: string): void; toast(msg: string): void;
+  /** O'quvchining darajasi o'zgardi: butun ekranda animatsiya chiqadi */
+  levelUp(to: Cefr, from?: Cefr): void;
   /** Telegram'ning Orqaga tugmasi sahifadan chiqarmay, avval shu amalni bajaradi. Bekor qiluvchi funksiya qaytadi. */
   hold(f: () => void): () => void;
 }
@@ -18,10 +21,11 @@ export const useShell = () => useContext(ShellContext);
 export const ToastContext = createContext("");
 export function Toast() {
   const msg = useContext(ToastContext);
-  return <div role="status">{msg && <div className="toast">{msg}</div>}</div>;
+  return <div role="status">{msg && <div className="toast" key={msg}>{msg}</div>}</div>;
 }
 
 const kept = new Map<string, unknown>();
+export const setKept = (key: string, x: unknown) => kept.set(key, x);
 /** Boshqa ekranga o'tib qaytilganda tanlov (daraja, bo'lim) joyida turadi */
 export function useKept<T>(key: string, init: T) {
   const [v, set] = useState<T>(() => (kept.has(key) ? kept.get(key) as T : init));
@@ -45,22 +49,31 @@ export function SkillTile({ skill }: { skill: Skill }) {
   return <span className="tile" style={{ background: `var(--${skill})` }} aria-hidden><I size={20} /></span>;
 }
 
-/** Ma'lumotni yuklaydi. Xato bo'lsa, qayta urinish tugmasini ko'rsatadi. `first`: allaqachon yuklangan ma'lumot. */
+/** Ma'lumotni yuklaydi. Xato bo'lsa, qayta urinish tugmasini ko'rsatadi. `keep`: ro'yxat ekrani, avval oxirgi yuklangani chiqadi, yangisi orqa fonda keladi. */
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
-export function useData<T = any>(action: string, input: object = {}, first?: unknown) {
-  const key = action + JSON.stringify(input);
-  const [s, set] = useState<{ key: string; data?: T; error?: string }>({ key, data: first as T | undefined });
-  const ready = useRef(first !== undefined);
+export function useData<T = any>(action: string, input: object = {}, keep = false) {
+  const key = action + JSON.stringify(input), last = useRef(key), asked = useRef(0), shown = useRef(0);
+  const kept = () => (keep ? cache.get(key) as { at: number; data: T } | undefined : undefined);
+  const [s, set] = useState<{ key: string; data?: T; error?: string }>(() => ({ key, data: kept()?.data }));
   const reload = useCallback(async () => {
-    try { const data = await api<T>(action, JSON.parse(key.slice(action.length))); set({ key, data }); }
-    catch (e) { set((o) => ({ key, data: o.key === key ? o.data : undefined, error: (e as Error).message })); }
-  }, [action, key]);
-  useEffect(() => { if (ready.current) ready.current = false; else void reload(); }, [reload]);
-  const cur = s.key === key ? s : { key };
-  const fallback = cur.data !== undefined ? null : "error" in cur && cur.error
-    ? <div className="card stack" role="alert"><p>{cur.error}</p><button className="btn soft" onClick={() => { set({ key }); void reload(); }}>Qayta urinish</button></div>
-    : <div className="stack" aria-label="Yuklanmoqda" aria-busy><div className="skel" /><div className="skel" /><div className="skel" /></div>;
-  return { data: (cur as { data?: T }).data, fallback, reload };
+    // Kechikib kelgan eski javob yangisining o'rnini egallamaydi: tanlov tez almashtirilganda yoki ro'yxat ketma-ket yangilanganda
+    const n = ++asked.current, was = changes();
+    const put = (f: (o?: T) => { data?: T; error?: string }) => { if (last.current === key && n > shown.current) { shown.current = n; set((o) => ({ key, ...f(o.key === key ? o.data : undefined) })); } };
+    try { const data = await api<T>(action, JSON.parse(key.slice(action.length))); if (keep && was === changes()) cache.set(key, { at: Date.now(), data }); put(() => ({ data })); }
+    catch (e) { put((data) => ({ data, error: (e as Error).message })); }
+  }, [action, key, keep]);
+  useEffect(() => {
+    last.current = key;
+    const c = kept();
+    if (c) set((o) => (o.key === key && o.data === c.data ? o : { key, data: c.data }));
+    if (!c || Date.now() - c.at > 1500) void reload();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [reload]);
+  const cur: { data?: T; error?: string } = s.key === key ? s : { data: kept()?.data };
+  const fallback = cur.data !== undefined ? null : cur.error
+    ? <div className="card stack" role="alert"><p>{cur.error}</p><button className="btn soft" onClick={() => { set({ key }); void reload(); }}>{tr("Qayta urinish")}</button></div>
+    : <div className="stack" aria-label={tr("Yuklanmoqda")} aria-busy><div className="skel" /><div className="skel" /><div className="skel" /></div>;
+  return { data: cur.data, error: cur.error, fallback, reload };
 }
 
 /** Tugma bosilganda ishlaydigan amal: ikki marta bosilishdan himoya va xato xabari bilan. */
@@ -79,16 +92,16 @@ export function useRun() {
 /** Pastdan chiqadigan oyna. `locked`: ichida yozilgan narsa bor, tashqariga bosilganda yopilmaydi. */
 export function Sheet({ title, onClose, locked, children }: { title: string; onClose(): void; locked?: boolean; children: ReactNode }) {
   const { hold } = useShell();
-  const ref = useRef<HTMLDialogElement>(null), close = useRef(onClose);
+  const ref = useRef<HTMLDialogElement>(null), close = useRef(onClose), born = useRef(0);
   useEffect(() => { close.current = onClose; });
-  useEffect(() => { const d = ref.current; if (d && !d.open) d.showModal(); return hold(() => close.current()); }, [hold]);
-  // Oynaning chetiga tegib ketish hisobga olinmaydi, faqat undan tashqariga bosish
-  const outside = (e: React.MouseEvent) => { const r = ref.current!.getBoundingClientRect(); return e.clientY < r.top || e.clientX < r.left || e.clientX > r.right; };
+  useEffect(() => { const d = ref.current; if (d && !d.open) { d.showModal(); born.current = Date.now(); } return hold(() => close.current()); }, [hold]);
+  // Faqat oynadan tashqariga bosish hisoblanadi: chetiga tegib ketish ham, tugma ikki marta bosilib, ikkinchisi chiqib kelayotgan oynaga tushgani ham emas
+  const outside = (e: React.MouseEvent) => { const r = ref.current!.getBoundingClientRect(); return Date.now() - born.current > 400 && (e.clientY < r.top || e.clientX < r.left || e.clientX > r.right); };
   return (
-    <dialog ref={ref} className="sheet" onClose={onClose} onClick={(e) => { if (e.target === ref.current && !locked && outside(e)) onClose(); }} aria-label={title}>
+    <dialog ref={ref} className="sheet" onClose={onClose} onCancel={(e) => { if (locked && e.target === ref.current) { e.preventDefault(); onClose(); } }} onClick={(e) => { if (e.target === ref.current && !locked && outside(e)) onClose(); }} aria-label={title}>
       <Toast />
       <div className="stack" style={{ gap: 16 }}>
-        <div className="row between"><h2>{title}</h2><button className="link" onClick={onClose}>Yopish</button></div>
+        <div className="row between"><h2>{title}</h2><button className="link" onClick={onClose}>{tr("Yopish")}</button></div>
         {children}
       </div>
     </dialog>
@@ -111,18 +124,30 @@ export function Unsaved({ when }: { when: boolean }) {
     w?.enableClosingConfirmation();
     return () => { off(); w?.disableClosingConfirmation(); };
   }, [when, hold]);
-  return ask ? <Confirm title="Saqlamasdan chiqasizmi?" text="Yozganlaringiz yo'qoladi." action="Saqlamay chiqish" onClose={() => setAsk(false)} onYes={async () => back()} /> : null;
+  return ask ? <Confirm title={tr("Saqlamasdan chiqasizmi?")} text={tr("Yozganlaringiz yo'qoladi.")} action={tr("Saqlamay chiqish")} onClose={() => setAsk(false)} onYes={async () => back()} /> : null;
 }
 
 /** Vazifa izohi: bir nechta qator bo'lsa, tartib raqamli ro'yxat */
 export const steps = (note: string) => note.split("\n").map((l) => l.trim()).filter(Boolean);
 export function Steps({ note, bare }: { note: string; bare?: boolean }) {
   const l = steps(note);
-  return l.length > 1 ? <div className="tight">{!bare && <h3>Bu vazifada {l.length} ta ish bor</h3>}<ol style={{ margin: 0, paddingLeft: 24 }}>{l.map((x, i) => <li key={i} className="pre">{x}</li>)}</ol></div> : <p className="pre">{note}</p>;
+  return l.length > 1 ? <div className="tight">{!bare && <h3>{tr("Bu vazifada {n} ta ish bor", { n: l.length })}</h3>}<ol style={{ margin: 0, paddingLeft: 24 }}>{l.map((x, i) => <li key={i} className="pre">{x}</li>)}</ol></div> : <p className="pre">{note}</p>;
 }
 
-export function LevelChips({ value, onChange }: { value?: Cefr; onChange(l: Cefr): void }) {
-  return <div className="chips" role="group" aria-label="Daraja">{LEVELS.map((l) => <button key={l} className="chip" aria-pressed={value === l} onClick={() => onChange(l)}>{l}</button>)}</div>;
+/** Yonma-yon tugmalar: tanlangani ostidagi belgi sirg'anib yuradi */
+export function Seg<T extends string | boolean>({ label, value, options, onChange, className = "", style }: { label: string; value?: T; options: readonly (readonly [T, ReactNode])[]; onChange(v: T, e: React.MouseEvent): void; className?: string; style?: CSSProperties }) {
+  const i = options.findIndex(([k]) => k === value);
+  return <div className={`seg ${className}`} role="group" aria-label={label} style={{ "--n": options.length, "--i": Math.max(0, i), ...style } as CSSProperties}>{i >= 0 && <i aria-hidden />}{options.map(([k, l]) =>
+    <button type="button" key={String(k)} aria-pressed={k === value} onClick={(e) => { if (k !== value) { buzz("tick"); onChange(k, e); } }}>{l}</button>)}</div>;
+}
+export const LevelChips = ({ value, onChange }: { value?: Cefr; onChange(l: Cefr): void }) =>
+  <Seg className="levels" label={tr("Daraja")} value={value} options={LEVELS.map((l) => [l, l] as const)} onChange={onChange} style={value && levelColor(value)} />;
+
+/** `at` almashganda ichidagilar o'ngdan yoki chapdan kirib keladi: masalan, A1 dan A2 ga o'tganda */
+export function Slide({ at, children }: { at: number; children: ReactNode }) {
+  const [s, set] = useState({ at, dx: 0 });
+  if (s.at !== at) set({ at, dx: at > s.at ? 36 : -36 });
+  return <div key={at} className="slide" style={s.dx ? { "--dx": `${s.dx}px` } as CSSProperties : undefined}>{children}</div>;
 }
 
 /** Kalitsiz, bepul yo'l: savol nusxalanadi, o'qituvchi uni ChatGPT saytiga o'zi qo'yadi */
@@ -131,24 +156,24 @@ export function FreeAi({ action, id }: { action: "attemptPrompt" | "studentPromp
   const [busy, run] = useRun();
   const [text, setText] = useState<string>();
   return <>
-    <button className="btn plain full" disabled={busy} onClick={() => run(async () => setText((await api<{ text: string }>(action, { id })).text))}>Bepul ChatGPT&apos;da tekshirish</button>
-    {text && <Sheet title="Bepul tekshirish" onClose={() => setText(undefined)}>
-      <ol style={{ margin: 0, paddingLeft: 22 }} className="stack"><li>Pastdagi tugma matnni nusxalaydi va ChatGPT&apos;ni ochadi.</li><li>Matnni o&apos;sha yerga qo&apos;yib, yuboring.</li><li>Javobni o&apos;qib, Telegram&apos;ga qayting.</li></ol>
-      <textarea aria-label="Nusxalanadigan matn" rows={6} readOnly value={text} onFocus={(e) => e.target.select()} />
-      <p className="small mute">O&apos;quvchining ismi qo&apos;shilmagan, lekin matn ichida shaxsiy ma&apos;lumot yo&apos;qligini tekshiring.</p>
-      <button className="btn full" onClick={async () => { const ok = await copy(text); toast(ok ? "Nusxalandi. ChatGPT'ga qo'ying." : "Nusxalanmadi. Matnni belgilab, qo'lda nusxalang."); if (ok) openLink("https://chatgpt.com/"); }}>Nusxalash va ChatGPT&apos;ni ochish</button>
+    <button className="btn plain full" disabled={busy} onClick={() => run(async () => setText((await api<{ text: string }>(action, { id })).text))}>{tr("Bepul ChatGPT'da tekshirish")}</button>
+    {text && <Sheet title={tr("Bepul tekshirish")} onClose={() => setText(undefined)}>
+      <ol style={{ margin: 0, paddingLeft: 22 }} className="stack"><li>{tr("Pastdagi tugma matnni nusxalaydi va ChatGPT'ni ochadi.")}</li><li>{tr("Matnni o'sha yerga qo'yib, yuboring.")}</li><li>{tr("Javobni o'qib, Telegram'ga qayting.")}</li></ol>
+      <textarea aria-label={tr("Nusxalanadigan matn")} rows={6} readOnly value={text} onFocus={(e) => e.target.select()} />
+      <p className="small mute">{tr("O'quvchining ismi qo'shilmagan, lekin matn ichida shaxsiy ma'lumot yo'qligini tekshiring.")}</p>
+      <button className="btn full" onClick={async () => { const ok = await copy(text); toast(ok ? tr("Nusxalandi. ChatGPT'ga qo'ying.") : tr("Nusxalanmadi. Matnni belgilab, qo'lda nusxalang.")); if (ok) openLink("https://chatgpt.com/"); }}>{tr("Nusxalash va ChatGPT'ni ochish")}</button>
     </Sheet>}
   </>;
 }
 
 export function IntegrityTag({ i }: { i?: Integrity | null }) {
   if (!i) return null;
-  return i.level === "risk" ? <span className="tag bad"><TriangleAlert size={14} aria-hidden />Shubhali</span>
-    : i.level === "check" ? <span className="tag warn"><Eye size={14} aria-hidden />Tekshiring</span> : <span className="tag good"><Check size={14} aria-hidden />Shubha yo&apos;q</span>;
+  return i.level === "risk" ? <span className="tag bad"><TriangleAlert size={14} aria-hidden />{tr("Shubhali")}</span>
+    : i.level === "check" ? <span className="tag warn"><Eye size={14} aria-hidden />{tr("Tekshiring")}</span> : <span className="tag good"><Check size={14} aria-hidden />{tr("Shubha yo'q")}</span>;
 }
 
-interface ItemProps { skill?: Skill; title: string; sub?: ReactNode; right?: ReactNode; onClick?(): void }
-const itemBody = ({ skill, title, sub, right }: ItemProps) => <>{skill && <SkillTile skill={skill} />}<span className="tight grow"><h3>{title}</h3>{sub && <span className="small mute">{sub}</span>}</span>{right}</>;
+interface ItemProps { skill?: Skill; lead?: ReactNode; title: string; sub?: ReactNode; right?: ReactNode; onClick?(): void }
+const itemBody = ({ skill, lead, title, sub, right }: ItemProps) => <>{lead ?? (skill && <SkillTile skill={skill} />)}<span className="tight grow"><h3>{title}</h3>{sub && <span className="small mute">{sub}</span>}</span>{right}</>;
 export const Item = (p: ItemProps) => {
   const inner = <>{itemBody(p)}{p.onClick && <ChevronRight size={18} color="var(--mute)" aria-hidden style={{ flex: "none" }} />}</>;
   return p.onClick ? <button className="item" onClick={p.onClick}>{inner}</button> : <div className="item">{inner}</div>;
@@ -167,7 +192,7 @@ export function HoldItem({ onMenu, ...p }: ItemProps & { onMenu(): void }) {
       onPointerUp={stop} onPointerCancel={stop} onPointerLeave={stop}
       // Barmoq ko'tarilganda telefon yana bitta "bosish" yuboradi. U endi ochilgan menyuning ustiga tushib qolmasin.
       onTouchEnd={(e) => { if (held.current && e.cancelable) e.preventDefault(); }}>{itemBody(p)}</button>
-    <button className="icon-btn" aria-haspopup="dialog" aria-label={`${p.title}: amallar`} onClick={onMenu}><EllipsisVertical size={20} aria-hidden /></button></div>;
+    <button className="icon-btn" aria-haspopup="dialog" aria-label={tr("{title}: amallar", { title: p.title })} onClick={onMenu}><EllipsisVertical size={20} aria-hidden /></button></div>;
 }
 
 export interface Act { icon: LucideIcon; label: string; sub?: string; danger?: boolean; run(): unknown }
@@ -180,7 +205,7 @@ export function Menu({ title, acts, onClose }: { title: string; acts: Act[]; onC
 }
 
 export function Score({ a }: { a: { status?: string | null; band?: number | null; correct?: number | null; total?: number | null } }) {
-  if (a.status === "submitted") return <span className="tag warn">Tekshirilmoqda</span>;
+  if (a.status === "submitted") return <span className="tag warn">{tr("Tekshirilmoqda")}</span>;
   if (a.status !== "graded") return null;
   return <span className="tag num">{a.total != null ? `${a.correct}/${a.total}` : `Band ${a.band?.toFixed(1)}`}</span>;
 }
@@ -189,44 +214,41 @@ export function Score({ a }: { a: { status?: string | null; band?: number | null
 export function Stats({ s, target, onOpen }: { s: any; target?: number | null; onOpen(id: number): void }) {
   const [day, setDay] = useState(6);
   const max = Math.max(...s.days.map((d: { seconds: number }) => d.seconds), 600);
-  const label = (d: string) => DAYS[new Date(`${d}T12:00:00`).getDay()];
   return (
     <>
       <div className="figures">
-        <div><b className="num">{s.done}</b><span>ishlangan test</span></div>
-        <div><b className="num">{s.correct}</b><span>to&apos;g&apos;ri javob</span></div>
-        <div><b className="num">{s.wrong}</b><span>xato javob</span></div>
+        <div><b className="num"><Count to={s.done} /></b><span>{tr("ishlangan test")}</span></div>
+        <div><b className="num"><Count to={s.correct} /></b><span>{tr("to'g'ri javob")}</span></div>
+        <div><b className="num"><Count to={s.wrong} /></b><span>{tr("xato javob")}</span></div>
       </div>
       <section className="card stack">
-        <div className="row between wrap"><h2>Dars vaqti</h2><span className="small mute">Jami: {duration(s.seconds)}</span></div>
-        <div className="bars" role="group" aria-label="Oxirgi 7 kundagi dars vaqti">
+        <div className="row between wrap"><h2>{tr("Dars vaqti")}</h2><span className="small mute">{tr("Jami: {time}", { time: duration(s.seconds) })}</span></div>
+        <div className="bars" role="group" aria-label={tr("Oxirgi 7 kundagi dars vaqti")}>
           {s.days.map((d: { day: string; seconds: number }, i: number) => (
-            <button key={d.day} aria-pressed={i === day} aria-label={`${label(d.day)}: ${duration(d.seconds)}`} onClick={() => setDay(i)} onMouseEnter={() => setDay(i)}>
-              <span className="plot"><i style={{ height: d.seconds ? `${Math.max(4, (d.seconds / max) * 100)}%` : 0 }} /></span>{label(d.day)}
+            <button key={d.day} aria-pressed={i === day} aria-label={`${weekday(d.day)}: ${duration(d.seconds)}`} onClick={() => setDay(i)} onMouseEnter={() => setDay(i)}>
+              <span className="plot"><i style={{ height: d.seconds ? `${Math.max(4, (d.seconds / max) * 100)}%` : 0, animationDelay: `${i * .05}s` }} /></span>{weekday(d.day)}
             </button>))}
         </div>
-        <p className="small">{day === 6 ? "Bugun" : label(s.days[day].day)}: <b>{duration(s.days[day].seconds)}</b></p>
+        <p className="small">{day === 6 ? tr("Bugun") : weekday(s.days[day].day)}: <b>{duration(s.days[day].seconds)}</b></p>
       </section>
       <section className="card stack" style={{ gap: 18 }}>
-        <div><h2>Skill bo&apos;yicha natija</h2><p className="small mute">Oxirgi 3 ta ishning o&apos;rtachasi: Listening va Reading foizda, Writing va Speaking bandda{target ? `. Maqsad: ${target.toFixed(1)}` : ""}</p></div>
+        <div><h2>{tr("Skill bo'yicha natija")}</h2><p className="small mute">{tr("Oxirgi 3 ta ishning o'rtachasi: Listening va Reading foizda, Writing va Speaking bandda.")}{target ? ` ${tr("Maqsad: {band}.", { band: target.toFixed(1) })}` : ""}</p></div>
         {SKILL_LIST.map((k) => {
           const r = s.skills.find((x: { skill: string }) => x.skill === k);
           const pct = k === "listening" || k === "reading", show = (n: number) => pct ? `${Math.round(n)}%` : n.toFixed(1);
           const diff = r?.before != null && r.value != null ? r.value - r.before : null;
           return <div key={k} className="tight" style={{ gap: 6 }}>
-            <div className="row between"><h3>{SKILL[k]}</h3><span className="num">{r?.value != null ? <b>{show(r.value)}</b> : <span className="small mute">hali natija yo&apos;q</span>}</span></div>
-            <div className="meter"><i style={{ width: `${r?.value != null ? (pct ? r.value : (r.value / 9) * 100) : 0}%`, background: `var(--${k})` }} /></div>
-            {r && <span className="small mute">{r.done} ta ish{diff !== null && Math.abs(diff) >= (pct ? 1 : 0.1) ? `, avvalgidan ${show(Math.abs(diff))} ${diff > 0 ? "yuqori" : "past"}` : ""}</span>}
+            <div className="row between"><h3>{SKILL[k]}</h3><span className="num">{r?.value != null ? <b>{show(r.value)}</b> : <span className="small mute">{tr("hali natija yo'q")}</span>}</span></div>
+            <Meter value={r?.value != null ? (pct ? r.value : (r.value / 9) * 100) : 0} color={`var(--${k})`} />
+            {r && <span className="small mute">{tr("{n} ta ish", { n: r.done })}{diff !== null && Math.abs(diff) >= (pct ? 1 : 0.1) ? `, ${tr(diff > 0 ? "avvalgidan {x} yuqori" : "avvalgidan {x} past", { x: show(Math.abs(diff)) })}` : ""}</span>}
           </div>;
         })}
       </section>
-      <section className="stack"><h2>Oxirgi ishlar</h2>
+      <section className="stack"><h2>{tr("Oxirgi ishlar")}</h2>
         {s.recent.length ? <div className="list">{s.recent.map((a: { id: number; title: string; skill: Skill; seconds: number; submitted_at: string; status: string }) =>
-          <Item key={a.id} skill={a.skill} title={a.title} sub={`${clock(a.seconds)} sarflandi`} right={<Score a={a} />} onClick={() => onOpen(a.id)} />)}</div>
-          : <p className="card mute">Hali topshirilgan ish yo&apos;q.</p>}
+          <Item key={a.id} skill={a.skill} title={a.title} sub={tr("{time} sarflandi", { time: clock(a.seconds) })} right={<Score a={a} />} onClick={() => onOpen(a.id)} />)}</div>
+          : <p className="card mute">{tr("Hali topshirilgan ish yo'q.")}</p>}
       </section>
     </>
   );
 }
-
-export const buzz = (t: "success" | "error" | "hold") => { try { const h = wa()?.HapticFeedback; if (t === "hold") h?.impactOccurred("medium"); else h?.notificationOccurred(t); } catch { /* eski Telegram */ } };
