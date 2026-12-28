@@ -1,0 +1,65 @@
+import assert from "node:assert/strict";
+import { createHmac } from "node:crypto";
+import { existsSync } from "node:fs";
+import { test } from "node:test";
+import { estimateBand, gradeAnswers, wordCount } from "../lib/grade";
+import { seedTests } from "../lib/seeds";
+import { secretMatches, verifyInitData, webhookSecret } from "../lib/telegram";
+import { cleanContent, hideAnswers } from "../lib/validate";
+
+const TOKEN = "123:test";
+function sign(fields: Record<string, string>, token = TOKEN) {
+  const check = Object.entries(fields).map(([k, v]) => `${k}=${v}`).sort().join("\n");
+  const secret = createHmac("sha256", "WebAppData").update(token).digest();
+  return new URLSearchParams({ ...fields, hash: createHmac("sha256", secret).update(check).digest("hex") }).toString();
+}
+const now = () => String(Math.floor(Date.now() / 1000));
+const user = JSON.stringify({ id: 77, first_name: "Ali" });
+
+test("Telegram imzosi: to'g'risi o'tadi, soxta va eskisi o'tmaydi", () => {
+  const good = sign({ user, auth_date: now() });
+  assert.equal(verifyInitData(good, TOKEN)?.id, 77);
+  assert.equal(verifyInitData(good.replace("77", "78"), TOKEN), null);
+  assert.equal(verifyInitData(sign({ user, auth_date: now() }, "boshqa"), TOKEN), null);
+  assert.equal(verifyInitData(sign({ user, auth_date: "1000" }), TOKEN), null);
+  assert.equal(verifyInitData(sign({ user }), TOKEN), null);
+  assert.equal(verifyInitData(sign({ user, auth_date: now() }, ""), ""), null);
+  assert.equal(secretMatches(webhookSecret(TOKEN), TOKEN), true);
+  assert.equal(secretMatches("x", TOKEN), false);
+  assert.equal(secretMatches(webhookSecret(""), ""), false);
+});
+
+test("javoblar: harf, tinish belgi va artikl farq qilmaydi", () => {
+  const qs = [{ prompt: "", answer: ["35", "thirty-five"] }, { prompt: "", answer: ["library"] }, { prompt: "", options: ["True", "False"], answer: ["True"] }, { prompt: "", answer: ["x"] }];
+  const r = gradeAnswers(qs, { 0: "£35", 1: " The LIBRARY. ", 2: "False" });
+  assert.deepEqual(r.marks.map((m) => m.ok), [true, true, false, false]);
+  assert.equal(r.correct, 2);
+  assert.equal(estimateBand(40, 40), 9);
+  assert.equal(estimateBand(0, 10), 2);
+  assert.equal(wordCount("Hello,  world - it's me"), 4);
+});
+
+test("tayyor testlar to'liq va o'z javobi bilan to'g'ri baholanadi", () => {
+  const tests = seedTests();
+  assert.equal(new Set(tests.map((t) => t.id)).size, tests.length);
+  for (const t of tests) {
+    cleanContent(t.skill, t.content, true);
+    if (t.content.audio) assert.ok(existsSync(`public${t.content.audio}`), t.id);
+    if (t.skill === "reading" || t.skill === "listening") {
+      const qs = t.content.questions!;
+      const g = gradeAnswers(qs, Object.fromEntries(qs.map((q, i) => [i, q.answer![0]])));
+      assert.equal(g.correct, g.total, t.id);
+      const source = (t.content.passage ?? t.content.transcript)!.toLowerCase();
+      for (const q of qs) if (!q.options) assert.ok(q.answer!.some((a) => source.includes(a.toLowerCase())), `${t.id}: ${q.prompt}`);
+    }
+    const hidden = JSON.stringify(hideAnswers(t.content));
+    assert.ok(!hidden.includes('"answer"') && !hidden.includes('"explain"') && !hidden.includes('"transcript"'));
+  }
+});
+
+test("to'liq bo'lmagan testni tasdiqlab bo'lmaydi", () => {
+  assert.throws(() => cleanContent("reading", { passage: "x", questions: [{ prompt: "a", options: ["A", "B"], answer: ["C"] }] }, true));
+  assert.throws(() => cleanContent("listening", { questions: [{ prompt: "a", answer: ["b"] }] }, true));
+  assert.throws(() => cleanContent("reading", { passage: "x", questions: [] }, true));
+  assert.equal(cleanContent("listening", { audio: "https://yomon.uz/x.mp3", questions: [] }, false).audio, undefined);
+});

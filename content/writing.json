@@ -1,0 +1,16 @@
+[
+{"id":"w-transport-table","title":"Task 1: How people travel to work","level":"Task 1","minutes":20,"task":1,"minWords":150,
+"prompt":"The table below shows how people in one city travelled to work in three different years.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+"table":{"caption":"Main form of travel to work (% of workers)","head":["","2005","2015","2025"],"rows":[["Car","58","49","37"],["Bus","22","20","19"],["Train","9","14","18"],["Bicycle","3","8","17"],["Walking","8","9","9"]]},
+"tips":["Birinchi gapda jadval nima haqida ekanini o'z so'zlaringiz bilan ayting.","Overview yozing: eng katta o'zgarish qaysi, nima deyarli o'zgarmagan?","Hamma raqamni sanamang, solishtiring."]},
+{"id":"w-libraries-table","title":"Task 1: Library use","level":"Task 1","minutes":20,"task":1,"minWords":150,
+"prompt":"The table below shows the reasons why people of different ages visited a public library in one year.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+"table":{"caption":"Main reason for visiting (% of each age group)","head":["","16–24","25–44","45–64","65+"],"rows":[["Study or work","61","34","18","4"],["Borrow books","15","31","44","52"],["Use computers","14","12","16","13"],["Events and classes","10","23","22","31"]]},
+"tips":["Yosh guruhlari orasidagi asosiy farqni overview'da ayting.","O'xshash ma'lumotlarni bitta xatboshiga guruhlang.","“whereas”, “in contrast”, “by comparison” kabi bog'lovchilardan foydalaning."]},
+{"id":"w-homework-essay","title":"Task 2: Should schools give homework?","level":"Task 2","minutes":40,"task":2,"minWords":250,
+"prompt":"Some people believe that children should not be given homework, because they need free time after school. Others think homework is an important part of learning.\n\nDiscuss both views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+"tips":["Ikkala fikrni ham yoriting va o'z fikringizni aniq ayting.","Har bir xatboshida bitta asosiy fikr bo'lsin: fikr, izoh, misol.","Oxirida 3–5 daqiqa qoldirib, xatolarni tekshiring."]},
+{"id":"w-remote-work-essay","title":"Task 2: Working from home","level":"Task 2","minutes":40,"task":2,"minWords":250,
+"prompt":"In many countries, more and more people work from home instead of travelling to an office.\n\nDo the advantages of this development outweigh the disadvantages?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+"tips":["Kirishda pozitsiyangizni ayting: afzalliklar ustunmi yoki yo'qmi?","Kuchliroq tomonga ko'proq joy ajrating.","Bir so'zni qayta-qayta ishlatmang, sinonim toping."]}
+]

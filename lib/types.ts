@@ -1,0 +1,39 @@
+export type Skill = "listening" | "reading" | "writing" | "speaking";
+export type Role = "teacher" | "student";
+
+export interface Question {
+  section?: string;
+  prompt: string;
+  options?: string[];
+  answer?: string[];
+  explain?: string;
+  /** Speaking */
+  seconds?: number;
+  prep?: number;
+}
+export interface TableData { caption: string; head: string[]; rows: string[][] }
+export interface TestContent {
+  passage?: string;
+  audio?: string;
+  transcript?: string;
+  questions?: Question[];
+  prompt?: string;
+  table?: TableData;
+  task?: number;
+  minWords?: number;
+  part?: number;
+  cue?: string;
+  tips?: string[];
+}
+export interface Test {
+  id: string; title: string; skill: Skill; level: string; minutes: number;
+  source: "seed" | "ai" | "own"; status: "draft" | "published"; content: TestContent;
+}
+export interface Mark { given: string; ok: boolean; answer: string; explain: string }
+export interface AiReview {
+  band: number;
+  criteria: { name: string; band: number; comment: string }[];
+  errors: { wrong: string; right: string; why: string }[];
+  summary: string;
+  transcript?: string;
+}

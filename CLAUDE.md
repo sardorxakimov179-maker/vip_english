@@ -1,0 +1,41 @@
+# VIP English
+
+Loyiha nomi: **VIP English**. Telegram Mini App: bitta o'qituvchi, uning guruhlari, uyga vazifalar va IELTS mashqlari (Listening, Reading, Writing, Speaking).
+Egasi dasturlashni bilmaydi: u bilan o'zbekcha, sodda tilda, qadamma-qadam gaplashing.
+
+## Qat'iy qoidalar
+- Repo **ochiq**. Token, kalit, baza manzilini kodga, commitga yoki chatga yozmang va egasidan chatda so'ramang. Ular faqat Vercel → Settings → Environment Variables'da turadi.
+- Vercel token ishlatilmaydi. Deploy faqat GitHub repo Vercel'ga ulangani orqali bo'ladi.
+- Testlar original bo'lsin. Cambridge kitoblari yoki boshqa platformalardan matn, savol, audio ko'chirilmaydi.
+- O'quvchi AI'ga savolni tashqi havola (ChatGPT, Gemini) orqali beradi. Ilova ichidagi AI faqat o'qituvchi amallari uchun, kunlik limit bilan.
+- O'quvchilar orasida 18 yoshga to'lmaganlar bo'lishi mumkin deb hisoblang. Shu sababli ichki AI uchun Gemini API ishlatilmaydi (shartlari taqiqlaydi), Claude havolasi ham qo'yilmagan.
+
+## Texnologiya
+Next.js (App Router), TypeScript, Postgres (`pg`), oddiy CSS. Ichki AI: OpenAI API (`lib/ai.ts`).
+
+- `content/*.json`: tayyor testlar. O'zgarsa, keyingi ishga tushishda bazaga o'zi yoziladi.
+- `public/audio`: Listening audiolari. `scripts/make-audio.py` bilan yaratiladi (Kokoro, Apache-2.0; sherpa-onnx **1.12.26**, chunki 2.x noma'lum so'zlarni jimgina tashlab ketadi).
+- `lib/actions.ts`: barcha server amallari va ruxsatlar. `student` va `teacher` ro'yxatlari alohida.
+- `lib/db.ts`: sxema. Jadvallar birinchi so'rovda yaratiladi. `create table if not exists` mavjud jadvalga ustun qo'shmaydi: yangi ustun uchun `alter table ... add column if not exists` yozing.
+- `lib/auth.ts`, `lib/telegram.ts`: Telegram imzosini tekshirish. O'qituvchi `TEACHER_ID` orqali aniqlanadi.
+- `lib/bot.ts`: o'qituvchi ilovani ochganda webhook va menyu tugmasi avtomatik sozlanadi.
+- `app/api/cron`: har kuni 09:00 (Toshkent) eslatma, 60 kundan eski baholangan ovozlarni o'chirish.
+- `components/`: ekranlar.
+
+Muhim: topshirilmagan testda to'g'ri javob, izoh va audio matni o'quvchiga yuborilmaydi (`hideAnswers`). Dars vaqtini server cheklaydi.
+
+## Ishga tushirish va tekshirish
+```bash
+npm install
+npm run typecheck && npm test && npm run build
+DATABASE_URL=postgres://... TEACHER_ID=1 npm run dev
+```
+Dev rejimida Telegram'siz ochish: `/?dev=1` (o'qituvchi), `/?dev=2` (o'quvchi). Productionda bu yo'l ishlamaydi.
+
+## Deploy tartibi
+1. O'zgarish `main` branchga tushadi, Vercel o'zi deploy qiladi.
+2. Baza: Vercel → Storage → Neon (Postgres), `DATABASE_URL` o'zi qo'shiladi.
+3. O'zgaruvchilar: `BOT_TOKEN`, `TEACHER_ID` majburiy; `OPENAI_API_KEY`, `AI_DAILY_LIMIT` (odatda 30), `CRON_SECRET`, `AI_MODEL`, `AI_TRANSCRIBE_MODEL` ixtiyoriy. O'zgartirilgandan keyin Redeploy kerak.
+4. Manzil BotFather orqali botga ulanadi.
+
+Egasi uchun to'liq qo'llanma: `QOLLANMA.md`. Sozlash qadamlari o'zgarsa, uni ham yangilang.

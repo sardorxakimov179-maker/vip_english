@@ -1,0 +1,16 @@
+[
+{"id":"s-home-routine","title":"Part 1: Home and daily routine","level":"Part 1","minutes":5,"part":1,
+"questions":[{"prompt":"Do you live in a house or a flat? What do you like most about it?","seconds":40},{"prompt":"What do you usually do in the morning?","seconds":40},{"prompt":"Has your daily routine changed in the last few years? How?","seconds":40},{"prompt":"What would you like to change about your day?","seconds":40}],
+"tips":["2–4 gap bilan javob bering, bitta so'z bilan cheklanmang.","Sabab yoki misol qo'shing: “because…”, “for example…”."]},
+{"id":"s-helpful-person","title":"Part 2: A person who helped you","level":"Part 2","minutes":4,"part":2,
+"cue":"Describe a person who helped you to learn something.\n\nYou should say:\n• who this person is\n• what you learned\n• how this person helped you\n\nand explain why this help was important to you.",
+"questions":[{"prompt":"Speak about the topic for one to two minutes.","seconds":120,"prep":60},{"prompt":"Do you still speak to this person?","seconds":30}],
+"tips":["1 daqiqa tayyorgarlik vaqtida faqat kalit so'zlarni yozing.","Kartadagi hamma bandga tartib bilan javob bering."]},
+{"id":"s-technology-learning","title":"Part 3: Learning and technology","level":"Part 3","minutes":5,"part":3,
+"questions":[{"prompt":"How has technology changed the way people learn?","seconds":60},{"prompt":"Do you think teachers will still be needed in the future? Why?","seconds":60},{"prompt":"Is it easier for young people to learn new things than for older people?","seconds":60},{"prompt":"What are the disadvantages of learning only online?","seconds":60}],
+"tips":["Fikr, sabab, misol va xulosa tartibida gapiring.","Umumiy gapiring: faqat o'zingiz haqingizda emas, jamiyat haqida ham."]},
+{"id":"s-memorable-journey","title":"Part 2: A journey you remember","level":"Part 2","minutes":4,"part":2,
+"cue":"Describe a journey that you remember well.\n\nYou should say:\n• where you went\n• how you travelled\n• who you were with\n\nand explain why you remember this journey so well.",
+"questions":[{"prompt":"Speak about the topic for one to two minutes.","seconds":120,"prep":60},{"prompt":"Would you like to make the same journey again?","seconds":30}],
+"tips":["O'tgan zamonlardan foydalaning: Past Simple va Past Continuous.","His-tuyg'ularingizni ham tasvirlang."]}
+]
