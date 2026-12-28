@@ -8,7 +8,7 @@ import { estimateBand, gradeAnswers, validBand } from "./grade";
 import { addSignals, assess } from "./integrity";
 import { isLevel, type Cefr } from "./levels";
 import type { Skill, TestContent } from "./types";
-import { allUnits, isBuiltIn, saveUnit } from "./words";
+import { allUnits, hideUnit, isBuiltIn, saveUnit } from "./words";
 import { SKILLS, cleanContent, hideAnswers } from "./validate";
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -161,7 +161,7 @@ const student: Record<string, Action> = {
   },
   async words({ level: want, unit }, { me }) {
     const [rows, units, [u]] = await Promise.all([
-      q(`select word,box,due<=${TODAY} as due from words where user_id=$1 order by due, box`, [me.id]), allUnits(),
+      q(`select word,box,due<=${TODAY} as due from words where user_id=$1 order by due, box`, [me.id]), allUnits().then((l) => l.filter((x) => !x.hidden)),
       q("select sprint_best,level from users where id=$1", [me.id])]);
     const own: Cefr = u.level ?? "A1", level = isLevel(want) ? want : own;
     const box = new Map(rows.map((r) => [r.word, r.box])), dueSet = new Set(rows.filter((r) => r.due).map((r) => r.word));
@@ -181,7 +181,6 @@ const student: Record<string, Action> = {
       all: [...pool.values()].filter((w) => w.level === level),
     };
   },
-  async unit({ id }) { return need((await allUnits()).find((x) => x.id === id), "Unit topilmadi."); },
   async wordsDone({ results, seconds }, { me }) {
     const all = new Set((await allUnits()).flatMap((x) => x.words.map((w) => w.word)));
     const list = (Array.isArray(results) ? results : []).filter((r) => all.has(r?.word)).slice(0, WORDS_A_DAY);
@@ -338,7 +337,7 @@ const teacher: Record<string, Action> = {
     const mins = Math.min(180, Math.max(1, Math.round(Number(minutes)) || 15));
     const tid = id ?? `t-${randomUUID()}`;
     await q(`insert into tests(id,title,skill,cefr,minutes,source,status,content) values($1,$2,$3,$4,$5,'own',$6,$7)
-      on conflict(id) do update set title=$2,cefr=$4,minutes=$5,status=$6,content=$7`,
+      on conflict(id) do update set title=$2,cefr=$4,minutes=$5,status=case when tests.status='hidden' then 'hidden' else $6 end,content=$7`,
       [tid, name(title, 200), sk, lv, mins, publish ? "published" : "draft", JSON.stringify(cleanContent(sk, content ?? {}, !!publish))]);
     return { id: tid };
   },
@@ -354,6 +353,7 @@ const teacher: Record<string, Action> = {
     await q("update tests set status=$2 where id=$1 and status in ('published','hidden')", [id, hide ? "hidden" : "published"]);
     return {};
   },
+  async unit({ id }) { return need((await allUnits()).find((x) => x.id === id), "Unit topilmadi."); },
   async units() { return (await allUnits()).map(({ words, ...u }) => ({ ...u, count: words.length })); },
   async unitSave({ id, level, title, text }) {
     if (id && !isBuiltIn(id)) need((await q("select 1 from units where id=$1", [id]))[0], "Unit topilmadi.");
@@ -363,6 +363,7 @@ const teacher: Record<string, Action> = {
   },
   /** O'z uniti o'chadi, tayyor unit esa asl holiga qaytadi */
   async unitDelete({ id }) { await q("delete from units where id=$1", [String(id)]); return {}; },
+  async unitHide({ id, hide }) { await hideUnit(String(id), !!hide); return {}; },
   async aiWords({ text, level }) {
     const body = typeof text === "string" ? text.trim().slice(0, 5000) : "";
     if (body.length < 2) throw new AppError("Mavzuni yoki so'zlarni yozing.");
@@ -370,7 +371,7 @@ const teacher: Record<string, Action> = {
   },
   async testDelete({ id }) {
     const [x] = await q("select 1 from attempts where test_id=$1 limit 1", [id]);
-    if (x) throw new AppError("Bu testni o'quvchilar ishlagan. O'chirilsa, natijalari ham yo'qoladi, shuning uchun o'chirib bo'lmaydi.");
+    if (x) throw new AppError("Bu testni o'quvchilar ishlagan. O'chirilsa, natijalari ham yo'qoladi, shuning uchun o'chirib bo'lmaydi. O'rniga uni o'quvchilardan yashiring.");
     await q("delete from tests where id=$1 and source<>'seed'", [id]);
     return {};
   },

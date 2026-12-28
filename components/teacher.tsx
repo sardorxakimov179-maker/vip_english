@@ -156,7 +156,7 @@ function EditForm({ t, reload, forStudent }: { t: Test; reload(): Promise<void>;
   const auto = t.skill === "reading" || t.skill === "listening";
   return (
     <>
-      <div className="tight"><h1>{t.title}</h1><p className="mute">{SKILL[t.skill]}, {t.status === "draft" ? "qoralama: o'quvchilar ko'rmaydi" : "o'quvchilarga ochiq"}</p></div>
+      <div className="tight"><h1>{t.title}</h1><p className="mute">{SKILL[t.skill]}, {t.status === "draft" ? "qoralama: o'quvchilar ko'rmaydi" : t.status === "hidden" ? "o'quvchilardan yashirilgan" : "o'quvchilarga ochiq"}</p></div>
       {t.source === "ai" && t.status === "draft" && <p className="note warn">Bu testni AI tuzdi. Savol va javoblarni tekshirib chiqing, keyin tasdiqlang.</p>}
       {t.status === "published" && !dirty && <button className="btn full" onClick={() => setAssign(true)}>Uyga vazifa qilib berish</button>}
       <section className="card stack" style={{ gap: 16 }}>
@@ -186,6 +186,7 @@ function EditForm({ t, reload, forStudent }: { t: Test; reload(): Promise<void>;
       <div className="stack">
         {(t.status === "draft" || dirty) && <button className="btn full" disabled={busy} onClick={() => save(true)}>{t.status === "draft" ? "Tasdiqlash" : "O'zgarishlarni saqlash"}</button>}
         {t.status === "draft" && <button className="btn plain full" disabled={busy} onClick={() => save(false)}>Qoralama sifatida saqlash</button>}
+        {t.status !== "draft" && <button className="btn plain full" disabled={busy || dirty} onClick={() => run(async () => { await api("testHide", { id: t.id, hide: t.status !== "hidden" }); await reload(); })}>{t.status === "hidden" ? "O'quvchilarga ochish" : "O'quvchilardan yashirish"}</button>}
         <button className="btn danger full" onClick={() => setDel(true)}>Testni o&apos;chirish</button>
       </div>
       {assign && <AssignSheet testId={t.id} studentId={forStudent} onClose={() => setAssign(false)} />}
@@ -256,7 +257,7 @@ export function Group({ id }: { id: number }) {
         <button className="btn plain full" onClick={async () => toast(await copy(link || data.code) ? "Nusxalandi." : "Nusxalanmadi.")}>{link ? "Havolani nusxalash" : "Kodni nusxalash"}</button>
       </div>
       <section className="stack"><h2>O&apos;quvchilar</h2>{data.students.length ? <div className="list">{data.students.map((s: { id: string; name: string; week_seconds: number; done: number; given: number }) =>
-        <Item key={s.id} title={s.name} sub={`Bu hafta: ${duration(s.week_seconds)}`} right={<span className="tag num">Vazifa {s.done}/{s.given}</span>} onClick={() => go({ name: "student", id: s.id })} />)}</div>
+        <Item key={s.id} title={s.name} sub={`Bu hafta: ${duration(s.week_seconds)}`} right={<span className="tag num">Vazifa {s.done}/{s.given}</span>} onClick={() => go({ name: "student", id: s.id, group: { id, name: data.name } })} />)}</div>
         : <p className="card mute">Hali hech kim qo&apos;shilmagan. Taklif havolasini yuboring.</p>}</section>
       <button className="btn danger full" onClick={() => setDel(true)}>Guruhni o&apos;chirish</button>
       {del && <Confirm title="Guruhni o'chirasizmi?" text="Guruh va unga berilgan uyga vazifalar o'chadi. O'quvchilarning natijalari saqlanadi." action="O'chirish" onClose={() => setDel(false)} onYes={async () => { await api("groupDelete", { id }); toast("Guruh o'chirildi."); back(); }} />}
@@ -264,9 +265,10 @@ export function Group({ id }: { id: number }) {
   );
 }
 
-export function StudentPage({ id }: { id: string }) {
-  const { go, toast } = useShell();
+export function StudentPage({ id, group }: { id: string; group?: { id: number; name: string } }) {
+  const { go, back, toast } = useShell();
   const { data, fallback, reload } = useData("student", { id });
+  const [out, setOut] = useState(false);
   const [busy, run] = useRun();
   if (!data) return fallback;
   return (
@@ -277,6 +279,9 @@ export function StudentPage({ id }: { id: string }) {
       <Honesty id={id} d={data.independence} ai={data.ai} report={data.ai_report} reload={reload} />
       <Stats s={data.stats} target={data.target_band} onOpen={(a) => go({ name: "attempt", id: a })} />
       <button className="btn full" onClick={() => go({ name: "newTest", studentId: id, studentName: data.name })}>Xatolariga qarab qo&apos;shimcha vazifa</button>
+      {group && <button className="btn danger full" onClick={() => setOut(true)}>Guruhdan chiqarish</button>}
+      {group && out && <Confirm title="Guruhdan chiqarasizmi?" text={`${data.name} endi "${group.name}" guruhining vazifalarini olmaydi. Natijalari saqlanadi, havola orqali yana qo'shilishi mumkin.`} action="Chiqarish" onClose={() => setOut(false)}
+        onYes={async () => { await api("memberRemove", { groupId: group.id, userId: id }); toast("O'quvchi guruhdan chiqarildi."); back(); }} />}
     </>
   );
 }

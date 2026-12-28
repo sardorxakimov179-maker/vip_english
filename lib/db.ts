@@ -63,6 +63,7 @@ alter table users add column if not exists ai_report jsonb;
 alter table tests add column if not exists cefr text not null default 'B1';
 alter table attempts add column if not exists signals jsonb;
 create table if not exists units(id text primary key, level text not null, title text not null, words jsonb not null, created_at timestamptz not null default now());
+alter table units add column if not exists hidden boolean not null default false;
 create table if not exists ai_usage(day date primary key, count int not null default 0);
 `;
 

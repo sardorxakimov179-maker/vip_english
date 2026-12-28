@@ -60,6 +60,21 @@ Bu qo'llanma ilovaning o'zida ham bor: **Testlar → Qanday qo'shish va yangilas
 2. Savollarni tekshirib, **Tasdiqlash** ni bosing. Shundan keyin o'quvchilar ko'radi.
 3. Tayyor testni yangilash: testni ochib, **Nusxa olib o'zgartirish** ni bosing. Eskisini **O'quvchilardan yashirish** mumkin.
 
+**Listening qo'shish**
+1. **Testlar → Yangi test → Qo'lda yozaman** ni bosing, Skill'dan **Listening** ni tanlang, nom va daraja bering.
+2. **Audio tanlash** orqali faylni yuklang (4 MB gacha).
+3. **Savol qo'shish** ni bosib, savol, variantlar va to'g'ri javobni yozing, keyin **Tasdiqlash**.
+
+**O'chirish**
+- O'zingiz qo'shgan test va unitni ochib, o'chirasiz. O'quvchilar ishlagan test o'chmaydi, uni **O'quvchilardan yashirish** mumkin.
+- Tayyor test va unitlar ham shu tugma bilan yashiriladi.
+- O'quvchini chiqarish: **Guruhlar → guruh → o'quvchi → Guruhdan chiqarish**.
+
+## Botni boshqa ustozga berish
+1. Ustoz botni ochib, **Profil** dagi Telegram ID raqamini sizga yuboradi.
+2. Vercel'da `TEACHER_ID` qiymatini o'sha raqamga almashtiring va **Redeploy** qiling. Ikkalangiz ham o'qituvchi bo'lsangiz, raqamlarni vergul bilan yozing: `111,222`.
+3. Vergul bilan yozilgan o'qituvchilar bir xil guruh, test va natijalarni ko'radi. Har biriga alohida kerak bo'lsa, alohida bot, Vercel loyihasi va baza ochiladi.
+
 Kitobdan faqat foydalanishga haqqingiz bor so'z va testlarni kiriting. Ilovada kiritganlaringiz ochiq GitHub'ga chiqmaydi, bazada turadi.
 
 ## 9. O'quvchi o'zi ishlayaptimi?

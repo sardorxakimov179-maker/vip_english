@@ -3,7 +3,7 @@ import { AppError, q } from "./db";
 import { isLevel, type Cefr } from "./levels";
 
 export interface Word { word: string; uz: string; example: string }
-export interface Unit { id: string; level: Cefr; title: string; words: Word[]; own: boolean; edited: boolean }
+export interface Unit { id: string; level: Cefr; title: string; words: Word[]; own: boolean; edited: boolean; hidden: boolean }
 
 const MAX = 60;
 const builtIn = new Set(seed.map((u) => u.id));
@@ -26,12 +26,20 @@ export function parseWords(text: unknown): Word[] {
 
 /** Tayyor unitlar va o'qituvchi qo'shganlari. Tayyor unit tahrirlansa, bazadagi nusxasi ishlatiladi. */
 export async function allUnits(): Promise<Unit[]> {
-  const rows = await q<{ id: string; level: Cefr; title: string; words: Word[] }>("select id,level,title,words from units order by created_at, id");
+  const rows = await q<{ id: string; level: Cefr; title: string; words: Word[]; hidden: boolean }>("select id,level,title,words,hidden from units order by created_at, id");
   const saved = new Map(rows.map((r) => [r.id, r]));
+  const key = (u: { level: string; title: string; words: Word[] }) => JSON.stringify([u.level, u.title, u.words.map((w) => [w.word, w.uz, w.example])]);
   return [
-    ...seed.map((u): Unit => { const s = saved.get(u.id); return { ...(s ?? { ...u, level: u.level as Cefr }), own: false, edited: !!s }; }),
+    ...seed.map((u): Unit => { const s = saved.get(u.id); return { ...(s ?? { ...u, level: u.level as Cefr, hidden: false }), own: false, edited: !!s && key(s) !== key(u) }; }),
     ...rows.filter((r) => !isBuiltIn(r.id)).map((r): Unit => ({ ...r, own: true, edited: false })),
   ];
+}
+
+/** Yashirilgan unit o'quvchiga ko'rinmaydi, yodlangan so'zlari saqlanadi */
+export async function hideUnit(id: string, hide: boolean) {
+  const u = seed.find((x) => x.id === id);
+  if (u) await q("insert into units(id,level,title,words,hidden) values($1,$2,$3,$4,$5) on conflict(id) do update set hidden=$5", [id, u.level, u.title, JSON.stringify(u.words), hide]);
+  else await q("update units set hidden=$2 where id=$1", [id, hide]);
 }
 
 export async function saveUnit(id: string, level: unknown, title: unknown, text: unknown) {

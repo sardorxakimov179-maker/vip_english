@@ -15,7 +15,7 @@ export function UnitList() {
     <LevelChips value={level} onChange={setLevel} />
     <button className="btn full" onClick={() => go({ name: "unit", level })}>{level} uchun yangi unit</button>
     {!list ? fallback : list.length ? <div className="list">{list.map((u, i) => <Item key={u.id} title={`${i + 1}-unit. ${u.title}`} sub={`${u.count} ta so'z`}
-      right={u.own ? <span className="tag">O&apos;zingizniki</span> : u.edited ? <span className="tag">O&apos;zgartirilgan</span> : null} onClick={() => go({ name: "unit", id: u.id })} />)}</div> : <p className="card mute">Bu darajada hali unit yo&apos;q.</p>}
+      right={u.hidden ? <span className="tag">Yashirilgan</span> : u.own ? <span className="tag">O&apos;zingizniki</span> : u.edited ? <span className="tag">O&apos;zgartirilgan</span> : null} onClick={() => go({ name: "unit", id: u.id })} />)}</div> : <p className="card mute">Bu darajada hali unit yo&apos;q.</p>}
   </>;
 }
 
@@ -51,6 +51,7 @@ function UnitForm({ u, level: start }: { u?: Unit; level: Cefr }) {
         <small>Har qatorga bitta so&apos;z: so&apos;z - tarjima - misol. Misol bo&apos;lmasa ham bo&apos;ladi. Bitta unitda 20 ta so&apos;z qulay.</small></label>
       <button className="btn full" disabled={busy}>Saqlash</button>
     </form>
+    {u && <button className="btn plain full" disabled={busy} onClick={() => run(async () => { await api("unitHide", { id: u.id, hide: !u.hidden }); toast(u.hidden ? "Unit o'quvchilarga ochildi." : "Unit o'quvchilardan yashirildi."); back(); })}>{u.hidden ? "O'quvchilarga ochish" : "O'quvchilardan yashirish"}</button>}
     {u && (u.own || u.edited) && <button className="btn danger full" onClick={() => setDel(true)}>{u.own ? "Unitni o'chirish" : "Asl holiga qaytarish"}</button>}
     {u && del && <Confirm title={u.own ? "Unitni o'chirasizmi?" : "Asl holiga qaytarasizmi?"} text={u.own ? "Bu unit so'zlari o'quvchilarda ko'rinmay qoladi." : "Siz kiritgan o'zgarishlar o'chadi."} action={u.own ? "O'chirish" : "Qaytarish"} onClose={() => setDel(false)}
       onYes={async () => { await api("unitDelete", { id: u.id }); toast("Bajarildi."); back(); }} />}
@@ -63,8 +64,9 @@ export function Guide() {
     ["So'z qo'shish", ["Testlar bo'limida So'zlar ni bosing va darajani tanlang.", "Yangi unit ni bosib, nom bering: masalan, Oila.", "Har qatorga bitta so'z yozing: apple - olma - I eat an apple.", "Saqlash ni bosing. So'zlar o'quvchilarda darhol chiqadi."]],
     ["Tayyor unitni o'zgartirish", ["Unitni oching, kerakli qatorni tuzating yoki o'chiring.", "Saqlang. Xato qilsangiz, Asl holiga qaytarish tugmasi bor."]],
     ["Yangi test qo'shish", ["Testlar bo'limida Yangi test ni bosing.", "Usulni tanlang: AI tuzadi, o'z testingiz matnidan yoki qo'lda.", "Darajani tanlang va savollarni tekshiring.", "Tasdiqlash ni bosing. Shundan keyin o'quvchilar ko'radi."]],
-    ["Listening testi", ["Yangi test, Qo'lda yozaman, Listening ni tanlang.", "Audio faylni yuklang (4 MB gacha) va savollarni yozing.", "Faqat o'zingiz yozgan yoki ruxsatingiz bor audiodan foydalaning."]],
+    ["Listening testi", ["Yangi test, Qo'lda yozaman, Listening ni tanlang.", "Audio faylni yuklang (4 MB gacha).", "Savol qo'shish ni bosib, savol, variantlar va to'g'ri javobni yozing. Variantsiz savolda o'quvchi javobni o'zi yozadi.", "Tasdiqlash ni bosing. Keyin Uyga vazifa qilib berish mumkin.", "Faqat o'zingiz yozgan yoki ruxsatingiz bor audiodan foydalaning."]],
     ["Tayyor testni yangilash", ["Testni oching va Nusxa olib o'zgartirish ni bosing.", "Nusxani tuzatib, tasdiqlang.", "Eskisi kerak bo'lmasa, uni oching va O'quvchilardan yashirish ni bosing."]],
+    ["O'chirish va yashirish", ["O'zingiz qo'shgan test yoki unitni oching va o'chirish tugmasini bosing.", "O'quvchilar ishlagan test o'chmaydi, chunki natijalar yo'qoladi. Uni O'quvchilardan yashirish mumkin.", "Tayyor test va unitlar ham yashiriladi. Istalgan payt qayta ochasiz.", "O'quvchini chiqarish: Guruhlar, guruh, o'quvchi, eng pastda Guruhdan chiqarish."]],
     ["Ko'chirganini bilish", ["Har bir ish yonida belgi turadi: Shubha yo'q, Tekshiring yoki Shubhali.", "Ishni ochsangiz, sababi yozilgan: ilovadan chiqish, matn qo'yishga urinish, juda tez yozish.", "O'quvchi sahifasida AI xulosasi ni bosing, u hamma ishlarini ko'rib chiqadi.", "Belgi isbot emas. Shubha bo'lsa, matni haqida og'zaki savol bering."]],
   ];
   return <><h1>Qo&apos;llanma</h1>{parts.map(([t, steps]) => <section key={t} className="card stack"><h2>{t}</h2><ol style={{ margin: 0, paddingLeft: 22 }} className="stack">{steps.map((s) => <li key={s}>{s}</li>)}</ol></section>)}</>;

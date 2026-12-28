@@ -70,7 +70,7 @@ function Main({ role }: { role: Role }) {
   const id = view.id as number;
   const page = role === "teacher" ? {
     home: <TeacherHome />, tests: <Tests />, groups: <Groups />, profile: <TeacherProfile />, group: <Group id={id} />,
-    student: <StudentPage id={String(view.id)} />, assignment: <Assignment id={id} />, newTest: <NewTest studentId={view.studentId as string | undefined} studentName={view.studentName as string | undefined} />, guide: <Guide />,
+    student: <StudentPage id={String(view.id)} group={view.group as { id: number; name: string } | undefined} />, assignment: <Assignment id={id} />, newTest: <NewTest studentId={view.studentId as string | undefined} studentName={view.studentName as string | undefined} />, guide: <Guide />,
     unit: <UnitPage id={view.id as string | undefined} level={view.level as Cefr | undefined} />,
     editor: <Editor key={String(view.id)} id={String(view.id)} forStudent={view.forStudent as string | undefined} />, attempt: <Attempt id={id} role={role} />,
   }[view.name] : {
