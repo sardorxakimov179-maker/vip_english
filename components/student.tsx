@@ -1,4 +1,5 @@
 "use client";
+import { Check, Languages, Timer } from "lucide-react";
 import { useState } from "react";
 import { SKILL, SKILL_LIST, api, when } from "@/lib/client";
 import type { Skill } from "@/lib/types";
@@ -33,6 +34,11 @@ export function StudentHome() {
           <button className="btn full" onClick={() => tab("practice")}>Mashq tanlash</button>
         </section>
       )}
+      <section className="stack"><h2>Bugungi reja</h2><div className="list">
+        <PlanItem done={data.plan.words >= data.plan.wordsGoal} icon={<span className="tile" style={{ background: "var(--main)" }} aria-hidden><Languages size={20} /></span>} title="10 ta so'z" sub={`${data.plan.words}/${data.plan.wordsGoal} takrorlandi`} onClick={() => go({ name: "words", mode: "learn" })} />
+        {(data.plan.practiced || data.plan.test) && <PlanItem done={data.plan.practiced} icon={<SkillTile skill={data.plan.test?.skill ?? "reading"} />} title={data.plan.practiced ? "Bitta mashq" : data.plan.test.title}
+          sub={data.plan.practiced ? "Bugun bajarildi" : `${SKILL[data.plan.test.skill as Skill]}, ${data.plan.test.minutes} daqiqa`} onClick={() => (data.plan.practiced ? tab("practice") : start(data.plan.test.id))} />}
+      </div></section>
       {rest.length > 0 && <section className="stack"><h2>Yana kutayotgan vazifalar</h2><div className="list">{rest.map((h) =>
         <Item key={h.id} skill={h.skill} title={h.title} sub={`Muddati: ${when(h.due_at)}`} right={late(h) ? <span className="tag bad">Kechikdi</span> : null} onClick={() => start(h.test_id, h.id)} />)}</div></section>}
       {data.open.length > 0 && <section className="stack"><h2>Tugallanmagan mashqlar</h2><div className="list">{data.open.map((a: { id: number; title: string; skill: Skill; test_id: string }) =>
@@ -41,6 +47,10 @@ export function StudentHome() {
         <Item key={h.id} skill={h.skill} title={h.title} right={<Score a={h} />} onClick={() => go({ name: "attempt", id: h.attempt_id })} />)}</div></section>}
     </>
   );
+}
+
+function PlanItem({ done, icon, title, sub, onClick }: { done: boolean; icon: React.ReactNode; title: string; sub: string; onClick(): void }) {
+  return <button className="item" onClick={onClick}>{icon}<span className="tight grow"><h3>{title}</h3><span className="small mute">{sub}</span></span>{done ? <span className="tag good"><Check size={14} aria-hidden />Bajarildi</span> : <span className="tag">Boshlash</span>}</button>;
 }
 
 function Join({ onDone }: { onDone(): void }) {
@@ -64,6 +74,10 @@ export function Practice() {
   return (
     <>
       <div className="tight"><h1>Mashqlar</h1><p className="mute">Istagan testni tanlang. Qayta ishlash ham mumkin.</p></div>
+      <div className="list">
+        <Item title="So'zlarni o'rganish" sub="Kuniga 10 ta so'z, xato qilganlaringiz qaytadi" onClick={() => go({ name: "words", mode: "learn" })} right={<Languages size={20} color="var(--main)" aria-hidden />} />
+        <Item title="60 soniya o'yini" sub="Vaqt tugaguncha nechta so'z topasiz?" onClick={() => go({ name: "words", mode: "sprint" })} right={<Timer size={20} color="var(--main)" aria-hidden />} />
+      </div>
       <div className="chips">{(["all", ...SKILL_LIST] as const).map((s) => <button key={s} className="chip" aria-pressed={skill === s} onClick={() => setSkill(s)}>{s === "all" ? "Hammasi" : SKILL[s]}</button>)}</div>
       {!data ? fallback : SKILL_LIST.filter((s) => skill === "all" || s === skill).map((s) => {
         const list = data.filter((t) => t.skill === s);

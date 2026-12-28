@@ -1,5 +1,6 @@
 import { after } from "next/server";
 import { randomUUID } from "node:crypto";
+import wordList from "../content/words.json";
 import { aiStatus, makeTest, reviewSpeaking, reviewWriting } from "./ai";
 import type { Me } from "./auth";
 import { ensureBot, fmtDate, joinGroup, newCode, notifyAll, recipients } from "./bot";
@@ -25,6 +26,8 @@ const name = (v: unknown, max = 120) => {
   return s;
 };
 const TODAY = "(now() at time zone 'Asia/Tashkent')::date";
+const WORDS_A_DAY = 10;
+const BOX_DAYS = [1, 2, 4, 8, 16, 30]; // to'g'ri topilgan sari so'z kamroq so'raladi
 const isSkill = (s: unknown): Skill => { if (!SKILLS.includes(s as Skill)) throw new AppError("Skill noto'g'ri."); return s as Skill; };
 
 // Uyga vazifa shu o'quvchiga tegishlimi
@@ -49,6 +52,21 @@ async function stats(userId: string) {
   return { days, ...totals[0], skills, recent };
 }
 
+/** Kunlik reja: 10 ta so'z va eng ko'p mashq talab qiladigan skilldan bitta test */
+async function plan(userId: string) {
+  const [[w], [p], [t]] = await Promise.all([
+    q(`select count(*)::int as n from words where user_id=$1 and seen=${TODAY}`, [userId]),
+    q(`select count(*)::int as n from attempts where user_id=$1 and assignment_id is null and status<>'in_progress' and (submitted_at at time zone 'Asia/Tashkent')::date=${TODAY}`, [userId]),
+    q(`with band as (select t.skill, avg(a.band) as b from attempts a join tests t on t.id=a.test_id where a.user_id=$1 and a.status='graded' group by t.skill),
+         tried as (select test_id, count(*) as n from attempts where user_id=$1 and status<>'in_progress' group by test_id),
+         bySkill as (select t.skill, count(*) as n from attempts a join tests t on t.id=a.test_id where a.user_id=$1 and a.status<>'in_progress' group by t.skill)
+       select t.id, t.title, t.skill, t.minutes from tests t left join band on band.skill=t.skill left join tried on tried.test_id=t.id left join bySkill s on s.skill=t.skill
+       where t.status='published' and not exists(select 1 from assignments a where a.test_id=t.id and a.due_at>now() and ${MINE})
+       order by coalesce(tried.n,0), s.n is not null, band.b nulls last, t.sort limit 1`, [userId]),
+  ]);
+  return { words: Math.min(w.n, WORDS_A_DAY), wordsGoal: WORDS_A_DAY, practiced: p.n > 0, test: t ?? null };
+}
+
 const both: Record<string, Action> = {
   async attempt({ id }, { me }) {
     const [a] = await q(`select a.id,a.user_id,a.test_id,a.assignment_id,a.status,a.content,a.answers,a.correct,a.total,a.marks,a.ai_review,
@@ -67,17 +85,17 @@ const both: Record<string, Action> = {
 
 const student: Record<string, Action> = {
   async home(_, { me }) {
-    const [groups, homework, open, st] = await Promise.all([
+    const [groups, homework, open, st, today] = await Promise.all([
       q("select g.id,g.name from groups g join members m on m.group_id=g.id where m.user_id=$1 order by g.name", [me.id]),
       q(`select a.id,a.test_id,a.due_at,a.note,t.title,t.skill,t.minutes,x.id as attempt_id,x.status,x.band,x.correct,x.total
          from assignments a join tests t on t.id=a.test_id left join attempts x on x.assignment_id=a.id and x.user_id=$1
          where ${MINE} and (x.id is not null or a.due_at > now()-interval '30 days') order by (x.status is null or x.status='in_progress') desc, a.due_at limit 60`, [me.id]),
       q(`select a.id,a.test_id,t.title,t.skill from attempts a join tests t on t.id=a.test_id
          where a.user_id=$1 and a.status='in_progress' and a.assignment_id is null order by a.last_beat desc limit 3`, [me.id]),
-      stats(me.id),
+      stats(me.id), plan(me.id),
     ]);
     const [u] = await q("select target_band from users where id=$1", [me.id]);
-    return { me, groups, homework, open, stats: st, target: u.target_band };
+    return { me, groups, homework, open, stats: st, plan: today, target: u.target_band };
   },
   async join({ code }, { me }) {
     return { name: need(await joinGroup(me.id, String(code ?? "")), "Bunday kodli guruh yo'q. Kodni qayta tekshiring.") };
@@ -86,6 +104,31 @@ const student: Record<string, Action> = {
     if (!validBand(band)) throw new AppError("Band 0 dan 9 gacha bo'lishi kerak.");
     await q("update users set target_band=$2 where id=$1", [me.id, band]);
     return {};
+  },
+  async words(_, { me }) {
+    const rows = await q(`select word,box,due<=${TODAY} as due from words where user_id=$1 order by due, box`, [me.id]);
+    const known = new Set(rows.map((r) => r.word)), all = new Map(wordList.map((w) => [w.word, w]));
+    const due = rows.filter((r) => r.due && all.has(r.word)).map((r) => r.word);
+    const fresh = wordList.filter((w) => !known.has(w.word)).map((w) => w.word);
+    const [u] = await q("select sprint_best from users where id=$1", [me.id]);
+    return { all: wordList, today: [...due, ...fresh].slice(0, WORDS_A_DAY), learned: rows.filter((r) => r.box >= 3).length, best: u.sprint_best };
+  },
+  async wordsDone({ results, seconds }, { me }) {
+    const all = new Set(wordList.map((w) => w.word));
+    const list = (Array.isArray(results) ? results : []).filter((r) => all.has(r?.word)).slice(0, WORDS_A_DAY);
+    for (const r of list) {
+      const [old] = await q("select box from words where user_id=$1 and word=$2", [me.id, r.word]);
+      const box = r.ok ? Math.min((old?.box ?? 0) + 1, BOX_DAYS.length) : 0;
+      await q(`insert into words values($1,$2,$3,${TODAY}+$4::int,${TODAY}) on conflict(user_id,word) do update set box=$3,due=${TODAY}+$4::int,seen=${TODAY}`,
+        [me.id, r.word, box, box ? BOX_DAYS[box - 1] : 1]);
+    }
+    const add = Math.floor(Math.max(0, Math.min(Number(seconds) || 0, list.length * 20)));
+    if (add) await q(`insert into activity values($1,${TODAY},'vocabulary',$2) on conflict(user_id,day,skill) do update set seconds=activity.seconds+$2`, [me.id, add]);
+    return {};
+  },
+  async sprint({ score }, { me }) {
+    const s = Math.max(0, Math.min(200, Math.floor(Number(score) || 0)));
+    return (await q("update users set sprint_best=greatest(sprint_best,$2) where id=$1 returning sprint_best as best", [me.id, s]))[0];
   },
   async tests(_, { me }) {
     return q(`select t.id,t.title,t.skill,t.level,t.minutes,t.source,coalesce(jsonb_array_length(t.content->'questions'),0) as questions,

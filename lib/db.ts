@@ -54,6 +54,10 @@ create table if not exists audio(test_id text primary key references tests(id) o
 create table if not exists activity(
   user_id bigint not null references users(id) on delete cascade, day date not null, skill text not null,
   seconds int not null default 0, primary key(user_id, day, skill));
+create table if not exists words(
+  user_id bigint not null references users(id) on delete cascade, word text not null, box int not null default 0,
+  due date not null, seen date not null, primary key(user_id, word));
+alter table users add column if not exists sprint_best int not null default 0;
 create table if not exists ai_usage(day date primary key, count int not null default 0);
 `;
 

@@ -13,7 +13,7 @@ Egasi dasturlashni bilmaydi: u bilan o'zbekcha, sodda tilda, qadamma-qadam gapla
 ## Texnologiya
 Next.js (App Router), TypeScript, Postgres (`pg`), oddiy CSS. Ichki AI: OpenAI API (`lib/ai.ts`).
 
-- `content/*.json`: tayyor testlar. O'zgarsa, keyingi ishga tushishda bazaga o'zi yoziladi.
+- `content/*.json`: tayyor testlar va so'zlar (`words.json`). O'zgarsa, keyingi ishga tushishda bazaga o'zi yoziladi.
 - `public/audio`: Listening audiolari. `scripts/make-audio.py` bilan yaratiladi (Kokoro, Apache-2.0; sherpa-onnx **1.12.26**, chunki 2.x noma'lum so'zlarni jimgina tashlab ketadi).
 - `lib/actions.ts`: barcha server amallari va ruxsatlar. `student` va `teacher` ro'yxatlari alohida.
 - `lib/db.ts`: sxema. Jadvallar birinchi so'rovda yaratiladi. `create table if not exists` mavjud jadvalga ustun qo'shmaydi: yangi ustun uchun `alter table ... add column if not exists` yozing.
@@ -39,3 +39,6 @@ Dev rejimida Telegram'siz ochish: `/?dev=1` (o'qituvchi), `/?dev=2` (o'quvchi). 
 4. Manzil BotFather orqali botga ulanadi.
 
 Egasi uchun to'liq qo'llanma: `QOLLANMA.md`. Sozlash qadamlari o'zgarsa, uni ham yangilang.
+
+## Namuna
+Egasi goprep.gg'dan ilhomlanishni so'ragan. Undan faqat bo'limlar g'oyasi olingan: kunlik reja, so'zlar, o'yin, tahlil, statistika. To'liq 4 qismli mock hali qilinmagan.

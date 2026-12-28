@@ -4,6 +4,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { inTelegram, wa } from "@/lib/client";
 import { Practice, Profile, StudentHome, StudentStats } from "./student";
 import { Assignment, Editor, Group, Groups, NewTest, StudentPage, TeacherHome, TeacherProfile, Tests } from "./teacher";
+import { Words } from "./words";
 import { Attempt } from "./attempt";
 import { ShellContext, useData, type View } from "./ui";
 import type { Role } from "@/lib/types";
@@ -69,7 +70,7 @@ function Main({ role }: { role: Role }) {
     student: <StudentPage id={String(view.id)} />, assignment: <Assignment id={id} />, newTest: <NewTest studentId={view.studentId as string | undefined} studentName={view.studentName as string | undefined} />,
     editor: <Editor key={String(view.id)} id={String(view.id)} forStudent={view.forStudent as string | undefined} />, attempt: <Attempt id={id} role={role} />,
   }[view.name] : {
-    home: <StudentHome />, practice: <Practice />, stats: <StudentStats />, profile: <Profile />, attempt: <Attempt id={id} role={role} />,
+    home: <StudentHome />, practice: <Practice />, stats: <StudentStats />, profile: <Profile />, words: <Words key={String(view.mode)} mode={view.mode as "learn" | "sprint"} />, attempt: <Attempt id={id} role={role} />,
   }[view.name];
 
   return (
