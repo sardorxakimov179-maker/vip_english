@@ -18,7 +18,7 @@ Next.js (App Router), TypeScript, Postgres (`pg`), oddiy CSS. Ichki AI: OpenAI A
 - `lib/words.ts`: unitlar. O'qituvchi qo'shgani yoki tahrirlagani `units` jadvalida, tayyor unitni ID bo'yicha almashtiradi.
 - `lib/integrity.ts`: mustaqillik belgilari (ilovadan chiqish, matn qo'yish, yozish tezligi). Belgilar `attempts.signals` da.
 - `content` o'zgarsa, keyingi ishga tushishda bazaga o'zi yoziladi.
-- `public/audio`: Listening audiolari. `scripts/make-audio.py` bilan yaratiladi (Kokoro, Apache-2.0; sherpa-onnx **1.12.26**, chunki 2.x noma'lum so'zlarni jimgina tashlab ketadi).
+- `public/audio`: Listening audiolari. `scripts/make-audio.py` bilan yaratiladi (Kokoro, Apache-2.0; sherpa-onnx **1.12.26**, chunki 2.x noma'lum so'zlarni jimgina tashlab ketadi; `silence_scale=1.0` shart, aks holda gaplar yopishadi).
 - `lib/actions.ts`: barcha server amallari va ruxsatlar. `student` va `teacher` ro'yxatlari alohida.
 - `lib/db.ts`: sxema. Jadvallar birinchi so'rovda yaratiladi. `create table if not exists` mavjud jadvalga ustun qo'shmaydi: yangi ustun uchun `alter table ... add column if not exists` yozing.
 - `lib/auth.ts`, `lib/telegram.ts`: Telegram imzosini tekshirish. O'qituvchi `TEACHER_ID` orqali aniqlanadi.
