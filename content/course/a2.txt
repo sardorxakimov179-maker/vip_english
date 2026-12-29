@@ -1,5 +1,5 @@
 # 1 | Hayot tarzi | Lifestyle
-@G Present Simple yoki Present Continuous?
+@G Present Simple yoki Present Continuous? | Present Simple or Present Continuous?
 Odat va doimiy haqiqat: Present Simple. I work in a bank. Water boils at 100 degrees.
 Ayni hozir yoki shu kunlarda, vaqtincha: Present Continuous. I'm working from home this week.
 
@@ -131,7 +131,7 @@ joke|hazil|He told us a funny joke.
 personality|shaxsiyat|She has a warm personality.
 
 # 2 | Hikoyalar | Stories
-@G Past Simple va Past Continuous
+@G Past Simple va Past Continuous | Past Simple and Past Continuous
 Past Continuous: was, were + fe'l + ing. O'tmishda davom etayotgan ish.
 At nine o'clock I was watching TV.
 
@@ -263,7 +263,7 @@ insect|hasharot|An insect flew into my eye.
 countryside|qishloq joyi|They live in the countryside.
 
 # 3 | Shahar yoki qishloq | City or country
-@G As … as, too, enough, less
+@G As … as, too, enough, less | As … as, too, enough, less
 Tenglik: as + sifat + as. My room is as big as yours.
 Teng emas: not as + sifat + as. The bus isn't as fast as the train.
 less + uzun sifat: less expensive than (arzonroq).
@@ -403,7 +403,7 @@ nearest|eng yaqin|The nearest school is five kilometres away.
 disappointed|hafsalasi pir bo'lgan|She was disappointed with the hotel.
 
 # 4 | Tajribalar | Experiences
-@G Present Perfect: ever, never
+@G Present Perfect: ever, never | Present Perfect: ever, never
 have, has + fe'lning uchinchi shakli. Hayotiy tajriba haqida, qachonligi aytilmaydi.
 
 I have visited Bukhara. She has never eaten sushi.
@@ -537,7 +537,7 @@ exhibition|ko'rgazma|The exhibition opens on Monday.
 fan|muxlis|I'm a big fan of this team.
 
 # 5 | Yangiliklar | News and changes
-@G Just, already, yet; for, since
+@G Just, already, yet; for, since | Just, already, yet; for, since
 Yaqinda bo'lgan va natijasi hozir muhim bo'lgan ishlar: Present Perfect.
 
 just (hozirgina): I have just finished my homework.
@@ -684,7 +684,7 @@ parrot|to'tiqush|The parrot can say hello.
 driving licence|haydovchilik guvohnomasi|He has just got his driving licence.
 
 # 6 | Kelajak | The future
-@G Will, going to yoki Present Continuous?
+@G Will, going to yoki Present Continuous? | Will, going to or Present Continuous?
 will + fe'l:
 1) hozirgina qaror qilingan ish: The phone is ringing. I'll answer it.
 2) bashorat, fikr: I think it will rain. Robots will do this work.
@@ -818,7 +818,7 @@ wrap|o'ramoq|I need to wrap this present.
 wish|tilak, istamoq|Make a wish!
 
 # 7 | Sog'liq va maslahat | Health and advice
-@G Should, must, have to
+@G Should, must, have to | Should, must, have to
 Maslahat: should + fe'l. You should drink more water. You shouldn't smoke.
 
 Majburiyat: must (o'zim shunday deb hisoblayman yoki qoida), have to (vaziyat yoki boshqa odam talab qiladi).
@@ -971,7 +971,7 @@ knee|tizza|He fell and hurt his knee.
 shoulder|yelka|She put her bag on her shoulder.
 
 # 8 | Agar … bo'lsa | What if
-@G Birinchi shart gap: if, when, unless
+@G Birinchi shart gap: if, when, unless | First conditional: if, when, unless
 Kelajakda bo'lishi mumkin bo'lgan ish: If + Present Simple, will + fe'l.
 If it rains, we will stay at home.
 We will stay at home if it rains. (vergulsiz)
@@ -1109,7 +1109,7 @@ feather|pat|I found a blue feather.
 crocodile|timsoh|There is a crocodile in the river!
 
 # 9 | Pul va xarid | Money and shopping
-@G Artikllar: a, the, artiklsiz; a few, a little
+@G Artikllar: a, the, artiklsiz; a few, a little | Articles: a, the, no article; a few, a little
 a, an: birinchi marta aytilayotgan yoki noaniq narsa. I saw a cat.
 the: ikkalamizga ma'lum yoki yagona narsa. The cat was black. The sun is hot.
 Artiklsiz: umumiy ma'noda ko'plik va sanalmaydigan narsalar. I like dogs. Water is important.
@@ -1254,7 +1254,7 @@ deliver|yetkazib bermoq|They deliver food to your door.
 delivery|yetkazib berish|Delivery takes three days.
 
 # 10 | Yoqtirish va istak | Likes and wishes
-@G Fe'ldan keyin: -ing yoki to?
+@G Fe'ldan keyin: -ing yoki to? | After a verb: -ing or to?
 Ba'zi fe'llardan keyin ikkinchi fe'l -ing bilan keladi:
 enjoy, like, love, hate, finish, stop, mind, keep, practise.
 I enjoy cooking. Do you mind waiting?
@@ -1395,7 +1395,7 @@ level|daraja|What is your level of English?
 mark|baho|She got a good mark in maths.
 
 # 11 | Odamlar va joylar | People and places
-@G Who, which, that, where
+@G Who, which, that, where | Who, which, that, where
 Ikki gapni birlashtirish:
 who: odam uchun. The woman who lives next door is a pilot.
 which: narsa va hayvon uchun. This is the book which I bought yesterday.
@@ -1530,7 +1530,7 @@ lonely|yolg'iz, yolg'izlikdan qiynalgan|She felt lonely in the new city.
 nationality|millat, fuqarolik|What nationality are you?
 
 # 12 | Qanday yasaladi | How things are made
-@G Majhul nisbat va used to
+@G Majhul nisbat va used to | The passive and used to
 Ishni kim qilgani muhim bo'lmasa, majhul nisbat ishlatiladi: be + fe'lning uchinchi shakli.
 
 Hozirgi zamon: am, is, are + made. Cheese is made from milk. These cars are made in Korea.

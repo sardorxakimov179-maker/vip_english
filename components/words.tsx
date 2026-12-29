@@ -30,7 +30,7 @@ export function Units() {
   return <>
     <div className="tight"><h1>{tr("So'zlar")}</h1><p className="mute">{tr("Unitni tanlang: so'zlarini yodlang, keyin 60 soniyalik o'yinda sinang.")}</p></div>
     <div className="stack"><LevelChips value={level} onChange={setLevel} />
-      {level && <LevelCard level={level} value={all ? (did / all) * 100 : 0} note={data ? tr("{n}/{total} so'z yodlangan", { n: did, total: all }) : "…"}>{home.data && <OwnLevel level={level} own={home.data.level} userId={home.data.me.id} onDone={home.reload} />}</LevelCard>}</div>
+      {level && <LevelCard level={level} value={all ? (did / all) * 100 : 0} note={data ? tr("{n}/{total} so'z yodlangan", { n: did, total: all }) : "…"}>{home.data && <OwnLevel level={level} own={home.data.level} top={home.data.top} userId={home.data.me.id} onDone={home.reload} />}</LevelCard>}</div>
     <Slide at={level ? LEVELS.indexOf(level) : 0}>{!data ? fallback : data.units.length ? <div className="list">{data.units.map((u, i) =>
       <Item key={u.id} title={tr("{n}-unit. {title}", { n: i + 1, title: tr(u.title) })} sub={u.seen ? tr("{n} ta so'z, {seen} tasi boshlangan, {learned} tasi yodlangan", { n: u.count, seen: u.seen, learned: u.learned }) : tr("{n} ta so'z", { n: u.count })}
         right={(u.score !== null || u.learned === u.count) && <span className="tags">{u.learned === u.count && <span className="tag good"><Check size={14} aria-hidden />{tr("Yodlandi")}</span>}{u.score !== null && <span className="tag num"><Timer size={14} aria-hidden />{tr("O'yin: {n}", { n: u.score })}</span>}</span>}

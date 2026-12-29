@@ -1,9 +1,9 @@
 "use client";
-import { BookOpen, Check, ChevronRight, EllipsisVertical, Eye, Headphones, Mic, PenLine, TriangleAlert, type LucideIcon } from "lucide-react";
+import { Blocks, BookA, BookOpen, Check, ChevronRight, EllipsisVertical, Eye, Headphones, Mic, PenLine, TriangleAlert, type LucideIcon } from "lucide-react";
 import { createContext, useCallback, useContext, useEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import { SKILL, SKILL_LIST, api, buzz, cache, changes, clock, copy, duration, openLink, tr, wa, weekday } from "@/lib/client";
 import { LEVELS, type Cefr } from "@/lib/levels";
-import type { Integrity, Skill } from "@/lib/types";
+import { isAuto, type Integrity, type Skill } from "@/lib/types";
 import { Count, Meter, levelColor } from "./fx";
 
 export type View = { name: string; [k: string]: unknown };
@@ -43,7 +43,7 @@ export function useRefresh(reload: () => unknown) {
   }, [reload]);
 }
 
-const ICON = { listening: Headphones, reading: BookOpen, writing: PenLine, speaking: Mic };
+const ICON: Record<Skill, LucideIcon> = { grammar: Blocks, vocabulary: BookA, listening: Headphones, reading: BookOpen, writing: PenLine, speaking: Mic };
 export function SkillTile({ skill }: { skill: Skill }) {
   const I = ICON[skill];
   return <span className="tile" style={{ background: `var(--${skill})` }} aria-hidden><I size={20} /></span>;
@@ -173,7 +173,8 @@ export function IntegrityTag({ i }: { i?: Integrity | null }) {
 }
 
 interface ItemProps { skill?: Skill; lead?: ReactNode; title: string; sub?: ReactNode; right?: ReactNode; onClick?(): void }
-const itemBody = ({ skill, lead, title, sub, right }: ItemProps) => <>{lead ?? (skill && <SkillTile skill={skill} />)}<span className="tight grow"><h3>{title}</h3>{sub && <span className="small mute">{sub}</span>}</span>{right}</>;
+// Tayyor test va unit nomi o'zbekcha keladi, inglizchasi lug'atda. Boshqa matnlar o'zicha qoladi.
+const itemBody = ({ skill, lead, title, sub, right }: ItemProps) => <>{lead ?? (skill && <SkillTile skill={skill} />)}<span className="tight grow"><h3>{tr(title)}</h3>{sub && <span className="small mute">{sub}</span>}</span>{right}</>;
 export const Item = (p: ItemProps) => {
   const inner = <>{itemBody(p)}{p.onClick && <ChevronRight size={18} color="var(--mute)" aria-hidden style={{ flex: "none" }} />}</>;
   return p.onClick ? <button className="item" onClick={p.onClick}>{inner}</button> : <div className="item">{inner}</div>;
@@ -192,7 +193,7 @@ export function HoldItem({ onMenu, ...p }: ItemProps & { onMenu(): void }) {
       onPointerUp={stop} onPointerCancel={stop} onPointerLeave={stop}
       // Barmoq ko'tarilganda telefon yana bitta "bosish" yuboradi. U endi ochilgan menyuning ustiga tushib qolmasin.
       onTouchEnd={(e) => { if (held.current && e.cancelable) e.preventDefault(); }}>{itemBody(p)}</button>
-    <button className="icon-btn" aria-haspopup="dialog" aria-label={tr("{title}: amallar", { title: p.title })} onClick={onMenu}><EllipsisVertical size={20} aria-hidden /></button></div>;
+    <button className="icon-btn" aria-haspopup="dialog" aria-label={tr("{title}: amallar", { title: tr(p.title) })} onClick={onMenu}><EllipsisVertical size={20} aria-hidden /></button></div>;
 }
 
 export interface Act { icon: LucideIcon; label: string; sub?: string; danger?: boolean; run(): unknown }
@@ -232,10 +233,10 @@ export function Stats({ s, target, onOpen }: { s: any; target?: number | null; o
         <p className="small">{day === 6 ? tr("Bugun") : weekday(s.days[day].day)}: <b>{duration(s.days[day].seconds)}</b></p>
       </section>
       <section className="card stack" style={{ gap: 18 }}>
-        <div><h2>{tr("Skill bo'yicha natija")}</h2><p className="small mute">{tr("Oxirgi 3 ta ishning o'rtachasi: Listening va Reading foizda, Writing va Speaking bandda.")}{target ? ` ${tr("Maqsad: {band}.", { band: target.toFixed(1) })}` : ""}</p></div>
+        <div><h2>{tr("Skill bo'yicha natija")}</h2><p className="small mute">{tr("Oxirgi 3 ta ishning o'rtachasi: Writing va Speaking bandda, qolganlari foizda.")}{target ? ` ${tr("Maqsad: {band}.", { band: target.toFixed(1) })}` : ""}</p></div>
         {SKILL_LIST.map((k) => {
           const r = s.skills.find((x: { skill: string }) => x.skill === k);
-          const pct = k === "listening" || k === "reading", show = (n: number) => pct ? `${Math.round(n)}%` : n.toFixed(1);
+          const pct = isAuto(k), show = (n: number) => pct ? `${Math.round(n)}%` : n.toFixed(1);
           const diff = r?.before != null && r.value != null ? r.value - r.before : null;
           return <div key={k} className="tight" style={{ gap: 6 }}>
             <div className="row between"><h3>{SKILL[k]}</h3><span className="num">{r?.value != null ? <b>{show(r.value)}</b> : <span className="small mute">{tr("hali natija yo'q")}</span>}</span></div>

@@ -3,11 +3,14 @@ import { Check, Mic, Square, X } from "lucide-react";
 import { Fragment, useCallback, useEffect, useRef, useState } from "react";
 import { SKILL, api, buzz, clock, duration, media, remember, tr, upload, wa, when } from "@/lib/client";
 import { louder, meter } from "@/lib/audio";
+import { EXAM_PASS, PASS, courseId, isFinal } from "@/lib/course-id";
 import { wordCount } from "@/lib/grade";
 import { key } from "@/lib/i18n";
-import type { AiReview, Integrity, Mark, Question, Role, Skill, TableData, TestContent } from "@/lib/types";
+import type { Cefr } from "@/lib/levels";
+import { isAuto as auto, type AiReview, type Integrity, type Mark, type Question, type Role, type Skill, type TableData, type TestContent } from "@/lib/types";
 import { AskChat } from "./chat";
 import { Count, Meter, Ring, confetti, sparks } from "./fx";
+import { noteLevel } from "./student";
 import { Confirm, FreeAi, IntegrityTag, Unsaved, useData, useRun, useShell } from "./ui";
 
 interface A {
@@ -75,7 +78,7 @@ function added(old: string, v: string) {
 }
 
 function Runner({ a, onSent, onDone }: { a: A; onSent(): void; onDone(): Promise<void> }) {
-  const { toast, tab } = useShell();
+  const { toast, tab, levelUp } = useShell();
   const key = `vip-answers-${a.id}`;
   const [answers, setAnswers] = useState<Record<string, string>>(() => {
     const locked = Object.fromEntries(Object.keys(a.checked).map((k) => [k, a.answers[k]])); // tekshirilgan javob o'zgarmaydi
@@ -185,9 +188,11 @@ function Runner({ a, onSent, onDone }: { a: A; onSent(): void; onDone(): Promise
   };
   const submit = async () => {
     await save();
-    await api("submit", { id: a.id });
+    const { level } = await api<{ level: { from: Cefr; to: Cefr | null } | null }>("submit", { id: a.id });
     end(); buzz("success"); onSent();
     await onDone(); window.scrollTo(0, 0);
+    // Imtihondan o'tdi: yangi daraja butun ekranda chiqadi
+    if (level?.to) { noteLevel(a.user_id, level.to); levelUp(level.to, level.from); }
   };
   const [checked, setChecked] = useState(a.checked), [checking, setChecking] = useState(false);
   const check = async (i: number, el: Element | null) => {
@@ -201,24 +206,25 @@ function Runner({ a, onSent, onDone }: { a: A; onSent(): void; onDone(): Promise
   };
 
   const qs = c.questions ?? [];
-  const isAuto = a.skill === "reading" || a.skill === "listening";
+  const isAuto = auto(a.skill);
   const count = isAuto ? qs.filter((_, i) => answers[i]?.trim()).length : a.skill === "speaking" ? recorded.length : 0;
   const size = wordCount(answers.essay ?? ""), part = a.skill === "writing" ? size / (c.minWords || 100) : count / (qs.length || 1);
   const missing = a.skill === "writing" ? size < (c.minWords ?? 0) && tr("Matnda {n} ta so'z bor, kamida {min} ta kerak.", { n: size, min: c.minWords! })
     : count < qs.length && tr(isAuto ? "{n} ta savolga javob berilmagan." : "{n} ta savolga javob yozilmagan.", { n: qs.length - count });
-  const practice = isAuto && !a.assignment_id;
+  const practice = isAuto && !a.assignment_id && !isFinal(a.test_id);
 
-  if (fail?.status === 404) return <><h1>{a.title}</h1><p className="note warn" role="alert">{fail.message}</p><button className="btn full" onClick={() => tab("home")}>{tr("Bosh sahifaga")}</button></>;
+  if (fail?.status === 404) return <><h1>{tr(a.title)}</h1><p className="note warn" role="alert">{fail.message}</p><button className="btn full" onClick={() => tab("home")}>{tr("Bosh sahifaga")}</button></>;
   return (
     <>
       <div className="top"><div className="row between">
-        <span className="tight"><h3>{a.title}</h3><span className="small mute num">{a.skill === "writing" ? tr("{n} so'z", { n: size }) : tr(isAuto ? "{n}/{total} javob" : "{n}/{total} yozildi", { n: count, total: qs.length })}</span></span>
+        <span className="tight"><h3>{tr(a.title)}</h3><span className="small mute num">{a.skill === "writing" ? tr("{n} so'z", { n: size }) : tr(isAuto ? "{n}/{total} javob" : "{n}/{total} yozildi", { n: count, total: qs.length })}</span></span>
         <span className="tag num" aria-label={tr("Sarflangan vaqt")}>{clock(seconds)} / {a.minutes}:00</span>
       </div><Meter value={part * 100} color={part >= 1 ? "var(--good)" : undefined} /></div>
       <p className="small mute">{tr("Ishni o'zingiz bajaring. Ilovadan chiqish va tayyor matn qo'yishga urinish o'qituvchiga ko'rinadi.")}{practice && ` ${tr("Bu mashq: javobni belgilab, Tekshirish ni bossangiz, to'g'riligini darhol bilasiz. Tekshirilgan javob o'zgarmaydi.")}`}</p>
       {a.skill === "listening" && c.audio && <Player sticky url={audioUrl(a)} label={a.title} onPlaying={(v) => { playing.current = v; }} />}
       {!!c.tips?.length && <details className="card"><summary><b>{tr("Maslahatlar")}</b></summary><ul className="small" style={{ paddingLeft: 20, marginBottom: 0 }}>{c.tips.map((t) => <li key={t}>{t}</li>)}</ul></details>}
-      {c.passage && <article className="card passage nocopy" lang="en">{c.passage}</article>}
+      {c.passage && (a.skill === "grammar" ? <details className="card" open><summary><b>{tr("Qoida")}</b></summary><div className="passage" style={{ marginTop: 12 }}>{c.passage}</div></details>
+        : <article className="card passage nocopy" lang="en">{c.passage}</article>)}
       {c.cue && <article className="card passage nocopy" lang="en">{c.cue}</article>}
 
       {a.skill === "writing" && <>
@@ -326,12 +332,14 @@ function Result({ a, role, reload, sent }: { a: A; role: Role; reload(): Promise
   const c = a.content, teacher = role === "teacher", part = a.marks && a.total ? a.correct! / a.total : null;
   // Tabrik: hozir topshirilgan testda 80 foizdan yuqori yoki o'qituvchi qo'ygan yaxshi baho birinchi marta ochilganda
   useEffect(() => { if (!teacher && (part !== null ? sent && part >= .8 : a.praise && remember(`vip-praise-${a.id}`, String(a.band)) !== String(a.band))) confetti(); }, [teacher, sent, part, a.praise, a.id, a.band]);
-  const word = teacher ? "" : part === null ? (a.praise === "target" ? tr("Maqsadingizga yetdingiz. Zo'r!") : a.praise ? tr("Bu eng yaxshi natijangiz. Zo'r!") : "")
+  const course = teacher ? null : courseId(a.test_id), low = !!course && part !== null && part * 100 < (course.exam ? EXAM_PASS : PASS), { go } = useShell(), [busy, run] = useRun();
+  const word = teacher ? "" : course?.exam && part !== null ? (low ? tr("O'tish uchun {pass}% kerak. Xatolarni ko'rib chiqing, ertaga yana urinasiz.", { pass: EXAM_PASS }) : tr("Imtihondan o'tdingiz. Zo'r!"))
+    : low ? tr("Kamida {pass}% kerak. Izohlarni o'qib, qayta ishlang.", { pass: PASS }) : part === null ? (a.praise === "target" ? tr("Maqsadingizga yetdingiz. Zo'r!") : a.praise ? tr("Bu eng yaxshi natijangiz. Zo'r!") : "")
     : part === 1 ? tr("Hammasi to'g'ri. Zo'r!") : part >= .8 ? tr("Zo'r natija!") : part >= .5 ? tr("Yaxshi. Xatolaringizni ko'rib chiqing.") : tr("Bu safar qiyin bo'ldi. Izohlarni o'qib, yana urinib ko'ring.");
   const spent = tr("Sarflangan vaqt: {time}", { time: duration(a.seconds) });
   return (
     <>
-      <div className="tight"><h1>{a.title}</h1><p className="mute">{teacher ? `${a.student}. ` : ""}{SKILL[a.skill]}{a.submitted_at ? `, ${when(a.submitted_at)}` : ""}</p>
+      <div className="tight"><h1>{tr(a.title)}</h1><p className="mute">{teacher ? `${a.student}. ` : ""}{SKILL[a.skill]}{a.submitted_at ? `, ${when(a.submitted_at)}` : ""}</p>
         {teacher && a.status !== "graded" && <p className="small mute">{spent}</p>}
         {a.late && <span><span className="tag bad">{tr("Muddatidan keyin topshirilgan")}</span></span>}</div>
 
@@ -355,13 +363,15 @@ function Result({ a, role, reload, sent }: { a: A; role: Role; reload(): Promise
         <section className="stack"><h2>{tr("Ovozli javoblar")}</h2>{c.questions?.map((q, i) => <div key={i} className="card stack"><b lang="en">{i + 1}. {q.prompt}</b>
           {a.recordings.includes(i) ? <Player url={`/api/recording?attempt=${a.id}&question=${i}`} label={tr("{n}-javob", { n: i + 1 })} /> : <span className="small mute">{tr("Yozuv yo'q")}</span>}</div>)}</section>
       </>}
+      {c.model && a.status !== "in_progress" && <details className="card"><summary><b>{tr("Namuna javob")}</b></summary><p className="passage" lang="en" style={{ marginTop: 12 }}>{c.model}</p></details>}
+      {low && !course!.exam && <button className="btn full" disabled={busy} onClick={() => run(async () => { const r = await api("start", { testId: a.test_id }); back(); go({ name: "attempt", id: r.id }); })}>{tr("Qayta ishlash")}</button>}
 
       {teacher && a.status !== "in_progress" && !a.marks && <Grading a={a} reload={reload} />}
 
       {a.marks && <section className="stack">
         {a.skill === "listening" && c.audio && <Player url={audioUrl(a)} label={a.title} />}
         {c.transcript && <details className="card"><summary><b>{tr("Audio matni")}</b></summary><p className="passage" lang="en" style={{ marginTop: 12 }}>{c.transcript}</p></details>}
-        {c.passage && <details className="card"><summary><b>{tr("Matn")}</b></summary><p className="passage" lang="en" style={{ marginTop: 12 }}>{c.passage}</p></details>}
+        {c.passage && <details className="card"><summary><b>{a.skill === "grammar" ? tr("Qoida") : tr("Matn")}</b></summary><p className="passage" lang={a.skill === "grammar" ? undefined : "en"} style={{ marginTop: 12 }}>{c.passage}</p></details>}
         <div className="row between wrap"><h2>{tr("Javoblar")}</h2>{a.correct !== a.total && <label className="check small"><input type="checkbox" checked={onlyWrong} onChange={(e) => setOnlyWrong(e.target.checked)} />{tr("Faqat xatolar")}</label>}</div>
         {a.marks.map((m, i) => { const q = c.questions![i]; return (onlyWrong && m.ok) ? null : <div key={i} className="card stack">
           <div className="row between" style={{ alignItems: "flex-start" }}><b lang="en" className="grow">{i + 1}. {q.prompt}</b><span className={`tag pop ${m.ok ? "good" : "bad"}`} style={{ animationDelay: `${.2 + Math.min(i, 12) * .08}s` }}>{m.ok ? <><Check size={14} aria-hidden />{tr("To'g'ri")}</> : <><X size={14} aria-hidden />{tr("Xato")}</>}</span></div>

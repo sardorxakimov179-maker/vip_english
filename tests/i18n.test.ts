@@ -4,8 +4,9 @@ import { test } from "node:test";
 import ts from "typescript";
 import en from "../content/en.json";
 import units from "../content/words.json";
-import { EN } from "../lib/en";
-import { say } from "../lib/i18n";
+import courseNames from "../content/names.json";
+import { EN as TEXTS } from "../lib/en";
+import { EN, say } from "../lib/i18n";
 import { inEnglish, section } from "../lib/content-en";
 import { seedTests } from "../lib/seeds";
 import type { Mark } from "../lib/types";
@@ -28,7 +29,7 @@ function keysOf(file: string) {
 }
 export const keys = new Set(files.flatMap((f) => [...keysOf(f)]));
 // Bazadan keladigan, lekin ekranda tarjima qilinadigan nomlar: tayyor unitlar va test turlari
-const names = new Set([...units.map((u) => u.title), ...seedTests().map((t) => t.level).filter((l) => !/^(Part|Task|IELTS)/.test(l))]);
+const names = new Set([...units.map((u) => u.title), ...seedTests().map((t) => t.level).filter((l) => l && !/^(Part|Task|IELTS)/.test(l))]);
 const slots = (s: string) => [...new Set([...s.matchAll(/\{(\w+)\}/g)].map((m) => m[1]))].sort().join();
 
 test("har bir matnning inglizchasi bor va qiymatlari mos", () => {
@@ -37,7 +38,11 @@ test("har bir matnning inglizchasi bor va qiymatlari mos", () => {
   for (const k of all) for (const form of EN[k].split("|")) assert.ok([slots(k), slots(k).split(",").filter((x) => x !== "n").join()].includes(slots(form)), `${k} => ${form}`);
 });
 
-test("lug'atda ishlatilmaydigan matn yo'q", () => assert.deepEqual(Object.keys(EN).filter((k) => !keys.has(k) && !names.has(k)), []));
+test("lug'atda ishlatilmaydigan matn yo'q", () => assert.deepEqual(Object.keys(TEXTS).filter((k) => !keys.has(k) && !names.has(k)), []));
+
+test("dasturdagi hafta va unit nomlari ekran matnlari bilan aralashib ketmagan", () => {
+  for (const [uz, en] of Object.entries(courseNames.en)) if (Object.hasOwn(TEXTS, uz)) assert.equal(TEXTS[uz], en, uz);
+});
 
 test("inglizcha matnda o'zbekcha so'z qolmagan", () => {
   const uz = /\b(va|bilan|uchun|qiling|bosing|emas|yo'q|bo'lsa|topildi|darajasi|savol|vazifa)\b|o'z\b/i;

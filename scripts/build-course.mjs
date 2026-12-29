@@ -1,9 +1,9 @@
-// 12 haftalik dasturni yig'adi: content/course/*.txt -> content/course.json va content/words.json
+// 12 haftalik dasturni yig'adi: content/course/*.txt -> content/course.json, content/words.json va content/names.json (hafta, unit va testlarning inglizcha nomlari)
 // Ishga tushirish: node scripts/build-course.mjs [--check]   Xato topilsa, sababini aytib to'xtaydi.
 //
 // Yozilish tartibi:
 //   # 1 | Hafta nomi | Week title
-//   @G Mavzu           o'zbekcha tushuntirish, `--`, inglizchasi, `--`, savollar
+//   @G Mavzu | Topic   o'zbekcha tushuntirish, `--`, inglizchasi, `--`, savollar
 //   @R Nomi | daqiqa   matn, `--`, savollar
 //   @L Nomi | daqiqa   "ovoz: gap" qatorlari, `--`, savollar
 //   @W Nomi | so'z | daqiqa   topshiriq (jadval: `| a | b |`), `--`, namuna javob
@@ -52,6 +52,8 @@ function questions(lines, where, text) {
   });
   return out;
 }
+/** O'zbekcha nomli testlarning inglizchasi */
+const titles = [];
 const cut = (lines) => lines.join("\n").split(/^--$/m).map((x) => x.trim());
 
 function level(cefr, src) {
@@ -67,7 +69,7 @@ function level(cefr, src) {
         const u = { title, en: args[1], words: list }; w.units.push(u); if (!args[1]) fail(where, "unit nomi"); continue;
       }
       const [a, b, c] = cut(lines);
-      if (kind === "G") add("grammar", 15, { passage: a, passageEn: b, questions: questions(c?.split("\n") ?? [], where) });
+      if (kind === "G") { titles.push([where, title, args[1]]); if (!args[1]) fail(where, "mavzuning inglizchasi"); add("grammar", 15, { passage: a, passageEn: b, questions: questions(c?.split("\n") ?? [], where) }); }
       else if (kind === "R") add("reading", args[1], { passage: a, questions: questions(b.split("\n"), where, a) });
       else if (kind === "L") {
         const script = a.split("\n").filter(Boolean).map((x) => { const m = VOICES.exec(x); if (!m) fail(where, `ovoz: ${x.slice(0, 40)}`); return [m?.[1], x.slice(m?.[0].length)]; });
@@ -116,22 +118,29 @@ for (const cefr of LEVELS) {
     });
     const mine = us.flatMap((u) => u.words), g = w.tests.find((t) => t.skill === "grammar")?.questions ?? [], rest = mine.length > 30 ? mine : mine;
     const v = [...part(gaps(us[0]?.words ?? [], 8, `${id}v`).concat(gaps(us[1]?.words ?? [], 8, `${id}w`)), 1, "Gapga mos so'zni tanlang."), ...part(typed(rest, 6, `${id}y`), 17, "Inglizchasini yozing.")];
-    w.tests.push({ id: `${id}-v`, title: `${us.map((u) => u.en).join(", ")}`, skill: "vocabulary", cefr, minutes: 10, questions: v });
+    const vt = us.map((u) => u.title).join(", "), qt = `${w.n}-hafta testi`; titles.push([id, vt, us.map((u) => u.en).join(", ")], [id, qt, `Week ${w.n} test`]);
+    w.tests.push({ id: `${id}-v`, title: vt, skill: "vocabulary", cefr, minutes: 10, questions: v });
     // Haftalik test: shu hafta grammatikasi, o'tgan haftadan takror va so'zlar. Savollar tartibi boshqacha.
     const again = grammar.length ? mix(grammar.slice(-20), `${id}a`).slice(0, 4) : [], gq = [...mix(g.filter((q) => q.options), `${id}g`).slice(0, 6), ...again.filter((q) => q.options)];
     const wq = [...gaps(mix(mine, `${id}m`), 6, `${id}n`), ...(vocab.length ? gaps(mix(vocab.slice(-40), `${id}o`), 2, `${id}p`) : [])];
-    w.tests.push({ id: `${id}-q`, title: `Week ${w.n} test`, skill: "grammar", cefr, minutes: 12, questions: [...part(gq, 1, ASK["?"]), ...part(wq, gq.length + 1, "Gapga mos so'zni tanlang."), ...part(typed(mix(mine, `${id}r`), 4, `${id}s`), gq.length + wq.length + 1, "Inglizchasini yozing.")] });
+    w.tests.push({ id: `${id}-q`, title: qt, skill: "grammar", cefr, minutes: 12, questions: [...part(gq, 1, ASK["?"]), ...part(wq, gq.length + 1, "Gapga mos so'zni tanlang."), ...part(typed(mix(mine, `${id}r`), 4, `${id}s`), gq.length + wq.length + 1, "Inglizchasini yozing.")] });
     grammar.push(...g.filter((q) => q.options)); vocab.push(...mine);
     out.weeks.push({ level: cefr, n: w.n, uz: w.uz, en: w.en, units: us.map((u) => u.id) });
     const order = ["grammar", "vocabulary", "reading", "listening", "speaking", "writing"];
     out.tests.push(...w.tests.sort((a, b) => (a.id.endsWith("-q") ? 9 : order.indexOf(a.skill)) - (b.id.endsWith("-q") ? 9 : order.indexOf(b.skill))));
   });
-  if (weeks.length === 12) out.tests.push({ id: `${cefr.toLowerCase()}-exam`, title: `${cefr} level exam`, skill: "grammar", cefr, minutes: 40, pick: [24, 16],
+  if (weeks.length === 12) titles.push([cefr, `${cefr} imtihoni`, `${cefr} exam`]);
+  if (weeks.length === 12) out.tests.push({ id: `${cefr.toLowerCase()}-exam`, title: `${cefr} imtihoni`, skill: "grammar", cefr, minutes: 40, pick: [24, 16],
     questions: [...part(grammar, 1, ASK["?"]), ...part(gaps(vocab, 120, `${cefr}x`), 1, "Gapga mos so'zni tanlang.")] });
   // Bir darajada ikki so'zning tarjimasi bir xil bo'lsa, savolda ikkala javob ham to'g'ri chiqib qoladi
   const uz = new Map(); for (const u of allUnits.filter((x) => x.level === cefr)) for (const x of u.words) { const k = x.uz.toLowerCase(); if (uz.has(k)) fail(cefr, `bir xil tarjima: ${uz.get(k)} va ${x.word} = ${x.uz}`); uz.set(k, x.word); }
   console.log(cefr, weeks.length, "hafta,", weeks.flatMap((w) => w.tests).length, "test,", vocab.length, "yangi so'z");
 }
 if (dropped.length) console.log("takror so'zlar tashlab ketildi:", dropped.length, dropped.join("; "));
+// Bir xil o'zbekcha nomning inglizchasi ham bir xil bo'lsin: ekranda nom shu lug'atdan tarjima qilinadi
+const names = { weeks: Object.fromEntries(LEVELS.map((l) => [l, out.weeks.filter((w) => w.level === l).map((w) => w.uz)])), en: {} };
+for (const [where, uz, en] of [...out.weeks.map((w) => [`${w.level} ${w.n}-hafta`, w.uz, w.en]), ...allUnits.filter((u) => u.en).map((u) => [u.id, u.title, u.en]), ...titles]) {
+  if (Object.hasOwn(names.en, uz) && names.en[uz] !== en) fail(where, `“${uz}”: ${names.en[uz]} yoki ${en}`); names.en[uz] = en;
+}
 if (bad.length) { console.error(`\n${bad.length} ta xato:\n${bad.join("\n")}`); process.exit(1); }
-if (!process.argv.includes("--check")) { writeFileSync("content/course.json", JSON.stringify(out)); writeFileSync("content/words.json", JSON.stringify(allUnits)); }
+if (!process.argv.includes("--check")) { writeFileSync("content/course.json", JSON.stringify(out)); writeFileSync("content/words.json", JSON.stringify(allUnits.map(({ en, ...u }) => u))); writeFileSync("content/names.json", JSON.stringify(names)); }

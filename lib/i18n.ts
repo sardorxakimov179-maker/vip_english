@@ -1,4 +1,8 @@
-import { EN } from "./en";
+import names from "../content/names.json";
+import { EN as TEXTS } from "./en";
+
+/** Ekran matnlari, dasturdagi hafta va unit nomlari */
+export const EN: Record<string, string> = { ...names.en, ...TEXTS };
 
 export type Lang = "uz" | "en";
 export type Vars = Record<string, string | number>;

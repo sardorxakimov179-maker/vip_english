@@ -99,7 +99,7 @@ export const cache = new Map<string, { at: number; data: unknown }>();
 let edits = 0;
 /** Shu paytgacha nechta o'zgartirish bo'lgan: undan oldin so'ralgan ro'yxat eskirgan, u saqlab qo'yilmaydi */
 export const changes = () => edits;
-const READ = /^(home|tests?|units?|words|rating|group|student|assignment|archive|attempt|chat|cleanList|queue|\w+Prompt)$/;
+const READ = /^(home|course|tests?|units?|words|rating|group|student|assignment|archive|attempt|chat|cleanList|queue|\w+Prompt)$/;
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export async function api<T = any>(action: string, input: object = {}, keepalive = false): Promise<T> {
@@ -128,8 +128,8 @@ export function share(url: string, text: string) {
 
 /* ---------- yozilishi ---------- */
 
-export const SKILL: Record<Skill, string> = { listening: "Listening", reading: "Reading", writing: "Writing", speaking: "Speaking" };
-export const SKILL_LIST: Skill[] = ["listening", "reading", "writing", "speaking"];
+export const SKILL: Record<Skill, string> = { grammar: "Grammar", vocabulary: "Vocabulary", listening: "Listening", reading: "Reading", writing: "Writing", speaking: "Speaking" };
+export const SKILL_LIST: Skill[] = ["grammar", "vocabulary", "reading", "listening", "speaking", "writing"];
 export function duration(s: number) {
   const m = Math.round(s / 60), h = Math.floor(m / 60);
   if (s > 0 && m < 1) return tr("1 daqiqadan kam");

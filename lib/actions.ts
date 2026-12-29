@@ -1,16 +1,19 @@
 import { after } from "next/server";
 import { randomUUID } from "node:crypto";
+import type { PoolClient } from "pg";
 import { aiStatus, freeReport, freeWriting, makeTest, makeWords, reportStudent, reviewSpeaking, reviewWriting } from "./ai";
 import type { Me } from "./auth";
 import { ensureBot, ensurePhoto, fmtDate, html, joinGroup, newCode, notifyAll, recipients } from "./bot";
 import { inEnglish } from "./content-en";
+import { OPEN, courseOf, examOf, lastOpen, mustBeOpen, nextLevel, topLevel } from "./course";
+import { COURSE_ID, EXAM_PASS, courseId, isFinal } from "./course-id";
 import { AppError, q, tx } from "./db";
 import { soonPurged } from "./clean";
-import { estimateBand, gradeAnswers, validBand } from "./grade";
+import { estimateBand, gradeAnswers, validBand, wordCount } from "./grade";
 import { isLang, say, type Lang } from "./i18n";
 import { addSignals, assess } from "./integrity";
-import { isLevel, type Cefr } from "./levels";
-import type { Skill, TestContent } from "./types";
+import { LEVELS, isLevel, type Cefr } from "./levels";
+import { isAuto, type Skill, type TestContent } from "./types";
 import { WEEK, board, ranking } from "./rating";
 import { seedTests } from "./seeds";
 import { allUnits, isBuiltIn, markUnit, openUnits, saveUnit, type Word } from "./words";
@@ -38,8 +41,6 @@ const BOX_DAYS = [1, 2, 4, 8, 16, 30]; // to'g'ri topilgan sari so'z kamroq so'r
 const needLevel = (v: unknown): Cefr => { if (!isLevel(v)) throw new AppError("Darajani tanlang."); return v; };
 const isSkill = (s: unknown): Skill => { if (!SKILLS.includes(s as Skill)) throw new AppError("Skill noto'g'ri."); return s as Skill; };
 
-// O'quvchilarga ochiq test
-const OPEN = "status='published' and not archived";
 // Guruhga qo'shilishidan oldin muddati tugagan vazifa yangi o'quvchiga hisoblanmaydi
 const SINCE = "a.due_at > coalesce(m.joined_at,'-infinity')";
 // Uyga vazifa shu o'quvchiga tegishlimi
@@ -65,7 +66,7 @@ async function stats(userId: string) {
        count(*) filter (where status<>'in_progress')::int as done,
        coalesce(sum(correct),0)::int as correct, coalesce(sum(total-correct),0)::int as wrong
        from attempts where user_id=$1`, [userId]),
-    // Listening va Reading foizda, Writing va Speaking o'qituvchi qo'ygan bandda
+    // Writing va Speaking o'qituvchi qo'ygan bandda, qolganlari foizda
     q(`with r as (select t.skill, case when a.total>0 then 100.0*a.correct/a.total else a.band end as v,
          row_number() over (partition by t.skill order by a.submitted_at desc) n
          from attempts a join tests t on t.id=a.test_id where a.user_id=$1 and a.status='graded')
@@ -83,19 +84,16 @@ async function streak(userId: string): Promise<number> {
   return r.n;
 }
 
-/** Kunlik reja: 10 ta so'z va eng ko'p mashq talab qiladigan skilldan bitta test */
-async function plan(userId: string, level: string) {
-  const [[w], [p], [t]] = await Promise.all([
+/** Kunlik reja: 10 ta so'z va dasturdagi keyingi ish. `busy`: uyga vazifa qilib berilgan testlar, ular alohida turadi. */
+async function plan(userId: string, c: Awaited<ReturnType<typeof courseOf>>, busy: Set<string>) {
+  const [[w], [p]] = await Promise.all([
     q(`select count(*)::int as n from words where user_id=$1 and seen=${TODAY}`, [userId]),
     q(`select count(*)::int as n from attempts where user_id=$1 and assignment_id is null and status<>'in_progress' and (submitted_at at time zone 'Asia/Tashkent')::date=${TODAY}`, [userId]),
-    q(`with band as (select t.skill, avg(coalesce(a.correct::real/nullif(a.total,0), a.band/9)) as b from attempts a join tests t on t.id=a.test_id where a.user_id=$1 and a.status='graded' group by t.skill),
-         tried as (select test_id, count(*) as n from attempts where user_id=$1 and status<>'in_progress' group by test_id),
-         bySkill as (select t.skill, count(*) as n from attempts a join tests t on t.id=a.test_id where a.user_id=$1 and a.status<>'in_progress' group by t.skill)
-       select t.id, t.title, t.skill, t.minutes from tests t left join band on band.skill=t.skill left join tried on tried.test_id=t.id left join bySkill s on s.skill=t.skill
-       where ${OPEN} and t.cefr=$2 and not exists(select 1 from assignments a where a.test_id=t.id and a.due_at>now() and ${MINE})
-       order by coalesce(tried.n,0), s.n is not null, band.b nulls last, t.sort limit 1`, [userId, level]),
   ]);
-  return { words: Math.min(w.n, WORDS_A_DAY), wordsGoal: WORDS_A_DAY, practiced: p.n > 0, test: t ?? null };
+  const week = c.weeks.find((x) => x.n === c.current), step = week?.steps.find((x) => x.kind !== "words" && !x.done && !busy.has(x.id));
+  const e = !week && c.exam && !c.exam.passed && !c.exam.today && !busy.has(c.exam.id) ? c.exam : null;
+  const test = step ? { id: step.id, title: step.title, skill: step.kind, minutes: step.minutes, week: week!.n } : e ? { id: e.id, title: e.title, skill: "grammar", minutes: e.minutes, week: null } : null;
+  return { words: Math.min(w.n, WORDS_A_DAY), wordsGoal: WORDS_A_DAY, practiced: p.n > 0, test };
 }
 
 /** Ish maqtovga arziydimi: maqsaddagi band yoki shu skill bo'yicha hozirgacha eng yaxshi natija */
@@ -128,7 +126,7 @@ async function studentFacts(id: number, lang: Lang) {
   if (!st.done) throw new AppError("O'quvchi hali birorta ish topshirmagan. AI xulosasi uchun ma'lumot kerak.");
   const facts = JSON.stringify({
     level: u.level, secondsPerDayLast7Days: st.days, activeDaysLast14: ind.activeDays, homework: hw, vocabulary: w,
-    skills: st.skills.map((s: { skill: string }) => ({ ...s, unit: s.skill === "listening" || s.skill === "reading" ? "percent" : "IELTS band" })),
+    skills: st.skills.map((s: { skill: Skill }) => ({ ...s, unit: isAuto(s.skill) ? "percent" : "IELTS band" })),
     recentWorks: ind.works.map((w) => ({ skill: w.skill, level: w.cefr, seconds: w.seconds, correct: w.correct, total: w.total, band: w.band, signs: w.level, reasons: w.reasons, timesLeftApp: w.signals.away ?? 0, secondsAway: w.signals.awaySec ?? 0, pasteAttempts: w.signals.pastes ?? 0 })),
     texts: ind.works.filter((w) => w.essay).slice(0, 3).map((w) => w.essay.slice(0, 1800)),
   });
@@ -176,8 +174,8 @@ const both: Record<string, Action> = {
 
 const student: Record<string, Action> = {
   async home(_, { me }) {
-    const [u] = await q("select target_band,level from users where id=$1", [me.id]);
-    const [groups, homework, open, st, today, days, week] = await Promise.all([
+    const [u] = await q("select target_band,level,coalesce(top,level) as top,week from users where id=$1", [me.id]);
+    const [groups, homework, open, st, c, days, week] = await Promise.all([
       q("select g.id,g.name from groups g join members m on m.group_id=g.id where m.user_id=$1 order by g.name", [me.id]),
       q(`select a.id,a.test_id,a.due_at,a.note,t.title,t.skill,t.minutes,x.id as attempt_id,x.status,x.band,x.correct,x.total
          from assignments a join tests t on t.id=a.test_id left join attempts x on x.assignment_id=a.id and x.user_id=$1
@@ -185,17 +183,32 @@ const student: Record<string, Action> = {
          order by x.submitted_at desc nulls first, a.due_at < now(), abs(extract(epoch from a.due_at-now())) limit 60`, [me.id]), // muddati yaqini, keyin kechikkani, oxirida topshirilgani
       q(`select a.id,a.test_id,t.title,t.skill from attempts a join tests t on t.id=a.test_id
          where a.user_id=$1 and a.status='in_progress' and a.assignment_id is null order by a.last_beat desc limit 3`, [me.id]),
-      stats(me.id), plan(me.id, u.level ?? "A1"), streak(me.id), ranking(false),
+      stats(me.id), courseOf(me.id, u.level ?? "A1"), streak(me.id), ranking(false),
     ]);
+    // Guruh ro'yxatida o'qituvchiga ko'rinadi
+    if (u.level && u.week !== c.current) await q("update users set week=$2 where id=$1", [me.id, c.current]);
+    const busy = new Set<string>(homework.filter((h) => (!h.status || h.status === "in_progress") && new Date(h.due_at) > new Date()).map((h) => h.test_id));
+    const now = c.weeks.find((w) => w.n === c.current);
     const mine = week.find((r) => r.id === me.id);
-    return { me, groups, homework, open, stats: st, plan: today, target: u.target_band, level: u.level, streak: days, rating: { total: week.length, place: mine?.place ?? null, score: mine?.score ?? 0 } };
+    return { me, groups, homework, open, stats: st, plan: await plan(me.id, c, busy), target: u.target_band, level: u.level, top: u.top, streak: days,
+      course: { level: c.level, done: c.done, total: c.total, weeks: c.weeks.length, week: now ? { n: now.n, title: now.title, done: now.done, total: now.total } : null, exam: c.exam },
+      rating: { total: week.length, place: mine?.place ?? null, score: mine?.score ?? 0 } };
   },
   async join({ code }, { me }) {
     return { name: need(await joinGroup(me.id, String(code ?? "")), "Bunday kodli guruh yo'q. Kodni qayta tekshiring.") };
   },
+  /** Birinchi tanlov va pastga tushish erkin. Yuqoriga imtihon orqali yoki o'qituvchi o'tkazadi, avval yetib borgan darajaga esa qaytish mumkin. */
   async level({ level }, { me }) {
-    await q("update users set level=$2 where id=$1", [me.id, needLevel(level)]);
+    const to = needLevel(level), [u] = await q("select level from users where id=$1", [me.id]), top = await topLevel(me.id);
+    if (u.level && LEVELS.indexOf(to) > LEVELS.indexOf(top)) throw new AppError("{level} darajasi hali ochilmagan. Avval {from} imtihonidan o'ting.", 409, { level: to, from: top });
+    await q("update users set level=$2,top=$3,week=null where id=$1", [me.id, to, u.level ? top : to]);
     return {};
+  },
+  /** Bitta darajaning dasturi: haftalar, imtihon va o'qituvchi qo'shgan testlar */
+  async course({ level }, { me }) {
+    const [u] = await q("select level from users where id=$1", [me.id]), own: Cefr = u.level ?? "A1", want = isLevel(level) ? level : own;
+    const [c, top, extra] = await Promise.all([courseOf(me.id, want), topLevel(me.id), student.tests({ level: want }, { me, url: "" })]);
+    return { ...c, own, top, open: lastOpen(c, top), extra };
   },
   async target({ band }, { me }) {
     if (!validBand(band)) throw new AppError("Band 0 dan 9 gacha bo'lishi kerak.");
@@ -208,19 +221,23 @@ const student: Record<string, Action> = {
       and (a.assignment_id is not null or a.last_beat>now()-interval '24 hours') order by a.last_beat desc`, [me.id]) };
   },
   async words({ level: want, unit }, { me }) {
-    const [rows, units, [u], played] = await Promise.all([
+    const [rows, units, [u], played, now] = await Promise.all([
       q(`select word,box,due<=${TODAY} as due from words where user_id=$1 order by due, box`, [me.id]), openUnits(),
-      q("select level from users where id=$1", [me.id]), q(`select unit_id,best from scores where user_id=$1 and week=${WEEK}`, [me.id])]);
+      q("select level from users where id=$1", [me.id]), q(`select unit_id,best from scores where user_id=$1 and week=${WEEK}`, [me.id]),
+      unit || want ? null : q("select level from users where id=$1", [me.id]).then(async ([x]) => { const c = await courseOf(me.id, x.level ?? "A1"); return c.weeks.find((w) => w.n === c.current)?.steps.filter((s) => s.kind === "words").map((s) => s.id); })]);
     const one = unit ? need(units.find((x) => x.id === unit), "Unit topilmadi.") : null;
     const level: Cefr = one?.level ?? (isLevel(want) ? want : u.level ?? "A1");
     const box = new Map(rows.map((r) => [r.word, r.box])), dueSet = new Set(rows.filter((r) => r.due).map((r) => r.word));
     const pool = new Map(units.flatMap((x) => x.words.map((w) => [w.word, { ...w, level: x.level }] as const)));
     const mine = units.filter((x) => x.level === level);
-    const from = one ? one.words : mine.flatMap((x) => x.words);
+    // Kunlik so'zlar shu haftaning unitlaridan boshlanadi
+    const from = one ? one.words : [...mine.filter((x) => now?.includes(x.id)), ...mine].flatMap((x) => x.words);
     const names = [...new Set(from.map((w) => w.word))];
     // Avval takrorlash vaqti kelganlar, keyin yangilari. Tanlangan unit tugagan bo'lsa, eng kam yodlanganlari.
     const due = one ? names.filter((w) => dueSet.has(w)) : rows.filter((r) => r.due && pool.has(r.word)).map((r) => r.word);
-    let today = [...due, ...names.filter((w) => !box.has(w))];
+    const fresh = names.filter((w) => !box.has(w)), half = WORDS_A_DAY / 2;
+    // Takror ko'payib ketsa ham, har kuni yangi so'z o'rganiladi
+    let today = one ? [...due, ...fresh] : [...due.slice(0, half), ...fresh.slice(0, half), ...due.slice(half), ...fresh.slice(half)];
     if (one && !today.length) today = [...names].sort((x, y) => box.get(x) - box.get(y));
     // Tarjimasi bir xil boshqa so'z yozilsa ham to'g'ri: suggest va invite, taklif qilmoq
     const also = (w: Word) => [...pool.values()].filter((x) => x.word !== w.word && x.uz.toLowerCase() === w.uz.toLowerCase()).map((x) => x.word);
@@ -264,12 +281,13 @@ const student: Record<string, Action> = {
     if (list.length >= 5) await q(`insert into activity values($1,${TODAY},'vocabulary',60) on conflict(user_id,day,skill) do update set seconds=activity.seconds+60`, [me.id]);
     return { score, best: r.best, rating: await board(me, false, u.id) };
   },
-  async tests(_, { me }) {
+  /** O'qituvchi qo'shgan (yoki arxivdan qaytargan) testlar: dasturdan tashqari mashqlar */
+  async tests({ level }, { me }) {
     return q(`select t.id,t.title,t.skill,t.cefr,t.level,t.minutes,t.source,coalesce(jsonb_array_length(t.content->'questions'),0) as questions,
       (select max(band) from attempts where test_id=t.id and user_id=$1 and status='graded') as best,
       (select max(round(100.0*correct/total))::int from attempts where test_id=t.id and user_id=$1 and total>0) as percent,
       (select count(*)::int from attempts where test_id=t.id and user_id=$1 and status<>'in_progress') as tries
-      from tests t where ${OPEN} order by t.source<>'seed' desc, t.sort, t.created_at desc`, [me.id]);
+      from tests t where ${OPEN} and t.cefr=$2 and t.id !~ $3 order by t.source<>'seed' desc, t.sort, t.created_at desc`, [me.id, needLevel(level), COURSE_ID.source]);
   },
   async start({ testId, assignmentId }, { me }) {
     let aid = assignmentId ? int(assignmentId) : null;
@@ -287,7 +305,8 @@ const student: Record<string, Action> = {
     const [t] = await q(`select id,content from tests where id=$1 and (${OPEN} or $2::int is not null
       or exists(select 1 from attempts where user_id=$3 and test_id=$1 and status='in_progress'))`, [testId, aid, me.id]);
     need(t);
-    await q("insert into attempts(user_id,test_id,assignment_id,content,signals) values($1,$2,$3,$4,jsonb_build_object('v',1)) on conflict do nothing", [me.id, t.id, aid, JSON.stringify(t.content)]);
+    if (!aid && courseId(t.id) && !(await q("select 1 from attempts where user_id=$1 and test_id=$2 and assignment_id is null and status='in_progress'", [me.id, t.id])).length) await mustBeOpen(me.id, t.id);
+    await q("insert into attempts(user_id,test_id,assignment_id,content,signals) values($1,$2,$3,$4,jsonb_build_object('v',1)) on conflict do nothing", [me.id, t.id, aid, JSON.stringify(examOf(t.content))]);
     const [a] = await q(`select id,status from attempts where user_id=$1 and test_id=$2 and assignment_id is not distinct from $3
       order by (status='in_progress') desc, id desc limit 1`, [me.id, t.id, aid]);
     // Tanaffusdagi vaqt darsga qo'shilmasin
@@ -315,11 +334,12 @@ const student: Record<string, Action> = {
   /** Mashqda bitta javobni darhol tekshirish. Javob shu bilan qulflanadi, to'g'ri javobning o'zi yuborilmaydi. */
   async check({ id, n, answer }, { me }) {
     return tx(async (c) => {
-      const { rows: [a] } = await c.query(`select a.id,a.status,a.assignment_id,a.content,a.checked,t.skill from attempts a join tests t on t.id=a.test_id
+      const { rows: [a] } = await c.query(`select a.id,a.status,a.test_id,a.assignment_id,a.content,a.checked,t.skill from attempts a join tests t on t.id=a.test_id
         where a.id=$1 and a.user_id=$2 for update of a`, [int(id), me.id]);
       working(a);
       if (a.assignment_id) throw new AppError("Uyga vazifada javoblar topshirgandan keyin tekshiriladi.");
-      const question = need((a.skill === "listening" || a.skill === "reading") && Number.isInteger(n) ? a.content.questions?.[n] : null);
+      if (isFinal(a.test_id)) throw new AppError("Haftalik test va imtihonda javoblar topshirgandan keyin tekshiriladi.");
+      const question = need(isAuto(a.skill) && Number.isInteger(n) ? a.content.questions?.[n] : null);
       if (Object.hasOwn(a.checked, n)) return { ok: a.checked[n] };
       const given = typeof answer === "string" ? answer.trim().slice(0, 500) : "";
       if (!given) throw new AppError("Avval javobni belgilang.");
@@ -336,25 +356,43 @@ const student: Record<string, Action> = {
       // Mashq ochiq turganda shu test vazifa qilib berilgan bo'lsa, ish vazifa hisoblanadi
       if (!a.assignment_id) await c.query(`update attempts set assignment_id=(select a.id from assignments a where ${MINE} and a.test_id=$2 and a.due_at > now()
         and not exists(select 1 from attempts x where x.assignment_id=a.id and x.user_id=$1) order by a.due_at limit 1) where id=$3`, [me.id, a.test_id, a.id]);
-      if (a.skill === "listening" || a.skill === "reading") {
-        const g = gradeAnswers(a.content.questions ?? [], a.answers);
+      const save = (best: number) => courseId(a.test_id) && c.query(`insert into progress(user_id,test_id,best) values($1,$2,$3) on conflict(user_id,test_id)
+        do update set best=greatest(progress.best,excluded.best), at=case when excluded.best>progress.best then now() else progress.at end`, [me.id, a.test_id, Math.round(best)]);
+      if (isAuto(a.skill)) {
+        const g = gradeAnswers(a.content.questions ?? [], a.answers), part = g.total ? (100 * g.correct) / g.total : 0;
         await c.query("update attempts set status='graded',marks=$2,correct=$3,total=$4,band=$5,submitted_at=now() where id=$1",
-          [a.id, JSON.stringify(g.marks), g.correct, g.total, estimateBand(g.correct, g.total, a.cefr)]);
-        return { ...a, auto: true };
+          [a.id, JSON.stringify(g.marks), g.correct, g.total, a.skill === "listening" || a.skill === "reading" ? estimateBand(g.correct, g.total, a.cefr) : null]);
+        const level = part >= EXAM_PASS ? await passExam(c, me.id, a.test_id) : null;
+        await save(part);
+        return { ...a, auto: true, level };
       }
-      if (a.skill === "writing" && !String(a.answers.essay ?? "").trim()) throw new AppError("Avval matn yozing.");
-      if (a.skill === "speaking" && !(await c.query("select 1 from recordings where attempt_id=$1 limit 1", [a.id])).rowCount)
-        throw new AppError("Avval kamida bitta javobni ovozda yozing.");
+      const essay = String(a.answers.essay ?? "");
+      if (a.skill === "writing" && !essay.trim()) throw new AppError("Avval matn yozing.");
+      const said = a.skill === "speaking" ? (await c.query("select 1 from recordings where attempt_id=$1", [a.id])).rowCount ?? 0 : 0;
+      if (a.skill === "speaking" && !said) throw new AppError("Avval kamida bitta javobni ovozda yozing.");
+      // Chala yozilgan ish haftani tugatmaydi: matn uzunligi yoki aytilgan javoblar ulushi hisoblanadi
+      await save(100 * Math.min(1, a.skill === "writing" ? wordCount(essay) / (a.content.minWords || 1) : said / (a.content.questions?.length || 1)));
       await c.query("update attempts set status='submitted',submitted_at=now() where id=$1", [a.id]);
-      return { ...a, auto: false };
+      return { ...a, auto: false, level: null };
     });
-    if (!res.auto) after(async () => {
+    if (!res.auto || res.level) after(async () => {
       const { teacherIds } = await import("./auth");
-      await notifyAll(teacherIds(), (lang) => html(lang, "📝 <b>{name}</b> “{title}” ishini topshirdi. Tekshirishingiz kerak.", { name: me.name, title: res.title }), url);
+      const up = res.level;
+      await notifyAll(teacherIds(), (lang) => up ? (up.to ? html(lang, "🎉 <b>{name}</b> {from} imtihonidan o'tdi va {to} darajasiga chiqdi.", { name: me.name, from: up.from, to: up.to }) : html(lang, "🎉 <b>{name}</b> {from} imtihonidan o'tdi va dasturni to'liq tugatdi.", { name: me.name, from: up.from })) : html(lang, "📝 <b>{name}</b> “{title}” ishini topshirdi. Tekshirishingiz kerak.", { name: me.name, title: say(lang, res.title) }), url);
     });
-    return { id: res.id };
+    return { id: res.id, level: res.level };
   },
 };
+
+/** Imtihondan o'tgan o'quvchi keyingi darajaga chiqadi. Avval o'tib bo'lgan darajaning imtihoni hech narsani o'zgartirmaydi. */
+async function passExam(c: PoolClient, userId: string, testId: string): Promise<{ from: Cefr; to: Cefr | null } | null> {
+  const id = courseId(testId);
+  if (!id?.exam) return null;
+  const to = nextLevel(id.level);
+  if (!to) return (await c.query("select 1 from progress where user_id=$1 and test_id=$2 and best>=$3", [userId, testId, EXAM_PASS])).rowCount ? null : { from: id.level, to };
+  const r = await c.query("update users set level=$2,top=$2,week=null where id=$1 and coalesce(top,level,'A1')=$3", [userId, to, id.level]);
+  return r.rowCount ? { from: id.level, to } : null;
+}
 
 const teacher: Record<string, Action> = {
   async home(_, { me, url }) {
@@ -384,7 +422,7 @@ const teacher: Record<string, Action> = {
   async group({ id }) {
     const [g] = await q("select id,name,code from groups where id=$1", [int(id)]);
     need(g);
-    const students = await q(`select u.id,u.name,u.level,u.last_seen,
+    const students = await q(`select u.id,u.name,u.level,u.week,u.last_seen,
       coalesce((select sum(seconds) from activity where user_id=u.id and day>${TODAY}-7),0)::int as week_seconds,
       h.given, h.done from members m join users u on u.id=m.user_id
       cross join lateral (select count(*)::int as given, count(x.id)::int as done from assignments a left join attempts x on x.assignment_id=a.id and x.user_id=u.id and x.status<>'in_progress'
@@ -401,11 +439,11 @@ const teacher: Record<string, Action> = {
   async student({ id }, { me }) {
     const [u] = await q("select id,name,username,target_band,level,ai_report,last_seen from users where id=$1", [int(id)]);
     need(u);
-    const [st, ind, [w]] = await Promise.all([stats(u.id), independence(u.id, me.lang),
-      q("select count(*)::int as seen, count(*) filter (where box>=3)::int as learned from words where user_id=$1", [u.id])]);
-    return { ...u, words: w, ai: (await aiStatus()).ready, stats: st, independence: { ...ind, works: ind.works.filter((w) => w.level !== "ok").map(({ id: wid, title, skill, level, reasons }) => ({ id: wid, title, skill, level, reasons })) } };
+    const [st, ind, [w], c] = await Promise.all([stats(u.id), independence(u.id, me.lang),
+      q("select count(*)::int as seen, count(*) filter (where box>=3)::int as learned from words where user_id=$1", [u.id]), courseOf(u.id, u.level ?? "A1")]);
+    return { ...u, course: { level: c.level, current: c.current, done: c.done, total: c.total, exam: c.exam, weeks: c.weeks.map(({ steps, ...x }) => ({ ...x, steps: steps.map((s) => ({ kind: s.kind, done: s.done })) })) }, words: w, ai: (await aiStatus()).ready, stats: st, independence: { ...ind, works: ind.works.filter((w) => w.level !== "ok").map(({ id: wid, title, skill, level, reasons }) => ({ id: wid, title, skill, level, reasons })) } };
   },
-  async studentLevel({ id, level }) { await q("update users set level=$2 where id=$1", [int(id), needLevel(level)]); return {}; },
+  async studentLevel({ id, level }) { await q("update users set level=$2,top=$2,week=null where id=$1", [int(id), needLevel(level)]); return {}; },
   /** AI o'quvchining hamma ma'lumotini ko'rib, o'qituvchiga xulosa yozadi */
   async aiStudent({ id }, { me }) {
     const report = { ...(await reportStudent(await studentFacts(int(id), me.lang), me.lang)), at: new Date().toISOString() };
@@ -416,14 +454,14 @@ const teacher: Record<string, Action> = {
   async studentPrompt({ id }, { me }) { return { text: freeReport(await studentFacts(int(id), me.lang), me.lang) }; },
   async attemptPrompt({ id }, { me }) { return { text: freeWriting(await writingData(int(id), me.lang), me.lang) }; },
   async tests() {
-    return q(`select id,title,skill,cefr,level,minutes,source,status,archived,edited,coalesce(jsonb_array_length(content->'questions'),0) as questions
-      from tests where status<>'deleted' order by (status='draft') desc, source<>'seed' desc, sort, created_at desc`);
+    return q(`select id,title,skill,cefr,level,minutes,source,status,archived,edited from tests where status<>'deleted' order by (status='draft') desc, source<>'seed' desc, sort, created_at desc`);
   },
   async test({ id }) { return need((await q("select id,title,skill,cefr,level,minutes,source,status,archived,edited,content from tests where id=$1 and status<>'deleted'", [id]))[0]); },
   async testSave({ id, title, skill, cefr, minutes, content, publish }) {
     const sk = isSkill(skill), lv = needLevel(cefr);
     const old = id ? need((await q("select skill,status from tests where id=$1 and status<>'deleted'", [id]))[0]) : null;
     if (old && old.skill !== sk) throw new AppError("Test skillini o'zgartirib bo'lmaydi.");
+    if (id && courseId(id)?.exam) throw new AppError("Imtihon savollari haftalik mashqlardan yig'iladi, uni tahrirlab bo'lmaydi.");
     // Bir marta tasdiqlangan test qoralamaga qaytmaydi va chala holda saqlanmaydi
     const ready = !!publish || (!!old && old.status !== "draft");
     const mins = Math.min(180, Math.max(1, Math.round(Number(minutes)) || 15));
@@ -528,7 +566,7 @@ const teacher: Record<string, Action> = {
     const [a] = await q("insert into assignments(test_id,group_id,user_id,due_at,note) values($1,$2,$3,$4,$5) returning id,group_id,user_id",
       [testId, groupId ? int(groupId) : null, userId ? int(userId) : null, due, text]);
     const list = steps.length > 1 ? steps.map((x, i) => `${i + 1}. ${x}`).join("\n") : text;
-    after(async () => notifyAll(await recipients(a), (lang) => [html(lang, "📚 <b>Yangi uyga vazifa</b>\n{title}\n⏳ Muddati: {due}", { title: t.title, due: fmtDate(due, lang) }),
+    after(async () => notifyAll(await recipients(a), (lang) => [html(lang, "📚 <b>Yangi uyga vazifa</b>\n{title}\n⏳ Muddati: {due}", { title: say(lang, t.title), due: fmtDate(due, lang) }),
       steps.length > 1 && html(lang, "\n<b>Vazifada {n} ta ish bor:</b>", { n: steps.length }), list && html(lang, "{list}", { list: steps.length > 1 ? list : `\n${list}` })].filter(Boolean).join("\n"), url));
     return { id: a.id };
   },
@@ -591,7 +629,7 @@ const teacher: Record<string, Action> = {
     after(async () => {
       const why = a.was === "submitted" ? await praise(a.id, band) : null; // baho keyin o'zgartirilsa, qayta tabriklanmaydi
       await notifyAll([a.user_id], (lang) => {
-        const text = html(lang, "✅ <b>{title}</b> tekshirildi. Bahoingiz: <b>{band}</b>", { title: a.title, band: band.toFixed(1) });
+        const text = html(lang, "✅ <b>{title}</b> tekshirildi. Bahoingiz: <b>{band}</b>", { title: say(lang, a.title), band: band.toFixed(1) });
         return why ? { sticker: "zor", party: true, text: `${text}\n\n${html(lang, why === "target" ? "🎯 Maqsadingizga yetdingiz. Zo'r!" : "🚀 Bu sizning eng yaxshi natijangiz. Zo'r!")}` } : text;
       }, url);
     });

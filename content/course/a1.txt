@@ -1,5 +1,5 @@
-# 1 | Tanishuv | Getting to know you
-@G “To be”: am, is, are
+# 1 | Tanishuv | Introductions
+@G “To be”: am, is, are | “To be”: am, is, are
 Ingliz tilida “men talabaman” degan gapda ham fe'l bo'lishi shart: I am a student. O'zbekchadagi -man, -san qo'shimchasi o'rnida to be turadi.
 
 I am (I'm)
@@ -124,7 +124,7 @@ dark|to'q, qorong'i|His jacket is dark blue.
 light|och (rang)|I like this light green colour.
 
 # 2 | Oilam | My family
-@G Have got, has got va egalik so'zlari
+@G Have got, has got va egalik so'zlari | Have got, has got and possessives
 Biror narsaning borligini have got bilan aytamiz.
 
 I, you, we, they have got (I've got): I've got two brothers.
@@ -248,7 +248,7 @@ clever|aqlli|She is a clever student.
 lip|lab|There is ice cream on your lip.
 
 # 3 | Uyim | My home
-@G There is, there are va a, an
+@G There is, there are va a, an | There is, there are and a, an
 Biror joyda nima borligini there is va there are bilan aytamiz.
 
 There is + bitta narsa: There is a sofa in the room.
@@ -377,8 +377,8 @@ blanket|ko'rpa|The blanket is warm.
 box|quti|There is a box under the bed.
 television|televizor|The television is in the living room.
 
-# 4 | Kundalik hayot | Everyday life
-@G Hozirgi oddiy zamon (Present Simple)
+# 4 | Kundalik hayot | Daily life
+@G Hozirgi oddiy zamon (Present Simple) | Present Simple
 Har kuni yoki doim bo'ladigan ishlar uchun ishlatiladi.
 
 I, you, we, they + fe'l: I work. They live in Navoi.
@@ -505,7 +505,7 @@ company|kompaniya|He works for a big company.
 money|pul|I need some money.
 
 # 5 | Vaqt va odatlar | Time and habits
-@G Qanchalik tez-tez: always, often, never. Vaqt: in, on, at
+@G Qanchalik tez-tez: always, often, never. Vaqt: in, on, at | How often: always, often, never. Time: in, on, at
 Odat haqida gapirganda bu so'zlar fe'ldan oldin turadi:
 always (doim), usually (odatda), often (tez-tez), sometimes (ba'zan), never (hech qachon).
 I always have breakfast. She never eats meat.
@@ -633,7 +633,7 @@ sometimes|ba'zan|We sometimes eat in a café.
 favourite|eng yaxshi ko'rgan|Blue is my favourite colour.
 
 # 6 | Qo'limdan keladi | Things I can do
-@G Can, can't va buyruq gaplar
+@G Can, can't va buyruq gaplar | Can, can't and imperatives
 Qo'ldan keladigan ishni can bilan aytamiz. Hamma shaxsda bir xil: I can, she can, they can.
 Can dan keyin fe'l o'zgarmaydi: She can swim (cans yoki swims emas).
 Inkor: can't (cannot). I can't drive.
@@ -757,7 +757,7 @@ slowly|sekin|Please speak slowly.
 well|yaxshi (qanday?)|She can cook very well.
 
 # 7 | Hozir nima qilyapsan? | What are you doing now?
-@G Hozirgi davomli zamon (Present Continuous)
+@G Hozirgi davomli zamon (Present Continuous) | Present Continuous
 Ayni hozir bo'layotgan ish uchun ishlatiladi: am, is, are + fe'l + ing.
 
 I am reading. She is cooking. They are playing.
@@ -889,7 +889,7 @@ shine|porlamoq|I like it when stars shine.
 fog|tuman|I can't see the road in this fog.
 
 # 8 | Ovqat va xarid | Food and shopping
-@G Some, any, much, many
+@G Some, any, much, many | Some, any, much, many
 Sanaladigan narsalar: an egg, two eggs. Sanalmaydiganlar: milk, bread, rice, money. Ularga a ham, -s ham qo'yilmaydi.
 
 some: tasdiq gapda. We have got some milk. There are some eggs.
@@ -1021,7 +1021,7 @@ need|kerak bo'lmoq|We need a new table.
 thirsty|chanqagan|I'm thirsty. Can I have some water?
 
 # 9 | O'sha paytda | Back then
-@G Was, were: o'tgan zamonda to be
+@G Was, were: o'tgan zamonda to be | Was, were: “to be” in the past
 Am va is → was, are → were.
 
 I, he, she, it was: I was at home yesterday. It was cold.
@@ -1149,7 +1149,7 @@ born|tug'ilgan|I was born in Fergana.
 ago|oldin, avval|She was here an hour ago.
 
 # 10 | Kecha nima bo'ldi | What happened yesterday
-@G O'tgan oddiy zamon (Past Simple)
+@G O'tgan oddiy zamon (Past Simple) | Past Simple
 Tugagan ishlar uchun. Hamma shaxsda bir xil.
 
 To'g'ri fe'llar: + ed. work → worked, play → played, study → studied, stop → stopped.
@@ -1276,7 +1276,7 @@ get off|tushmoq (transportdan)|We get off at the next stop.
 on foot|piyoda|I go to school on foot.
 
 # 11 | Taqqoslash | Comparing things
-@G Taqqoslash: bigger, more expensive, the best
+@G Taqqoslash: bigger, more expensive, the best | Comparing: bigger, more expensive, the best
 Ikki narsani solishtirish: sifat + er + than.
 small → smaller than, big → bigger than, easy → easier than.
 Uzun sifatlar: more + sifat. more expensive than, more interesting than.
@@ -1408,7 +1408,7 @@ too|ham; haddan tashqari|This coffee is too hot.
 only|faqat|I have only one brother.
 
 # 12 | Rejalar | Plans
-@G Going to va would like
+@G Going to va would like | Going to and would like
 Rejani aytish: am, is, are + going to + fe'l.
 I am going to visit my aunt. She is going to buy a car.
 Inkor: We aren't going to stay. Savol: Are you going to cook? What are you going to do?

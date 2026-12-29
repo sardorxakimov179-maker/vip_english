@@ -26,9 +26,9 @@ export function Clean() {
   const [kind, setKind] = useKept<Kind>("clean-kind", "homework"), [level, setLevel] = useKept<Cefr>("clean-level", "A1");
   const [picked, setPicked] = useState<(string | number)[]>([]), [ask, setAsk] = useState(false);
   if (!data) return fallback;
-  const rows = kind === "homework" ? data.homework.map((h) => ({ id: h.id as string | number, title: h.title, sub: `${h.target}, ${when(h.due_at)}`, tag: `${h.done}/${h.total}`, old: new Date(h.due_at) < new Date() }))
+  const rows = kind === "homework" ? data.homework.map((h) => ({ id: h.id as string | number, title: tr(h.title), sub: `${h.target}, ${when(h.due_at)}`, tag: `${h.done}/${h.total}`, old: new Date(h.due_at) < new Date() }))
     : kind === "units" ? data.units.filter((u) => u.level === level).map((u) => ({ id: u.id as string | number, title: tr(u.title), sub: tr("{n} ta so'z", { n: u.count }), tag: u.own ? tr("O'zingizniki") : "", old: false }))
-      : data.tests.filter((t) => t.cefr === level).map((t) => ({ id: t.id as string | number, title: t.title, sub: SKILL[t.skill], tag: t.source === "seed" ? "" : tr("O'zingizniki"), old: false }));
+      : data.tests.filter((t) => t.cefr === level).map((t) => ({ id: t.id as string | number, title: tr(t.title), sub: SKILL[t.skill], tag: t.source === "seed" ? "" : tr("O'zingizniki"), old: false }));
   const old = rows.filter((r) => r.old).map((r) => r.id);
   const pick = (k: Kind) => { setKind(k); setPicked([]); };
   return <>

@@ -1,11 +1,14 @@
 "use client";
-import { Archive, ArchiveRestore, Copy, EllipsisVertical, Eye, EyeOff, Pencil, Plus, RotateCcw, Send, Share2, Trash2, Trophy } from "lucide-react";
+import { Archive, ArchiveRestore, Check, Copy, EllipsisVertical, Eye, EyeOff, Pencil, Plus, RotateCcw, Send, Share2, Trash2, Trophy } from "lucide-react";
 import { useRef, useState } from "react";
-import { SKILL, SKILL_LIST, api, copy, duration, share, tr, upload, when } from "@/lib/client";
+import { SKILL, SKILL_LIST, api, copy, duration, share, tr, upload, usePrefs, when } from "@/lib/client";
+import { courseId } from "@/lib/course-id";
 import { key } from "@/lib/i18n";
+import names from "@/content/names.json";
 import { LEVELS, LEVEL_INFO, type Cefr } from "@/lib/levels";
-import type { AiReport, Integrity, Question, Skill, Test } from "@/lib/types";
+import { isAuto, type AiReport, type Integrity, type Question, type Skill, type Test } from "@/lib/types";
 import { Player } from "./attempt";
+import { Meter } from "./fx";
 import { Settings, ThemeButton } from "./settings";
 import { UnitList, UnitMenu, type UnitRow } from "./units";
 import { Confirm, FreeAi, HoldItem, IntegrityTag, Item, LevelChips, Menu, Score, Seg, Sheet, Slide, Stats, Steps, Unsaved, useData, useKept, useRefresh, useRun, useShell, type Act } from "./ui";
@@ -45,7 +48,7 @@ export function Assignment({ id }: { id: number }) {
   if (!data) return fallback;
   return (
     <>
-      <div className="tight"><h1>{data.title}</h1><p className="mute">{data.target}. {tr("Muddati: {due}", { due: when(data.due_at) })}</p></div>
+      <div className="tight"><h1>{tr(data.title)}</h1><p className="mute">{data.target}. {tr("Muddati: {due}", { due: when(data.due_at) })}</p></div>
       {data.note && <section className="card"><Steps note={data.note} /></section>}
       <section className="stack"><h2>{tr("O'quvchilar")}</h2>{data.students.length ? <div className="list">{data.students.map((s: { id: string; name: string; attempt_id: number; status: string; seconds: number; late: boolean; band: number; correct: number; total: number; integrity: Integrity | null }) =>
         <Item key={s.id} title={s.name} sub={s.status ? tr(s.late ? "{time} ishlagan, kechikib topshirgan" : "{time} ishlagan", { time: duration(s.seconds) }) : tr("Boshlamagan")}
@@ -60,7 +63,7 @@ export function Assignment({ id }: { id: number }) {
 
 /* ---------- testlar ---------- */
 
-interface Row { id: string; title: string; skill: Skill; cefr: Cefr; level: string; minutes: number; source: string; status: string; archived: boolean; edited: boolean; questions: number }
+interface Row { id: string; title: string; skill: Skill; cefr: Cefr; level: string; minutes: number; source: string; status: string; archived: boolean; edited: boolean }
 
 /** Test ustidagi amallar: ro'yxatda bosib turilganda yoki uch nuqta bosilganda chiqadi. `editing`: test ochiq turibdi. */
 function TestMenu({ t, editing, dirty, forStudent, reload, onReset = reload, onGone = reload, onClose }: {
@@ -77,17 +80,17 @@ function TestMenu({ t, editing, dirty, forStudent, reload, onReset = reload, onG
     onYes={async () => { await api("testDelete", { id: t.id }); await onGone(); toast(tr("Test o'chirildi.")); }} />;
   if (next === "reset") return <Confirm title={tr("Asl holiga qaytarasizmi?")} text={tr("Siz kiritgan o'zgarishlar o'chadi, test ilova bilan kelgan holiga qaytadi.")} action={tr("Qaytarish")} onClose={onClose}
     onYes={async () => { await api("testReset", { id: t.id }); await onReset(); toast(tr("Test asl holiga qaytdi.")); }} />;
-  const acts: Act[] = [];
-  if (!editing) acts.push({ icon: Pencil, label: tr("Tahrirlash"), sub: tr("Nomi, savollari va javoblarini o'zgartirish"), run: () => go({ name: "editor", id: t.id, edit: true, forStudent }) });
+  const acts: Act[] = [], exam = !!courseId(t.id)?.exam; // imtihon savollari haftalik mashqlardan yig'iladi, tahrirlanmaydi
+  if (!editing && !exam) acts.push({ icon: Pencil, label: tr("Tahrirlash"), sub: tr("Nomi, savollari va javoblarini o'zgartirish"), run: () => go({ name: "editor", id: t.id, edit: true, forStudent }) });
   if (t.status === "published" && !t.archived && !dirty) acts.push({ icon: Send, label: tr("Uyga vazifa qilib berish"), run: ask("assign") });
-  if (!dirty) acts.push({ icon: Copy, label: tr("Nusxa olish"), sub: tr("Shunga o'xshash yangi test tuzish uchun"), run: async () => { const r = await api("testCopy", { id: t.id }); go({ name: "editor", id: r.id }); toast(tr("Nusxa ochildi. O'zgartirib, tasdiqlang.")); } });
+  if (!dirty && !exam) acts.push({ icon: Copy, label: tr("Nusxa olish"), sub: tr("Shunga o'xshash yangi test tuzish uchun"), run: async () => { const r = await api("testCopy", { id: t.id }); go({ name: "editor", id: r.id }); toast(tr("Nusxa ochildi. O'zgartirib, tasdiqlang.")); } });
   if (t.status !== "draft" && !t.archived) acts.push({ icon: hidden ? Eye : EyeOff, label: hidden ? tr("O'quvchilarga ochish") : tr("O'quvchilardan berkitish"), sub: hidden ? tr("Mashqlar bo'limida yana ko'rinadi") : tr("Sizda qoladi, o'quvchilar ko'rmaydi"),
     run: async () => { await api("testHide", { id: t.id, hide: !hidden }); await reload(); toast(hidden ? tr("Test o'quvchilarga ochildi.") : tr("Test o'quvchilardan berkitildi.")); } });
   acts.push(t.archived ? { icon: ArchiveRestore, label: tr("Arxivdan chiqarish"), run: async () => { await api("testArchive", { id: t.id, on: false }); await reload(); toast(tr("Test ro'yxatga qaytdi.")); } }
     : { icon: Archive, label: tr("Arxivga olish"), sub: tr("Ro'yxatdan olinadi, istalgan payt qaytarasiz"), run: async () => { await api("testArchive", { id: t.id, on: true }); await onGone(); toast(tr("Test arxivga olindi.")); } });
   if (seed && t.edited) acts.push({ icon: RotateCcw, label: tr("Asl holiga qaytarish"), run: ask("reset") });
   acts.push({ icon: Trash2, label: tr("O'chirish"), danger: true, run: ask("delete") });
-  return <Menu title={t.title} acts={acts} onClose={onClose} />;
+  return <Menu title={tr(t.title)} acts={acts} onClose={onClose} />;
 }
 const TestTag = ({ t }: { t: Row }) => t.status === "draft" ? <span className="tag warn">{tr("Qoralama")}</span> : t.status === "hidden" ? <span className="tag">{tr("Berkitilgan")}</span>
   : t.edited ? <span className="tag">{tr("O'zgartirilgan")}</span> : t.source === "seed" ? null : <span className="tag">{tr("O'zingizniki")}</span>;
@@ -100,6 +103,13 @@ export function Tests({ forStudent }: { forStudent?: Pupil }) {
   const [menu, setMenu] = useState<Row>();
   const list = data?.filter((t) => !t.archived && t.cefr === level && (skill === "all" || t.skill === skill) && (!forStudent || t.status === "published"));
   const words = what === "words" && !forStudent;
+  // Avval o'qituvchining testlari, keyin dastur haftalarga bo'lingan holda
+  const own = list?.filter((t) => !courseId(t.id)) ?? [];
+  const weeks = [...Array.from({ length: names.weeks[level].length }, (_, i) => i + 1), null].map((n) => ({ n, rows: list?.filter((t) => { const c = courseId(t.id); return !!c && c.week === n; }) ?? [] })).filter((w) => w.rows.length);
+  const row = (t: Row) => {
+    const n = courseId(t.id)?.week, p = { skill: t.skill, title: t.title, sub: [n && skill !== "all" ? tr("{n}-hafta", { n }) : "", t.level && tr(t.level), SKILL[t.skill], tr("{n} daqiqa", { n: t.minutes })].filter(Boolean).join(", "), onClick: () => go({ name: "editor", id: t.id, forStudent }) };
+    return forStudent ? <Item key={t.id} {...p} /> : <HoldItem key={t.id} {...p} right={<TestTag t={t} />} onMenu={() => setMenu(t)} />;
+  };
   return (
     <>
       <div className="row between"><div className="tight"><h1>{forStudent ? tr("{name} uchun vazifa", { name: forStudent.name }) : tr("Testlar")}</h1>{forStudent && <p className="mute">{tr("Testni tanlang, keyin muddatini belgilaysiz.")}</p>}</div>
@@ -108,9 +118,12 @@ export function Tests({ forStudent }: { forStudent?: Pupil }) {
       {words ? <UnitList /> : <>
       <LevelChips value={level} onChange={setLevel} />
       <div className="chips">{(["all", ...SKILL_LIST] as const).map((s) => <button key={s} className="chip" aria-pressed={skill === s} onClick={() => setSkill(s)}>{s === "all" ? tr("Hammasi") : SKILL[s]}</button>)}</div>
-      <Slide at={LEVELS.indexOf(level) * 10 + (["all", ...SKILL_LIST] as string[]).indexOf(skill)}>{!list ? fallback : list.length ? <div className="list">{list.map((t) => {
-        const p = { skill: t.skill, title: t.title, sub: [tr(t.level), tr("{n} daqiqa", { n: t.minutes })].filter(Boolean).join(", "), onClick: () => go({ name: "editor", id: t.id, forStudent }) };
-        return forStudent ? <Item key={t.id} {...p} /> : <HoldItem key={t.id} {...p} right={<TestTag t={t} />} onMenu={() => setMenu(t)} />; })}</div> : <p className="card mute">{tr("Bu bo'limda test yo'q.")}</p>}</Slide>
+      <Slide at={LEVELS.indexOf(level) * 10 + (["all", ...SKILL_LIST] as string[]).indexOf(skill)}>{!list ? fallback : list.length ? <>
+        {own.length > 0 && <div className="list">{own.map(row)}</div>}
+        {weeks.length > 0 && <section className="stack"><div className="tight"><h2>{tr("12 haftalik dastur")}</h2><p className="small mute">{tr("O'quvchilar bu ishlarni hafta tartibida o'zlari bajaradi. Istaganingizni uyga vazifa qilib ham berasiz.")}</p></div>
+          {skill === "all" ? weeks.map((w) => <details key={w.n ?? "exam"} className="card fold"><summary>{w.n ? tr("{n}-hafta. {title}", { n: w.n, title: tr(names.weeks[level][w.n - 1]) }) : tr("{level} imtihoni", { level })}</summary><div className="list">{w.rows.map(row)}</div></details>)
+            : <div className="list">{weeks.flatMap((w) => w.rows.map(row))}</div>}</section>}
+      </> : <p className="card mute">{tr("Bu bo'limda test yo'q.")}</p>}</Slide>
       {menu && <TestMenu t={menu} reload={reload} onClose={() => setMenu(undefined)} />}</>}
       {!forStudent && <><p className="small mute">{tr(words ? "Tahrirlash, berkitish, arxiv yoki o'chirish uchun unitni bosib turing yoki yonidagi uch nuqtani bosing." : "Tahrirlash, berkitish, arxiv yoki o'chirish uchun testni bosib turing yoki yonidagi uch nuqtani bosing.")}</p>
         <div className="list"><Item title={tr("Arxiv")} sub={tr("Arxivga olingan va o'chirilgan mashqlar")} onClick={() => go({ name: "archive" })} /><Item title={tr("Qo'llanma")} sub={tr("Test va so'z qo'shish, yangilash")} onClick={() => go({ name: "guide" })} /></div></>}
@@ -181,7 +194,7 @@ export function Editor({ id, edit, forStudent }: { id: string; edit?: boolean; f
   const [version, setVersion] = useState(0);
   if (!data) return fallback;
   const p = { t: data, forStudent, reload };
-  return data.source === "seed" && !edit ? <SeedView {...p} /> : <EditForm key={version} {...p} onReset={async () => { await reload(); setVersion((v) => v + 1); }} />;
+  return data.source === "seed" && (!edit || courseId(data.id)?.exam) ? <SeedView {...p} /> : <EditForm key={version} {...p} onReset={async () => { await reload(); setVersion((v) => v + 1); }} />;
 }
 interface EditorProps { t: Test; forStudent?: Pupil; reload(): Promise<void> }
 const Dots = ({ onClick }: { onClick(): void }) => <button className="icon-btn" aria-haspopup="dialog" aria-label={tr("Boshqa amallar")} onClick={onClick}><EllipsisVertical size={22} aria-hidden /></button>;
@@ -190,16 +203,18 @@ const Dots = ({ onClick }: { onClick(): void }) => <button className="icon-btn" 
 function SeedView({ t, forStudent, reload }: EditorProps) {
   const { go, back } = useShell();
   const [assign, setAssign] = useState(false), [menu, setMenu] = useState(false);
-  const c = t.content;
+  const c = usePrefs().lang === "en" && t.content.passageEn ? { ...t.content, passage: t.content.passageEn } : t.content, exam = !!courseId(t.id)?.exam;
   return (
     <>
-      <div className="row between" style={{ alignItems: "flex-start" }}><div className="tight"><h1>{t.title}</h1><p className="mute">{SKILL[t.skill]}, {t.cefr}, {tr("{n} daqiqa", { n: t.minutes })}{t.archived ? `. ${tr("Arxivda")}` : t.status === "hidden" ? `. ${tr("O'quvchilardan berkitilgan")}` : ""}</p></div><Dots onClick={() => setMenu(true)} /></div>
+      <div className="row between" style={{ alignItems: "flex-start" }}><div className="tight"><h1>{tr(t.title)}</h1><p className="mute">{SKILL[t.skill]}, {t.cefr}, {tr("{n} daqiqa", { n: t.minutes })}{t.archived ? `. ${tr("Arxivda")}` : t.status === "hidden" ? `. ${tr("O'quvchilardan berkitilgan")}` : ""}</p></div><Dots onClick={() => setMenu(true)} /></div>
       <div className="stack">
         {t.status === "published" && !t.archived && <button className="btn full" onClick={() => setAssign(true)}>{tr("Uyga vazifa qilib berish")}</button>}
-        <button className="btn soft full" onClick={() => go({ name: "editor", id: t.id, edit: true, forStudent })}><Pencil size={18} aria-hidden />{tr("Tahrirlash")}</button>
+        {!exam && <button className="btn soft full" onClick={() => go({ name: "editor", id: t.id, edit: true, forStudent })}><Pencil size={18} aria-hidden />{tr("Tahrirlash")}</button>}
       </div>
       {c.audio && <Player url={c.audio === "db" ? `/api/audio?test=${t.id}` : c.audio} label={t.title} />}
-      {(c.passage || c.prompt || c.cue) && <article className="card passage" lang="en">{c.passage ?? c.prompt ?? c.cue}</article>}
+      {exam && <p className="note">{tr("Har safar shu savollardan {n} tasi tasodifiy tushadi. O'quvchi kuniga bir marta topshiradi, o'tsa, keyingi darajaga chiqadi.", { n: (c.pick ?? []).reduce((a, b) => a + b, 0) })}</p>}
+      {(c.passage || c.prompt || c.cue) && <article className="card passage" lang={t.skill === "grammar" ? undefined : "en"}>{c.passage ?? c.prompt ?? c.cue}</article>}
+      {c.model && <details className="card"><summary><b>{tr("Namuna javob")}</b></summary><p className="passage" lang="en" style={{ marginTop: 12 }}>{c.model}</p></details>}
       {!!c.questions?.length && <div className="list">{c.questions.map((q, i) => <div key={i} className="item"><div className="tight"><b lang="en">{i + 1}. {q.prompt}</b>{q.answer && <span className="small mute">{tr("Javob:")}{" "}<span lang="en">{q.answer[0]}</span></span>}</div></div>)}</div>}
       {assign && <AssignSheet testId={t.id} forStudent={forStudent} onClose={() => setAssign(false)} />}
       {menu && <TestMenu t={t} forStudent={forStudent} reload={reload} onGone={back} onClose={() => setMenu(false)} />}
@@ -223,10 +238,10 @@ function EditForm({ t, reload, onReset, forStudent }: EditorProps & { onReset():
     await api("testSave", { id: t.id, title, skill: t.skill, cefr: level, minutes, content: c, publish });
     setDirty(false); toast(!publish ? tr("Qoralama saqlandi.") : draft ? tr("Test tayyor. Endi uni uyga vazifa qilib bera olasiz.") : tr("O'zgarishlar saqlandi.")); await reload();
   });
-  const auto = t.skill === "reading" || t.skill === "listening";
+  const auto = isAuto(t.skill);
   return (
     <>
-      <div className="row between" style={{ alignItems: "flex-start" }}><div className="tight"><h1>{t.title}</h1><p className="mute">{SKILL[t.skill]}, {t.archived ? tr("arxivda") : draft ? tr("qoralama: o'quvchilar ko'rmaydi") : t.status === "hidden" ? tr("o'quvchilardan berkitilgan") : tr("o'quvchilarga ochiq")}</p></div><Dots onClick={() => setMenu(true)} /></div>
+      <div className="row between" style={{ alignItems: "flex-start" }}><div className="tight"><h1>{tr(t.title)}</h1><p className="mute">{SKILL[t.skill]}, {t.archived ? tr("arxivda") : draft ? tr("qoralama: o'quvchilar ko'rmaydi") : t.status === "hidden" ? tr("o'quvchilardan berkitilgan") : tr("o'quvchilarga ochiq")}</p></div><Dots onClick={() => setMenu(true)} /></div>
       {t.source === "ai" && draft && <p className="note warn">{tr("Bu testni AI tuzdi. Savol va javoblarni tekshirib chiqing, keyin tasdiqlang.")}</p>}
       {t.source === "seed" && <p className="note">{tr("Bu test ilova bilan kelgan. Saqlasangiz, o'quvchilar yangi holini ko'radi. Asl holiga qaytarish uch nuqta ichida turadi.")}</p>}
       {t.status === "published" && !t.archived && !dirty && <button className="btn full" onClick={() => setAssign(true)}>{tr("Uyga vazifa qilib berish")}</button>}
@@ -237,8 +252,11 @@ function EditForm({ t, reload, onReset, forStudent }: EditorProps & { onReset():
           <label className="btn soft file">{c.audio ? tr("Boshqa audio tanlash") : tr("Audio tanlash")}<input type="file" accept="audio/*" disabled={busy} onChange={(e) => { const f = e.target.files?.[0]; e.target.value = ""; if (f) void run(async () => { await upload(`/api/audio?test=${t.id}`, f); setC((o) => ({ ...o, audio: "db" })); setAudioV((v) => v + 1); toast(tr("Audio yuklandi.")); }); }} /></label></div>}
         {t.skill === "listening" && <label className="field">{tr("Audio matni (ixtiyoriy)")}<textarea lang="en" value={c.transcript ?? ""} onChange={(e) => edit({ transcript: e.target.value })} /><small>{tr("O'quvchi uni faqat topshirgandan keyin ko'radi.")}</small></label>}
         {t.skill === "reading" && <label className="field">{tr("Matn")}<textarea rows={12} lang="en" value={c.passage ?? ""} onChange={(e) => edit({ passage: e.target.value })} /></label>}
+        {t.skill === "grammar" && <label className="field">{tr("Qoida (ixtiyoriy)")}<textarea rows={10} value={c.passage ?? ""} onChange={(e) => edit({ passage: e.target.value })} /></label>}
+        {t.skill === "grammar" && <label className="field">{tr("Qoida inglizchada (ixtiyoriy)")}<textarea rows={6} lang="en" value={c.passageEn ?? ""} onChange={(e) => edit({ passageEn: e.target.value })} /><small>{tr("Ilovani inglizchada ochgan o'quvchiga chiqadi.")}</small></label>}
         {t.skill === "writing" && <><label className="field">{tr("Topshiriq")}<textarea rows={8} lang="en" value={c.prompt ?? ""} onChange={(e) => edit({ prompt: e.target.value })} /></label>
-          <label className="field">{tr("Kamida nechta so'z")}<input inputMode="numeric" value={c.minWords ?? ""} onChange={(e) => edit({ minWords: Number(e.target.value.replace(/\D/g, "")) || undefined })} /></label></>}
+          <label className="field">{tr("Kamida nechta so'z")}<input inputMode="numeric" value={c.minWords ?? ""} onChange={(e) => edit({ minWords: Number(e.target.value.replace(/\D/g, "")) || undefined })} /></label>
+          <label className="field">{tr("Namuna javob (ixtiyoriy)")}<textarea rows={6} lang="en" value={c.model ?? ""} onChange={(e) => edit({ model: e.target.value })} /><small>{tr("O'quvchi uni faqat topshirgandan keyin ko'radi.")}</small></label></>}
         {t.skill === "speaking" && <label className="field">{tr("Part 2 kartasi (ixtiyoriy)")}<textarea lang="en" value={c.cue ?? ""} onChange={(e) => edit({ cue: e.target.value })} /></label>}
       </section>
       {t.skill !== "writing" && <section className="stack"><h2>{tr("Savollar")}</h2>
@@ -350,8 +368,8 @@ export function Group({ id }: { id: number }) {
         <button className="btn full" disabled={!link} onClick={() => share(link, tr("“{group}” guruhiga qo'shiling", { group: data.name }))}><Share2 size={18} aria-hidden />{tr("O'quvchilarni taklif qilish")}</button>
         <button className="btn plain full" onClick={async () => toast(await copy(link || data.code) ? tr("Nusxalandi.") : tr("Nusxalanmadi."))}>{link ? tr("Havolani nusxalash") : tr("Kodni nusxalash")}</button>
       </div>
-      <section className="stack"><h2>{tr("O'quvchilar")}</h2>{data.students.length ? <div className="list">{data.students.map((s: { id: string; name: string; week_seconds: number; done: number; given: number }) =>
-        <Item key={s.id} title={s.name} sub={tr("Bu hafta: {time}", { time: duration(s.week_seconds) })} right={<span className="tag num">{tr("Vazifa {n}/{total}", { n: s.done, total: s.given })}</span>} onClick={() => go({ name: "student", id: s.id, group: { id, name: data.name } })} />)}</div>
+      <section className="stack"><h2>{tr("O'quvchilar")}</h2>{data.students.length ? <div className="list">{data.students.map((s: { id: string; name: string; week_seconds: number; done: number; given: number; level: Cefr | null; week: number | null }) =>
+        <Item key={s.id} title={s.name} sub={[s.level && s.week && tr(s.week > names.weeks[s.level].length ? "{level}, imtihon vaqti" : "{level}, {n}-hafta", { level: s.level, n: s.week }), tr("Bu hafta: {time}", { time: duration(s.week_seconds) })].filter(Boolean).join(". ")} right={<span className="tag num">{tr("Vazifa {n}/{total}", { n: s.done, total: s.given })}</span>} onClick={() => go({ name: "student", id: s.id, group: { id, name: data.name } })} />)}</div>
         : <p className="card mute">{tr("Hali hech kim qo'shilmagan. Taklif havolasini yuboring.")}</p>}</section>
       <button className="btn danger full" onClick={() => setDel(true)}>{tr("Guruhni o'chirish")}</button>
       {name !== undefined && <Sheet title={tr("Guruh nomi")} onClose={() => setName(undefined)}><form className="stack" onSubmit={(e) => { e.preventDefault(); void run(async () => { await api("groupRename", { id, name }); await reload(); setName(undefined); toast(tr("Guruh nomi o'zgardi.")); }); }}>
@@ -373,6 +391,7 @@ export function StudentPage({ id, group }: { id: string; group?: { id: number; n
       <div className="tight"><h1>{data.name}</h1><p className="mute">{tr("Oxirgi marta {time} kirgan. So'zlar: {seen} ta boshlagan, {learned} ta yodlagan.", { time: when(data.last_seen), seen: data.words.seen, learned: data.words.learned })}</p></div>
       <label className="field">{tr("Daraja")}<select value={data.level ?? ""} disabled={busy} onChange={(e) => run(async () => { await api("studentLevel", { id, level: e.target.value }); await reload(); toast(tr("Daraja saqlandi.")); })}>
         <option value="" disabled>{tr("Tanlanmagan")}</option>{LEVELS.map((l) => <option key={l} value={l}>{l}, {tr(LEVEL_INFO[l].name)}</option>)}</select></label>
+      {data.level && <Progress c={data.course} />}
       <Honesty id={id} d={data.independence} ai={data.ai} report={data.ai_report} reload={reload} />
       <Stats s={data.stats} target={data.target_band} onOpen={(a) => go({ name: "attempt", id: a })} />
       <button className="btn full" onClick={() => go({ name: "tests", forStudent })}>{tr("Alohida vazifa berish")}</button>
@@ -382,6 +401,16 @@ export function StudentPage({ id, group }: { id: string; group?: { id: number; n
         onYes={async () => { await api("memberRemove", { groupId: group.id, userId: id }); toast(tr("O'quvchi guruhdan chiqarildi.")); back(); }} />}
     </>
   );
+}
+
+interface Way { level: Cefr; current: number; done: number; total: number; exam: { best: number | null; passed: boolean } | null; weeks: { n: number; title: string; done: number; total: number }[] }
+/** O'quvchi dasturning qayeriga kelgani */
+function Progress({ c }: { c: Way }) {
+  const now = c.weeks.find((w) => w.n === c.current);
+  return <section className="card stack"><div className="tight"><h2>{tr("Dastur")}</h2><p className="small mute">{now ? tr("{level}, {n}-hafta: {title}. Bu haftada {done}/{total} ish bajarilgan.", { level: c.level, n: now.n, title: tr(now.title), done: now.done, total: now.total }) : tr("{level} dasturidagi hamma hafta tugagan.", { level: c.level })}</p></div>
+    <Meter value={(c.done / (c.total || 1)) * 100} />
+    <div className="weeks" role="img" aria-label={tr("{n}/{total} hafta tugagan", { n: c.weeks.filter((w) => w.done === w.total).length, total: c.weeks.length })}>{c.weeks.map((w) => <span key={w.n} className={`place${w.done === w.total ? " ok" : w.n === c.current ? " now" : ""}`} aria-hidden>{w.done === w.total ? <Check size={16} /> : w.n}</span>)}</div>
+    {c.exam?.best != null && <p className="small mute">{tr("Imtihondagi eng yaxshi natijasi: {n}%", { n: c.exam.best })}</p>}</section>;
 }
 
 interface Ind { total: number; ok: number; check: number; risk: number; away: number; awaySec: number; pastes: number; activeDays: number; works: ({ id: number; title: string; skill: Skill } & Integrity)[] }

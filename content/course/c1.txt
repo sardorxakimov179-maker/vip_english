@@ -1,5 +1,5 @@
 # 1 | Xaritadagi xatolar | Errors on the map
-@G Inversiya: Never have I seen…
+@G Inversiya: Never have I seen… | Inversion: Never have I seen…
 Inkor yoki cheklovchi ibora gap boshiga chiqsa, yordamchi fe'l egadan oldinga o'tadi (savoldagidek). Bu rasmiy va ta'sirli uslub.
 
 Never, Rarely, Seldom: Never have I seen such a mess.
@@ -149,7 +149,7 @@ endure|bardosh bermoq|They had to endure terrible cold.
 inhospitable|yashash uchun noqulay|The north of the island is inhospitable.
 
 # 2 | Bir daqiqalik qaror | A one-minute decision
-@G Shart gaplarda inversiya va muqobil shakllar
+@G Shart gaplarda inversiya va muqobil shakllar | Inverted and alternative conditionals
 Rasmiy uslubda if tushib, yordamchi fe'l oldinga chiqadi:
 If I had known → Had I known, I would have come.
 If you should need help → Should you need help, call this number.
@@ -309,7 +309,7 @@ surrender|taslim bo'lmoq (urushda)|The army refused to surrender.
 superpower|qudratli davlat|The country became a superpower.
 
 # 3 | Vaqtni o'zgartirish | Changing the time
-@G Noreal o'tgan zamon va subjunctive
+@G Noreal o'tgan zamon va subjunctive | The unreal past and the subjunctive
 It's (high) time + ega + Past: allaqachon qilish kerak edi. It's time we left. It's high time you grew up.
 
 would rather, would sooner + boshqa ega + Past: I'd rather you came tomorrow. O'tmish haqida: I'd rather you hadn't told him.
@@ -465,7 +465,7 @@ exempt|ozod qilingan (majburiyatdan)|Children are exempt from the fee.
 abide by|amal qilmoq (qoidaga)|You must abide by the rules.
 
 # 4 | Mayda gaplar | Small talk
-@G Tushirib qoldirish va almashtirish (Ellipsis, Substitution)
+@G Tushirib qoldirish va almashtirish (Ellipsis, Substitution) | Ellipsis and substitution
 Takrordan qochish ravon nutq belgisidir.
 
 Yordamchi fe'l bilan: She said she would call, but she didn't. I haven't seen it, but Tom has.
@@ -627,7 +627,7 @@ stubborn|qaysar|My grandfather is as stubborn as a donkey.
 reserved|ichimdagini top, vazmin|He is rather reserved with strangers.
 
 # 5 | Asl nusxa nima? | What is the original?
-@G Murakkab majhul: need doing, get done, be made to
+@G Murakkab majhul: need doing, get done, be made to | Complex passives: need doing, get done, be made to
 need, require, want + -ing = majhul ma'no: The car needs washing (= needs to be washed).
 
 get + uchinchi shakl (og'zaki): He got fired. They got caught.
@@ -783,7 +783,7 @@ unprecedented|misli ko'rilmagan|The flood was unprecedented.
 invaluable|bebaho (yordam)|Your advice was invaluable.
 
 # 6 | Xavfni o'qish | Reading risk
-@G Ehtiyotkor til (Hedging) va modal iboralar
+@G Ehtiyotkor til (Hedging) va modal iboralar | Hedging and modal expressions
 Akademik yozuvda qat'iy hukmdan qochiladi.
 
 Modal: may, might, could. It may be that…
@@ -937,7 +937,7 @@ unaffected|ta'sirlanmagan|The north was unaffected by the storm.
 resilience|bardoshlilik|Children often show great resilience.
 
 # 7 | Hidlar xotirasi | The memory of smells
-@G Gap boshiga chiqarish va munosabat ravishlari
+@G Gap boshiga chiqarish va munosabat ravishlari | Fronting and comment adverbs
 Munosabat ravishlari butun gapga so'zlovchining bahosini beradi: Frankly, I don't care. Admittedly, it was late. Curiously, nobody noticed. Understandably, she was angry. Fortunately, Apparently, Surely (ishonchim komil, to'g'rimi?).
 
 Surely va certainly farqi: Surely you remember him? (hayrat) He certainly remembers. (aniq)
@@ -1093,7 +1093,7 @@ amusement|kulgi, ermak|To our amusement, the cat won.
 look down on|past nazar bilan qaramoq|Don't look down on people without a degree.
 
 # 8 | Mangu tosh | The everlasting stone
-@G Murakkab ravishdosh va with bilan oborotlar
+@G Murakkab ravishdosh va with bilan oborotlar | Complex participle and with-clauses
 Egasi boshqa bo'lgan oborot (absolute clause): The work done, they went home. All things considered, it was a success. Weather permitting, we'll eat outside.
 
 with/without + ega + -ing yoki V3: With the lift broken, we had to walk. With prices rising, people buy less. He fell asleep with the light on. (sifat/ravish)
@@ -1242,7 +1242,7 @@ culminate in|yakunlanmoq (natija bilan)|The talks may culminate in a new treaty.
 yield|hosil; samara bermoq|The new method may yield better results.
 
 # 9 | Umumiy boylik | What belongs to everyone
-@G Miqdor so'zlari va kelishuv: nozik joylar
+@G Miqdor so'zlari va kelishuv: nozik joylar | Quantifiers and agreement: the finer points
 each, every + birlik: Every student has a book. Each of the students has…
 both / either / neither (ikkitadan): Neither answer is right. Neither of them is / are (og'zaki) right.
 none of + ko'plik: None of them is / are coming.
@@ -1403,7 +1403,7 @@ free rider|tekinxo'r|Nobody likes a free rider in the team.
 legitimate|qonuniy, asosli|She has a legitimate reason to complain.
 
 # 10 | Yutganning baxtsizligi | The winner's curse
-@G Murakkab nisbiy gaplar: whereby, whoever, in which case
+@G Murakkab nisbiy gaplar: whereby, whoever, in which case | Complex relative clauses: whereby, whoever, in which case
 Predlog + which/whom (rasmiy): the house in which I was born; the people with whom she works.
 Miqdor + of which/whom: He has two sons, neither of whom lives here. She wrote ten books, the first of which was a failure.
 
@@ -1572,7 +1572,7 @@ greed|ochko'zlik|Greed destroyed the company.
 remorse|pushaymonlik|The thief showed no remorse.
 
 # 11 | Zerikishga maqtov | In praise of boredom
-@G So'z yasash va barqaror birikmalar (Word formation, Collocations)
+@G So'z yasash va barqaror birikmalar (Word formation, Collocations) | Word formation and collocations
 Bitta o'zakdan turli so'z turkumlari: create → creation, creative, creativity, creator, creatively.
 
 Ot qo'shimchalari: -tion, -ment, -ness, -ity, -ance/-ence, -ship, -hood, -al (refuse → refusal).
@@ -1717,7 +1717,7 @@ thoroughly|puxta, to'liq|Wash the rice thoroughly.
 overlook|e'tibordan chetda qoldirmoq|It is easy to overlook small mistakes.
 
 # 12 | Nom kimniki? | Who owns a name?
-@G Matnni bog'lash va zich ot birikmalari
+@G Matnni bog'lash va zich ot birikmalari | Cohesion and dense noun phrases
 Rasmiy matnda ma'lumot ot atrofida to'planadi:
 People are using more water, and this worries experts. → The growing use of water is a cause for concern.
 Tartib: aniqlovchi + sifat + ot + of… + nisbiy qism: the rapid decline of small shops caused by online trade.

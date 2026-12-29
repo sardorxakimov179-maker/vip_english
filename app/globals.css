@@ -2,7 +2,7 @@
   --bg: #f2f4f8; --card: #fff; --soft: #e9edf4; --ink: #151b2c; --mute: #5a647a; --line: #dde2ec;
   --main: #3347c4; --on-main: #fff; --main-soft: #e6e9fa; --hero: #151b2c; --hero-mute: #b3bcd2; --gold: #f0b429;
   --good: #137a4b; --good-soft: #e0f3e9; --bad: #b42335; --bad-soft: #fbe6e8; --warn: #8a5300; --warn-soft: #fdf0d7;
-  --listening: #008c7a; --reading: #4457d6; --writing: #c77700; --speaking: #c93f6b;
+  --listening: #008c7a; --reading: #4457d6; --writing: #c77700; --speaking: #c93f6b; --grammar: #7d4bd1; --vocabulary: #2f7d32;
   --a1: #0b7a5b; --a2: #0a6f9c; --b1: #3347c4; --b2: #6a3fc2; --c1: #a8326f; --c2: #8a5300; /* daraja ranglari, ustida oq matn */
   --thumb: #fff; --out: cubic-bezier(.2, .7, .3, 1); --spring: cubic-bezier(.3, 1.4, .5, 1);
   color-scheme: light;
@@ -11,7 +11,7 @@
   --bg: #0f1420; --card: #171d2b; --soft: #222a3c; --ink: #eef1f8; --mute: #a0abc2; --line: #2a3347;
   --main: #8794f5; --on-main: #10152a; --main-soft: #252d55; --hero: #202a45; --hero-mute: #b3bcd2;
   --good: #5fcf9a; --good-soft: #153527; --bad: #f58a97; --bad-soft: #42202a; --warn: #f0b95b; --warn-soft: #3b2d13;
-  --listening: #1fa292; --reading: #7384f2; --writing: #c98317; --speaking: #de5f87; --thumb: #36415c;
+  --listening: #1fa292; --reading: #7384f2; --writing: #c98317; --speaking: #de5f87; --grammar: #a586f2; --vocabulary: #63b567; --thumb: #36415c;
   color-scheme: dark;
 }
 * { box-sizing: border-box; }
@@ -42,6 +42,8 @@ button.item:active { background: var(--soft); }
 .item.more { padding: 0 6px 0 0; gap: 0; } .item.more > .item { flex: 1; min-width: 0; padding-right: 4px; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
 .item.danger { color: var(--bad); } .item.me { background: var(--main-soft); }
 .place { width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; flex: none; background: var(--soft); font-weight: 700; font-size: 14px; font-variant-numeric: tabular-nums; }
+.place.ok { background: var(--good); color: var(--card); } .place.now { background: var(--main); color: var(--on-main); }
+.weeks { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; justify-items: center; }
 .place.p1 { background: var(--gold); color: #151b2c; } .place.p2 { background: #c3cbdc; color: #151b2c; } .place.p3 { background: #dd9a63; color: #151b2c; }
 .hero.podium { display: grid; grid-template-columns: repeat(3, 1fr); align-items: end; gap: 8px; padding-bottom: 0; overflow: hidden; }
 .podium > div { display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center; min-width: 0; }
@@ -67,7 +69,8 @@ button.item:active { background: var(--soft); }
 .tag { display: inline-flex; align-items: center; gap: 4px; padding: 3px 9px; border-radius: 8px; font-size: 13px; font-weight: 600; background: var(--soft); color: var(--mute); white-space: nowrap; }
 .tag.good { background: var(--good-soft); color: var(--good); } .tag.bad { background: var(--bad-soft); color: var(--bad); } .tag.warn { background: var(--warn-soft); color: var(--warn); }
 .note { border-radius: 12px; padding: 12px 14px; background: var(--main-soft); }
-.note.warn { background: var(--warn-soft); color: var(--warn); } .note.bad { background: var(--bad-soft); color: var(--bad); } .note.good { background: var(--good-soft); }
+.note.warn { background: var(--warn-soft); color: var(--warn); } .note.bad { background: var(--bad-soft); color: var(--bad); } .note.good { background: var(--good-soft); } .tag.now { background: var(--main-soft); color: var(--main); }
+.fold { padding: 0; overflow: hidden; } .fold > summary { padding: 14px 16px; font-weight: 600; min-height: 52px; cursor: pointer; } .fold > .list { border-radius: 0; border-top: 1px solid var(--line); }
 .field { display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 14px; }
 .field > small { font-weight: 400; color: var(--mute); font-size: 13px; }
 input:not([type=checkbox], [type=radio], [type=file], [type=range]), textarea, select { width: 100%; min-height: 48px; padding: 11px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); font-size: 16px; font-weight: 400; }
@@ -91,7 +94,7 @@ input[type=checkbox], input[type=radio] { width: 22px; height: 22px; accent-colo
 .bars .plot { height: 96px; width: 100%; display: flex; align-items: flex-end; justify-content: center; border-bottom: 1px solid var(--line); }
 .bars i { width: 22px; border-radius: 4px 4px 0 0; background: var(--main); opacity: .55; } .bars [aria-pressed=true] i { opacity: 1; }
 .bars [aria-pressed=true] { color: var(--ink); font-weight: 650; }
-.meter { height: 8px; border-radius: 4px; background: var(--soft); overflow: hidden; } .card .meter, .top .meter { background: var(--soft); }
+.meter { height: 8px; border-radius: 4px; background: var(--soft); overflow: hidden; } .card .meter, .top .meter { background: var(--soft); } .hero .meter { background: #ffffff24; }
 .meter i { display: block; width: 100%; height: 100%; border-radius: 4px; transition: transform .6s var(--out), background-color .3s; } .meter.fast i { transition: transform .15s linear, background-color .3s; }
 .top { position: sticky; top: 0; z-index: 4; background: var(--bg); margin: -20px -16px 0; padding: 10px 16px; border-bottom: 1px solid var(--line); }
 .top h3 { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } .top .meter { height: 4px; margin-top: 8px; } .top .tag { flex: none; }

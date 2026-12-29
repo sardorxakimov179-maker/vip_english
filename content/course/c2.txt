@@ -1,5 +1,5 @@
 # 1 | Unutish san'ati | The art of forgetting
-@G Nozik inkor: not un-, not that, hardly, let alone
+@G Nozik inkor: not un-, not that, hardly, let alone | Subtle negatives: not un-, not that, hardly, let alone
 Qo'sh inkor bilan yumshatish (litotes): not uncommon = ancha ko'p uchraydi; not without risk; not entirely true; no small achievement (katta yutuq).
 
 Not that…: noto'g'ri tushunilmaslik uchun. I've sold the car. Not that I needed the money.
@@ -147,7 +147,7 @@ untenable|himoya qilib bo'lmaydigan|His position became untenable.
 unequivocal|qat'iy, aniq (javob)|Her answer was an unequivocal no.
 
 # 2 | O'lchov nishonga aylansa | When the measure becomes the target
-@G Modal fe'llarning nozik ma'nolari
+@G Modal fe'llarning nozik ma'nolari | Finer meanings of modal verbs
 will / would = xarakter, odat yoki qaysarlik: He will leave the lights on! (urg'u will da: norozilik) The door won't open. She would sit there for hours. The car wouldn't start.
 Boys will be boys. (tabiati shu)
 
@@ -307,7 +307,7 @@ stifle|bo'g'moq|Too many rules stifle creativity.
 foster|rivojlantirmoq, parvarish qilmoq|The club aims to foster friendship.
 
 # 3 | Tarjimada yo'qolgan | Lost and found in translation
-@G Uslub va ohang: rasmiylik darajalari
+@G Uslub va ohang: rasmiylik darajalari | Style and tone: degrees of formality
 Bir fikr, uch daraja:
 og'zaki: We've got to sort this out. neytral: We must solve this problem. rasmiy: This matter requires urgent attention.
 
@@ -462,7 +462,7 @@ jaded|to'yib ketgan, zerikkan|Even jaded critics liked the film.
 torment|azob; qiynamoq|Doubts continued to torment him.
 
 # 4 | Xarobalar go'zalligi | The beauty of ruins
-@G Fe'lsiz va qisqargan bo'laklar, izohlovchi
+@G Fe'lsiz va qisqargan bo'laklar, izohlovchi | Verbless and reduced clauses, apposition
 Izohlovchi (apposition): otdan keyin uni tushuntiruvchi boshqa ot. A former nurse, she knew what to do. Her brother, a keen cyclist, won.
 
 Fe'lsiz oborot: Calm and polite as ever, he opened the door. Afraid of waking the baby, they whispered. The guests gone, she sat down.
@@ -619,7 +619,7 @@ consolation|tasalli|Her letter was a great consolation.
 solace|taskin|He found solace in music.
 
 # 5 | Ikkinchi uyqu | The second sleep
-@G Yon berish va kuchaytirishning nozik usullari
+@G Yon berish va kuchaytirishning nozik usullari | Subtle ways to concede and intensify
 much as: garchi juda … bo'lsa ham. Much as I like him, I can't trust him.
 for all + ot: …ga qaramay. For all his money, he is lonely.
 albeit + sifat/ravish: a useful, albeit expensive, tool.
@@ -771,7 +771,7 @@ hypocritical|ikkiyuzlamachi|It would be hypocritical to complain now.
 confine|cheklamoq, qamamoq|Please confine your remarks to the topic.
 
 # 6 | Sakkiz oyoqli aql | A mind with eight arms
-@G Gap og'irligi va it bilan qurilmalar (Extraposition)
+@G Gap og'irligi va it bilan qurilmalar (Extraposition) | End-weight and structures with it (extraposition)
 Uzun va yangi ma'lumot gap oxiriga suriladi (end-weight):
 That he lied is obvious. → It is obvious that he lied.
 To criticise is easy. → It is easy to criticise.
@@ -926,7 +926,7 @@ overshadow|soyada qoldirmoq|Don't let one mistake overshadow the evening.
 commend|maqtamoq, tavsiya qilmoq|I must commend you on your work.
 
 # 7 | Ortiqcha tanlov | Too much choice
-@G Yashirin va noodatiy shartlar
+@G Yashirin va noodatiy shartlar | Hidden and unusual conditions
 Shart if siz ham ifodalanadi:
 otherwise, or else: Hurry, or else you'll miss it.
 but for, without, with: Without your help, I'd have failed. With a little luck, we'll win.
@@ -1090,7 +1090,7 @@ debatable|bahsli (savol)|Whether it helped is debatable.
 refine|takomillashtirmoq, tozalamoq|We need to refine the method.
 
 # 8 | O'z ko'zim bilan | With my own eyes
-@G Bog'liq predloglar va barqaror iboralar
+@G Bog'liq predloglar va barqaror iboralar | Dependent prepositions and fixed phrases
 Ot + predlog: an increase in, the reason for, a solution to, damage to, an advantage of, a threat to, demand for, access to, an attitude to/towards, respect for, a lack of, evidence of/for, an alternative to.
 
 Sifat + predlog: capable of, prone to, devoid of, immune to, conscious of, synonymous with, indebted to, averse to, at odds with.
@@ -1234,7 +1234,7 @@ adhere to|amal qilmoq, yopishmoq|All members must adhere to the rules.
 pertaining to|...ga tegishli|He collected documents pertaining to the case.
 
 # 9 | Mashina olmagan ish | The jobs that stayed
-@G Natija ifodalovchi qurilmalar
+@G Natija ifodalovchi qurilmalar | Structures that express result
 Fe'l + to'ldiruvchi + sifat (natija): paint the door red, push the window open, drive sb mad, bore sb to tears, laugh oneself sick, wipe the table clean.
 
 Fe'l + sb + into / out of + -ing: talk sb into buying, trick sb into signing, frighten sb into silence, argue sb out of leaving.
@@ -1393,7 +1393,7 @@ impersonal|shaxssiz, sovuq|The letter was polite but impersonal.
 candidly|ochiqchasiga|She spoke candidly about her illness.
 
 # 10 | Kimga qaytariladi? | To whom does it return?
-@G Masofa va noaniqlik: so'zlovchi ishonmaganda
+@G Masofa va noaniqlik: so'zlovchi ishonmaganda | Distance and vagueness: when the speaker is not sure
 Yozuvchi fikrning o'ziga tegishli emasligini ko'rsatadi:
 alleged, so-called, self-styled, would-be, supposed, purported: the so-called expert (men ishonmayman), a would-be actor (bo'lmoqchi bo'lgan).
 apparently, reportedly, allegedly, supposedly.
@@ -1563,7 +1563,7 @@ beg the question|savol tug'dirmoq|These figures beg the question of who pays.
 moot|bahsli, hal bo'lmagan|Whether it is legal is a moot point.
 
 # 11 | Sukunat bormi? | Is there such a thing as silence?
-@G Zamon va turning nozik ma'nolari
+@G Zamon va turning nozik ma'nolari | Finer meanings of tense and aspect
 Holat fe'llari davomli shaklda (vaqtinchalik yoki kuchaygan): You're being rude (hozir shunday tutyapsan). I'm loving this book. He's thinking of leaving. I'm seeing the dentist at four.
 
 always + davomli: tez-tez va g'ashga teguvchi: He's always losing his keys.
@@ -1715,7 +1715,7 @@ chiefly|asosan, avvalo|The island lives chiefly on tourism.
 by chance|tasodifan|I found the ring by chance.
 
 # 12 | Tugallanmagan asar | The unfinished
-@G Ritorika: ta'sirli gap qurish
+@G Ritorika: ta'sirli gap qurish | Rhetoric: building powerful sentences
 Uchlik (tricolon): I came, I saw, I conquered. Uchta bir xil qurilma ritm beradi.
 
 Qarama-qo'yish (antithesis): not … but …; It is easy to promise, hard to keep. To err is human, to forgive divine.

@@ -1,6 +1,6 @@
 import { wordCount } from "./grade";
 import { say, type Lang, type Vars } from "./i18n";
-import type { Integrity, Signals, Skill } from "./types";
+import { isAuto, type Integrity, type Signals, type Skill } from "./types";
 
 const KEYS = ["away", "awaySec", "pastes", "typed", "bulk", "uploads", "resumed"] as const;
 
@@ -42,8 +42,9 @@ export function assess(w: Work, lang: Lang = "uz"): Integrity | null {
       else if (wpm > 35) flag(2, "Tez yozilgan: daqiqasiga {n} so'z", { n: wpm });
       if ((s.typed ?? 0) < text.length * 0.6) flag(3, "Matnning katta qismi harfma-harf terilmagan");
     }
-  } else if ((w.skill === "reading" || w.skill === "listening") && w.total) {
-    if (w.seconds < w.total * 5 && (w.correct ?? 0) / w.total >= 0.8) flag(2, "Juda tez va deyarli xatosiz: {total} savolga {n} soniya", { total: w.total, n: w.seconds });
+  } else if (isAuto(w.skill) && w.total) {
+    // Grammar va so'z savollari qisqa: ularga matn o'qish shart emas
+    if (w.seconds < w.total * (w.skill === "reading" || w.skill === "listening" ? 5 : 3) && (w.correct ?? 0) / w.total >= 0.8) flag(2, "Juda tez va deyarli xatosiz: {total} savolga {n} soniya", { total: w.total, n: w.seconds });
   }
   return { level: points >= 3 ? "risk" : points > 0 ? "check" : "ok", reasons };
 }

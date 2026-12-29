@@ -1,5 +1,5 @@
 # 1 | Hayotdagi o'zgarishlar | Changes in life
-@G Present Perfect Simple va Continuous
+@G Present Perfect Simple va Continuous | Present Perfect Simple and Continuous
 Ikkalasi ham o'tmishni hozir bilan bog'laydi.
 
 Present Perfect Simple (have done): natija va miqdor muhim.
@@ -149,7 +149,7 @@ exhausted|holdan toygan|I was exhausted after the race.
 put on weight|semirmoq|I put on weight every winter.
 
 # 2 | Kutilmagan voqealar | Unexpected events
-@G Past Perfect: oldinroq bo'lgan ish
+@G Past Perfect: oldinroq bo'lgan ish | Past Perfect: what happened earlier
 had + fe'lning uchinchi shakli. O'tmishdagi ikki ishdan qaysi biri oldin bo'lganini ko'rsatadi.
 
 When I arrived, the film had started. (avval film boshlangan, keyin men keldim)
@@ -299,7 +299,7 @@ destination|manzil (borar joy)|Paris is a popular destination.
 crew|ekipaj|The crew gave us blankets.
 
 # 3 | Jumboqlar | Puzzles and guesses
-@G Taxmin: must, might, can't
+@G Taxmin: must, might, can't | Guessing: must, might, can't
 Dalilga qarab taxmin qilganda modal fe'llar ishlatiladi.
 
 must + fe'l: deyarli aniq. She must be at home. The lights are on.
@@ -442,7 +442,7 @@ obviously|ko'rinib turibdiki|Obviously, she was angry.
 seem|tuyulmoq|You seem tired today.
 
 # 4 | Agar men bo'lsam… | If I were you
-@G Ikkinchi shart gap: xayoliy vaziyat
+@G Ikkinchi shart gap: xayoliy vaziyat | Second conditional: imaginary situations
 Hozir yoki kelajakda haqiqatga to'g'ri kelmaydigan yoki ehtimoli kam vaziyat:
 If + Past Simple, would + fe'l.
 
@@ -596,7 +596,7 @@ request|so'rov, iltimos qilish|They refused my request.
 waste time|vaqtni behuda sarflamoq|Don't waste time on things you can't change.
 
 # 5 | Qanday ishlab chiqariladi | How it is made
-@G Majhul nisbat barcha zamonlarda
+@G Majhul nisbat barcha zamonlarda | The passive in all tenses
 Majhul nisbat: be (kerakli zamonda) + uchinchi shakl.
 
 Present Simple: The rooms are cleaned daily.
@@ -737,7 +737,7 @@ finally|nihoyat, oxirida|Finally, put the cake in the oven.
 by hand|qo'lda|These shoes were made by hand.
 
 # 6 | Kim nima dedi | Who said what
-@G O'zlashtirma gap (Reported Speech)
+@G O'zlashtirma gap (Reported Speech) | Reported speech
 Birovning gapini keyin aytib berganda zamon bir qadam orqaga suriladi:
 
 “I'm tired.” → He said (that) he was tired.
@@ -892,7 +892,7 @@ in person|shaxsan|I'd like to thank you in person.
 according to|...ga ko'ra|According to the news, it will snow.
 
 # 7 | O'qish va ish | Study and work
-@G -ing va to: ma'no o'zgaradigan fe'llar
+@G -ing va to: ma'no o'zgaradigan fe'llar | -ing and to: verbs that change meaning
 Ba'zi fe'llardan keyin ikkala shakl ham keladi, lekin ma'no o'zgaradi.
 
 stop doing: ishni to'xtatmoq. I stopped smoking.
@@ -1057,7 +1057,7 @@ look forward to|intiqlik bilan kutmoq|I look forward to your answer.
 in charge of|boshqaruvchi, mas'ul bo'lib|She is in charge of the kitchen.
 
 # 8 | Urf-odat va bayramlar | Culture and festivals
-@G Aniqlovchi ergash gap: vergulli va vergulsiz
+@G Aniqlovchi ergash gap: vergulli va vergulsiz | Relative clauses with and without commas
 Vergulsiz (defining): kim yoki nima ekanini aniqlaydi, olib tashlab bo'lmaydi.
 The man who sold me the car was a liar.
 
@@ -1207,7 +1207,7 @@ original|asl, o'ziga xos|This is the original painting.
 impressive|ta'sirli|The view from the tower is impressive.
 
 # 9 | Afsus va orzular | Regrets and wishes
-@G Uchinchi shart gap va I wish
+@G Uchinchi shart gap va I wish | Third conditional and I wish
 O'tmishda bo'lmagan, endi o'zgartirib bo'lmaydigan vaziyat:
 If + Past Perfect, would have + uchinchi shakl.
 
@@ -1365,7 +1365,7 @@ on purpose|ataylab|He broke the window on purpose.
 by mistake|xato qilib|I took your bag by mistake.
 
 # 10 | Atrof-muhit | The environment
-@G Bog'lovchilar: although, despite, because of, so that
+@G Bog'lovchilar: although, despite, because of, so that | Linking words: although, despite, because of, so that
 Qarama-qarshilik:
 although, even though + gap: Although it was raining, we went out.
 despite, in spite of + ot yoki -ing: Despite the rain, we went out. Despite feeling ill, he worked.
@@ -1508,7 +1508,7 @@ due to|sababli|The school is closed due to snow.
 in spite of|...ga qaramay|We went out in spite of the rain.
 
 # 11 | Xizmatlar va muloyim so'rovlar | Services and polite questions
-@G Bilvosita savollar va dum savollar
+@G Bilvosita savollar va dum savollar | Indirect questions and question tags
 Muloyim so'rash uchun savol boshqa gap ichiga qo'yiladi. Shunda so'z tartibi oddiy gapdagidek bo'ladi:
 
 Where is the bank? → Could you tell me where the bank is?
@@ -1667,7 +1667,7 @@ yard|hovli|The children are playing in the yard.
 basement|yerto'la|The washing machine is in the basement.
 
 # 12 | Raqamlar tili | The language of numbers
-@G O'zgarishni tasvirlash: rose, fell, by, from … to
+@G O'zgarishni tasvirlash: rose, fell, by, from … to | Describing change: rose, fell, by, from … to
 IELTS Task 1 da raqamlar o'zgarishini aniq aytish kerak.
 
 O'sish: rise (rose, risen), increase, grow (grew), go up. Pasayish: fall (fell, fallen), decrease, drop, go down. O'zgarmaslik: stay the same, remain stable.

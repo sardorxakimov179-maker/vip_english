@@ -10,7 +10,11 @@ import { LEVELS } from "../lib/levels";
 import { parseWords } from "../lib/words";
 import units from "../content/words.json";
 import { secretMatches, verifyInitData, webhookSecret } from "../lib/telegram";
-import { cleanContent, hideAnswers } from "../lib/validate";
+import { SKILLS, cleanContent, hideAnswers } from "../lib/validate";
+import course from "../content/course.json";
+import { courseId, isFinal } from "../lib/course-id";
+import { examOf, nextLevel } from "../lib/course";
+import { isAuto } from "../lib/types";
 
 const TOKEN = "123:test";
 function sign(fields: Record<string, string>, token = TOKEN) {
@@ -61,17 +65,19 @@ test("tayyor testlar to'liq va o'z javobi bilan to'g'ri baholanadi", () => {
   const tests = seedTests();
   assert.equal(new Set(tests.map((t) => t.id)).size, tests.length);
   for (const t of tests) {
-    cleanContent(t.skill, t.content, true);
+    const clean = cleanContent(t.skill, t.content, true);
+    // O'qituvchi tayyor testni o'zgartirmay saqlasa ham, hech narsa yo'qolmaydi. Imtihon tahrirlanmaydi.
+    if (!t.content.pick) for (const [k, v] of Object.entries(t.content)) assert.deepEqual((clean as Record<string, unknown>)[k], k === "questions" ? clean.questions : v, `${t.id}: ${k}`);
     if (t.content.audio) assert.ok(existsSync(`public${t.content.audio}`), t.id);
-    if (t.skill === "reading" || t.skill === "listening") {
+    if (isAuto(t.skill)) {
       const qs = t.content.questions!;
       const g = gradeAnswers(qs, Object.fromEntries(qs.map((q, i) => [i, q.answer![0]])));
       assert.equal(g.correct, g.total, t.id);
-      const source = (t.content.passage ?? t.content.transcript)!.toLowerCase();
-      for (const q of qs) if (!q.options) assert.ok(q.answer!.some((a) => source.includes(a.toLowerCase())), `${t.id}: ${q.prompt}`);
+      const source = (t.content.passage ?? t.content.transcript ?? "").toLowerCase();
+      if (t.skill === "reading" || t.skill === "listening") for (const q of qs) if (!q.options) assert.ok(q.answer!.some((a) => source.includes(a.toLowerCase())), `${t.id}: ${q.prompt}`);
     }
     const hidden = JSON.stringify(hideAnswers(t.content));
-    assert.ok(!hidden.includes('"answer"') && !hidden.includes('"explain"') && !hidden.includes('"transcript"'));
+    assert.ok(!/"(answer|explain|transcript|model)":/.test(hidden), t.id);
   }
 });
 
@@ -85,7 +91,7 @@ test("to'liq bo'lmagan testni tasdiqlab bo'lmaydi", () => {
 test("har darajada barcha skill va so'zlar bor", () => {
   const tests = seedTests();
   for (const l of LEVELS) {
-    for (const s of ["listening", "reading", "writing", "speaking"]) assert.ok(tests.filter((t) => t.cefr === l && t.skill === s).length >= 2, `${l} ${s}`);
+    for (const s of SKILLS) assert.ok(tests.filter((t) => t.cefr === l && t.skill === s).length >= 12, `${l} ${s}`);
     const own = units.filter((u) => u.level === l);
     assert.ok(own.length >= 2, l);
     const uz = own.flatMap((u) => u.words.map((w) => w.uz));
@@ -94,6 +100,37 @@ test("har darajada barcha skill va so'zlar bor", () => {
   const all = units.flatMap((u) => u.words);
   assert.equal(new Set(all.map((w) => w.word)).size, all.length);
   for (const w of all) assert.ok(w.example.toLowerCase().includes(w.word.toLowerCase()), w.word);
+});
+
+test("dastur: har darajada 12 hafta, har haftada yetti test va ikkita unit", () => {
+  const ids = new Set(units.map((u) => u.id)), tests = seedTests().filter((t) => courseId(t.id));
+  assert.equal(tests.length, 6 * (12 * 7 + 1));
+  for (const l of LEVELS) {
+    const weeks = course.weeks.filter((w) => w.level === l);
+    assert.deepEqual(weeks.map((w) => w.n), Array.from({ length: 12 }, (_, i) => i + 1));
+    for (const w of weeks) {
+      const kinds = tests.filter((t) => { const c = courseId(t.id)!; return c.level === l && c.week === w.n; }).map((t) => t.skill);
+      assert.deepEqual([...kinds].sort(), [...SKILLS, "grammar"].sort(), `${l} ${w.n}`); // grammatika ikki marta: mavzu va haftalik test
+      assert.ok(w.units.length === 2 && w.units.every((u) => ids.has(u)), `${l} ${w.n}`);
+    }
+  }
+  assert.equal(courseId("t-a1-01-g"), null);
+  assert.equal(courseId("l-a1-new-friend"), null);
+  assert.deepEqual([isFinal("b1-04-q"), isFinal("b1-exam"), isFinal("b1-04-g")], [true, true, false]);
+  assert.deepEqual([nextLevel("A1"), nextLevel("C2")], ["A2", null]);
+});
+
+test("imtihon: har safar 40 ta turli savol, bo'limlari to'g'ri raqamlangan", () => {
+  for (const l of LEVELS) {
+    const t = seedTests().find((x) => x.id === `${l.toLowerCase()}-exam`)!, a = examOf(t.content), b = examOf(t.content);
+    assert.equal(a.questions!.length, 40);
+    assert.equal(new Set(a.questions!.map((q) => `${q.prompt}|${q.options}`)).size, 40, l);
+    assert.notDeepEqual(a.questions!.map((q) => q.prompt), b.questions!.map((q) => q.prompt));
+    assert.equal(a.pick, undefined);
+    assert.deepEqual(a.questions!.flatMap((q, i) => (q.section ? [[i, q.section]] : [])), [[0, "1–24-savollar. To'g'ri javobni tanlang."], [24, "25–40-savollar. Gapga mos so'zni tanlang."]]);
+  }
+  const plain = { questions: [{ prompt: "a", answer: ["b"] }] };
+  assert.deepEqual(examOf(plain), plain);
 });
 
 test("so'zlar ro'yxati turli ko'rinishda o'qiladi", () => {

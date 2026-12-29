@@ -3,7 +3,8 @@ import { BarChart3, ClipboardCheck, Home, Library, MessageCircleQuestion, Trash2
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties } from "react";
 import { applyTheme, inTelegram, refreshPrefs, syncPrefs, tr, usePrefs, wa, type Prefs } from "@/lib/client";
 import { key } from "@/lib/i18n";
-import { Practice, Profile, StudentHome, StudentStats, Welcome } from "./student";
+import { Course, WeekPage } from "./course";
+import { Profile, StudentHome, StudentStats, Welcome } from "./student";
 import { ArchivePage, Assignment, Editor, Group, Groups, NewTest, StudentPage, TeacherHome, TeacherProfile, Tests, type Pupil } from "./teacher";
 import { Guide, UnitPage } from "./units";
 import { Game, UnitHome, Units, Words } from "./words";
@@ -88,7 +89,7 @@ function Main({ role, home, reload }: { role: Role; home: HomeData; reload(): Pr
     unit: <UnitPage id={view.id as string | undefined} level={view.level as Cefr | undefined} />, archive: <ArchivePage />, rating: <RatingPage role={role} unit={view.unit as string | undefined} title={view.title as string | undefined} />,
     editor: <Editor key={String(view.id)} id={String(view.id)} edit={!!view.edit} forStudent={view.forStudent as Pupil | undefined} />, attempt: <Attempt id={id} role={role} />,
   }[view.name] : {
-    home: <StudentHome />, practice: <Practice />, stats: <StudentStats />, chat: <ChatScreen />, profile: <Profile />, rating: <RatingPage role={role} />,
+    home: <StudentHome />, practice: <Course />, week: <WeekPage level={view.level as Cefr} n={view.n as number} />, stats: <StudentStats />, chat: <ChatScreen />, profile: <Profile />, rating: <RatingPage role={role} />,
     units: <Units />, unit: <UnitHome id={String(view.id)} />, words: <Words unit={view.unit as string | undefined} />, game: <Game id={String(view.id)} />, attempt: <Attempt id={id} role={role} />,
   }[view.name];
   const now = TABS[role].findIndex(([n]) => n === view.name);

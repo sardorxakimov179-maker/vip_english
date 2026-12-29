@@ -1,18 +1,18 @@
 "use client";
-import { Check, Flame, Languages, Trophy } from "lucide-react";
+import { Check, Flame, Languages, Lock, Trophy } from "lucide-react";
 import { useEffect, useState } from "react";
-import { SKILL, SKILL_LIST, api, remember, tr, when } from "@/lib/client";
+import { SKILL, api, remember, tr, when } from "@/lib/client";
 import { LEVELS, LEVEL_INFO, isLevel, type Cefr } from "@/lib/levels";
 import type { Skill } from "@/lib/types";
-import { LevelCard, Mascot, Meter, confetti, levelColor } from "./fx";
+import { Mascot, Meter, confetti, levelColor } from "./fx";
 import { LangPick, Settings, ThemeButton, ThemePick } from "./settings";
-import { Item, LevelChips, Score, SkillTile, Slide, Stats, Steps, setKept, steps, useData, useKept, useRefresh, useRun, useShell } from "./ui";
+import { Item, Score, SkillTile, Stats, Steps, setKept, steps, useData, useRefresh, useRun, useShell } from "./ui";
 
 interface Homework { id: number; test_id: string; due_at: string; note: string; title: string; skill: Skill; minutes: number; attempt_id: number | null; status: string | null; band: number; correct: number; total: number }
 const first = (name: string) => name.split(" ")[0];
 
 /** Yangi daraja eslab qolinadi, Mashqlar va So'zlar ham shu darajadan ochiladi */
-function noteLevel(userId: string | undefined, to: Cefr) {
+export function noteLevel(userId: string | undefined, to: Cefr) {
   const old = remember(`vip-level-${userId}`, to);
   if (old !== to) { setKept("practice-level", to); setKept("units-level", to); }
   return old;
@@ -28,7 +28,7 @@ export function Welcome({ me, onDone }: { me: { id: string; name: string }; onDo
   return <>
     <div className="welcome"><Mascot size={128} /><div className="tight"><h1>{tr("Salom, {name}!", { name: first(me.name) })}</h1><p className="mute">{tr("VIP English'ga xush kelibsiz.")}</p></div></div>
     <div className="stack"><LangPick /><ThemePick /></div>
-    <section className="stack"><div className="tight"><h2>{tr("Darajangizni tanlang")}</h2><p className="small mute">{tr("Mashq va so'zlar shunga qarab beriladi. Bilmasangiz, A1 ni tanlang, keyin Profil'da o'zgartirasiz.")}</p></div>
+    <section className="stack"><div className="tight"><h2>{tr("Darajangizni tanlang")}</h2><p className="small mute">{tr("Har darajada 12 haftalik dastur bor. Ikkilansangiz, pastrog'ini tanlang: imtihondan o'tib, keyingisiga chiqasiz.")}</p></div>
       <div className="list" aria-busy={busy}>{LEVELS.map((l) => <Item key={l} lead={<b className="lv" style={levelColor(l)}>{l}</b>} title={tr(LEVEL_INFO[l].name)} sub={tr(LEVEL_INFO[l].about)}
         onClick={() => run(async () => { await change(l); await onDone(); })} />)}</div></section>
   </>;
@@ -57,23 +57,19 @@ export function StudentHome() {
       {!data.groups.length && <Join onDone={reload} />}
       {next ? (
         <section className="hero">
-          <div className="row"><SkillTile skill={next.skill} /><div className="tight"><span className="small mute">{tr("Uyga vazifa, {skill}", { skill: SKILL[next.skill] })}</span><h2>{next.title}</h2></div></div>
+          <div className="row"><SkillTile skill={next.skill} /><div className="tight"><span className="small mute">{tr("Uyga vazifa, {skill}", { skill: SKILL[next.skill] })}</span><h2>{tr(next.title)}</h2></div></div>
           {next.note && <Steps note={next.note} />}
           <p className="small mute">{tr(late(next) ? "Muddati o'tgan: {due}. Taxminan {n} daqiqa." : "Muddati: {due}. Taxminan {n} daqiqa.", { due: when(next.due_at), n: next.minutes })}</p>
           <button className="btn full" disabled={busy} onClick={() => start(next.test_id, next.id)}>{next.status ? tr("Davom ettirish") : tr("Boshlash")}</button>
         </section>
-      ) : (
-        <section className="hero">
-          <div className="tight"><h2>{tr("Uyga vazifa yo'q")}</h2><p className="mute">{tr("Bo'sh vaqtda qo'shimcha mashq ishlang.")}</p></div>
-          <button className="btn full" onClick={() => tab("practice")}>{tr("Mashq tanlash")}</button>
-        </section>
-      )}
+      ) : null}
+      <CourseHero c={data.course} main={!next} />
       <section className="stack"><div className="row between"><h2>{tr("Bugungi reja")}</h2><span className={`tag num${all ? " good" : ""}`}>{all ? tr("Bajarildi") : `${did}/${plan.length}`}</span></div>
         <Meter value={(did / plan.length) * 100} color={all ? "var(--good)" : undefined} />
         <div className="list">
           <PlanItem done={plan[0]} icon={<span className="tile" style={{ background: "var(--main)" }} aria-hidden><Languages size={20} /></span>} title={tr("{n} ta so'z", { n: data.plan.wordsGoal })} sub={tr("{n}/{total} takrorlandi", { n: data.plan.words, total: data.plan.wordsGoal })} onClick={() => go({ name: "words" })} />
-          {plan.length > 1 && <PlanItem done={data.plan.practiced} icon={<SkillTile skill={data.plan.test?.skill ?? "reading"} />} title={data.plan.practiced ? tr("Bitta mashq") : data.plan.test.title}
-            sub={data.plan.practiced ? tr("Bugun bajarildi") : `${SKILL[data.plan.test.skill as Skill]}, ${tr("{n} daqiqa", { n: data.plan.test.minutes })}`} onClick={() => (data.plan.practiced ? tab("practice") : start(data.plan.test.id))} />}
+          {plan.length > 1 && <PlanItem done={data.plan.practiced} icon={<SkillTile skill={data.plan.test?.skill ?? "reading"} />} title={data.plan.practiced ? tr("Bitta mashq") : tr(data.plan.test.title)}
+            sub={data.plan.practiced ? tr("Bugun bajarildi") : [data.plan.test.week && tr("{n}-hafta", { n: data.plan.test.week }), SKILL[data.plan.test.skill as Skill], tr("{n} daqiqa", { n: data.plan.test.minutes })].filter(Boolean).join(", ")} onClick={() => (data.plan.practiced ? tab("practice") : start(data.plan.test.id))} />}
           <PlanItem tag={data.rating.place ? tr("{place}-o'rin", { place: data.rating.place }) : tr("Ko'rish")} icon={<span className="tile" style={{ background: "var(--gold)", color: "#151b2c" }} aria-hidden><Trophy size={20} /></span>} title={tr("Haftalik reyting")}
             sub={data.rating.place ? tr("{n} ta so'z, {total} ta o'quvchi ichida", { n: data.rating.score, total: data.rating.total }) : tr("60 soniyalik so'z o'yini")} onClick={() => go({ name: "rating" })} />
         </div></section>
@@ -85,6 +81,18 @@ export function StudentHome() {
         <Item skill={h.skill} title={h.title} right={<Score a={h} />} onClick={() => go({ name: "attempt", id: h.attempt_id })} /></HwRow>)}</div></section>}
     </>
   );
+}
+
+interface HomeCourse { level: Cefr; done: number; total: number; weeks: number; week: { n: number; title: string; done: number; total: number } | null; exam: { passed: boolean } | null }
+/** Dasturda qayerga kelgani. Uyga vazifa bo'lsa, u asosiy bo'lib turadi, dastur esa ixchamroq ko'rinadi. */
+function CourseHero({ c, main }: { c: HomeCourse; main: boolean }) {
+  const { go, tab } = useShell(), w = c.week;
+  return <section className={main ? "hero" : "card stack"}>
+    <div className="tight"><span className="small mute">{w ? tr("{level}, {n}-hafta", { level: c.level, n: w.n }) : tr("{level} dasturi tugadi", { level: c.level })}</span><h2>{w ? tr(w.title) : c.exam?.passed ? tr("Hamma ish bajarilgan. Zo'r!") : tr("Endi imtihon topshiring")}</h2></div>
+    <Meter value={w ? (w.done / w.total) * 100 : 100} color="var(--gold)" />
+    {w && <p className="small mute num">{tr("Bu haftada {n}/{total}, darajada {done}/{all} ish bajarilgan", { n: w.done, total: w.total, done: c.done, all: c.total })}</p>}
+    <button className={`btn full${main ? "" : " soft"}`} onClick={() => (w ? go({ name: "week", level: c.level, n: w.n }) : tab("practice"))}>{w ? (w.done ? tr("Davom ettirish") : tr("Haftani boshlash")) : tr("Dasturni ochish")}</button>
+  </section>;
 }
 
 /** Vazifa va uning ostida ochiladigan ro'yxat: test topshirilgach ham qolgan ishlar ko'rinib turadi */
@@ -109,43 +117,12 @@ function Join({ onDone }: { onDone(): void }) {
   );
 }
 
-interface TestRow { id: string; title: string; skill: Skill; cefr: Cefr; percent: number | null; level: string; minutes: number; source: string; questions: number; best: number | null; tries: number }
-/** Ko'rilayotgan daraja o'quvchinikimi. Boshqa daraja bo'lsa, shu yerning o'zida unga o'tadi. */
-export function OwnLevel({ level, own, userId, onDone }: { level: Cefr; own?: Cefr | null; userId: string; onDone(): Promise<unknown> }) {
+/** Ko'rilayotgan daraja o'quvchinikimi. Ochilgan boshqa darajaga shu yerning o'zida o'tadi, yuqorisi esa imtihondan keyin ochiladi. */
+export function OwnLevel({ level, own, top, userId, onDone }: { level: Cefr; own?: Cefr | null; top?: Cefr | null; userId: string; onDone(): Promise<unknown> }) {
   const change = useLevel(userId), [busy, run] = useRun();
+  if (LEVELS.indexOf(level) > LEVELS.indexOf(top ?? own ?? "A1")) return <span className="tag"><Lock size={14} aria-hidden />{tr("Yopiq")}</span>;
   return level === own ? <span className="tag">{tr("Darajangiz")}</span>
     : <button className="btn sm" disabled={busy} aria-label={tr("{level} darajasiga o'tish", { level })} onClick={() => run(async () => { await change(level, own); await onDone(); })}>{tr("O'tish")}</button>;
-}
-
-export function Practice() {
-  const { go } = useShell();
-  const { data, fallback } = useData<TestRow[]>("tests", {}, true);
-  const home = useData("home", {}, true);
-  const [picked, setLevel] = useKept<Cefr | undefined>("practice-level", undefined);
-  const [skill, setSkill] = useKept<Skill | "all">("practice-skill", "all");
-  const [busy, run] = useRun();
-  if (!home.data) return home.fallback;
-  const level: Cefr = picked ?? home.data.level ?? "A1", kinds = ["all", ...SKILL_LIST] as const;
-  const mine = data?.filter((t) => t.cefr === level) ?? [], did = mine.filter((t) => t.tries).length;
-  return (
-    <>
-      <div className="tight"><h1>{tr("Mashqlar")}</h1><p className="mute">{tr("Istagan testni tanlang. Qayta ishlash ham mumkin.")}</p></div>
-      <div className="pair">
-        <button className="card" onClick={() => go({ name: "units" })}><span className="tile" style={{ background: "var(--main)" }} aria-hidden><Languages size={20} /></span><h3>{tr("So'zlar va o'yin")}</h3></button>
-        <button className="card" onClick={() => go({ name: "rating" })}><span className="tile" style={{ background: "var(--gold)", color: "#151b2c" }} aria-hidden><Trophy size={20} /></span><h3>{tr("Haftalik reyting")}</h3></button>
-      </div>
-      <div className="stack"><LevelChips value={level} onChange={setLevel} />
-        <LevelCard level={level} value={mine.length ? (did / mine.length) * 100 : 0} note={tr("{n}/{total} test ishlangan", { n: did, total: mine.length })}><OwnLevel level={level} own={home.data.level} userId={home.data.me.id} onDone={home.reload} /></LevelCard>
-        <div className="chips">{kinds.map((s) => <button key={s} className="chip" aria-pressed={skill === s} onClick={() => setSkill(s)}>{s === "all" ? tr("Hammasi") : SKILL[s]}</button>)}</div></div>
-      <Slide at={LEVELS.indexOf(level) * 10 + kinds.indexOf(skill)}>{!data ? fallback : SKILL_LIST.filter((s) => skill === "all" || s === skill).map((s) => {
-        const list = mine.filter((t) => t.skill === s);
-        return <section key={s} className="stack"><h2>{SKILL[s]}</h2>{list.length ? <div className="list" aria-busy={busy}>{list.map((t) =>
-          <Item key={t.id} skill={t.skill} title={t.title} sub={[tr(t.level), t.questions && s !== "writing" ? tr("{n} savol", { n: t.questions }) : "", tr("{n} daqiqa", { n: t.minutes })].filter(Boolean).join(", ")}
-            right={t.percent != null ? <span className="tag good num">{t.percent}%</span> : t.best != null ? <span className="tag good num">Band {t.best.toFixed(1)}</span> : t.tries ? <span className="tag warn">{tr("Tekshirilmoqda")}</span> : null}
-            onClick={() => run(async () => go({ name: "attempt", id: (await api("start", { testId: t.id })).id }))} />)}</div> : <p className="card mute">{tr("Bu bo'limda hali test yo'q.")}</p>}</section>;
-      })}</Slide>
-    </>
-  );
 }
 
 export function StudentStats() {
@@ -165,8 +142,8 @@ export function Profile() {
       <Settings />
       <label className="field">{tr("Darajangiz")}
         <select value={data.level ?? ""} disabled={busy} onChange={(e) => run(async () => { await change(e.target.value as Cefr, data.level); await reload(); })}>
-          <option value="" disabled>{tr("Tanlang")}</option>{LEVELS.map((l) => <option key={l} value={l}>{l}, {tr(LEVEL_INFO[l].name)}</option>)}
-        </select></label>
+          <option value="" disabled>{tr("Tanlang")}</option>{LEVELS.map((l) => <option key={l} value={l} disabled={!!data.top && LEVELS.indexOf(l) > LEVELS.indexOf(data.top)}>{l}, {tr(LEVEL_INFO[l].name)}</option>)}
+        </select><small>{tr("Yuqori darajaga Mashqlar bo'limidagi imtihondan o'tib chiqiladi yoki o'qituvchi o'tkazadi.")}</small></label>
       <label className="field">{tr("Maqsadingiz (IELTS band)")}
         <select value={data.target ?? ""} disabled={busy} onChange={(e) => run(async () => { await api("target", { band: Number(e.target.value) }); await reload(); toast(tr("Maqsad saqlandi.")); })}>
           <option value="" disabled>{tr("Tanlang")}</option>{[4, 4.5, 5, 5.5, 6, 6.5, 7, 7.5, 8, 8.5, 9].map((b) => <option key={b} value={b}>{b.toFixed(1)}</option>)}

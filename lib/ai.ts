@@ -56,7 +56,7 @@ const SAFE = "Learners may be teenagers: keep all content suitable for ages 13+.
 
 const testSchema = obj({
   title: str, minutes: num,
-  passage: { type: "string", description: "Reading passage. Empty string if not a reading test." },
+  passage: { type: "string", description: "Reading passage, or the grammar rule for a grammar test. Empty string otherwise." },
   prompt: { type: "string", description: "Writing task text. Empty string if not writing." },
   cue: { type: "string", description: "Speaking Part 2 cue card. Empty string otherwise." },
   questions: arr(obj({
@@ -81,6 +81,8 @@ const kind = (skill: Skill, l: Cefr) => ({
   reading: `a reading test: an original passage (${SIZE[l].passage}) and ${SIZE[l].questions} questions mixing True/False${l === "A1" ? "" : "/Not Given"}, multiple choice and one-word gap fill (gap written as ____)`,
   listening: "",
   writing: `one original writing task in \`prompt\` asking for at least ${SIZE[l].words} words${l === "A1" || l === "A2" ? ", with 3-5 simple guiding bullet points" : ""}; \`questions\` must be empty`,
+  grammar: `a grammar exercise: ${l === "A1" || l === "A2" ? "12" : "14"} questions mixing 3-option multiple choice and gap fill (gap written as ___, the base verb in brackets where needed); put a short explanation of the rule in simple Uzbek (Latin) with English examples in \`passage\``,
+  vocabulary: "a vocabulary exercise: 14 questions, sentences with a gap (___) and 4 options, then definitions the learner answers with one typed word",
   speaking: "a speaking set of 4 questions in `questions` (options and answer empty); use `cue` only if the teacher asks for a Part 2 card",
 })[skill];
 
@@ -92,7 +94,7 @@ export async function makeTest(o: { skill: Skill; mode: "topic" | "import" | "mi
     mistakes: `Create ${kind(o.skill, o.level)}. It must train the weaknesses shown in the student's mistakes below, using a new topic.`,
   }[o.mode];
   return withQuota(async () => {
-    const r = await json<RawTest>(`You are an expert IELTS teacher writing for Uzbek learners. ${task} Target CEFR level: ${o.level}; vocabulary and grammar must not go above it. Every answer must be provable from the passage and unambiguous. ${SAFE}`,
+    const r = await json<RawTest>(`You are an expert IELTS teacher writing for Uzbek learners. ${task} Target CEFR level: ${o.level}; vocabulary and grammar must not go above it. Every answer must be unambiguous and, in a reading test, provable from the passage. ${SAFE}`,
       `<data>${o.text}</data>`, testSchema);
     const content: TestContent = {
       passage: r.passage || undefined, prompt: r.prompt || undefined, cue: r.cue || undefined,

@@ -2,6 +2,7 @@ import { appUrl, fail, teacherIds } from "@/lib/auth";
 import { fmtDate, html, notifyAll } from "@/lib/bot";
 import { purgeOld } from "@/lib/clean";
 import { q } from "@/lib/db";
+import { say } from "@/lib/i18n";
 import { announceWeek } from "@/lib/rating";
 
 export const maxDuration = 60;
@@ -17,7 +18,7 @@ export async function GET(req: Request) {
     for (const a of due) {
       const ids = await q(`select u.id from users u where (u.id=$1 or u.id in (select user_id from members where group_id=$2))
         and not exists(select 1 from attempts where user_id=u.id and assignment_id=$3 and status<>'in_progress')`, [a.user_id, a.group_id, a.id]);
-      await notifyAll(ids.map((r) => r.id), (lang) => html(lang, "⏰ <b>Eslatma</b>\n“{title}” vazifasini {due} gacha topshiring.", { title: a.title, due: fmtDate(a.due_at, lang) }), appUrl(req));
+      await notifyAll(ids.map((r) => r.id), (lang) => html(lang, "⏰ <b>Eslatma</b>\n“{title}” vazifasini {due} gacha topshiring.", { title: say(lang, a.title), due: fmtDate(a.due_at, lang) }), appUrl(req));
     }
     await announceWeek(teacherIds(), appUrl(req));
     // Baza to'lib qolmasligi uchun tekshirilgan eski ovozlar o'chiriladi

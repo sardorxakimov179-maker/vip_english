@@ -1,7 +1,7 @@
 import { AppError } from "./db";
 import type { Question, Skill, TestContent } from "./types";
 
-export const SKILLS: Skill[] = ["listening", "reading", "writing", "speaking"];
+export const SKILLS: Skill[] = ["listening", "reading", "writing", "speaking", "grammar", "vocabulary"];
 const text = (v: unknown, max: number) => (typeof v === "string" ? v.trim().slice(0, max) : "");
 const list = (v: unknown) => (Array.isArray(v) ? v : []);
 
@@ -12,8 +12,8 @@ export function cleanContent(skill: Skill, raw: TestContent, strict: boolean): T
   if (skill === "writing") {
     const prompt = text(raw.prompt, 5000);
     need(prompt, "Writing topshirig'i matnini yozing.");
-    const min = Number(raw.minWords);
-    return { prompt, task: raw.task === 1 ? 1 : 2, minWords: min > 0 && min <= 1000 ? Math.round(min) : 250, tips, ...(raw.table ? { table: raw.table } : {}) };
+    const min = Number(raw.minWords), model = text(raw.model, 5000);
+    return { prompt, task: raw.task === 1 ? 1 : 2, minWords: min > 0 && min <= 1000 ? Math.round(min) : 250, tips, ...(raw.table ? { table: raw.table } : {}), ...(model ? { model } : {}) };
   }
   const questions = list(raw.questions).slice(0, 60).map((x, i): Question => {
     const prompt = text(x?.prompt, 1000);
@@ -33,14 +33,14 @@ export function cleanContent(skill: Skill, raw: TestContent, strict: boolean): T
   });
   need(questions.length, "Kamida bitta savol qo'shing.");
   if (skill === "speaking") return { questions, tips, cue: text(raw.cue, 2000) || undefined, part: raw.part };
-  const passage = text(raw.passage, 20000), audio = text(raw.audio, 200);
+  const passage = text(raw.passage, 20000), audio = text(raw.audio, 200), passageEn = skill === "grammar" ? text(raw.passageEn, 20000) : "";
   if (skill === "reading") need(passage, "Reading matnini kiriting.");
   if (skill === "listening") need(audio, "Listening uchun audio fayl yuklang.");
-  return { questions, tips, ...(passage ? { passage } : {}), ...(skill === "listening" && /^\/audio\/[\w-]+\.mp3$|^db$/.test(audio) ? { audio } : {}), ...(raw.transcript ? { transcript: text(raw.transcript, 20000) } : {}) };
+  return { questions, tips, ...(passage ? { passage } : {}), ...(passageEn ? { passageEn } : {}), ...(skill === "listening" && /^\/audio\/[\w-]+\.mp3$|^db$/.test(audio) ? { audio } : {}), ...(raw.transcript ? { transcript: text(raw.transcript, 20000) } : {}) };
 }
 
-/** O'quvchiga test topshirilmasdan oldin javoblar va audio matni yuborilmaydi. */
+/** O'quvchiga test topshirilmasdan oldin javoblar, audio matni va namuna yuborilmaydi. */
 export function hideAnswers(c: TestContent): TestContent {
-  const { transcript: _t, ...rest } = c;
+  const { transcript: _t, model: _m, ...rest } = c;
   return { ...rest, questions: c.questions?.map(({ answer: _a, explain: _e, ...x }) => x) };
 }

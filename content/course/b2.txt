@@ -1,5 +1,5 @@
 # 1 | Harakat va erkinlik | Movement and freedom
-@G Shart gaplarning boshqa turlari
+@G Shart gaplarning boshqa turlari | Other kinds of conditionals
 Aralash shart: o'tmishdagi sabab, hozirgi natija.
 If + Past Perfect, would + fe'l: If I had taken that job, I would be in Canada now.
 Aksincha, doimiy holat va o'tmishdagi natija:
@@ -155,7 +155,7 @@ rebel|isyonchi|He was a rebel at school.
 ordinary|oddiy|It was just an ordinary day.
 
 # 2 | Ertangi dasturxon | Tomorrow's food
-@G Kelajakning murakkab shakllari
+@G Kelajakning murakkab shakllari | Complex future forms
 Future Continuous (will be doing): kelajakda aniq bir paytda davom etayotgan ish.
 This time tomorrow I'll be flying to Rome.
 
@@ -311,7 +311,7 @@ steep|tik, keskin|There was a steep rise in prices.
 sceptical|shubha bilan qaraydigan|I am sceptical about his promises.
 
 # 3 | Ong va xotira | Mind and memory
-@G Aytishlaricha: is said to, is believed to have
+@G Aytishlaricha: is said to, is believed to have | Reporting what people say: is said to, is believed to have
 Yangilik va ilmiy matnda “odamlar shunday deydi” ma'nosi ikki xil beriladi:
 
 It + passive + that: It is said that he is very rich.
@@ -467,7 +467,7 @@ permission|ruxsat|You need permission to take photos.
 objective|xolis; maqsad|A journalist should be objective.
 
 # 4 | Tana va ishonch | Body and belief
-@G O'tmish haqida modal fe'llar
+@G O'tmish haqida modal fe'llar | Modal verbs about the past
 should have done: qilish kerak edi (afsus yoki tanbeh). You should have told me.
 could have done: imkoni bor edi, lekin bo'lmadi. We could have won.
 needn't have done: qilingan, lekin keraksiz edi. You needn't have cooked. We've eaten.
@@ -617,7 +617,7 @@ obstacle|to'siq|Money is the main obstacle.
 reassure|tinchlantirmoq|The nurse tried to reassure the patient.
 
 # 5 | Tillar va ovoz | Languages and sound
-@G Ravishdosh oborotlar (Participle clauses)
+@G Ravishdosh oborotlar (Participle clauses) | Participle clauses
 Ikki gapning egasi bir xil bo'lsa, birini qisqartirish mumkin.
 
 -ing: bir vaqtda yoki sabab. Walking home, I met Ali. (Uyga ketayotib)
@@ -782,7 +782,7 @@ monument|yodgorlik|They built a monument to the soldiers.
 associate|bog'lamoq (xayolan)|I associate this smell with my childhood.
 
 # 6 | Navbat va sabr | Queues and patience
-@G Gapni yetkazuvchi fe'llar: deny, urge, accuse
+@G Gapni yetkazuvchi fe'llar: deny, urge, accuse | Reporting verbs: deny, urge, accuse
 say va tell o'rniga aniqroq fe'l ishlatilsa, nutq boyiydi. Har birining o'z qolipi bor.
 
 fe'l + to do: offer, refuse, promise, agree, threaten. He refused to pay.
@@ -927,7 +927,7 @@ sigh|xo'rsinmoq|She gave a deep sigh.
 remark|gap, izoh|It was an unkind remark.
 
 # 7 | Kundalik narsalar tarixi | The history of ordinary things
-@G Nisbiy gaplar: predlog va miqdor bilan
+@G Nisbiy gaplar: predlog va miqdor bilan | Relative clauses with prepositions and quantities
 Rasmiy uslubda predlog which yoki whom oldiga o'tadi:
 the house in which he was born (og'zaki: the house he was born in)
 the person to whom I wrote (og'zaki: the person I wrote to)
@@ -1094,7 +1094,7 @@ era|davr, era|It was the beginning of a new era.
 abolish|bekor qilmoq (qonunni)|The king agreed to abolish the tax.
 
 # 8 | Tabiatni tiklash | Bringing nature back
-@G Artikllar va otlar: nozik joylari
+@G Artikllar va otlar: nozik joylari | Articles and nouns: the finer points
 the + sifat = odamlar guruhi: the rich, the unemployed, the elderly (fe'l ko'plikda: The rich are…).
 
 Muassasalar: go to school, be in hospital, in prison (o'z maqsadida). Bino sifatida: go to the school to meet a teacher.
@@ -1244,7 +1244,7 @@ roughly|taxminan (so'zlashuvda)|There were roughly fifty people there.
 interfere|aralashmoq, xalaqit bermoq|Don't interfere in other people's business.
 
 # 9 | Diqqat bozori | The market for attention
-@G Ta'kidlash: It is … that, What …, do/did
+@G Ta'kidlash: It is … that, What …, do/did | Emphasis: It is … that, What …, do/did
 Gapning muhim qismini ajratib ko'rsatish uchun:
 
 It is/was + ta'kid + that/who: It was Anna who called me. (aynan Anna)
@@ -1409,7 +1409,7 @@ presumably|ehtimol, taxminimcha|Presumably, he will call us later.
 in other words|boshqacha aytganda|In other words, we lost.
 
 # 10 | Baland binolar | Tall buildings
-@G Insholar uchun bog'lovchilar
+@G Insholar uchun bog'lovchilar | Linking words for essays
 Qo'shimcha fikr: moreover, furthermore, in addition (nuqtadan keyin, vergul bilan). The flat is small. Moreover, it is noisy.
 besides + ot yoki -ing: Besides being small, it is noisy.
 
@@ -1568,7 +1568,7 @@ remarkable|diqqatga sazovor|She has a remarkable memory.
 barely|zo'rg'a|I could barely hear him.
 
 # 11 | Mahorat siri | The secret of skill
-@G Qiyoslashning murakkab shakllari
+@G Qiyoslashning murakkab shakllari | Complex comparisons
 the + qiyosiy, the + qiyosiy: The more you practise, the better you get. (qancha ko'p…, shuncha…)
 
 Farqni kuchaytirish: far, much, a lot, considerably + qiyosiy (far better). Ozgina farq: slightly, a little, a bit.
@@ -1733,7 +1733,7 @@ enormous|ulkan|They live in an enormous house.
 tiny|mitti|There was a tiny hole in the bag.
 
 # 12 | Kichik orol, katta g'oya | Small island, big idea
-@G Rasmiy uslub: ot birikmalari
+@G Rasmiy uslub: ot birikmalari | Formal style: noun phrases
 Rasmiy yozuvda fe'l o'rniga ko'pincha ot ishlatiladi (nominalisation):
 Prices rose sharply, and people were worried. → The sharp rise in prices caused concern.
 The government decided to close the school. → The government's decision to close the school…
