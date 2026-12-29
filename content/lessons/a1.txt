@@ -14,6 +14,7 @@ b Men o'qituvchiman. = I am a teacher. + is
 b Ular maktabda emas. = They are not at school. + is
 b U shifokormi? = Is he a doctor? + are
 s O'zingizni tanishtiring: ism, yosh, shahar. | Introduce yourself: name, age, city. => I'm Aziz. I'm fifteen. I'm from Bukhara.
+y 11FZFgOBXlw | Dars 1 - To be fe'li - Ingliz tili grammatikasi | Jamshid Akhmadaliev | uz
 @a1-02-g
 H Do'stingiz maqtandi: “Menda yangi telefon bor!” Inglizcha qanday bo'ladi? | Your friend has a new phone. How do they say it?
 > I have got a new phone. | I has got a new phone. | I am got a new phone. ~ I bilan have got keladi. | We use have got with I.
@@ -33,6 +34,7 @@ b Mening ikkita opam bor. = I have got two sisters. + has
 b Unda velosiped yo'q. = He hasn't got a bike. + haven't
 b Bu uning (qiz) sumkasi. = This is her bag. + his
 s Oilangizda kimlar bor? | Who is in your family? => I've got a mother, a father and two brothers. My brother has got a cat.
+y ll_A1YOXn-I | Dars 2 - To have fe'li - Ingliz tili grammatikasi | Jamshid Akhmadaliev | uz
 @a1-03-g
 H Mehmonxonaga keldingiz. Xonada karavot bor. Qanday aytasiz? | You are in a hotel. There's a bed in the room. What do you say?
 > There is a bed. | There are a bed. | It has bed. ~ Bitta narsa uchun there is. | Use there is for one thing.
@@ -50,6 +52,7 @@ b Xonada divan bor. = There is a sofa in the room. + are
 b Ko'chada mashinalar yo'q. = There aren't any cars in the street. + isn't
 b Oshxonada stol bormi? = Is there a table in the kitchen? + are
 s Xonangizda nimalar bor? | What is there in your room? => There is a bed and a desk. There are two windows.
+y 8OvtxhXzxyQ | Ingliz tilini 0 dan o`rganish 8-dars There is there are uzbek tilida | ENGLISH FOCUS | uz
 @a1-04-g
 H Har kuni choy ichasiz. Do'stingizga qanday aytasiz? | You have tea every day. What do you tell a friend?
 > I drink tea every day. | I drinks tea every day. | I am drink tea every day. ~ I bilan fe'l o'zgarmaydi. | With I the verb does not change.
@@ -67,6 +70,7 @@ b Otam bankda ishlaydi. = My father works in a bank. + work
 b Men sut ichmayman. = I don't drink milk. + doesn't
 b U futbol o'ynaydimi? = Does he play football? + plays, do
 s Har kuni ertalab nima qilasiz? | What do you do every morning? => I get up at seven. I drink tea. My mother makes breakfast.
+y oMxv_rM6TNI | Dars 3 - Present Simple - Ingliz tili grammatikasi | Jamshid Akhmadaliev | uz
 @a1-05-g
 H Do'stingiz har doim kechikadi. U haqida nima deysiz? | Your friend is late every time. What do you say?
 > He is always late. | He always is late. | He is late always. ~ is dan keyin always turadi. | always comes after is.
@@ -84,6 +88,7 @@ b Men odatda yettida turaman. = I usually get up at seven. + on
 b U hech qachon kechikmaydi. = She is never late. + not
 b Dushanba kuni maktabga boramiz. = We go to school on Monday. + in
 s Dam olish kuni odatda nima qilasiz? | What do you usually do at the weekend? => I usually get up late. I often play football. I never do homework on Sunday.
+y voQLMgJE-QE | Adverbs of Frequency - 6 Minute Grammar | BBC Learning English | en
 @a1-06-g
 H Robotingiz bor. U suza oladi, lekin pishira olmaydi. Qaysi gap to'g'ri? | Your robot swims but it doesn't cook. Which one is right?
 > It can swim, but it can't cook. | It cans swim, but it can't cook. | It can swims, but it doesn't can cook. ~ can hech qachon o'zgarmaydi. | can never changes.
@@ -100,6 +105,7 @@ b Men ingliz tilida gapira olaman. = I can speak English. + speaks
 b U velosiped haydashni bilmaydi. = She can't ride a bike. + doesn't
 b Eshikni ochmang! = Don't open the door! + not
 s Nimalar qo'lingizdan keladi? Nima kelmaydi? | What can and can't you do? => I can swim and I can cook rice. I can't drive a car.
+y U7IF_Y52rp4 | Modal verbs: Can vs Able to (INGLIZ TILIDA MODAL FE'LLAR) | Leap English: Online Academy | uz
 @a1-07-g
 H Telefon jiringladi: “Nima qilyapsan?” Hozir kitob o'qiyapsiz. | The phone rings: “What are you doing?” You have a book in your hands.
 > I am reading. | I read. | I reading. ~ Ayni hozir: am + reading. | Right now: am + reading.
@@ -116,6 +122,7 @@ b Ular hozir futbol o'ynayapti. = They are playing football now. / They are now 
 b Men uxlayotganim yo'q. = I am not sleeping. + don't
 b Nima qilyapsiz? = What are you doing? + do
 s Atrofga qarang. Kim nima qilyapti? | Look around. Who is doing what? => I am sitting. My mother is cooking. My sister is watching TV.
+y b0BzFng4MqU | Present Continuous - Hozirgi Davomli Zamon - Ingliz Tili darslari | Mr. Abdullayev | uz
 @a1-08-g
 H Muzlatgich bo'sh: sut yo'q! Oyingizga nima deysiz? | The fridge is empty. No milk! What do you tell your mum?
 > We haven't got any milk. | We haven't got some milk. | We haven't got a milk. ~ Inkor gapda any keladi. | Use any in negatives.
@@ -132,6 +139,7 @@ b Bizda ozgina sut bor. = We have got some milk. + any
 b Pul yo'q. = There isn't any money. + some
 b Nechta tuxum kerak? = How many eggs do we need? + much
 s Muzlatgichingizda nima bor, nima yo'q? | What is and isn't in your fridge? => There is some milk and there are a lot of eggs. There isn't any juice.
+y DnsOm1WZX2o | Stage 1: 5-dars. Daraja miqdor. Oson ingliz tili. | PROFI EDUCATION | uz
 @a1-09-g
 H O'qituvchi so'radi: “Kecha qayerda edingiz?” Siz uyda edingiz. | Your teacher asks where you were yesterday. You were at home.
 > I was at home. | I am at home. | I were at home. ~ I bilan o'tgan zamonda was. | In the past, use was with I.
@@ -148,6 +156,7 @@ b Kecha havo issiq edi. = It was hot yesterday. + were
 b Ular uyda emasdi. = They weren't at home. + wasn't
 b Kecha qayerda edingiz? = Where were you yesterday? + was
 s Kecha soat sakkizda qayerda edingiz? | Where were you at eight yesterday? => I was at home. My parents were in the kitchen. It was quiet.
+y lBT0dun2LK8 | Verb BE in the Past: WAS, WERE - Easy English Grammar for Beginners (A1) | English with Jennifer | en
 @a1-10-g
 H Kecha ko'chada mashhur futbolchini ko'rdingiz! Do'stingizga nima deysiz? | Yesterday you met a famous footballer! What do you tell your friend?
 > I saw him yesterday! | I see him yesterday! | I did saw him yesterday! ~ see ning o'tgan zamoni saw. | The past of see is saw.
@@ -163,6 +172,7 @@ b Kecha kino ko'rdik. = We watched a film yesterday. + watch
 b U menga yozmadi. = She didn't write to me. + wrote
 b Nima yeding? = What did you eat? + ate
 s Kecha nima qildingiz? | What did you do yesterday? => I went to school. I had lunch at home. In the evening I watched a film.
+y wh62gcL5_Cc | Dars 6 - Past Simple - Ingliz tili grammatikasi | Jamshid Akhmadaliev | uz
 @a1-11-g
 H Fil va chumoli. Qaysi gap to'g'ri? | An elephant and an ant. Which sentence is right?
 > An elephant is bigger than an ant. | An elephant is more big than an ant. | An elephant is big than an ant. ~ Qisqa so'z: big, bigger. | A short word: big, bigger.
@@ -179,6 +189,7 @@ b Poyezd avtobusdan tezroq. = The train is faster than the bus. + more
 b Bu eng qiziqarli kitob. = This is the most interesting book. + more
 b Mening telefonim siznikidan yaxshiroq. = My phone is better than yours. + good
 s Ikki do'stingizni solishtiring. | Compare two of your friends. => Ali is taller than Jasur. Jasur is funnier. Ali is the best player in our class.
+y tzqkYdDe8X0 | 13 dars - Comparatives of Adjectives. Sifatlarning qiyosiy darajasi. | IELTS-FOCUS NTM | uz
 @a1-12-g
 H Chiptani oldingiz, sumka tayyor. Ertaga sayohat! Nima deysiz? | You have a ticket and a bag. The trip is tomorrow! What do you say?
 > I am going to travel tomorrow. | I going to travel tomorrow. | I am going travel tomorrow. ~ am + going to + fe'l: uchalasi ham kerak. | You need all three: am + going to + verb.
@@ -196,3 +207,4 @@ b Biz ertaga suzmoqchimiz. = We are going to swim tomorrow. + is
 b U shifokor bo'lmoqchi. = She is going to be a doctor. + are
 b Menga suv bering, iltimos. = I'd like some water, please. + to
 s Bu dam olish kuni nima qilmoqchisiz? | What are you going to do this weekend? => I'm going to visit my grandmother. We're going to cook plov. I'd like to watch a film too.
+y hEcrtl9XiEk | 28-DARS - To be going to (INGLIZ TILIDA TO BE GOING TO) | Leap English: Online Academy | uz

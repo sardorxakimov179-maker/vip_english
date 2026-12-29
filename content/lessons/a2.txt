@@ -13,6 +13,7 @@ b U odatda choy ichadi, lekin hozir kofe ichyapti. = She usually drinks tea, but
 b Bu hafta qattiq o'qiyapman. = I am studying hard this week. + study
 b Nimani xohlaysiz? = What do you want? + are, wanting
 s Odatda nima qilasiz, bugun-chi? | What do you usually do, and today? => I usually go home after school, but today I'm playing football. My friends are waiting for me.
+y 3_-U78SzHVI | Present Simple and Present Continuous - 8-dars - Ingliz tilini 0 dan o'rganish | IBRAT FARZANDLARI | uz
 @a2-02-g
 H Yo'lda ketayotib, birdan yomg'irda qoldingiz. Do'stingizga qanday aytasiz? | On your way home it suddenly started to rain. How do you tell the story?
 > I was walking home when it started to rain. | I walked home when it was starting rain. | I was walk home when it started to rain. ~ Uzun ish: was walking. Qisqasi: started. | The long action: was walking. The short one: started.
@@ -27,6 +28,7 @@ b Men uxlayotganimda telefon jiringladi. = I was sleeping when the phone rang. +
 b Ular o'ynayotgan paytda yomg'ir yog'di. = It rained while they were playing. + was
 b Soat sakkizda nima qilayotgan edingiz? = What were you doing at eight? + did
 s Kecha soat sakkizda nima qilayotgan edingiz? Keyin nima bo'ldi? | What were you doing at eight yesterday? What happened? => I was doing my homework when my friend called me. We talked for an hour.
+y 0vBIxCKZ5RY | Dars 7 - Past Continuous - Ingliz tili grammatikasi | Jamshid Akhmadaliev | uz
 @a2-03-g
 H Futbolkani kiyib ko'rdingiz: boshingizdan ham o'tmayapti! Nima deysiz? | You try on a T-shirt. It won't go over your head! What do you say?
 > It's too small. | It's very small enough. | It's enough small. ~ too: keragidan ortiq, foydalanib bo'lmaydi. | too means more than you want.
@@ -42,6 +44,7 @@ b Bu mashina unisidek tez emas. = This car isn't as fast as that one. + than
 b Suv juda sovuq, suzib bo'lmaydi. = The water is too cold to swim. + enough
 b Vaqtimiz yetarli emas. = We don't have enough time. + too
 s Ikki telefon yoki ikki shaharni solishtiring. | Compare two phones or two cities. => Navoi isn't as big as Tashkent. Tashkent is much noisier. In summer it's too hot there.
+y 5UxMyCxQThE | 'Too', 'very' and 'enough' - 6 Minute Grammar | BBC Learning English | en
 @a2-04-g
 H Do'stingiz so'radi: “Hech tuyada yurganmisan?” Savol inglizcha qanday bo'ladi? | Your friend asks about camels. Which question is right?
 > Have you ever ridden a camel? | Did you ever ridden a camel? | Have you ever rode a camel? ~ Have + you + ever + uchinchi shakl (ridden). | Have + you + ever + third form (ridden).
@@ -57,6 +60,7 @@ b Men hech qachon samolyotda uchmaganman. = I have never flown in a plane. + fle
 b Hech qor ko'rganmisiz? = Have you ever seen snow? + saw
 b U Parijda bo'lgan. = He has been to Paris. + have
 s Hayotingizda nimalar qilgansiz? Nima qilmagansiz? | What have you done in your life? What haven't you done? => I have visited Samarkand and Khiva. I have never seen the sea.
+y Ew9OR6q6GW8 | Present Perfect - 15-dars - Ingliz tilini 0 dan o'rganish | IBRAT FARZANDLARI | uz
 @a2-05-g
 H Oyingiz so'radi: “Uy vazifasi tayyormi?” Siz uni hozirgina tugatdingiz! | Your mum asks about homework. You finished it one minute ago!
 > I've just finished it. | I just have finish it. | I've yet finished it. ~ just: hozirgina. have bilan fe'l orasida turadi. | just goes between have and the verb.
@@ -72,6 +76,7 @@ b Poyezd allaqachon ketgan. = The train has already left. / The train has left a
 b Men uni besh yildan beri bilaman. = I have known her for five years. + since
 b Hali kitobni o'qimadim. = I haven't read the book yet. / I haven't yet read the book. + already
 s Bugun nima qilib bo'ldingiz? Nima hali qolgan? | What have you already done today? What's left? => I've already had breakfast. I've just cleaned my room. I haven't done my homework yet.
+y 8_nhtAwI0dA | The present perfect with 'just', 'already' and 'yet' - 6 Minute Grammar | BBC Learning English | en
 @a2-06-g
 H Eshik taqilladi. Hozirgina o'rningizdan turdingiz va aytdingiz: | Someone knocks at the door. You jump up and say:
 > I'll open it! | I'm going to open it! | I open it! ~ Hozirgina qaror qildingiz: will. | You decided right now: will.
@@ -87,6 +92,7 @@ b Men senga yordam beraman. = I will help you. + to
 b Bulutlarni qara, yomg'ir yog'adi. = Look at the clouds, it's going to rain. + will
 b Ertaga soat beshda uchrashamiz. = We are meeting tomorrow at five. / We are meeting at five tomorrow. + will
 s Ertangi rejangiz qanday? O'n yildan keyin nima bo'ladi? | What's your plan for tomorrow? And in ten years? => Tomorrow I'm meeting my cousin at three. We're going to play chess. I think I'll live in Tashkent in ten years.
+y vqGkRqXXzN4 | Dars 13 - Kelajak uchun ishlatiladigan fe'llar - Ingliz tili grammatikasi | Jamshid Akhmadaliev | uz
 @a2-07-g
 H Belgida “O'tlarga bosmang!” deyilgan. Inglizcha qanday? | A sign says the grass is not for walking on. Which is right?
 > You mustn't walk on the grass. | You don't have to walk on the grass. | You mustn't to walk on the grass. ~ mustn't: mumkin emas. don't have to: shart emas. | mustn't: it's not allowed. don't have to: you're free to choose.
@@ -103,6 +109,7 @@ b Ko'proq dam olishing kerak. = You should rest more. + to
 b Yakshanba kuni erta turishim shart emas. = I don't have to get up early on Sunday. + mustn't
 b Kasalxonada chekish mumkin emas. = You mustn't smoke in a hospital. + don't
 s Sinfingizda qanday qoidalar bor? | What are the rules in your class? => We must come on time. We mustn't use our phones. We don't have to wear a uniform.
+y _rbjQmPz-3s | Stage 1: 13-dars. Modal fe'llar (must, have to, had to, should, could, can and others). | PROFI EDUCATION | uz
 @a2-08-g
 H Ertaga yomg'ir yog'ishi mumkin. Do'stingizga nima deysiz? | It may rain tomorrow. What do you tell your friend?
 > If it rains, we'll stay at home. | If it will rain, we'll stay at home. | If it rains, we stayed at home. ~ if dan keyin will qo'yilmaydi. | No will after if.
@@ -117,6 +124,7 @@ b Ko'p mashq qilsang, yutasan. = If you practise a lot, you will win. + would
 b U kelganda, sizga aytaman. = When he comes, I will tell you. + if
 b Shoshilmasak, poyezddan qolamiz. = Unless we hurry, we will miss the train. + if
 s Ertaga havo yaxshi bo'lsa, nima qilasiz? Yomon bo'lsa-chi? | What will you do if the weather is good tomorrow? And if it's bad? => If it's sunny, we'll go to the park. If it rains, I'll read a book at home.
+y 8VETylIxyhw | The first conditional - 6 Minute Grammar | BBC Learning English | en
 @a2-09-g
 H Hikoya boshlanyapti: “Bir mushuk ko'rdim. Mushuk qora edi.” | A story begins with a cat. Which is right?
 > I saw a cat. The cat was black. | I saw the cat. A cat was black. | I saw cat. Cat was black. ~ Birinchi marta: a. Keyin ikkimizga ma'lum: the. | First time: a. After that we both know it: the.
@@ -133,6 +141,7 @@ b Men it ko'rdim. It juda katta edi. = I saw a dog. The dog was very big. + an
 b U har kuni avtobusda ishga boradi. = He goes to work by bus every day. / He goes by bus to work every day. / He goes to work every day by bus. + the
 b Menda bir nechta savol bor. = I have a few questions. + little
 s Kecha ko'rgan bitta odam yoki narsani tasvirlang. | Describe a person or thing you saw yesterday. => I saw a boy in the park. The boy had a big dog. The dog was very funny.
+y slMCEjZbnoI | Ingliz tilida A AN va THE artikli to'liq dars | ENGLISH FOCUS | uz
 @a2-10-g
 H Oshpaz bo'lishni orzu qilasiz va pishirishni yaxshi ko'rasiz. Qaysi gap to'g'ri? | You love the kitchen and dream of being a chef. Which is right?
 > I enjoy cooking, and I want to be a chef. | I enjoy to cook, and I want being a chef. | I enjoy cook, and I want be a chef. ~ enjoy + -ing, want + to. | enjoy + -ing, want + to.
@@ -147,6 +156,7 @@ b Derazani ochsangiz bo'ladimi? = Do you mind opening the window? + open
 b Biz mashina olishga qaror qildik. = We decided to buy a car. + buying
 b Yordam berganingiz uchun rahmat. = Thank you for helping me. + help
 s Nima qilishni yoqtirasiz? Nima qilmoqchisiz? | What do you enjoy? What do you want to do? => I enjoy playing chess and I'm good at drawing. I want to learn Korean.
+y C58LRpiOl_k | -ing vs. to - Gerunds vs. Infinitives: When and How to Use Them | Speak Confident English | en
 @a2-11-g
 H Detektiv so'radi: “Kim oynani sindirdi?” Siz bilasiz: qizil shapkali bola! | A detective asks who broke the window. It was a boy with a red hat!
 > The boy who has a red hat broke it. | The boy which has a red hat broke it. | The boy he has a red hat broke it. ~ Odam uchun who. | Use who for people.
@@ -161,6 +171,7 @@ b Bu men o'qigan maktab. = This is the school where I studied. + which
 b Menga yordam bergan qiz shifokor. = The girl who helped me is a doctor. + which
 b Men yo'qotgan kalitlar shu yerda. = The keys which I lost are here. + them
 s Bitta do'stingiz va bitta sevimli joyingizni tasvirlang. | Describe a friend and a favourite place. => I have a friend who speaks three languages. The park where we play football is near my house.
+y 1iC_rULeuZc | Defining relative clauses - 6 Minute Grammar | BBC Learning English | en
 @a2-12-g
 H Ko'prikni kim qurgani noma'lum, lekin yili aniq: 1998. Qanday aytasiz? | Nobody knows who built the bridge, but we know the year: 1998.
 > The bridge was built in 1998. | The bridge built in 1998. | The bridge is build in 1998. ~ Kim qilgani muhim emas: was + built. | Who did it isn't important: was + built.
@@ -175,3 +186,4 @@ b Bu mashinalar Koreyada ishlab chiqariladi. = These cars are made in Korea. + m
 b Telefonim o'g'irlandi. = My phone was stolen. + stole
 b Oldin futbol o'ynardim. = I used to play football. + playing
 s Bolaligingizda qanday edingiz? Endi-chi? | What were you like as a child? And now? => I used to be shy, but now I talk a lot. I used to play with cars. Now I play chess.
+y nI5zaB6QL-o | Present and past passives - 6 Minute Grammar | BBC Learning English | en

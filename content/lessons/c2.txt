@@ -13,6 +13,7 @@ b Bu umuman oson emas edi. = It was anything but easy. + nothing
 b U yura olmaydi, yugurish u yoqda tursin. (qiz) = She can't walk, let alone run. + only
 b Bunday xatolar kam uchramaydi. = Such mistakes are not uncommon. + common
 s “let alone” bilan uchta gap ayting: nimani qila olmaysiz? | Say three things you can't do, using let alone. => I can't ride a bike, let alone drive a car. I don't have time to eat, let alone watch a film. The hike was anything but relaxing.
+y BqNTcO3og6Y | Litotes: Ironic Negative Understatements | Daybreak English | en
 @c2-02-g
 H Mashina sovuqda o't olmayapti. Xuddi qaysarlik qilyapti! Nima deysiz? | On a cold morning the car refuses to start, like a stubborn child.
 > The car won't start. | The car doesn't will start. | The car mustn't start. ~ won't narsaning “qaysarligi”ni bildiradi. | won't shows that a thing “refuses”.
@@ -29,6 +30,7 @@ b Mashina o't olmayapti. = The car won't start. + doesn't
 b U boy bo'lishi mumkin, lekin baxtli emas. (o'g'il) = He may be rich, but he isn't happy. + although
 b Menga aytsang bo'lardi-ku! = You might have told me! + must
 s Asabingizga tegadigan narsa yoki odam haqida “will” va “won't” bilan gapiring. | Complain about a thing or person using will and won't. => My phone won't charge again. My brother will leave his socks everywhere. He might at least have said sorry!
+y 0paNmu0bD1g | The Most Important English Grammar Lesson you will Ever Have (MODALITY) | LetThemTalkTV | en
 @c2-03-g
 H Direktorga rasmiy xat yozyapsiz: “uchrashuvni keyinga suramiz”. | You're writing to a director: the meeting moves to a later date.
 > The meeting has been postponed. | We've put off the meeting, OK? | The meeting's gonna be later. ~ postpone rasmiy, put off og'zaki. | postpone is formal, put off is informal.
@@ -43,6 +45,7 @@ b Shikoyatingizni o'rganib chiqamiz. (rasmiy) = We will investigate your complai
 b Uchrashuv keyinga surildi. (rasmiy) = The meeting has been postponed. + off
 b Bunga endi chiday olmayman. (og'zaki) = I can't put up with this. + tolerate
 s Bitta iltimosni avval do'stga, keyin direktorga ayting. | Make one request to a friend, then to a director. => Hey, can you help me out with this? I was wondering whether you could possibly assist me with this matter.
+y hdKYl8Tg_FQ | Formal English and informal English - BBC English Masterclass | BBC Learning English | en
 @c2-04-g
 H Bitta gapga sig'diring: u hamshira bo'lgan, shuning uchun nima qilishni bilgan. | Pack it into one sentence: she used to be a nurse, so she knew what to do.
 > A former nurse, she knew what to do. | Former nurse she, knew what to do. | She a former nurse, knew what to do. ~ Izohlovchi + vergul + ega. | Description + comma + subject.
@@ -58,6 +61,7 @@ b Imkon bo'lsa, poyezdda boring. = Where possible, go by train. + is
 b Uyga shoshildi-yu, hech kim yo'q ekan. (o'g'il) = He hurried home, only to find nobody there. + found
 b Tajribali o'qituvchi bo'lgan Lola xotirjam qoldi. = An experienced teacher, Lola stayed calm. + was
 s Bir qarindoshingizni izohlovchi bilan tasvirlang. | Describe a relative using a phrase between commas. => My grandfather, a retired engineer, can fix anything. Calm and patient, he never raises his voice. Whatever the problem, however small, he helps.
+y XEEwViTZKHc | Communicate Better with Appositives - English Grammar | English with Jennifer | en
 @c2-05-g
 H Do'stingizni yaxshi ko'rasiz, lekin ishonib bo'lmaydi. Nafis qilib ayting: | You really like your friend, but you can't trust him. Say it elegantly:
 > Much as I like him, I can't trust him. | Much I like him, I can't trust him. | As much I like him, but I can't trust him. ~ Much as = garchi juda … bo'lsa ham. | Much as = although I really…
@@ -73,6 +77,7 @@ b Shuncha tajribasiga qaramay, xato qildi. (qiz) = For all her experience, she m
 b Bu kichik, ammo muhim o'zgarish. = It is a small, albeit important, change. + although
 b Yuzlab, balki minglab odam keldi. = Hundreds, if not thousands, of people came. + but
 s Yaxshi ko'rgan narsangizning kamchiligini nafis ayting. | Name a flaw in something you love, elegantly. => Much as I love my city, the traffic is awful. For all its problems, it's still home. If anything, I love it more every year.
+y waf35Si9MdA | CONTRASTING IDEAS with although, though, even though, despite and in spite of | Crown Academy of English | en
 @c2-06-g
 H “That he lied is obvious.” To'g'ri, lekin og'ir. Yengilroq qilib: | “That he lied is obvious.” Correct but heavy. Make it lighter:
 > It is obvious that he lied. | It is obvious he that lied. | Is obvious that he lied. ~ Uzun qism oxiriga o'tadi, boshiga It qo'yiladi. | The long part goes to the end and It takes its place.
@@ -87,6 +92,7 @@ b Undan so'rash befoyda. (o'g'il) = It's no use asking him. + ask
 b Menga erta turish qiyin. (find) = I find it difficult to get up early. + is
 b Uning haqligi aniq. (qiz) = It is clear that she is right. + what
 s “I find it…” va “It's worth…” bilan o'zingiz haqingizda ayting. | Talk about yourself with I find it… and It's worth… => I find it hard to wake up early, but it's worth trying. It's no use complaining. My mother made it clear that nobody else would wake me.
+y w83TXHhiuYk | Introductory 'It' / Preparatory 'It' / Empty 'It' | Edu Treat | en
 @c2-07-g
 H “Yana bitta so'z desang, ketaman!” if siz, keskin qilib: | You're angry. One more word from your friend and you leave! Without if:
 > Say one more word and I'll leave. | Say one more word if I'll leave. | To say one more word and I leave. ~ Buyruq + and = yashirin shart. | An order + and is a hidden condition.
@@ -102,6 +108,7 @@ b Ozgina omad bilan yutamiz. = With a little luck, we'll win. + if
 b Shoshil, aks holda kechikamiz. = Hurry up, or else we'll be late. + unless
 b Yana so'rasang, aytaman. (buyruq + and) = Ask me again and I'll tell you. + if
 s if ishlatmasdan uchta shart ayting. | Give three conditions without using if. => Study every day and you'll see the difference. Hurry, or else we'll miss the start. With a bit of courage, anyone can speak English.
+y uuuKLR_RK4M | HOW TO CREATE CONDITIONALS WITHOUT IF + ADVANCED CONDITIONAL STRUCTURES IN ENGLISH - C1 C2 GRAMMAR | Englogic - Logic Of English | en
 @c2-08-g
 H “U tavakkal qilishni yoqtirmaydi” rasmiy tilda: He is averse… | Formal English: he doesn't like risks. He is averse…
 > He is averse to taking risks. | He is averse to take risks. | He is averse of taking risks. ~ Bu yerda to predlog, shuning uchun -ing. | Here to is a preposition, so use -ing.
@@ -117,6 +124,7 @@ b Sizdan xat kutaman. = I look forward to hearing from you. + hear
 b Shovqin uxlashimga xalaqit berdi. = The noise prevented me from sleeping. + to
 b U bunga qodir emas. (o'g'il) = He is not capable of that. + to
 s Nimani intiqlik bilan kutyapsiz? Nimaga qodirsiz? | What are you looking forward to? What are you capable of? => I'm looking forward to visiting my cousins. I'm capable of working hard, but I'm prone to leaving things late.
+y HZnUEXXekz0 | Dependent Prepositions in English – English Vocabulary Lesson | Lingportal Online School of English | en
 @c2-09-g
 H Metro to'la. U tirsagi bilan yo'l ochib o'tdi. Inglizcha bitta fe'l bilan: | A packed metro. She used her elbows to get through. In one vivid verb:
 > She elbowed her way through. | She went by elbow through. | She made elbow through the way. ~ fe'l + her way = shu yo'l bilan o'tdi. | verb + her way = she got there by doing this.
@@ -148,6 +156,7 @@ b Aytishlaricha, ular mamlakatdan qochgan. (allegedly) = They have allegedly lef
 b Bir narsa so'ramoqchi edim. = I was wondering if I could ask something. + wonder
 b U haq ekanini da'vo qildi. (qiz) = She claimed that she was right. + claiming
 s Yaqinda eshitgan mish-mishni ehtiyotkorlik bilan ayting. | Report a rumour you heard, carefully. => Apparently, our school is getting a new building. The work is said to be starting in spring. A so-called insider told me, so who knows!
+y A2pYD0D1leU | Apparently, Allegedly, and Supposedly - Advanced Grammar Lesson | elllo - English Listening Lesson Library Online | en
 @c2-11-g
 H Ukangiz odatda odobli, hozir esa qo'pol gapiryapti. Unga nima deysiz? | Your brother is usually polite, but not at this moment. What do you say?
 > You're being rude. | You are rude. | You have been rude always. ~ Hozircha shunday tutyapsan: being. | It's temporary behaviour: being.
@@ -163,6 +172,7 @@ b U doim shikoyat qilgani qilgan! (o'g'il) = He is always complaining! + complai
 b Bugun juda jimsan-ku. (being) = You are being very quiet today. + be
 b Men uni o'qiyotgan edim, tugatmadim. = I was reading it, but I didn't finish. + read
 s Kimning qaysi odati g'ashingizga tegadi? Oxirgi voqeani hozirgi zamonda aytib bering. | Whose habit annoys you? Tell a recent story in the present tense. => My sister is always borrowing my clothes. So yesterday I open my wardrobe, and it's empty! She was being nice all week, and now I know why.
+y 2SkItOATITE | STATIVE VERBS in CONTINUOUS Tenses!? English is Broken! | Learn English with Papa Teach Me | en
 @c2-12-g
 H Nutqni eng kuchli tugating. Qaysi birini odamlar eslab qoladi? | You're ending a speech. Which line will people remember?
 > We came, we learned, we changed. | We came and also we learned things and then there was change. | Coming, we learned and to change. ~ Uchta bir xil qolip ritm beradi. | Three matching parts create rhythm.
@@ -178,3 +188,4 @@ b Aytish oson, bajarish qiyin. = It is easy to say, hard to do. + doing
 b Unga kerak narsa vaqt edi. (qiz) = What she needed was time. + it
 b Biz yiqildik, turdik, yutdik. = We fell, we rose, we won. + winning
 s Do'stlaringizni ingliz tili o'rganishga chaqiring: 4 ta kuchli gap. | Give a tiny speech: why learn English? Four strong sentences. => We dream. We learn. We grow. It is easy to start, hard to continue. But who would refuse a bigger world?
+y Dd2yd1qOtng | The Rule of Three: a top speechwriter explains... | bespokespeeches | en

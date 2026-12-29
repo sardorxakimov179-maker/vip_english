@@ -13,6 +13,7 @@ b Hech qachon bunday go'zal joyni ko'rmaganman. = Never have I seen such a beaut
 b Eshikni yopishim bilan yomg'ir boshlandi. = No sooner had I closed the door than it started to rain. + when
 b Faqat keyin tushundim. = Only later did I understand. + understood
 s Hayotingizdagi eng hayratli voqeani Never va Not only bilan ayting. | Tell your most surprising story using Never and Not only. => Never have I been so surprised. Not only did my friends remember my birthday, but they also flew in from another city.
+y W6Dw1IHUrwU | Inversion: BBC English Class | BBC Learning English | en
 @c1-02-g
 H Rasmiy xat: “Yordam kerak bo'lsa, qo'ng'iroq qiling.” Eng rasmiysi? | A formal letter: call us if you need help. The most formal version?
 > Should you need help, please call. | Would you need help, please call. | Do you need help, please call. ~ if tushib, should oldinga chiqadi. | Drop if and move should to the front.
@@ -28,6 +29,7 @@ b Bilganimda, sizga aytgan bo'lardim. = Had I known, I would have told you. + if
 b Fikringiz o'zgarsa, bizga yozing. = Should you change your mind, write to us. + if
 b Yordamingiz bo'lmaganida, yiqilgan bo'lardim. = But for your help, I would have failed. + without
 s “Had it not been for…” bilan: kim yoki nima hayotingizni o'zgartirdi? | Who or what changed your life? Use Had it not been for… => Had it not been for my first teacher, I would never have fallen in love with English. Were I to meet her again, I would thank her.
+y 4K0npnSYjJE | English Grammar - Inversion: "Had I known...", "Should you need..." | Adam’s English Lessons · engVid | en
 @c1-03-g
 H Soat 23:00, mehmon hali ketmayapti. Uy egasi ichida nima deydi? | It's 11 p.m. and the guest is still talking. What is the host thinking?
 > It's high time he left. | It's high time he leaves. | It's high time he will leave. ~ It's time + ega + o'tgan zamon, ma'nosi esa hozir. | It's time + subject + past form, but the meaning is now.
@@ -43,6 +45,7 @@ b Uxlaydigan vaqtingiz bo'ldi. = It's time you went to bed. + go
 b Unga aytmasangiz yaxshi bo'lardi. = I'd rather you didn't tell her. + don't
 b Shifokor uning dam olishini talab qildi. (qiz) = The doctor insisted that she rest. + rests
 s Atrofingizda nima o'zgarishi kerak? “It's high time” bilan 3 gap ayting. | What needs to change around you? Say three sentences with It's high time. => It's high time we planted more trees. I wish people would stop throwing rubbish in the street. I suggest that every school have its own garden.
+y LXZMKtPpyME | THE SUBJUNCTIVE in 6 simple steps + TEST! I suggest that you watch this lesson ;) | Arnel's Everyday English | en
 @c1-04-g
 H — I love jazz! — Men ham! Eng tabiiy javob: | A friend says: “I love jazz!” You do too. The most natural reply:
 > So do I. | So I do. | So am I. ~ So + yordamchi fe'l + ega. | So + helping verb + subject.
@@ -59,6 +62,7 @@ b Men ham bormaganman. (Neither) = Neither have I. + so
 b Yomg'ir yog'adimi? Umid qilamanki, yo'q. = Will it rain? I hope not. + don't
 b U qo'ng'iroq qilaman degan edi, lekin qilmadi. (qiz) = She said she would call, but she didn't. + called
 s Do'stingiz bilan umumiy tomonlaringizni ayting: So…, Neither… | What do you and a friend have in common? Use So… and Neither… => My best friend loves football and so do I. He can't cook and neither can I. He wanted to become a pilot, but I didn't.
+y Q2nEU8YaJso | Cambridge C1 Grammar Ellipsis & Substitution - Essential English Grammar for CAE Advanced Exam | i-Speak English | en
 @c1-05-g
 H Mashinangiz juda kir. Qisqa va tabiiy qilib aytsangiz: | Your car is covered in mud. The short, natural way to say it:
 > The car needs washing. | The car needs to wash. | The car needs be washed. ~ need + -ing = yuvilishi kerak. | need + -ing means it must be washed.
@@ -75,6 +79,7 @@ b Devorlarni bo'yash kerak. = The walls need painting. + paint
 b Uni uzr so'rashga majburlashdi. (o'g'il) = He was made to apologise. + make
 b Ko'zimni tekshirtirdim. = I had my eyes tested. + test
 s Uyingizda nimalarni tuzatish kerak? Kimga qildirasiz? | What needs fixing at home? Who will you get to do it? => The kitchen tap needs repairing and the walls need painting. I'll get my uncle to fix the tap, and we'll have the walls painted in spring.
+y uP3WhQejoxU | HAVE/GET something DONE (CAUSATIVES) - English Grammar for B2 First (FCE) | SMASH English - Cambridge English Exam Preparation | en
 @c1-06-g
 H Ilmiy maqola: tajriba 20 kishida o'tkazilgan. Qaysi xulosa ishonchliroq? | A study with only 20 people. Which conclusion sounds more scientific?
 > The results appear to support this view. | The results prove this view forever. | Everybody knows this view is true. ~ Kichik tajriba, ehtiyotkor so'z: appear to. | Small study, careful words: appear to.
@@ -90,6 +95,7 @@ b Natijalar bu fikrni qo'llayotganga o'xshaydi. = The results appear to support 
 b Kulmasdan tura olmadim. = I couldn't help laughing. + laugh
 b Kutaversak ham bo'ladi. = We might as well wait. + may
 s “Telefon uyquga zararmi?” Ehtiyotkor 3 gap bilan javob bering. | Do phones harm sleep? Answer in three careful sentences. => There is some evidence that screens affect sleep. Young people appear to go to bed later. It may well be that phones are only part of the problem.
+y kajoEOfT8w4 | Hedging (cautious language) in Academic Writing | EAPFoundation.com | en
 @c1-07-g
 H “Rostini aytsam, menga farqi yo'q.” Qisqa va chiroyli qilib: | To be honest, you don't care. The short, stylish way:
 > Frankly, I don't care. | Frank, I don't care. | Frankly, I am not care. ~ Bitta ravish + vergul butun gapga baho beradi. | One adverb + a comma comments on the whole sentence.
@@ -105,6 +111,7 @@ b Baxtimizga, hech kim jarohat olmadi. = Fortunately, nobody was hurt. + fortuna
 b Stol ustida eski xat yotardi. = On the table lay an old letter. + did
 b Qashshoq bo'lsa ham, baxtli edi. (o'g'il) = Poor as he was, he was happy. + although
 s Fikringizni Frankly, Admittedly, When it comes to… bilan ayting. | Give your opinion with Frankly, Admittedly, When it comes to… => When it comes to music, I'm quite old-fashioned. Admittedly, some new songs are good. Frankly, I'd rather listen to the classics.
+y A5_9Pru_Aq0 | Learn English: Fronting (Advanced - Proficiency) | Tim Noosa | en
 @c1-08-g
 H Lift buzilgan, siz 9-qavatdasiz. Bitta gapda ayting: | The lift is broken and you live on the ninth floor. Say it in one sentence:
 > With the lift broken, we had to walk. | With the lift broke, we had to walk. | With broken the lift, we had to walk. ~ With + narsa + holati. | With + thing + its state.
@@ -120,6 +127,7 @@ b Chiroq yoniq holda uxlab qoldi. (o'g'il) = He fell asleep with the light on. +
 b Ish bitgach, dam oldik. = The work done, we had a rest. + did
 b So'ralsa, haqiqatni ayting. = If asked, tell the truth. + asking
 s “With…” bilan hozirgi vaziyatingizni tasvirlang. | Describe your situation now with With… => With exams coming, I'm quite busy. With my brother away, the house is quiet. All things considered, I'm happy.
+y H8E5EF0IEN0 | How to use participle clauses - improve your grammar with English Masterclass from the BBC | BBC Learning English | en
 @c1-09-g
 H Yangilik: “Bir qancha mehmonlar jarohatlandi.” Fe'l qanday bo'ladi? | News: several visitors got hurt. Which verb is right?
 > A number of visitors were injured. | A number of visitors was injured. | The number of visitors were injured. ~ a number of = ko'p odam: were. | a number of means many: were.
@@ -136,6 +144,7 @@ b Talabalar soni oshyapti. = The number of students is growing. + are
 b Ikkala javob ham to'g'ri emas. = Neither answer is correct. + are
 b Politsiya uni qidiryapti. = The police are looking for him. + is
 s Shahringizdagi odamlar, mashinalar, do'konlar soni haqida gapiring. | Talk about numbers of people, cars and shops in your city. => The number of cars is growing every year. A number of new shops have opened. Few people cycle, but quite a few walk.
+y vVPT3pbzHis | BBC Masterclass: Subject-Verb Agreement 1 | BBC Learning English | en
 @c1-10-g
 H “Yomg'ir yog'ishi mumkin. Unday bo'lsa, uyda qolamiz.” Bitta gapda? | Maybe rain. If that happens, you stay in. How do you join the ideas?
 > It may rain, in which case we'll stay in. | It may rain, in that case which we'll stay in. | It may rain, which case we'll stay in. ~ in which case = unday holda. | in which case = if that happens.
@@ -151,6 +160,7 @@ b Nima bo'lsa ham, menga qo'ng'iroq qil. = Whatever happens, call me. + what
 b Biz soat o'nda yetdik, ungacha hamma ketib bo'lgan edi. = We arrived at ten, by which time everyone had left. + that
 b Birinchi bo'lib ketgan odam u edi. (o'g'il) = He was the first person to leave. + leaving
 s Maktabingiz uchun yangi qoida o'ylab toping: “a system whereby…” | Invent a new rule for your school: a system whereby… => I'd like a system whereby students choose their own homework. Whoever finishes early could help others, in which case everyone would learn faster.
+y 5v2KutWkkGM | How to Use WHEN, WHERE, WHAT as RELATIVE PRONOUNS + COMPOUND Relative Pronouns | Learn English with Craig | en
 @c1-11-g
 H “Qaror qabul qilmoq” inglizchada qaysi fe'l bilan keladi? | Which verb goes with decision in English?
 > make a decision | do a decision | get a decision ~ So'zlarning o'z juftlari bor: make a decision. | Words have partners: make a decision.
@@ -167,6 +177,7 @@ b Diqqat bilan tinglang. (pay…) = Please pay attention. + give
 b Biz qaror qabul qilishimiz kerak. = We have to make a decision. + do
 b Hafsalam qattiq pir bo'ldi. = I was bitterly disappointed. + highly
 s Bu hafta qanday qaror qildingiz, kimga yordam berdingiz? | What decision did you make this week? Who did you do a favour for? => I made a decision to get up earlier. I did my neighbour a favour and carried her bags. I'm trying to pay more attention in class.
+y xPydMhZcdJk | Affixes (Prefixes and Suffixes) in English - Advanced Lesson. English Vocabulary | Paper English - English Danny | en
 @c1-12-g
 H Ilmiy uslub: “Odamlar ko'p suv ishlatyapti, mutaxassislar xavotirda.” | Academic style: people use more water and experts are worried.
 > The growing use of water is a cause for concern. | People use water a lot more and it's worrying. | The water is growing in use and concern. ~ Ma'lumot ot atrofida yig'iladi. | The information is packed around a noun.
@@ -181,3 +192,4 @@ b Bu yondashuv samarali. = This approach is effective. + these
 b Kichik do'konlarning kamayishi muammo. = The decline of small shops is a problem. + declined
 b Bu savoldan ko'ra talabga o'xshardi. = It was not so much a question as a demand. + than
 s Bitta muammoni ayting, keyin “This trend…” bilan davom eting. | Name a problem, then continue with This trend… => More and more people live alone in big cities. This trend affects both housing and health. It is not so much a choice as a result of high prices.
+y 3EzJICqv3WY | Coherence and Cohesion in Academic Writing | EAPFoundation.com | en

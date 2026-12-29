@@ -66,7 +66,7 @@ Har bir grammatika mavzusi uzun matn bilan emas, qisqa dars bilan boshlanadi (5 
 
 Darsdan keyin test boshlanadi. Uni ishlayotganda formula tepada turadi, uzun qoida "Batafsil qoida" ostida. Hamma formulalar **Mashqlar → Formulalar** da bitta ro'yxatda.
 
-**Videoni almashtirish:** **Testlar** da grammatika mavzusini oching, **Dars va video** joyiga YouTube havolasini qo'ying. Havolani YouTube'da **Ulashish → Havolani nusxalash** orqali olasiz. O'zingiz qo'shgan grammatika testiga ham video qo'yish mumkin. Videolar YouTube'da turadi: egasi videosini o'chirsa, ilovada ham ochilmaydi, shunda boshqasini qo'yasiz.
+**Videoni almashtirish:** **Testlar** da grammatika mavzusini oching, **Dars va video** joyiga YouTube havolasini qo'ying. Havolani YouTube'da **Ulashish → Havolani nusxalash** orqali olasiz. O'zingiz qo'shgan grammatika testiga ham video qo'yish mumkin. Videolar YouTube'da turadi: egasi videosini o'chirsa, ilovada ham ochilmaydi, shunda boshqasini qo'yasiz. Faqat C2 ning 9-haftasida video yo'q: aynan shu mavzuga mosi topilmadi.
 
 **Keyingi darajaga chiqish**
 - **Mashqlar** bo'limining pastida daraja imtihoni bor: 40 ta savol, 40 daqiqa. Kamida 75% to'g'ri bo'lsa, o'quvchi keyingi darajaga chiqadi va bot sizga xabar beradi.

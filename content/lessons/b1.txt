@@ -13,6 +13,7 @@ b Ikki soatdan beri o'qiyapman. = I have been studying for two hours. + since
 b U uchta kitob yozgan. = She has written three books. + been, writing
 b Qachondan beri kutyapsiz? = How long have you been waiting? + are
 s Oxirgi paytda nima bilan bandsiz? Nimaga erishdingiz? | What have you been doing lately? What have you achieved? => I've been learning English for a year. I've read four books and I've made a lot of new friends.
+y 70w98yeKj74 | How to use the present perfect continuous tense - 6 Minute Grammar | BBC Learning English | en
 @b1-02-g
 H Kinoga kechikdingiz: ekranda film ketyapti, 10 daqiqasi o'tib bo'lgan. | You get to the cinema late. You've missed ten minutes. What happened?
 > When I arrived, the film had started. | When I arrived, the film started. | When I had arrived, the film started. ~ Film oldin boshlangan: had started. | The film came first: had started.
@@ -27,6 +28,7 @@ b Biz yetib borganimizda poyezd ketib bo'lgan edi. = When we arrived, the train 
 b U oldin hech qachon qor ko'rmagan edi. = She had never seen snow before. / She had never before seen snow. + saw
 b Kalitni uyda qoldirgani uchun kira olmadi. = He couldn't get in because he had left his key at home. + leaves
 s Kechikib qolgan kuningizni aytib bering. Siz kelguncha nima bo'lib bo'lgan edi? | Tell us about a time you were late. What had already happened? => When I got to school, the lesson had already started. I had forgotten my homework too, so it was a bad day.
+y 8c20lS2t8f0 | The past simple and past perfect tenses - English Learners' Questions | BBC Learning English | en
 @b1-03-g
 H Qo'shnining chirog'i yoniq, musiqa eshitilyapti. Ular qayerda? | Your neighbour's lights are on and there's music. Where are they?
 > They must be at home. | They can't be at home. | They mustn't be at home. ~ Dalil bor, deyarli aniq: must be. | There is evidence, you're almost sure: must be.
@@ -44,6 +46,7 @@ b Ular uxlayotgan bo'lsa kerak. = They must be sleeping. + can't
 b U avtobusga ulgurmagan bo'lsa kerak. = He must have missed the bus. + miss
 b Bu uning mashinasi bo'lishi mumkin emas. = That can't be his car. + mustn't
 s Do'stingiz bugun maktabga kelmadi. Nega? 3 ta taxmin ayting. | Your friend isn't at school today. Why? Make three guesses. => She might be ill. She must have forgotten to call me. She can't be on holiday, because I saw her yesterday.
+y u6hEQdGGMuc | How to use modal verbs of deduction - English In A Minute | BBC Learning English | en
 @b1-04-g
 H Tasavvur qiling: million dollaringiz bor. Nima qilasiz? | Imagine: you have a million dollars. What do you do?
 > If I had a million dollars, I would travel. | If I have a million dollars, I would travel. | If I would have a million dollars, I travelled. ~ Xayol: If + had, would + fe'l. | A dream: If + had, would + verb.
@@ -58,6 +61,7 @@ b Vaqtim ko'p bo'lganda, gitara o'rganardim. = If I had more time, I would learn
 b O'rningda bo'lsam, unga aytardim. = If I were you, I would tell him. + will
 b Ko'rinmas bo'lib qolsang, nima qilarding? = What would you do if you were invisible? + are
 s Bir kunga prezident bo'lsangiz, nima qilardingiz? | What would you do if you were president for a day? => If I were president for a day, I would build more libraries. I'd give every school a swimming pool.
+y 3OuqzHxlrHc | The second conditional - 6 Minute Grammar | BBC Learning English | en
 @b1-05-g
 H Bankni o'g'irlashdi. Yangilikda kim tutilgani aytilyapti. Qaysi gap to'g'ri? | A bank was robbed. The news says the police got three people.
 > Three people have been arrested. | Three people have arrested. | Three people has been arrest. ~ Ular tutmadi, ularni tutishdi: have been arrested. | They didn't do it, it was done to them: have been arrested.
@@ -75,6 +79,7 @@ b Ko'prik ta'mirlanyapti. = The bridge is being repaired. + repairing
 b Xat kecha yuborilgan. = The letter was sent yesterday. + has
 b Natijalar ertaga e'lon qilinadi. = The results will be announced tomorrow. + are
 s Choy yoki non qanday tayyorlanishini aytib bering. | Explain how tea or bread is made. => First, the flour is mixed with water and salt. Then the bread is baked in a hot oven. It is served warm.
+y 38QqDrckyxM | How to use the active and passive voice - 6 Minute Grammar | BBC Learning English | en
 @b1-06-g
 H Malika sizga dedi: “I'm tired.” Buni ertasi kuni qanday aytib berasiz? | Malika told you: “I'm tired.” The next day you tell a friend.
 > She said she was tired. | She said she is tired. | She said me she was tired. ~ Zamon bir qadam orqaga: am, was. | The tense moves one step back: am, was.
@@ -91,6 +96,7 @@ b U charchaganini aytdi. (qiz) = She said that she was tired. + told
 b U menga kutishimni aytdi. (o'g'il) = He told me to wait. + said
 b U mendan qayerda ishlashimni so'radi. (qiz) = She asked me where I worked. + did
 s Bugun birov sizga nima dedi? Aytib bering. | What did someone say to you today? Report it. => My mother said that dinner was ready. She asked me where my brother was. She told me to call him.
+y L-wTVCByxzk | How to use reported speech - 6 Minute Grammar | BBC Learning English | en
 @b1-07-g
 H Haydab ketyapsiz, chanqadingiz. Do'kon oldida to'xtadingiz. Nima uchun? | You're driving and you're thirsty. You pull over at a shop. Why?
 > I stopped to buy water. | I stopped buying water. | I stopped buy water. ~ stop to do: shu ish uchun to'xtadim. | stop to do: you stop because you want to do it.
@@ -108,6 +114,7 @@ b Kofe ichishni tashladim. = I stopped drinking coffee. + drink
 b Menga qo'ng'iroq qilishni unutma! = Remember to call me! + calling
 b U meni kutishga majbur qildi. = He made me wait. + to
 s Nimani tashladingiz? Nimaga urinyapsiz? Nimaga o'rganib qoldingiz? | What have you stopped doing? What are you trying to do? What are you used to? => I've stopped eating sweets. I'm trying to learn English. I'm used to getting up at six.
+y XZupSm_EyHA | Grammar: 'stop buying' or 'stop to buy'? - BBC English Masterclass | BBC Learning English | en
 @b1-08-g
 H Bitta amakingiz bor, u Parijda oshpaz. Qaysi yozuv to'g'ri? | You have one uncle. He's a chef in Paris. Which is written correctly?
 > My uncle, who lives in Paris, is a chef. | My uncle, that lives in Paris, is a chef. | My uncle who, lives in Paris is a chef. ~ Qo'shimcha ma'lumot ikki vergul orasida, that siz. | Extra information goes between commas, without that.
@@ -123,6 +130,7 @@ b Menga yordam bergan ayol o'qituvchi. = The woman who helped me is a teacher. +
 b Buxoroda yashaydigan akam muhandis. = My brother, who lives in Bukhara, is an engineer. + that
 b U kechikdi, bu meni xafa qildi. = She was late, which made me sad. + that
 s Oila a'zongiz va shahringiz haqida ikkita vergulli gap ayting. | Say two sentences with commas about a relative and your city. => My aunt, who lives in Navoi, is a teacher. My city, which is near the mountains, is very green.
+y ppyws3GdZ2E | GRAMMAR: Using defining and non-defining relative clauses | BBC Learning English | en
 @b1-09-g
 H Imtihondan yiqildingiz, chunki o'qimagansiz. Endi nima deysiz? | You failed because you didn't study. What do you say now?
 > If I had studied, I would have passed. | If I studied, I would pass. | If I would have studied, I had passed. ~ O'tmishni o'zgartirib bo'lmaydi: had studied, would have passed. | You can't change the past: had studied, would have passed.
@@ -138,6 +146,7 @@ b Bilganimda, yordam bergan bo'lardim. = If I had known, I would have helped. + 
 b Koshki balandroq bo'lsam. = I wish I were taller. + am
 b Menga aytishing kerak edi. = You should have told me. + tell
 s Nimadan afsuslanasiz? | What do you regret? => I wish I had started learning English earlier. If I had listened to my father, I would have saved a lot of money.
+y P4_kqBsj2sE | How to use the third conditional - 6 Minute Grammar | BBC Learning English | en
 @b1-10-g
 H Kuchli yomg'ir. Siz baribir sayrga chiqdingiz. Qaysi gap to'g'ri? | Heavy rain. You still went for a walk. Which sentence is right?
 > Although it was raining, we went out. | Despite it was raining, we went out. | Although it was raining, but we went out. ~ although dan keyin gap keladi, but qo'shilmaydi. | although + a full clause, and no but.
@@ -154,6 +163,7 @@ b Charchagan bo'lsa ham, davom etdi. (qiz) = Although she was tired, she continu
 b Yomg'ir tufayli uyda qoldik. = We stayed at home because of the rain. + although
 b Shunaqa issiq ediki, uxlay olmadim. = It was so hot that I couldn't sleep. + such
 s Kechagi kuningizni although, because, so that bilan aytib bering. | Describe yesterday using although, because and so that. => Although I was tired, I finished my homework. I went to bed early because I had a test. I set two alarms so that I wouldn't be late.
+y PccESvY9H58 | Linking words of contrast: BBC English Class | BBC Learning English | en
 @b1-11-g
 H Londonda adashdingiz. Politsiyachidan bankni muloyim so'raysiz: | You're lost in London. You politely ask a police officer about the bank:
 > Could you tell me where the bank is? | Could you tell me where is the bank? | Could you tell me where does the bank? ~ Ichki savolda oddiy gap tartibi: the bank is. | Inside the question use normal word order: the bank is.
@@ -169,6 +179,7 @@ b Poyezd qachon ketishini bilasizmi? = Do you know when the train leaves? + does
 b U o'qituvchi, shunday emasmi? (o'g'il) = He is a teacher, isn't he? + doesn't
 b Muzey qayerdaligini ayta olasizmi? = Could you tell me where the museum is? + does
 s Notanish shahardasiz. Uchta muloyim savol bering. | You're in a new city. Ask three polite questions. => Could you tell me where the station is? Do you know what time the museum opens? This is the right bus, isn't it?
+y CzoxIVPtPgI | Indirect Questions - 6 Minute Grammar | BBC Learning English | en
 @b1-12-g
 H Grafikda sotuv birdan pastga tushib ketgan. IELTS'da qanday yozasiz? | On a graph, sales suddenly drop a lot. How do you write it in IELTS?
 > Sales fell sharply. | Sales fell sharp. | Sales felt sharply. ~ fall, fell + sharply (keskin). | fall, fell + sharply.
@@ -184,3 +195,4 @@ b Narxlar 10 foizga oshdi. = Prices rose by 10%. + with
 b Talabalar soni barqaror o'sdi. = The number of students grew steadily. / The number of students steadily grew. + steady
 b Sotuv keskin tushib ketdi. = There was a sharp fall in sales. + sharply
 s Shahringizda so'nggi yillarda nima o'zgardi? | What has changed in your city in recent years? => The number of cars has risen sharply. House prices increased by about ten per cent. The number of parks has stayed the same.
+y 6wndNASw2YE | Writing workshop: Describing trends | British Council - English | en

@@ -14,6 +14,7 @@ b Kecha uxlaganimda, hozir charchamagan bo'lardim. = If I had slept last night, 
 b Qaytarib bersang, olishing mumkin. = You can borrow it as long as you give it back. + unless
 b Yomg'ir yog'ib qolsa deb, soyabon ol. = Take an umbrella in case it rains. + unless
 s O'tmishdagi qaysi qaroringiz bugungi hayotingizni o'zgartirdi? | Which past decision changed your life today? => If I hadn't joined this course, I wouldn't speak English now. I'll keep studying even if it gets hard.
+y _Mv7fBqauvc | Grammar: Mixing conditionals - BBC English Masterclass | BBC Learning English | en
 @b2-02-g
 H Ertaga shu paytda samolyotda, bulutlar ustida bo'lasiz. Qanday aytasiz? | At this time tomorrow you're above the clouds, on a plane.
 > This time tomorrow I'll be flying to Rome. | This time tomorrow I'll have flown to Rome. | This time tomorrow I'll flying to Rome. ~ O'sha paytda davom etayotgan ish: will be flying. | In progress at that moment: will be flying.
@@ -29,6 +30,7 @@ b Soat sakkizda ovqatlanayotgan bo'lamiz. = At eight we will be having dinner. +
 b Kelasi yilgacha universitetni bitirib bo'laman. = I will have graduated by next year. + graduate
 b Yomg'ir yog'ishi ehtimoldan yiroq. = It is unlikely to rain. + will
 s 2035-yilda hayotingiz qanday bo'ladi? | What will your life be like in 2035? => By 2035 I will have finished university. I'll be living in a big city, and I'll have been working for five years.
+y UNF8Vnrpxno | The future perfect - BBC English Class | BBC Learning English | en
 @b2-03-g
 H Hamma aytadi: bu odam juda boy. Yangilik tilida qanday bo'ladi? | Everyone says this man is very rich. How does a newspaper put it?
 > He is said to be very rich. | He is said that he is very rich. | He says to be very rich. ~ Ega + is said + to be. | Subject + is said + to be.
@@ -43,6 +45,7 @@ b U juda aqlli deyishadi. (qiz) = She is said to be very clever. + that
 b O'g'ri mamlakatdan qochgan deb hisoblanadi. = The thief is believed to have left the country. + that
 b Hozir uxlayotgan bo'lishing kerak edi. = You are supposed to be asleep. + suppose
 s Shahringizdagi mashhur odam yoki joy haqida nimalar deyishadi? | What do people say about a famous person or place in your city? => The old tower is said to be a thousand years old. It is believed to have been built by a rich merchant.
+y dbpAP2Eeqs0 | Passive reporting structures: BBC English Class | BBC Learning English | en
 @b2-04-g
 H Kechqurun ovqat pishirdingiz, mehmonlar esa to'q kelishdi! Ular nima deydi? | You cooked dinner, but your guests arrive full! What do they say?
 > You needn't have cooked. | You mustn't have cooked. | You couldn't have cooked. ~ Qilindi, lekin keraksiz ekan: needn't have cooked. | You did it, but it wasn't necessary: needn't have cooked.
@@ -60,6 +63,7 @@ b Bunchalik ko'p yemasligim kerak edi. = I shouldn't have eaten so much. + ate
 b U adashib qolgan bo'lsa kerak. (qiz) = She must have got lost. + can't
 b Kechikmaganing ma'qul. = You had better not be late. + to
 s O'tgan hafta nimani boshqacha qilishingiz kerak edi? | What should you have done differently last week? => I should have started my project earlier. I could have asked my teacher for help. I'd better make a plan now.
+y 8lrTB1iTzPU | Past modals: the grammar you should have learnt sooner! | Perfect English Grammar | en
 @b2-05-g
 H Uyga ketayotganingizda telefoningiz jiringladi. Qaysi gap kulgili emas? | You were walking home when your phone rang. Which sentence isn't silly?
 > While I was walking home, my phone rang. | Walking home, my phone rang. | My phone, walking home, rang. ~ “Walking home, my phone rang” desangiz, telefon yurib ketyapti! | “Walking home, my phone rang” means the phone was walking!
@@ -74,6 +78,7 @@ b Ishni tugatib, uyga ketdi. (o'g'il) = Having finished the work, he went home. 
 b Deraza oldida o'tirgan qiz singlim. = The girl sitting by the window is my sister. + sits
 b Charchaganini sezib, dam oldi. (qiz) = Feeling tired, she had a rest. + felt
 s Bugungi kuningizni -ing bilan boshlangan gaplar bilan ayting. | Describe your day with sentences that start with -ing. => Waking up late, I missed my bus. Having finished my lessons, I went to the library. Feeling hungry, I bought a sandwich.
+y RuTSOQ9kIdY | Participle clauses: BBC English Class | BBC Learning English | en
 @b2-06-g
 H Aybdor so'roqda: “Men pulni olmadim!” Muxbir qanday yozadi? | A suspect says: “I didn't take the money!” How does a reporter write it?
 > He denied taking the money. | He denied to take the money. | He denied him of taking the money. ~ deny + -ing. | deny + -ing.
@@ -89,6 +94,7 @@ b U yordam berishga va'da berdi. (o'g'il) = He promised to help. + helping
 b U derazani sindirganini rad etdi. (qiz) = She denied breaking the window. + to
 b Shifokor menga dam olishni maslahat berdi. = The doctor advised me to rest. + resting
 s Kimdir sizga nima maslahat berdi, va'da berdi yoki uzr so'radi? | Who advised, promised or apologised to you recently? => My teacher advised me to read more. My friend promised to lend me a book. My brother apologised for breaking my phone.
+y Pu_3OgQxe2s | 6 Minute Vocabulary: How to use English reporting verbs like 'insist', 'demand' and 'advise' | BBC Learning English | en
 @b2-07-g
 H Rasmiy xat yozyapsiz: “men tug'ilgan uy”. Qaysi biri rasmiy va to'g'ri? | A formal letter: the house of your birth. Which is formal and correct?
 > the house in which I was born | the house in that I was born | the house which in I was born ~ Predlog + which. that bu yerda mumkin emas. | Preposition + which, never that.
@@ -104,6 +110,7 @@ b Uchta akasi bor, ikkitasi muhandis. (qiz) = She has three brothers, two of who
 b Menga kerak narsa vaqt. = What I need is time. + that
 b Biz yashaydigan shahar qadimiy. = The city in which we live is ancient. + that
 s Do'stlaringiz, kitoblaringiz yoki oilangiz haqida “some of whom, most of which” bilan ayting. | Talk about friends or books using some of whom, most of which. => I have five close friends, two of whom live abroad. I own thirty books, most of which are in English.
+y n92xZCdRM0o | ENGLISH FLUENCY FIX - Relative clauses: Defining or Non-defining - B2 English course #9/9 | Anglo-Link | en
 @b2-08-g
 H Do'stingizga foydali maslahat berdingiz. Qaysi biri to'g'ri? | You helped a friend with some wise words. Which is right?
 > I gave her some advice. | I gave her an advice. | I gave her some advices. ~ advice sanalmaydi: -s ham, an ham yo'q. | advice is uncountable: no -s, no an.
@@ -119,6 +126,7 @@ b Ko'proq ma'lumot kerak. = We need more information. + informations
 b Boylar har doim ham baxtli emas. = The rich are not always happy. + is
 b Yangiliklar yaxshi edi. = The news was good. + were
 s Kimdan eng yaxshi maslahat olgansiz? U nima edi? | Who gave you the best advice? What was it? => My grandfather gave me a great piece of advice. He said that knowledge is power. It was an important experience for me.
+y l--9djUfsQc | English grammar - Definite article and zero article - gramática inglesa | Your English Web: Weekly English video lessons | en
 @b2-09-g
 H “Kim qo'ng'iroq qildi?” Aynan Anna! Eng kuchli javob: | Who called you? Not Tom, not Lola. Anna! The strongest answer:
 > It was Anna who called me. | Anna it was called me. | It was Anna called me. ~ It was + ta'kid + who. | It was + the key word + who.
@@ -134,6 +142,7 @@ b Oynani sindirgan aynan Tom edi. = It was Tom who broke the window. + which
 b Menga yordaming kerak. (What bilan) = What I need is your help. + that
 b Men seni rostdan sog'indim. = I did miss you. + missed
 s Hayotingizda nima eng muhim? “What…” va “It is…” bilan ayting. | What matters most to you? Use What… and It is… => What I value most is honesty. It was my mother who taught me that. I do believe that family comes first.
+y P7dcdEoNA_E | Grammar: Giving emphasis in English - BBC English Masterclass | BBC Learning English | en
 @b2-10-g
 H Insho: “Kvartira kichik. Ustiga ustak, shovqinli.” Qaysi biri akademik? | Essay: the flat is small and also noisy. Which one is academic?
 > The flat is small. Moreover, it is noisy. | The flat is small, moreover it's noisy too. | The flat is small. And plus it is noisy. ~ Nuqta. Moreover + vergul. | Full stop. Moreover + comma.
@@ -149,6 +158,7 @@ b Narxlar oshdi. Natijada odamlar kam xarid qildi. = Prices rose. As a result, p
 b Ba'zilar shaharni yoqtiradi, boshqalar esa qishloqni. = Some people like cities, whereas others prefer villages. + despite
 b Kech bo'lgani uchun taksi oldik. = Since it was late, we took a taxi. + therefore
 s “Telefon maktabda kerakmi?” Ikki tomonini 4 gapda ayting. | Should phones be allowed at school? Give both sides in four sentences. => Phones are useful for research. In addition, they help students stay in touch. Nevertheless, they can be distracting. Therefore, schools need clear rules.
+y 6obBppW1Kzs | Using Cohesive Devices Effectively in IELTS Writing | Complete Test Success | en
 @b2-11-g
 H “Qancha ko'p mashq qilsang, shuncha yaxshi bo'lasan.” Inglizcha? | More practice, better results. How do you say it in one sentence?
 > The more you practise, the better you get. | More you practise, better you get. | The most you practise, the best you get. ~ the more…, the better… Ikkala tomonda the. | the more…, the better… with the on both sides.
@@ -164,6 +174,7 @@ b Qancha tez yugursang, shuncha tez charchaysan. = The faster you run, the soone
 b Bu film kitobidan ancha yaxshi. = The film is much better than the book. + more
 b Tobora ko'proq odam ingliz tilini o'rganyapti. = More and more people are learning English. + most
 s Ikki shahar yoki ikki faslni kuchli qiyoslang. | Compare two cities or seasons in detail. => Summer in Termez is far hotter than in Tashkent. The further south you go, the hotter it gets. Winter isn't nearly as cold there.
+y SDC9zNptL-4 | English Class: How to use the...the...comparatives | BBC Learning English | en
 @b2-12-g
 H IELTS inshosi. Qaysi gap yuqori ball oladi? | An IELTS essay. Which sentence gets a higher score?
 > The rise in prices caused concern. | Prices went up and people got worried. | The prices they rose and it's bad. ~ Fe'l o'rniga ot: rise, concern. | Nouns instead of verbs: rise, concern.
@@ -178,3 +189,4 @@ b Aholining o'sishi muammo tug'dirdi. = The growth of the population caused prob
 b Hukumatning qarori tanqid qilindi. = The government's decision was criticised. + decide
 b Ko'p odam shu fikrga qo'shilmaydi. = A large number of people do not agree. + kids
 s Bitta muammoni rasmiy uslubda 3 gapda ayting. | Describe one problem in formal style in three sentences. => The growth of traffic is a serious problem. It is often argued that public transport is the solution. A large number of cities have already taken action.
+y 32e3QlxHq7k | What is Nominalisation? How to nominalise a sentence in academic writing. | Academic English UK | en
