@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { createHmac } from "node:crypto";
-import { existsSync } from "node:fs";
+import { existsSync, readdirSync } from "node:fs";
 import { test } from "node:test";
 import { estimateBand, gradeAnswers, normalize, wordCount } from "../lib/grade";
 import { shortName } from "../lib/rating";
@@ -15,6 +15,8 @@ import course from "../content/course.json";
 import { courseId, isFinal } from "../lib/course-id";
 import { examOf, nextLevel } from "../lib/course";
 import { isAuto } from "../lib/types";
+import { isLesson, plain, sayId, spoken, youtubeId } from "../lib/lesson";
+import { LESSONS } from "../lib/lessons";
 
 const TOKEN = "123:test";
 function sign(fields: Record<string, string>, token = TOKEN) {
@@ -151,4 +153,33 @@ test("mustaqillik belgilari", () => {
   assert.equal(assess({ skill: "reading", seconds: 300, correct: 9, total: 10, signals: addSignals(null, { away: 1, awaySec: 20 }) })?.level, "ok");
   assert.equal(assess({ skill: "reading", seconds: 300, signals: null }), null);
   assert.deepEqual(addSignals(own, { away: -5, pastes: "x", awaySec: Infinity }), own);
+});
+
+test("darslar: har grammatika mavzusida bor, topshiriqlari yechiladi, ovozlari joyida", () => {
+  const ids = seedTests().map((t) => t.id).filter(isLesson);
+  assert.equal(ids.length, 72);
+  assert.deepEqual(Object.keys(LESSONS).sort(), [...ids].sort());
+  const files = new Map<string, string>();
+  for (const [id, l] of Object.entries(LESSONS)) {
+    assert.ok(l.forms.length && l.forms.every((f) => f.parts.length && (f.sign || f.tab)), id);
+    assert.ok(l.uses.length >= 2 && l.hook.options.includes(l.hook.answer) && l.slip.right !== l.slip.wrong, id);
+    for (const b of l.build) for (const a of b.answers) {
+      const left = [...b.words];
+      for (const w of a.slice(0, -1).split(" ")) { const i = left.indexOf(w); assert.ok(i >= 0, `${id}: ${a} (${w})`); left.splice(i, 1); }
+      assert.ok(left.length <= 2, `${id}: ${a}`);
+    }
+    for (const s of spoken(l)) {
+      const file = sayId(s);
+      assert.ok((files.get(file) ?? s) === s, `ovoz nomi takrorlandi: ${s}`); files.set(file, s);
+      assert.ok(existsSync(`public/audio/say/${file}.mp3`), `ovozi yo'q: ${id} ${s}`);
+    }
+    if (l.video) assert.ok(youtubeId(l.video.id) === l.video.id && l.video.title && l.video.by, id);
+  }
+  assert.deepEqual(readdirSync("public/audio/say").filter((f) => !files.has(f.replace(".mp3", ""))), [], "ortiqcha ovoz fayllari");
+  assert.equal(sayId("I _work_ every day."), sayId(plain("I _work_ every day.")));
+});
+
+test("YouTube havolasi: hamma ko'rinishi taniladi, boshqa sayt o'tmaydi", () => {
+  for (const u of ["https://youtu.be/dQw4w9WgXcQ?si=x", "https://www.youtube.com/watch?app=desktop&v=dQw4w9WgXcQ&t=5s", "m.youtube.com/watch?v=dQw4w9WgXcQ", " https://youtube.com/shorts/dQw4w9WgXcQ ", "https://www.youtube.com/embed/dQw4w9WgXcQ"]) assert.equal(youtubeId(u), "dQw4w9WgXcQ", u);
+  for (const u of ["", "salom", "https://vimeo.com/1", "https://youtube.com.x.uz/watch?v=dQw4w9WgXcQ", "javascript:alert(1)", "https://youtu.be/dQw4w9WgXcQQQ", "https://www.youtube.com/@BBC"]) assert.equal(youtubeId(u), null, u);
 });

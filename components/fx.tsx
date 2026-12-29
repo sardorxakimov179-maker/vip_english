@@ -2,6 +2,7 @@
 import { ArrowRight } from "lucide-react";
 import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import { buzz, still, tr } from "@/lib/client";
+import names from "@/content/names.json";
 import { LEVELS, LEVEL_INFO, type Cefr } from "@/lib/levels";
 
 /* Animatsiyalar. Hammasi "harakatni kamaytirish" yoqilgan telefonda o'chadi: CSS dagilari globals.css da, shu yerdagilari still() orqali. */
@@ -119,6 +120,7 @@ export function LevelUp({ from, to, onClose }: { from?: Cefr; to: Cefr; onClose(
     <div className="tight"><h1 id="levelup">{!from ? tr("Boshladik!") : up ? tr("Yangi daraja: {level}!", { level: to }) : tr("Darajangiz: {level}", { level: to })}</h1>
       <p>{!from ? tr("Darajangiz {level}, {name}. Mashq va so'zlar shunga mos beriladi.", { level: to, name: tr(LEVEL_INFO[to].name) })
         : up ? tr("Endi mashqlar biroz qiyinroq bo'ladi. Omad!") : tr("Endi mashqlar osonroq bo'ladi. Istagan payt qaytishingiz mumkin.")}</p></div>
+    <div className="stack" style={{ gap: 8, alignItems: "center" }}><span className="small">{tr("Birinchi mavzular")}</span><div className="row wrap" style={{ gap: 6, justifyContent: "center" }}>{names.weeks[to].slice(0, 3).map((w) => <span key={w} className="tag">{tr(w)}</span>)}</div></div>
     <button className="btn full" autoFocus onClick={onClose}>{tr("Davom etish")}</button>
   </div>;
 }

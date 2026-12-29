@@ -32,6 +32,8 @@ const subscribe = (f: () => void) => { subs.add(f); return () => { subs.delete(f
 export const usePrefs = () => useSyncExternalStore(subscribe, () => prefs, () => START);
 /** Ekrandagi matn: o'zbekchasi yoziladi, inglizcha tanlangan bo'lsa tarjimasi chiqadi */
 export const tr = (text: string, v?: Vars) => say(prefs.lang, text, v);
+/** Ikki tilda yozilgan matnning tanlangan tildagisi */
+export const pick = (t: { uz: string; en: string }) => t[prefs.lang];
 export const isDark = () => (prefs.theme === "auto" ? (wa()?.initData ? wa()!.colorScheme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches) : prefs.theme === "dark");
 /** Telefonda "harakatni kamaytirish" yoqilgan */
 export const still = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -99,12 +101,12 @@ export const cache = new Map<string, { at: number; data: unknown }>();
 let edits = 0;
 /** Shu paytgacha nechta o'zgartirish bo'lgan: undan oldin so'ralgan ro'yxat eskirgan, u saqlab qo'yilmaydi */
 export const changes = () => edits;
-const READ = /^(home|course|tests?|units?|words|rating|group|student|assignment|archive|attempt|chat|cleanList|queue|\w+Prompt)$/;
+const READ = /^(home|course|tests?|units?|words|rating|lesson|formulas|group|student|assignment|archive|attempt|chat|cleanList|queue|\w+Prompt)$/;
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export async function api<T = any>(action: string, input: object = {}, keepalive = false): Promise<T> {
   const r = await request("/api/rpc", { method: "POST", keepalive, headers: { "content-type": "application/json" }, body: JSON.stringify({ action, ...input }) });
-  if (/^(start|save|check)$/.test(action)) cache.delete("home{}"); else if (!READ.test(action)) { edits++; cache.clear(); }
+  if (/^(start|save|check|lessonDone)$/.test(action)) cache.delete("home{}"); else if (!READ.test(action)) { edits++; cache.clear(); }
   return r.json();
 }
 export async function upload(url: string, blob: Blob) {

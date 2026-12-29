@@ -1,0 +1,186 @@
+@b1-01-g
+H Do'stingiz hovliqib, terlab keldi. Undan nima deb so'raysiz? | Your friend arrives red-faced and out of breath. What do you ask?
+> Have you been running? | Have you run? | Did you been running? ~ Jarayonning izi ko'rinib turibdi: have been running. | You can see the effect of an activity: have been running.
+#Natija/Result: s:I + h:have + v:written (V3) => I*'ve* _written_ three emails. = Uchta xat yozib bo'ldim.
+#Natija/Result: s:she + h:has + v:read (V3) => She *has* _read_ the whole book. = U kitobni to'liq o'qib chiqdi.
+#Jarayon/Process: s:I + h:have been + v:writing => I*'ve been* _writing_ all morning. = Ertalabdan beri yozyapman.
+#Jarayon/Process: h:How long have + s:you + h:been + v:waiting => *How long have* you *been* _waiting_? = Qancha vaqtdan beri kutyapsiz?
+u Nechta? Natija: have done | How many? Result: have done => We *have* _visited_ five cities. = Beshta shaharda bo'ldik.
+u Qancha vaqt? Jarayon: have been doing | How long? Process: have been doing => It *has been* _raining_ for hours. = Soatlab yomg'ir yog'yapti.
+u know, have, be: faqat oddiy shakl | know, have, be: simple only => I*'ve* _known_ her for years. = Uni ko'p yildan beri taniyman.
+x I've been knowing him for years. => I've known him for years. ~ know holat fe'li, -ing olmaydi. | know is a state verb: no -ing.
+b Ikki soatdan beri o'qiyapman. = I have been studying for two hours. + since
+b U uchta kitob yozgan. = She has written three books. + been, writing
+b Qachondan beri kutyapsiz? = How long have you been waiting? + are
+s Oxirgi paytda nima bilan bandsiz? Nimaga erishdingiz? | What have you been doing lately? What have you achieved? => I've been learning English for a year. I've read four books and I've made a lot of new friends.
+@b1-02-g
+H Kinoga kechikdingiz: ekranda film ketyapti, 10 daqiqasi o'tib bo'lgan. | You get to the cinema late. You've missed ten minutes. What happened?
+> When I arrived, the film had started. | When I arrived, the film started. | When I had arrived, the film started. ~ Film oldin boshlangan: had started. | The film came first: had started.
++ s:I, she, they + h:had + v:left (V3) => The train *had* _left_. = Poyezd ketib bo'lgan edi.
+- s:I, she, they + h:hadn't + v:slept (V3) => I *hadn't* _slept_ well. = Yaxshi uxlamagan edim.
+? h:Had + s:you + v:met (V3) => *Had* you _met_ before? = Oldin uchrashganmidingiz?
+u Ikki ishdan oldingisi | The earlier of two past actions => She was sad because she *had* _lost_ her phone. = Telefonini yo'qotib qo'ygani uchun xafa edi.
+u by the time, already, never | by the time, already, never => By the time we came, they *had* already _eaten_. = Biz kelguncha ular ovqatlanib bo'lgan edi.
+u Tartib aniq bo'lsa, Past Simple yetadi | If the order is clear, Past Simple is enough => She _locked_ the door and _left_. = U eshikni qulflab, ketdi.
+x I was tired because I didn't slept. => I was tired because I hadn't slept. ~ Uxlamaslik oldin bo'lgan: hadn't slept. | Not sleeping came first: hadn't slept.
+b Biz yetib borganimizda poyezd ketib bo'lgan edi. = When we arrived, the train had left. + has
+b U oldin hech qachon qor ko'rmagan edi. = She had never seen snow before. / She had never before seen snow. + saw
+b Kalitni uyda qoldirgani uchun kira olmadi. = He couldn't get in because he had left his key at home. + leaves
+s Kechikib qolgan kuningizni aytib bering. Siz kelguncha nima bo'lib bo'lgan edi? | Tell us about a time you were late. What had already happened? => When I got to school, the lesson had already started. I had forgotten my homework too, so it was a bad day.
+@b1-03-g
+H Qo'shnining chirog'i yoniq, musiqa eshitilyapti. Ular qayerda? | Your neighbour's lights are on and there's music. Where are they?
+> They must be at home. | They can't be at home. | They mustn't be at home. ~ Dalil bor, deyarli aniq: must be. | There is evidence, you're almost sure: must be.
+#Hozir/Now: h:must + v:be, know => She *must* _be_ at home. = U uyda bo'lsa kerak.
+#Hozir/Now: h:might, may, could + v:be => He *might* _be_ ill. = Balki u kasaldir.
+#Hozir/Now: h:can't + v:be => That *can't* _be_ Tom. = Bu Tom bo'lishi mumkin emas.
+#O'tmish/Past: h:must have + v:forgotten (V3) => He *must have* _forgotten_. = U unutgan bo'lsa kerak.
+#O'tmish/Past: h:might have + v:missed (V3) => She *might have* _missed_ the bus. = Balki u avtobusga ulgurmagandir.
+#O'tmish/Past: h:can't have + v:seen (V3) => You *can't have* _seen_ him. = Uni ko'rgan bo'lishing mumkin emas.
+u 95% aniq: must | 95% sure: must => You worked all day. You *must* be tired. = Kun bo'yi ishladingiz. Charchagan bo'lsangiz kerak.
+u 50%: might | 50%: might => Take a coat. It *might* rain. = Palto oling. Yomg'ir yog'ishi mumkin.
+u Aniq bunday emas: can't | Sure it isn't true: can't => He *can't* be hungry. He's just eaten. = Och bo'lishi mumkin emas. Hozirgina ovqatlandi.
+x It mustn't be true. => It can't be true. ~ Taxminda mustn't emas, can't ishlatiladi. | For guessing use can't, not mustn't.
+b Ular uxlayotgan bo'lsa kerak. = They must be sleeping. + can't
+b U avtobusga ulgurmagan bo'lsa kerak. = He must have missed the bus. + miss
+b Bu uning mashinasi bo'lishi mumkin emas. = That can't be his car. + mustn't
+s Do'stingiz bugun maktabga kelmadi. Nega? 3 ta taxmin ayting. | Your friend isn't at school today. Why? Make three guesses. => She might be ill. She must have forgotten to call me. She can't be on holiday, because I saw her yesterday.
+@b1-04-g
+H Tasavvur qiling: million dollaringiz bor. Nima qilasiz? | Imagine: you have a million dollars. What do you do?
+> If I had a million dollars, I would travel. | If I have a million dollars, I would travel. | If I would have a million dollars, I travelled. ~ Xayol: If + had, would + fe'l. | A dream: If + had, would + verb.
+#Formula/Form: h:If + s:I + v:had (V2), + s:I + h:would + v:travel => *If* I _had_ a car, I *would* _drive_ to Khiva. = Mashinam bo'lganda, Xivaga borardim.
+#Formula/Form: h:If + s:I + v:were, + s:I + h:would + v:go => *If* I _were_ you, I *would* _apologise_. = O'rningda bo'lsam, uzr so'rardim.
+#Savol/Question: h:What would + s:you + v:do + h:if + s:you + v:won => *What would* you _do_ *if* you _won_? = Yutsangiz, nima qilardingiz?
+u Hozir yo'q narsa haqida orzu | Dreaming about what isn't real now => If I _lived_ near the sea, I*'d* _swim_ every day. = Dengiz yaqinida yashaganimda, har kuni suzardim.
+u Maslahat: If I were you | Advice: If I were you => If I _were_ you, I*'d* _take_ the job. = O'rningda bo'lsam, ishga rozi bo'lardim.
+u Qila olardik: could | Would be able to: could => If we had a tent, we *could* _sleep_ here. = Chodirimiz bo'lganda, shu yerda uxlay olardik.
+x If I would be rich, I would help. => If I were rich, I would help. ~ if yonida would turmaydi. | No would next to if.
+b Vaqtim ko'p bo'lganda, gitara o'rganardim. = If I had more time, I would learn the guitar. + have
+b O'rningda bo'lsam, unga aytardim. = If I were you, I would tell him. + will
+b Ko'rinmas bo'lib qolsang, nima qilarding? = What would you do if you were invisible? + are
+s Bir kunga prezident bo'lsangiz, nima qilardingiz? | What would you do if you were president for a day? => If I were president for a day, I would build more libraries. I'd give every school a swimming pool.
+@b1-05-g
+H Bankni o'g'irlashdi. Yangilikda kim tutilgani aytilyapti. Qaysi gap to'g'ri? | A bank was robbed. The news says the police got three people.
+> Three people have been arrested. | Three people have arrested. | Three people has been arrest. ~ Ular tutmadi, ularni tutishdi: have been arrested. | They didn't do it, it was done to them: have been arrested.
+#Hozir/Present: h:am, is, are + v:cleaned (V3) => The rooms *are* _cleaned_ every day. = Xonalar har kuni tozalanadi.
+#Hozir/Present: h:is being + v:repaired (V3) => My car *is being* _repaired_. = Mashinam ta'mirlanyapti.
+#O'tmish/Past: h:was, were + v:opened (V3) => The museum *was* _opened_ in 2010. = Muzey 2010-yilda ochilgan.
+#O'tmish/Past: h:have, has been + v:sold (V3) => All the tickets *have been* _sold_. = Hamma chiptalar sotib bo'lindi.
+#Kelajak/Future: h:will be + v:published (V3) => The results *will be* _published_ on Friday. = Natijalar juma kuni e'lon qilinadi.
+#Kelajak/Future: h:must, can be + v:signed (V3) => The form *must be* _signed_. = Ariza imzolanishi shart.
+u Kim qilgani muhim emas | Who did it doesn't matter => Coffee *is* _grown_ in Brazil. = Kofe Braziliyada yetishtiriladi.
+u Birovga qildirish: have + narsa + V3 | Someone does it for you: have + thing + V3 => I *had* my hair _cut_. = Sochimni oldirdim.
+u IELTS: jarayon tasviri | IELTS: describing a process => First, the leaves *are* _dried_. = Avval barglar quritiladi.
+x The house is building now. => The house is being built now. ~ Uy o'zi qurmaydi: is being built. | The house isn't doing the building: is being built.
+b Ko'prik ta'mirlanyapti. = The bridge is being repaired. + repairing
+b Xat kecha yuborilgan. = The letter was sent yesterday. + has
+b Natijalar ertaga e'lon qilinadi. = The results will be announced tomorrow. + are
+s Choy yoki non qanday tayyorlanishini aytib bering. | Explain how tea or bread is made. => First, the flour is mixed with water and salt. Then the bread is baked in a hot oven. It is served warm.
+@b1-06-g
+H Malika sizga dedi: “I'm tired.” Buni ertasi kuni qanday aytib berasiz? | Malika told you: “I'm tired.” The next day you tell a friend.
+> She said she was tired. | She said she is tired. | She said me she was tired. ~ Zamon bir qadam orqaga: am, was. | The tense moves one step back: am, was.
+#Gap/Statement: v:“am, is” + o:→ + v:was => He said he _was_ busy. = U band ekanini aytdi.
+#Gap/Statement: v:“like” + o:→ + v:liked => She said she _liked_ it. = U yoqqanini aytdi.
+#Gap/Statement: h:“will, can” + o:→ + h:would, could => He said he *would* help. = U yordam berishini aytdi.
+#Savol/Question: s:She + v:asked + o:me + h:where, if + s:I + v:lived => She asked me *where* I _lived_. = U qayerda yashashimni so'radi.
+#Buyruq/Order: s:He + v:told + o:me + h:to, not to + v:wait => He told me *not to* _wait_. = U kutmasligimni aytdi.
+u said + gap | said + the message => He *said* that he was ill. = U kasal ekanini aytdi.
+u told + odam + gap | told + person + the message => He *told me* that he was ill. = U menga kasal ekanini aytdi.
+u tomorrow o'rniga the next day | tomorrow becomes the next day => She said she would come *the next day*. = U ertasi kuni kelishini aytdi.
+x He said me the truth. => He told me the truth. ~ said dan keyin odam kelmaydi. | said is not followed by a person.
+b U charchaganini aytdi. (qiz) = She said that she was tired. + told
+b U menga kutishimni aytdi. (o'g'il) = He told me to wait. + said
+b U mendan qayerda ishlashimni so'radi. (qiz) = She asked me where I worked. + did
+s Bugun birov sizga nima dedi? Aytib bering. | What did someone say to you today? Report it. => My mother said that dinner was ready. She asked me where my brother was. She told me to call him.
+@b1-07-g
+H Haydab ketyapsiz, chanqadingiz. Do'kon oldida to'xtadingiz. Nima uchun? | You're driving and you're thirsty. You pull over at a shop. Why?
+> I stopped to buy water. | I stopped buying water. | I stopped buy water. ~ stop to do: shu ish uchun to'xtadim. | stop to do: you stop because you want to do it.
+#stop: v:stop + h:doing => He stopped *smoking*. = U chekishni tashladi.
+#stop: v:stop + h:to do => We stopped *to rest*. = Dam olish uchun to'xtadik.
+#remember: v:remember + h:doing => I remember *locking* the door. = Eshikni qulflaganim esimda.
+#remember: v:remember + h:to do => Remember *to lock* the door! = Eshikni qulflashni unutma!
+#try: v:try + h:doing => Try *turning* it off. = O'chirib ko'r-chi.
+#try: v:try + h:to do => I tried *to open* it, but I couldn't. = Ochishga urindim, lekin ocholmadim.
+u be used to + -ing: ko'nikkan | be used to + -ing: it feels normal => I'm *used to getting* up early. = Erta turishga o'rganib qolganman.
+u used to + fe'l: oldin shunday edi | used to + verb: true in the past => I *used to get* up early. = Oldin erta turardim.
+u make, let: to siz | make, let: no to => She *made me laugh*. = U meni kuldirdi.
+x They let us to go. => They let us go. ~ let va make dan keyin to yo'q. | No to after let and make.
+b Kofe ichishni tashladim. = I stopped drinking coffee. + drink
+b Menga qo'ng'iroq qilishni unutma! = Remember to call me! + calling
+b U meni kutishga majbur qildi. = He made me wait. + to
+s Nimani tashladingiz? Nimaga urinyapsiz? Nimaga o'rganib qoldingiz? | What have you stopped doing? What are you trying to do? What are you used to? => I've stopped eating sweets. I'm trying to learn English. I'm used to getting up at six.
+@b1-08-g
+H Bitta amakingiz bor, u Parijda oshpaz. Qaysi yozuv to'g'ri? | You have one uncle. He's a chef in Paris. Which is written correctly?
+> My uncle, who lives in Paris, is a chef. | My uncle, that lives in Paris, is a chef. | My uncle who, lives in Paris is a chef. ~ Qo'shimcha ma'lumot ikki vergul orasida, that siz. | Extra information goes between commas, without that.
+#Vergulsiz/No commas: o:odam + h:who, that + v:… => The man *who* sold me the car was a liar. = Menga mashina sotgan odam yolg'onchi edi.
+#Vergulsiz/No commas: o:narsa + h:which, that + v:… => The bag *that* I bought is blue. = Men olgan sumka ko'k.
+#Vergulli/With commas: o:nom, + h:who, which + v:…, + o:… => Khiva, *which* is very old, is beautiful. = Juda qadimiy Xiva go'zal shahar.
+#Vergulli/With commas: o:nom, + h:whose + o:narsa…, + o:… => Lola, *whose* brother is an actor, hates the theatre. = Akasi aktyor bo'lgan Lola teatrni yomon ko'radi.
+u Vergulsiz: qaysi biri ekanini aytadi | No commas: it tells you which one => The students *who* passed were happy. = Imtihondan o'tgan talabalar xursand edi.
+u Vergulli: olib tashlasa ham gap to'liq | Commas: you can remove it => My mother, *who* is a doctor, works at night. = Shifokor onam tunda ishlaydi.
+u which butun gapga tegishli | which about the whole sentence => He was late, *which* made me angry. = U kechikdi, bu jahlimni chiqardi.
+x Tashkent, that is the capital, is big. => Tashkent, which is the capital, is big. ~ Verguldan keyin that kelmaydi. | No that after a comma.
+b Menga yordam bergan ayol o'qituvchi. = The woman who helped me is a teacher. + which
+b Buxoroda yashaydigan akam muhandis. = My brother, who lives in Bukhara, is an engineer. + that
+b U kechikdi, bu meni xafa qildi. = She was late, which made me sad. + that
+s Oila a'zongiz va shahringiz haqida ikkita vergulli gap ayting. | Say two sentences with commas about a relative and your city. => My aunt, who lives in Navoi, is a teacher. My city, which is near the mountains, is very green.
+@b1-09-g
+H Imtihondan yiqildingiz, chunki o'qimagansiz. Endi nima deysiz? | You failed because you didn't study. What do you say now?
+> If I had studied, I would have passed. | If I studied, I would pass. | If I would have studied, I had passed. ~ O'tmishni o'zgartirib bo'lmaydi: had studied, would have passed. | You can't change the past: had studied, would have passed.
+#Afsus/Regret: h:If + s:I + v:had V3, + s:I + h:would have + v:V3 => *If* I _had known_, I *would have* _come_. = Bilganimda, kelgan bo'lardim.
+#I wish: h:I wish + s:I + v:had (V2) => *I wish* I _had_ a brother. = Koshki akam bo'lsa.
+#I wish: h:I wish + s:I + h:had + v:told (V3) => *I wish* I _had told_ him. = Koshki unga aytgan bo'lsam.
+#should have: s:you + h:should have + v:called (V3) => You *should have* _called_ me. = Menga qo'ng'iroq qilishing kerak edi.
+u Bo'lmagan ish haqida xayol | Imagining a different past => If she *hadn't run*, she would have missed the bus. = Yugurmaganida, avtobusdan qolgan bo'lardi.
+u Hozirgi istak: wish + V2 | A wish about now: wish + V2 => I wish I _could_ swim. = Koshki suza olsam.
+u O'tmishdan afsus: wish + had V3 | Regret about the past: wish + had V3 => I wish I _hadn't said_ that. = Koshki buni aytmagan bo'lsam.
+x If I would have known, I would have come. => If I had known, I would have come. ~ if yonida had known turadi. | Use had known with if.
+b Bilganimda, yordam bergan bo'lardim. = If I had known, I would have helped. + did
+b Koshki balandroq bo'lsam. = I wish I were taller. + am
+b Menga aytishing kerak edi. = You should have told me. + tell
+s Nimadan afsuslanasiz? | What do you regret? => I wish I had started learning English earlier. If I had listened to my father, I would have saved a lot of money.
+@b1-10-g
+H Kuchli yomg'ir. Siz baribir sayrga chiqdingiz. Qaysi gap to'g'ri? | Heavy rain. You still went for a walk. Which sentence is right?
+> Although it was raining, we went out. | Despite it was raining, we went out. | Although it was raining, but we went out. ~ although dan keyin gap keladi, but qo'shilmaydi. | although + a full clause, and no but.
+#Zidlik/Contrast: h:although + s:ega + v:fe'l => *Although* he was ill, he worked. = Kasal bo'lsa ham, ishladi.
+#Zidlik/Contrast: h:despite, in spite of + o:ot, -ing => *Despite* the rain, we went out. = Yomg'irga qaramay, tashqariga chiqdik.
+#Sabab/Reason: h:because + s:ega + v:fe'l => I left *because* it was late. = Kech bo'lgani uchun ketdim.
+#Sabab/Reason: h:because of + o:ot => We were late *because of* the traffic. = Tirbandlik tufayli kechikdik.
+#Natija/Result: h:so + o:cold + h:that => It was *so* cold *that* the lake froze. = Shunaqa sovuq ediki, ko'l muzladi.
+#Natija/Result: h:such a + o:cold day + h:that => It was *such a* cold day *that* we stayed in. = Shunaqa sovuq kun ediki, uyda qoldik.
+u Yangi gap boshida: However, | Starting a new sentence: However, => It was late. *However,* we didn't stop. = Kech edi. Shunga qaramay, to'xtamadik.
+u Maqsad: so that | Purpose: so that => I wrote it down *so that* I wouldn't forget. = Unutmaslik uchun yozib qo'ydim.
+x Despite of the rain, we played. => Despite the rain, we played. ~ despite dan keyin of yo'q. | No of after despite.
+b Charchagan bo'lsa ham, davom etdi. (qiz) = Although she was tired, she continued. + but
+b Yomg'ir tufayli uyda qoldik. = We stayed at home because of the rain. + although
+b Shunaqa issiq ediki, uxlay olmadim. = It was so hot that I couldn't sleep. + such
+s Kechagi kuningizni although, because, so that bilan aytib bering. | Describe yesterday using although, because and so that. => Although I was tired, I finished my homework. I went to bed early because I had a test. I set two alarms so that I wouldn't be late.
+@b1-11-g
+H Londonda adashdingiz. Politsiyachidan bankni muloyim so'raysiz: | You're lost in London. You politely ask a police officer about the bank:
+> Could you tell me where the bank is? | Could you tell me where is the bank? | Could you tell me where does the bank? ~ Ichki savolda oddiy gap tartibi: the bank is. | Inside the question use normal word order: the bank is.
+#Muloyim savol/Polite question: h:Could you tell me + o:where + s:the bank + v:is => *Could you tell me* where the bank _is_? = Bank qayerdaligini ayta olasizmi?
+#Muloyim savol/Polite question: h:Do you know + o:if + s:it + v:is free => *Do you know* if it _is_ free? = Bu bepulmi, bilmaysizmi?
+#Dum savol/Question tag: o:You're…, + h:aren't + s:you? => You're from Khiva, *aren't you*? = Siz Xivadansiz, shunday emasmi?
+#Dum savol/Question tag: o:She doesn't…, + h:does + s:she? => She doesn't smoke, *does she*? = U chekmaydi, to'g'rimi?
+u + gap, keyin − dum | Positive sentence, negative tag => They went home, *didn't they*? = Ular uyga ketdi, shunday emasmi?
+u − gap, keyin + dum | Negative sentence, positive tag => You can't swim, *can you*? = Suza olmaysiz, to'g'rimi?
+u Alohida: I'm…, aren't I? | Special: I'm…, aren't I? => I'm late, *aren't I*? = Kechikdim, shundaymi?
+x Do you know what time is it? => Do you know what time it is? ~ Avval it, keyin is. | it comes before is.
+b Poyezd qachon ketishini bilasizmi? = Do you know when the train leaves? + does
+b U o'qituvchi, shunday emasmi? (o'g'il) = He is a teacher, isn't he? + doesn't
+b Muzey qayerdaligini ayta olasizmi? = Could you tell me where the museum is? + does
+s Notanish shahardasiz. Uchta muloyim savol bering. | You're in a new city. Ask three polite questions. => Could you tell me where the station is? Do you know what time the museum opens? This is the right bus, isn't it?
+@b1-12-g
+H Grafikda sotuv birdan pastga tushib ketgan. IELTS'da qanday yozasiz? | On a graph, sales suddenly drop a lot. How do you write it in IELTS?
+> Sales fell sharply. | Sales fell sharp. | Sales felt sharply. ~ fall, fell + sharply (keskin). | fall, fell + sharply.
+#Fe'l + ravish/Verb + adverb: o:Sales + v:rose, fell + h:sharply => Prices _rose_ *slightly*. = Narxlar ozgina oshdi.
+#Sifat + ot/Adjective + noun: h:a sharp + v:rise, fall + o:in sales => There was *a sharp* _fall_ in sales. = Sotuv keskin tushdi.
+#Raqam/Numbers: v:rose + h:by + o:10% => Sales _rose_ *by* 10%. = Sotuv 10 foizga oshdi.
+#Raqam/Numbers: v:rose + h:from + o:20 + h:to + o:30 => Sales _rose_ *from* 20 *to* 30. = Sotuv 20 dan 30 ga chiqdi.
+u Barqaror: steadily, ozgina: slightly, keskin: sharply | steadily, slightly, sharply => The number grew *steadily*. = Son barqaror o'sdi.
+u O'zgarmadi | No change => The price _remained_ *stable*. = Narx o'zgarmadi.
+u Ikki baravar | Two times => *Twice as many* people came. = Ikki baravar ko'p odam keldi.
+x Prices increased with 5%. => Prices increased by 5%. ~ Qanchaga: by. | How much: by.
+b Narxlar 10 foizga oshdi. = Prices rose by 10%. + with
+b Talabalar soni barqaror o'sdi. = The number of students grew steadily. / The number of students steadily grew. + steady
+b Sotuv keskin tushib ketdi. = There was a sharp fall in sales. + sharply
+s Shahringizda so'nggi yillarda nima o'zgardi? | What has changed in your city in recent years? => The number of cars has risen sharply. House prices increased by about ten per cent. The number of parks has stayed the same.

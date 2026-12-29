@@ -83,7 +83,8 @@ input[type=checkbox], input[type=radio] { width: 22px; height: 22px; accent-colo
 .nav { position: fixed; z-index: 5; inset: auto 0 0; background: var(--card); border-top: 1px solid var(--line); padding-bottom: env(safe-area-inset-bottom); }
 .nav > div { position: relative; max-width: 640px; margin: auto; display: flex; }
 .nav > div > i { position: absolute; top: 0; left: 0; width: 20%; height: 3px; background: linear-gradient(var(--main), var(--main)) center / 32px 3px no-repeat; transform: translateX(calc(var(--i) * 100%)); transition: transform .35s var(--spring); }
-.nav button { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 10px 4px; min-height: 60px; font-size: 12px; font-weight: 600; color: var(--mute); transition: color .2s; }
+.nav button { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 10px 2px; min-height: 60px; font-size: 12px; font-weight: 600; white-space: nowrap; color: var(--mute); transition: color .2s; }
+@media (max-width: 380px) { .nav button { font-size: 11px; } }
 .nav button[aria-current=page] { color: var(--main); }
 .figures { display: grid; grid-template-columns: repeat(3, 1fr); background: var(--card); border-radius: 16px; }
 .figures > div { padding: 14px 12px; min-width: 0; } .figures > div + div { border-left: 1px solid var(--line); }
@@ -137,7 +138,7 @@ th, td { padding: 9px 10px; border-bottom: 1px solid var(--line); text-align: ri
 .roll { display: inline-flex; flex: none; height: 1em; overflow: hidden; font-size: 40px; line-height: 1; font-weight: 750; letter-spacing: -.02em; }
 .roll > span { display: flex; flex-direction: column; align-items: center; transition: transform .55s var(--spring); } .roll > span + span { transition-delay: .07s; } .roll b { height: 1em; font-weight: inherit; }
 .levelup { position: fixed; z-index: 10; inset: 0; overflow: auto; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 28px; padding: 24px 24px calc(24px + env(safe-area-inset-bottom)); text-align: center; background: var(--lv); color: #fff; }
-.levelup .btn { max-width: 360px; } .levelup .step { display: flex; align-items: center; justify-content: center; gap: 16px; font-weight: 750; letter-spacing: -.03em; }
+.levelup .btn { max-width: 360px; } .levelup .tag { background: #ffffff2e; color: #fff; } .levelup .step { display: flex; align-items: center; justify-content: center; gap: 16px; font-weight: 750; letter-spacing: -.03em; }
 .levelup .old { font-size: 44px; line-height: 1; opacity: .7; } .levelup .new { font-size: 92px; line-height: 1; }
 
 /* ---------- yutuq ---------- */
@@ -147,6 +148,28 @@ th, td { padding: 9px 10px; border-bottom: 1px solid var(--line); text-align: ri
 .mascot { display: block; flex: none; overflow: visible; } .mascot g, .mascot .eye, .mascot .hand { transform-box: fill-box; }
 .splash { min-height: 100dvh; display: grid; place-content: center; justify-items: center; gap: 14px; font-size: 22px; }
 .welcome { display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; padding-top: 8px; }
+
+/* ---------- dars ----------
+   Ega ko'k, yordamchi so'z sariq, fe'l pushti: formulada ham, misolda ham bir xil */
+.app { --s: var(--reading); --h: var(--gold); --v: var(--speaking); }
+.story { flex: 1; display: flex; gap: 4px; } .story i { flex: 1; height: 5px; border-radius: 3px; background: var(--line); transition: background-color .3s; } .story i.on { background: var(--main); }
+.talk { display: flex; align-items: center; gap: 16px; } .bubble { position: relative; flex: 1; background: var(--card); border-radius: 18px; padding: 16px; font-size: 19px; line-height: 1.4; font-weight: 600; text-wrap: balance; }
+.bubble::before { content: ""; position: absolute; left: -7px; top: 50%; width: 16px; height: 16px; margin-top: -8px; background: inherit; border-radius: 3px; transform: rotate(45deg); }
+.formula { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-weight: 650; font-size: 17px; line-height: 1.3; } .formula i { font-style: normal; color: var(--mute); font-weight: 500; }
+.formula span { padding: 6px 10px; border-radius: 10px; background: color-mix(in srgb, var(--c, var(--mute)) 20%, var(--card)); box-shadow: inset 0 -2px color-mix(in srgb, var(--c, var(--mute)) 70%, transparent); overflow-wrap: anywhere; }
+.formula .s, .legend .s { --c: var(--s); } .formula .h, .legend .h, mark.h { --c: var(--h); } .formula .v, .legend .v, mark.v { --c: var(--v); }
+mark { color: inherit; font-weight: 650; padding: 1px 3px; margin: 0 -1px; border-radius: 5px; background: color-mix(in srgb, var(--c) 28%, transparent); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 16px; } .legend span { display: inline-flex; align-items: center; gap: 6px; } .legend i { width: 12px; height: 12px; border-radius: 4px; background: var(--c); } .legend b { color: var(--ink); }
+.sign { width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; flex: none; line-height: 1; } .sign.good { background: var(--good-soft); color: var(--good); } .sign.bad { background: var(--bad-soft); color: var(--bad); } .sign.ask { background: var(--main-soft); color: var(--main); }
+.ex { font-size: 18px; line-height: 1.5; font-weight: 500; overflow-wrap: anywhere; } .line { display: flex; align-items: flex-start; gap: 12px; }
+.say { min-width: 44px; min-height: 44px; padding: 0 12px; border-radius: 12px; display: grid; place-items: center; flex: none; background: var(--main-soft); color: var(--main); font-weight: 600; transition: transform .12s; } .say:active { transform: scale(.94); } .say.on { background: var(--main); color: var(--on-main); } .say.on svg { animation: pulse .8s infinite; }
+.video { aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden; background: var(--hero); color: #fff; } .video > * { width: 100%; height: 100%; border: 0; display: block; }
+.video button { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; padding: 12px 20px; text-align: center; } .video b { line-height: 1.3; } .video .small { color: var(--hero-mute); }
+.video .go { width: 64px; height: 64px; border-radius: 50%; display: grid; place-items: center; background: var(--gold); color: #151b2c; } .video .go svg { margin-left: 4px; }
+.word { min-height: 44px; padding: 8px 14px; border-radius: 12px; background: var(--card); box-shadow: inset 0 0 0 1px var(--line), inset 0 -3px var(--line); font-weight: 600; font-size: 17px; transition: transform .12s; } .word:active { transform: scale(.94); } .bank .word:disabled { opacity: .25; }
+.bank, .slot { display: flex; flex-wrap: wrap; gap: 8px; } .bank { justify-content: center; } .slot { min-height: 118px; padding: 12px; align-content: flex-start; border-radius: 16px; border: 2px dashed var(--line); font-size: 19px; font-weight: 600; line-height: 1.45; } .slot .word { animation: pop .2s; }
+.slot.right, .slot.wrong:not(.again) { min-height: 0; padding: 16px; border-style: solid; } .slot.right { border-color: var(--good); background: var(--good-soft); animation: right .35s; } .slot.wrong { border-color: var(--bad); animation: shake .35s; }
+button.card.row { width: 100%; }
 
 /* ---------- harakat ----------
    Sahifa va ro'yxat qaysi tomonga o'tilsa, o'sha tomondan kiradi: --dx ni App va Slide beradi. */

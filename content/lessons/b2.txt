@@ -1,0 +1,180 @@
+@b2-01-g
+H 2 yil oldin Kanadadagi ishni rad etgansiz. Bugun esa shu yerdasiz. Nima deysiz? | Two years ago you said no to a job in Canada. Today you're still here.
+> If I had taken that job, I would be in Canada now. | If I took that job, I would have been in Canada now. | If I had taken that job, I will be in Canada now. ~ Sabab o'tmishda (had taken), natija hozir (would be). | Past cause (had taken), present result (would be).
+#O'tmish → hozir/Past → now: h:If + s:I + v:had taken, + s:I + h:would + v:be => *If* I _had slept_, I *wouldn't* _be_ tired now. = Uxlaganimda, hozir charchamagan bo'lardim.
+#Hozir → o'tmish/Now → past: h:If + s:she + v:weren't, + s:she + h:would have + v:V3 => *If* she _weren't_ shy, she *would have* _spoken_. = Tortinchoq bo'lmaganida, gapirgan bo'lardi.
+#if o'rniga/Instead of if: h:as long as, provided + o:shart => You can go *as long as* you call me. = Qo'ng'iroq qilsang, borishing mumkin.
+#if o'rniga/Instead of if: h:unless + o:shart => You won't pass *unless* you work. = Ishlamasang, o'tolmaysan.
+#if o'rniga/Instead of if: h:in case + o:ehtiyot => Take a coat *in case* it gets cold. = Sovuq bo'lib qolsa deb, palto ol.
+u Aks holda: otherwise | If not: otherwise => Leave now, *otherwise* you'll be late. = Hozir chiq, aks holda kechikasan.
+u …sa ham: even if | It changes nothing: even if => I'll go *even if* it rains. = Yomg'ir yog'sa ham boraman.
+u in case: oldindan, if: kelsa | in case: before it happens, if: when it happens => I'll buy food *in case* they come. = Kelib qolishsa deb, ovqat olib qo'yaman.
+x Unless you don't hurry, we'll be late. => Unless you hurry, we'll be late. ~ unless ning o'zi inkor. | unless is already negative.
+b Kecha uxlaganimda, hozir charchamagan bo'lardim. = If I had slept last night, I wouldn't be tired now. + didn't
+b Qaytarib bersang, olishing mumkin. = You can borrow it as long as you give it back. + unless
+b Yomg'ir yog'ib qolsa deb, soyabon ol. = Take an umbrella in case it rains. + unless
+s O'tmishdagi qaysi qaroringiz bugungi hayotingizni o'zgartirdi? | Which past decision changed your life today? => If I hadn't joined this course, I wouldn't speak English now. I'll keep studying even if it gets hard.
+@b2-02-g
+H Ertaga shu paytda samolyotda, bulutlar ustida bo'lasiz. Qanday aytasiz? | At this time tomorrow you're above the clouds, on a plane.
+> This time tomorrow I'll be flying to Rome. | This time tomorrow I'll have flown to Rome. | This time tomorrow I'll flying to Rome. ~ O'sha paytda davom etayotgan ish: will be flying. | In progress at that moment: will be flying.
+#Davom etadi/In progress: s:I + h:will be + v:flying => At nine I*'ll be* _working_. = Soat to'qqizda ishlayotgan bo'laman.
+#Tugab bo'ladi/Finished by then: h:by…, + s:they + h:will have + v:built (V3) => *By* 2030 they *will have* _built_ it. = 2030-yilgacha uni qurib bo'lishadi.
+#Qancha vaqt/How long: s:I + h:will have been + v:working => In May I*'ll have been* _working_ here for ten years. = Mayda bu yerda ishlaganimga o'n yil bo'ladi.
+#Ehtimol/How likely: s:it + h:is likely to, is bound to + v:happen => Prices *are likely to* _rise_. = Narxlar oshishi ehtimol.
+u Albatta bo'ladi: bound to | It's certain: bound to => He *is bound to* win. = U albatta yutadi.
+u Hozir bo'ladi: about to | In a moment: about to => The train *is about to* leave. = Poyezd hozir jo'naydi.
+u Jadval bo'yicha: due to | On the schedule: due to => The report *is due to* appear in June. = Hisobot iyunda chiqishi kerak.
+x By Friday I will finish the book. => By Friday I will have finished the book. ~ by + muddat: will have finished. | by + a deadline: will have finished.
+b Soat sakkizda ovqatlanayotgan bo'lamiz. = At eight we will be having dinner. + have
+b Kelasi yilgacha universitetni bitirib bo'laman. = I will have graduated by next year. + graduate
+b Yomg'ir yog'ishi ehtimoldan yiroq. = It is unlikely to rain. + will
+s 2035-yilda hayotingiz qanday bo'ladi? | What will your life be like in 2035? => By 2035 I will have finished university. I'll be living in a big city, and I'll have been working for five years.
+@b2-03-g
+H Hamma aytadi: bu odam juda boy. Yangilik tilida qanday bo'ladi? | Everyone says this man is very rich. How does a newspaper put it?
+> He is said to be very rich. | He is said that he is very rich. | He says to be very rich. ~ Ega + is said + to be. | Subject + is said + to be.
+#It…: h:It is said that + s:he + v:is => *It is said that* he is very rich. = Aytishlaricha, u juda boy.
+#He… hozir/He… now: s:he + h:is said to + v:be => She *is thought to* _live_ in Spain. = U Ispaniyada yashaydi deb o'ylashadi.
+#He… hozir/He… now: s:they + h:are believed to + v:be hiding => They *are believed to* _be hiding_. = Ular yashirinib yuribdi deb hisoblanadi.
+#He… oldin/He… before: s:he + h:is reported to + v:have left => He *is reported to* _have left_ the country. = Xabarlarga ko'ra, u mamlakatdan chiqib ketgan.
+u Yangilik va insholar uchun | For news and essays => The city *is estimated to* have two million people. = Shaharda ikki million odam bor deb hisoblanadi.
+u Qoida: be supposed to | A rule: be supposed to => You*'re supposed to* be at school! = Hozir maktabda bo'lishing kerak-ku!
+x He is believed that he left. => He is believed to have left. ~ He bilan boshlansa, to keladi. | If you start with he, use to.
+b U juda aqlli deyishadi. (qiz) = She is said to be very clever. + that
+b O'g'ri mamlakatdan qochgan deb hisoblanadi. = The thief is believed to have left the country. + that
+b Hozir uxlayotgan bo'lishing kerak edi. = You are supposed to be asleep. + suppose
+s Shahringizdagi mashhur odam yoki joy haqida nimalar deyishadi? | What do people say about a famous person or place in your city? => The old tower is said to be a thousand years old. It is believed to have been built by a rich merchant.
+@b2-04-g
+H Kechqurun ovqat pishirdingiz, mehmonlar esa to'q kelishdi! Ular nima deydi? | You cooked dinner, but your guests arrive full! What do they say?
+> You needn't have cooked. | You mustn't have cooked. | You couldn't have cooked. ~ Qilindi, lekin keraksiz ekan: needn't have cooked. | You did it, but it wasn't necessary: needn't have cooked.
+#Afsus/Regret: h:should have + v:told (V3) => You *should have* _told_ me. = Menga aytishing kerak edi.
+#Afsus/Regret: h:could have + v:won (V3) => We *could have* _won_. = Yutishimiz mumkin edi.
+#Keraksiz/Not needed: h:needn't have + v:cooked (V3) => You *needn't have* _cooked_. = Bekorga pishiribsiz.
+#Keraksiz/Not needed: h:didn't need to + v:cook => I *didn't need to* _cook_, so I rested. = Pishirish kerak emasdi, dam oldim.
+#Maslahat/Advice: h:had better + v:go => You*'d better* _see_ a doctor. = Shifokorga ko'rinsangiz yaxshi bo'lardi.
+#Maslahat/Advice: h:would rather + v:stay => I*'d rather* _stay_ at home. = Uyda qolganim ma'qul.
+u Aniq shunday bo'lgan: must have | Sure it happened: must have => She *must have* left. = U ketgan bo'lsa kerak.
+u Bo'lishi mumkin emas: can't have | Sure it didn't: can't have => He *can't have* read it already. = U buni o'qib ulgurgan bo'lishi mumkin emas.
+u Boshqa odam qilmasa: rather + V2 | You want someone else to act: rather + V2 => I'd rather you *didn't* smoke here. = Bu yerda chekmasangiz yaxshi bo'lardi.
+x You should have went home. => You should have gone home. ~ have dan keyin uchinchi shakl: gone. | Third form after have: gone.
+b Bunchalik ko'p yemasligim kerak edi. = I shouldn't have eaten so much. + ate
+b U adashib qolgan bo'lsa kerak. (qiz) = She must have got lost. + can't
+b Kechikmaganing ma'qul. = You had better not be late. + to
+s O'tgan hafta nimani boshqacha qilishingiz kerak edi? | What should you have done differently last week? => I should have started my project earlier. I could have asked my teacher for help. I'd better make a plan now.
+@b2-05-g
+H Uyga ketayotganingizda telefoningiz jiringladi. Qaysi gap kulgili emas? | You were walking home when your phone rang. Which sentence isn't silly?
+> While I was walking home, my phone rang. | Walking home, my phone rang. | My phone, walking home, rang. ~ “Walking home, my phone rang” desangiz, telefon yurib ketyapti! | “Walking home, my phone rang” means the phone was walking!
+#Birga/At the same time: h:Walking… , + s:I + v:met => *Walking* home, I met Ali. = Uyga ketayotib, Alini uchratdim.
+#Oldin/Before: h:Having + v:finished (V3), + s:we + v:went => *Having finished* dinner, we went out. = Ovqatni tugatib, tashqariga chiqdik.
+#Majhul/Passive: h:Built (V3)… , + s:the house + v:needs => *Built* in 1890, the house needs repairs. = 1890-yilda qurilgan uy ta'mir talab.
+u Sabab: Not knowing… | Reason: Not knowing… => *Not knowing* what to do, she called her mother. = Nima qilishni bilmay, onasiga qo'ng'iroq qildi.
+u who is o'rniga -ing | -ing instead of who is => The man *standing* at the door is my uncle. = Eshik oldida turgan odam amakim.
+u which were o'rniga V3 | V3 instead of which were => The letters *sent* yesterday have arrived. = Kecha yuborilgan xatlar keldi.
+x Having eat, we left. => Having eaten, we left. ~ having dan keyin uchinchi shakl. | Third form after having.
+b Ishni tugatib, uyga ketdi. (o'g'il) = Having finished the work, he went home. + finish
+b Deraza oldida o'tirgan qiz singlim. = The girl sitting by the window is my sister. + sits
+b Charchaganini sezib, dam oldi. (qiz) = Feeling tired, she had a rest. + felt
+s Bugungi kuningizni -ing bilan boshlangan gaplar bilan ayting. | Describe your day with sentences that start with -ing. => Waking up late, I missed my bus. Having finished my lessons, I went to the library. Feeling hungry, I bought a sandwich.
+@b2-06-g
+H Aybdor so'roqda: “Men pulni olmadim!” Muxbir qanday yozadi? | A suspect says: “I didn't take the money!” How does a reporter write it?
+> He denied taking the money. | He denied to take the money. | He denied him of taking the money. ~ deny + -ing. | deny + -ing.
+#+ to do: v:refuse, offer, promise + h:to + v:pay => He *refused to pay*. = U to'lashdan bosh tortdi.
+#+ odam + to do/+ person + to do: v:advise, urge, warn + o:me + h:to + v:apply => She *urged me to apply*. = U ariza topshirishga undadi.
+#+ -ing: v:admit, deny, suggest + h:-ing => She *admitted breaking* the cup. = U piyolani sindirganini tan oldi.
+#+ predlog/+ preposition: v:accuse + o:him + h:of + v:-ing => They *accused him of lying*. = Uni yolg'onchilikda ayblashdi.
+u Uzr so'rash: apologise for | Saying sorry: apologise for => She *apologised for being* late. = U kechikkani uchun uzr so'radi.
+u Tabriklash: congratulate on | Good news: congratulate on => They *congratulated me on winning*. = G'alabam bilan tabriklashdi.
+u Da'vo: claim that | Maybe true, maybe not: claim that => He *claimed that* he was ill. = U kasal ekanini da'vo qildi.
+x He suggested me to go. => He suggested that I go. ~ suggest dan keyin odam + to kelmaydi. | Never suggest + person + to.
+b U yordam berishga va'da berdi. (o'g'il) = He promised to help. + helping
+b U derazani sindirganini rad etdi. (qiz) = She denied breaking the window. + to
+b Shifokor menga dam olishni maslahat berdi. = The doctor advised me to rest. + resting
+s Kimdir sizga nima maslahat berdi, va'da berdi yoki uzr so'radi? | Who advised, promised or apologised to you recently? => My teacher advised me to read more. My friend promised to lend me a book. My brother apologised for breaking my phone.
+@b2-07-g
+H Rasmiy xat yozyapsiz: “men tug'ilgan uy”. Qaysi biri rasmiy va to'g'ri? | A formal letter: the house of your birth. Which is formal and correct?
+> the house in which I was born | the house in that I was born | the house which in I was born ~ Predlog + which. that bu yerda mumkin emas. | Preposition + which, never that.
+#Rasmiy/Formal: o:the house + h:in which + s:he + v:was born => The house *in which* he was born is a museum. = U tug'ilgan uy hozir muzey.
+#Rasmiy/Formal: o:the person + h:to whom + s:I + v:wrote => The man *to whom* I wrote never answered. = Men yozgan odam javob bermadi.
+#Miqdor/Quantity: o:two sons, + h:both of whom + v:are => She has two sons, *both of whom* are doctors. = Ikki o'g'li bor, ikkalasi ham shifokor.
+#Miqdor/Quantity: o:ten books, + h:most of which + v:are => He has ten books, *most of which* are old. = O'nta kitobi bor, ko'pi eski.
+u what = the thing that | what = the thing that => *What* I need is a holiday. = Menga kerak narsa ta'til.
+u Nima bo'lsa ham: whatever, whoever | It doesn't matter: whatever, whoever => Take *whatever* you want. = Nima xohlasang, ol.
+u Og'zaki: predlog oxirida | In speech: preposition at the end => This is the friend I told you *about*. = Senga aytgan do'stim shu.
+x She has three cats, all of them are black. => She has three cats, all of which are black. ~ Bitta gapda them emas, which. | Inside one sentence: which, not them.
+b Uchta akasi bor, ikkitasi muhandis. (qiz) = She has three brothers, two of whom are engineers. + them
+b Menga kerak narsa vaqt. = What I need is time. + that
+b Biz yashaydigan shahar qadimiy. = The city in which we live is ancient. + that
+s Do'stlaringiz, kitoblaringiz yoki oilangiz haqida “some of whom, most of which” bilan ayting. | Talk about friends or books using some of whom, most of which. => I have five close friends, two of whom live abroad. I own thirty books, most of which are in English.
+@b2-08-g
+H Do'stingizga foydali maslahat berdingiz. Qaysi biri to'g'ri? | You helped a friend with some wise words. Which is right?
+> I gave her some advice. | I gave her an advice. | I gave her some advices. ~ advice sanalmaydi: -s ham, an ham yo'q. | advice is uncountable: no -s, no an.
+#Odamlar/People: h:the + o:rich, poor, elderly => *The elderly* need our help. = Keksalar yordamimizga muhtoj.
+#Joylar/Places: h:the + o:Nile, Alps => *The Nile* is a long river. = Nil uzun daryo.
+#Joylar/Places: h:— + o:Everest, Lake Baikal => Everest is in Asia. = Everest Osiyoda.
+#Sanalmaydi/Uncountable: o:advice, news, research + v:is => The news *is* good. = Yangilik yaxshi.
+u Bittasini aytish: a piece of | One of them: a piece of => That's *a useful piece of* advice. = Bu foydali maslahat.
+u Muassasa: in hospital, at school | An institution: in hospital, at school => My uncle is *in hospital*. = Amakim kasalxonada yotibdi.
+u Ma'no o'zgaradi: experience, an experience | The meaning changes: experience, an experience => It was *an* amazing *experience*. = Bu ajoyib voqea edi.
+x The informations are useful. => The information is useful. ~ information sanalmaydi va birlikda. | information is uncountable and singular.
+b Ko'proq ma'lumot kerak. = We need more information. + informations
+b Boylar har doim ham baxtli emas. = The rich are not always happy. + is
+b Yangiliklar yaxshi edi. = The news was good. + were
+s Kimdan eng yaxshi maslahat olgansiz? U nima edi? | Who gave you the best advice? What was it? => My grandfather gave me a great piece of advice. He said that knowledge is power. It was an important experience for me.
+@b2-09-g
+H “Kim qo'ng'iroq qildi?” Aynan Anna! Eng kuchli javob: | Who called you? Not Tom, not Lola. Anna! The strongest answer:
+> It was Anna who called me. | Anna it was called me. | It was Anna called me. ~ It was + ta'kid + who. | It was + the key word + who.
+#It is… that: h:It was + o:Anna + h:who + v:called => *It was* in 2010 *that* they met. = Ular aynan 2010-yilda uchrashgan.
+#What… is: h:What + s:I + v:need + h:is + o:time => *What* I need *is* more time. = Menga kerak narsa ko'proq vaqt.
+#do, did: s:I + h:do + v:like => I *do* _like_ your idea! = G'oyangiz menga rostdan yoqdi!
+#do, did: s:she + h:did + v:tell => She *did* _tell_ me. = U menga rostdan aytgan edi.
+u Faqat shu: All I want is | Only this: All I want is => *All I want is* a quiet room. = Menga faqat tinch xona kerak.
+u Eng kuchli: by far | The strongest: by far => It is *by far* the best film of the year. = Bu yilning eng zo'r filmi, shubhasiz.
+u Aynan o'sha: the very | Exactly that one: the very => That's *the very* book I need. = Menga aynan shu kitob kerak.
+x She did called me. => She did call me. ~ did dan keyin fe'l aslida. | Base verb after did.
+b Oynani sindirgan aynan Tom edi. = It was Tom who broke the window. + which
+b Menga yordaming kerak. (What bilan) = What I need is your help. + that
+b Men seni rostdan sog'indim. = I did miss you. + missed
+s Hayotingizda nima eng muhim? “What…” va “It is…” bilan ayting. | What matters most to you? Use What… and It is… => What I value most is honesty. It was my mother who taught me that. I do believe that family comes first.
+@b2-10-g
+H Insho: “Kvartira kichik. Ustiga ustak, shovqinli.” Qaysi biri akademik? | Essay: the flat is small and also noisy. Which one is academic?
+> The flat is small. Moreover, it is noisy. | The flat is small, moreover it's noisy too. | The flat is small. And plus it is noisy. ~ Nuqta. Moreover + vergul. | Full stop. Moreover + comma.
+#Qo'shish/Adding: o:gap. + h:Moreover, In addition, + o:gap => It is cheap. *In addition,* it is fast. = U arzon. Bundan tashqari, tez.
+#Zidlik/Contrast: o:gap. + h:Nevertheless, + o:gap => He was ill. *Nevertheless,* he came. = U kasal edi. Shunga qaramay, keldi.
+#Zidlik/Contrast: o:gap, + h:whereas + o:gap => Tom is tall, *whereas* his brother is short. = Tom baland, akasi esa past.
+#Natija/Result: o:gap. + h:As a result, Therefore, + o:gap => Sales fell. *As a result,* two shops closed. = Sotuv tushdi. Natijada ikkita do'kon yopildi.
+u Ya'ni: namely | To be exact: namely => Two cities won, *namely* Rome and Paris. = Ikki shahar yutdi, ya'ni Rim va Parij.
+u Sabab: since | Reason: since => *Since* it was late, we left. = Kech bo'lgani uchun ketdik.
+u besides + -ing | besides + -ing => *Besides* being small, it is noisy. = Kichikligidan tashqari, shovqinli ham.
+x He was tired, therefore he left. => He was tired. Therefore, he left. ~ therefore yangi gap boshlaydi. | therefore starts a new sentence.
+b Narxlar oshdi. Natijada odamlar kam xarid qildi. = Prices rose. As a result, people bought less. + because
+b Ba'zilar shaharni yoqtiradi, boshqalar esa qishloqni. = Some people like cities, whereas others prefer villages. + despite
+b Kech bo'lgani uchun taksi oldik. = Since it was late, we took a taxi. + therefore
+s “Telefon maktabda kerakmi?” Ikki tomonini 4 gapda ayting. | Should phones be allowed at school? Give both sides in four sentences. => Phones are useful for research. In addition, they help students stay in touch. Nevertheless, they can be distracting. Therefore, schools need clear rules.
+@b2-11-g
+H “Qancha ko'p mashq qilsang, shuncha yaxshi bo'lasan.” Inglizcha? | More practice, better results. How do you say it in one sentence?
+> The more you practise, the better you get. | More you practise, better you get. | The most you practise, the best you get. ~ the more…, the better… Ikkala tomonda the. | the more…, the better… with the on both sides.
+#Qancha… shuncha/The more…: h:the more + s:you + v:practise, + h:the better + s:you + v:get => *The more* you read, *the faster* you learn. = Qancha ko'p o'qisang, shuncha tez o'rganasan.
+#Farq/Difference: h:far, much + o:better => This road is *far* better. = Bu yo'l ancha yaxshi.
+#Farq/Difference: h:slightly, a bit + o:better => Today is *slightly* colder. = Bugun ozgina sovuqroq.
+#Karra/Times: h:twice as + o:big + h:as => It is *twice as* big *as* mine. = U menikidan ikki baravar katta.
+u Tobora: colder and colder | Step by step: colder and colder => It's getting *colder and colder*. = Havo tobora sovuyapti.
+u Ancha kam: not nearly as | A lot less: not nearly as => It is*n't nearly as* hard *as* it looks. = Bu ko'ringanchalik qiyin emas.
+u Xuddi …dek: as if + V2 | Not real: as if + V2 => He talks *as if* he _knew_ everything. = U hammasini biladigandek gapiradi.
+x He works like a waiter. It's his job. => He works as a waiter. It's his job. ~ Kasb va vazifa: as. O'xshatish: like. | A real job: as. A comparison: like.
+b Qancha tez yugursang, shuncha tez charchaysan. = The faster you run, the sooner you get tired. + more
+b Bu film kitobidan ancha yaxshi. = The film is much better than the book. + more
+b Tobora ko'proq odam ingliz tilini o'rganyapti. = More and more people are learning English. + most
+s Ikki shahar yoki ikki faslni kuchli qiyoslang. | Compare two cities or seasons in detail. => Summer in Termez is far hotter than in Tashkent. The further south you go, the hotter it gets. Winter isn't nearly as cold there.
+@b2-12-g
+H IELTS inshosi. Qaysi gap yuqori ball oladi? | An IELTS essay. Which sentence gets a higher score?
+> The rise in prices caused concern. | Prices went up and people got worried. | The prices they rose and it's bad. ~ Fe'l o'rniga ot: rise, concern. | Nouns instead of verbs: rise, concern.
+#Fe'l → ot/Verb → noun: v:decide + o:→ + h:decision => The *decision* to close the school was wrong. = Maktabni yopish qarori noto'g'ri edi.
+#Fe'l → ot/Verb → noun: v:grow + o:→ + h:growth => The *growth* of cities is a problem. = Shaharlarning o'sishi muammo.
+#So'z almashtiring/Swap words: o:a lot of + o:→ + h:a large number of => *A large number of* students failed. = Ko'p sonli talabalar yiqildi.
+#Shaxssiz/Impersonal: h:It is often argued that + o:gap => *It is often argued that* exams are unfair. = Imtihonlar adolatsiz degan fikr ko'p aytiladi.
+u Qisqartma yo'q: do not | No short forms: do not => Many schools *do not* have a library. = Ko'p maktablarda kutubxona yo'q.
+u Ehtiyot bo'ling: suggest, tend to | Be careful: suggest, tend to => This *suggests* that prices *tend to* rise. = Bu narxlar odatda oshishini ko'rsatadi.
+x This proves that kids are lazy. => This suggests that children may be less active. ~ Keskin hukm va og'zaki so'z yo'q. | No strong claims, no informal words.
+b Aholining o'sishi muammo tug'dirdi. = The growth of the population caused problems. + grow
+b Hukumatning qarori tanqid qilindi. = The government's decision was criticised. + decide
+b Ko'p odam shu fikrga qo'shilmaydi. = A large number of people do not agree. + kids
+s Bitta muammoni rasmiy uslubda 3 gapda ayting. | Describe one problem in formal style in three sentences. => The growth of traffic is a serious problem. It is often argued that public transport is the solution. A large number of cities have already taken action.

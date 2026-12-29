@@ -1,14 +1,15 @@
 "use client";
 import { Archive, ArchiveRestore, Check, Copy, EllipsisVertical, Eye, EyeOff, Pencil, Plus, RotateCcw, Send, Share2, Trash2, Trophy } from "lucide-react";
 import { useRef, useState } from "react";
-import { SKILL, SKILL_LIST, api, copy, duration, share, tr, upload, usePrefs, when } from "@/lib/client";
-import { courseId } from "@/lib/course-id";
+import { SKILL, SKILL_LIST, api, copy, duration, openLink, share, tr, upload, usePrefs, when } from "@/lib/client";
+import { courseId, isFinal } from "@/lib/course-id";
 import { key } from "@/lib/i18n";
 import names from "@/content/names.json";
 import { LEVELS, LEVEL_INFO, type Cefr } from "@/lib/levels";
 import { isAuto, type AiReport, type Integrity, type Question, type Skill, type Test } from "@/lib/types";
 import { Player } from "./attempt";
 import { Meter } from "./fx";
+import type { LessonData } from "./lesson";
 import { Settings, ThemeButton } from "./settings";
 import { UnitList, UnitMenu, type UnitRow } from "./units";
 import { Confirm, FreeAi, HoldItem, IntegrityTag, Item, LevelChips, Menu, Score, Seg, Sheet, Slide, Stats, Steps, Unsaved, useData, useKept, useRefresh, useRun, useShell, type Act } from "./ui";
@@ -199,6 +200,23 @@ export function Editor({ id, edit, forStudent }: { id: string; edit?: boolean; f
 interface EditorProps { t: Test; forStudent?: Pupil; reload(): Promise<void> }
 const Dots = ({ onClick }: { onClick(): void }) => <button className="icon-btn" aria-haspopup="dialog" aria-label={tr("Boshqa amallar")} onClick={onClick}><EllipsisVertical size={22} aria-hidden /></button>;
 
+/** Grammatika testidan oldin ochiladigan dars va uning videosi */
+function LessonCard({ id }: { id: string }) {
+  const { go, toast } = useShell();
+  const { data, reload } = useData<LessonData>("lesson", { id });
+  const [url, setUrl] = useState(""), [busy, run] = useRun();
+  const put = (input: object, msg: string) => run(async () => { await api("testVideo", { id, ...input }); setUrl(""); await reload(); toast(msg); });
+  if (!data) return null;
+  const v = data.video;
+  return <section className="card stack"><h2>{tr("Dars va video")}</h2>
+    {data.lesson && <button className="btn soft full" onClick={() => go({ name: "lesson", id })}><Eye size={18} aria-hidden />{tr("Darsni ko'rish")}</button>}
+    <p className={v ? "" : "mute"}>{v ? <><b>{v.title ?? tr("Siz qo'ygan video")}</b>{v.by && <span className="mute">, {v.by}</span>}</> : tr("Video qo'yilmagan.")}</p>
+    {v && <div className="row wrap" style={{ gap: "0 20px" }}><button className="link small" onClick={() => openLink(`https://www.youtube.com/watch?v=${v.id}`)}>{tr("Videoni ochish")}</button><button className="link small" style={{ color: "var(--bad)" }} disabled={busy} onClick={() => put({ url: "" }, tr("Video olib tashlandi."))}>{tr("Olib tashlash")}</button></div>}
+    {data.changed && <button className="link small" disabled={busy} onClick={() => put({ reset: true }, tr("Tayyor video qaytarildi."))}>{tr("Tayyor videoni qaytarish")}</button>}
+    <form className="stack" onSubmit={(e) => { e.preventDefault(); if (url.trim()) void put({ url }, tr("Video saqlandi.")); }}><label className="field">{v ? tr("Boshqa YouTube havolasi") : tr("YouTube havolasi")}<input inputMode="url" autoComplete="off" autoCapitalize="none" placeholder="https://youtu.be/..." value={url} onChange={(e) => setUrl(e.target.value)} /></label>
+      {url.trim() && <button className="btn full" disabled={busy}>{tr("Videoni saqlash")}</button>}</form></section>;
+}
+
 /** Tayyor testni ko'rish: savollar va to'g'ri javoblar */
 function SeedView({ t, forStudent, reload }: EditorProps) {
   const { go, back } = useShell();
@@ -211,9 +229,10 @@ function SeedView({ t, forStudent, reload }: EditorProps) {
         {t.status === "published" && !t.archived && <button className="btn full" onClick={() => setAssign(true)}>{tr("Uyga vazifa qilib berish")}</button>}
         {!exam && <button className="btn soft full" onClick={() => go({ name: "editor", id: t.id, edit: true, forStudent })}><Pencil size={18} aria-hidden />{tr("Tahrirlash")}</button>}
       </div>
+      {t.skill === "grammar" && !isFinal(t.id) && <LessonCard id={t.id} />}
       {c.audio && <Player url={c.audio === "db" ? `/api/audio?test=${t.id}` : c.audio} label={t.title} />}
       {exam && <p className="note">{tr("Har safar shu savollardan {n} tasi tasodifiy tushadi. O'quvchi kuniga bir marta topshiradi, o'tsa, keyingi darajaga chiqadi.", { n: (c.pick ?? []).reduce((a, b) => a + b, 0) })}</p>}
-      {(c.passage || c.prompt || c.cue) && <article className="card passage" lang={t.skill === "grammar" ? undefined : "en"}>{c.passage ?? c.prompt ?? c.cue}</article>}
+      {(c.passage || c.prompt || c.cue) && (t.skill === "grammar" ? <details className="card"><summary><b>{tr("Batafsil qoida")}</b></summary><div className="passage" style={{ marginTop: 12 }}>{c.passage}</div></details> : <article className="card passage" lang="en">{c.passage ?? c.prompt ?? c.cue}</article>)}
       {c.model && <details className="card"><summary><b>{tr("Namuna javob")}</b></summary><p className="passage" lang="en" style={{ marginTop: 12 }}>{c.model}</p></details>}
       {!!c.questions?.length && <div className="list">{c.questions.map((q, i) => <div key={i} className="item"><div className="tight"><b lang="en">{i + 1}. {q.prompt}</b>{q.answer && <span className="small mute">{tr("Javob:")}{" "}<span lang="en">{q.answer[0]}</span></span>}</div></div>)}</div>}
       {assign && <AssignSheet testId={t.id} forStudent={forStudent} onClose={() => setAssign(false)} />}
@@ -259,6 +278,7 @@ function EditForm({ t, reload, onReset, forStudent }: EditorProps & { onReset():
           <label className="field">{tr("Namuna javob (ixtiyoriy)")}<textarea rows={6} lang="en" value={c.model ?? ""} onChange={(e) => edit({ model: e.target.value })} /><small>{tr("O'quvchi uni faqat topshirgandan keyin ko'radi.")}</small></label></>}
         {t.skill === "speaking" && <label className="field">{tr("Part 2 kartasi (ixtiyoriy)")}<textarea lang="en" value={c.cue ?? ""} onChange={(e) => edit({ cue: e.target.value })} /></label>}
       </section>
+      {t.skill === "grammar" && !isFinal(t.id) && <LessonCard id={t.id} />}
       {t.skill !== "writing" && <section className="stack"><h2>{tr("Savollar")}</h2>
         {qs.map((q, i) => <div key={i} className="card stack">
           <div className="row between"><h3>{tr("{n}-savol", { n: i + 1 })}</h3><button className="icon-btn" aria-label={tr("{n}-savolni o'chirish", { n: i + 1 })} onClick={() => edit({ questions: qs.filter((_, k) => k !== i) })}><Trash2 size={18} /></button></div>

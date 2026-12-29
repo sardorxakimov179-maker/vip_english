@@ -55,6 +55,19 @@ Har darajada 12 hafta bor, ya'ni taxminan 3 oylik ish. Hammasi bo'lib 6 daraja, 
 3. Haftadagi hamma ish bajarilsa, keyingi hafta ochiladi. Buning uchun so'zlarni kamida bir marta mashq qiladi, savolli ishlarda 60% oladi, Writing va Speaking'ni to'liq topshiradi. Natija past chiqsa, qayta ishlaydi.
 4. Bir haftani 5-6 kunda, kuniga 1-2 ta ishdan qilish yetarli.
 
+**Grammatika darslari**
+Har bir grammatika mavzusi uzun matn bilan emas, qisqa dars bilan boshlanadi (5 daqiqacha). Dars kartochkalardan iborat:
+1. Qiziqtiruvchi savol: o'quvchi avval o'zi taxmin qiladi.
+2. Rangli formula: darak, inkor va so'roq. Masalan, `he, she, it + work + s`. Har misolni bosib eshitsa bo'ladi.
+3. Qachon ishlatilishi, har biriga bitta misol.
+4. YouTube video darslik. Xohlasa ko'radi, xohlasa o'tkazib yuboradi.
+5. Ko'p uchraydigan xato va so'zlardan uchta gap tuzish.
+6. Tinglab takrorlash: gapni eshitadi, o'z ovozini yozib, solishtiradi. Keyin mavzu bo'yicha o'zi gapiradi. Bu ovozlar hech qayerga yuborilmaydi, telefonning o'zida qoladi.
+
+Darsdan keyin test boshlanadi. Uni ishlayotganda formula tepada turadi, uzun qoida "Batafsil qoida" ostida. Hamma formulalar **Mashqlar → Formulalar** da bitta ro'yxatda.
+
+**Videoni almashtirish:** **Testlar** da grammatika mavzusini oching, **Dars va video** joyiga YouTube havolasini qo'ying. Havolani YouTube'da **Ulashish → Havolani nusxalash** orqali olasiz. O'zingiz qo'shgan grammatika testiga ham video qo'yish mumkin. Videolar YouTube'da turadi: egasi videosini o'chirsa, ilovada ham ochilmaydi, shunda boshqasini qo'yasiz.
+
 **Keyingi darajaga chiqish**
 - **Mashqlar** bo'limining pastida daraja imtihoni bor: 40 ta savol, 40 daqiqa. Kamida 75% to'g'ri bo'lsa, o'quvchi keyingi darajaga chiqadi va bot sizga xabar beradi.
 - Imtihonni kuniga bir marta topshirish mumkin, savollar har safar boshqacha tushadi.

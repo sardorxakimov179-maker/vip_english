@@ -44,6 +44,10 @@ export async function louder(blob: Blob): Promise<Blob> {
   } catch { return blob; }
 }
 
+/** Mikrofonni ochadi. Aks-sado filtri o'chiq: u iPhone'da ovozni juda pasaytirib yuborishi mumkin. */
+export const openMic = () => navigator.mediaDevices.getUserMedia({ audio: { channelCount: 1, echoCancellation: false, noiseSuppression: true, autoGainControl: true } });
+export const recorder = (stream: MediaStream) => new MediaRecorder(stream, { mimeType: ["audio/webm;codecs=opus", "audio/mp4", "audio/ogg;codecs=opus"].find((t) => MediaRecorder.isTypeSupported(t)), audioBitsPerSecond: 48000 });
+
 /** Yozish paytida ovoz balandligini 0..1 oralig'ida bildirib turadi */
 export function meter(stream: MediaStream, onLevel: (v: number) => void) {
   try {

@@ -1,0 +1,180 @@
+@c2-01-g
+H Kino haqida: “It was not bad at all.” Ingliz aslida nima demoqchi? | A British friend says a film was “not bad at all”. What do they really mean?
+> It was quite good. | It was terrible. | I fell asleep. ~ Qo'sh inkor yumshoq maqtov bo'ladi. | Two negatives make gentle praise.
+#not un-: h:not + o:uncommon => It is *not uncommon* to wait an hour. = Bir soat kutish kam uchraydigan hol emas.
+#let alone: o:kichik ish, + h:let alone + o:katta ish => He can't boil an egg, *let alone* cook dinner. = U tuxum ham qaynata olmaydi, kechki ovqat u yoqda tursin.
+#anything but: h:anything but + o:easy => The exam was *anything but* easy. = Imtihon umuman oson emasdi.
+#anything but: h:nothing but + o:rice => He eats *nothing but* rice. = U guruchdan boshqa narsa yemaydi.
+u Noto'g'ri tushunmang: Not that… | Don't misunderstand: Not that… => I sold it. *Not that* I needed the money. = Sotdim. Pulga muhtoj bo'lganimdan emas.
+u Deyarli: all but | Almost: all but => The town was *all but* destroyed. = Shahar deyarli vayron bo'lgan edi.
+u Bor bo'lsa ham kam: few, if any | Almost none: few, if any => *Few, if any*, survived. = Omon qolgani deyarli yo'q.
+x He can't cook dinner, let alone boil an egg. => He can't boil an egg, let alone cook dinner. ~ Avval osoni, keyin qiyini. | The easy thing first, the harder one second.
+b Bu umuman oson emas edi. = It was anything but easy. + nothing
+b U yura olmaydi, yugurish u yoqda tursin. (qiz) = She can't walk, let alone run. + only
+b Bunday xatolar kam uchramaydi. = Such mistakes are not uncommon. + common
+s “let alone” bilan uchta gap ayting: nimani qila olmaysiz? | Say three things you can't do, using let alone. => I can't ride a bike, let alone drive a car. I don't have time to eat, let alone watch a film. The hike was anything but relaxing.
+@c2-02-g
+H Mashina sovuqda o't olmayapti. Xuddi qaysarlik qilyapti! Nima deysiz? | On a cold morning the car refuses to start, like a stubborn child.
+> The car won't start. | The car doesn't will start. | The car mustn't start. ~ won't narsaning “qaysarligi”ni bildiradi. | won't shows that a thing “refuses”.
+#will, won't: s:the door + h:won't + v:open => The door *won't* _open_. = Eshik ochilmayapti.
+#will, won't: s:he + h:will + v:leave => He *will* _leave_ the lights on! = Chiroqni yoniq qoldiraveradi-da!
+#should: h:It's odd that + s:he + h:should + v:say => It's odd that he *should* _say_ that. = Uning bunday degani g'alati.
+#may, might: h:May + s:you + v:live long => *May* you _live_ long! = Umringiz uzoq bo'lsin!
+#may, might: s:you + h:might have + v:told => You *might have* _told_ me! = Menga aytsang bo'lardi-ku!
+u Eski odat: would | Old habits: would => She *would* sit there for hours. = U o'sha yerda soatlab o'tirardi.
+u Ba'zan bo'ladi: can | Sometimes true: can => Winters here *can* be harsh. = Bu yerda qish ba'zan qattiq keladi.
+u Ta'na: Must you…? | Annoyance: Must you…? => *Must* you make that noise? = Shu shovqin shartmi?
+x How do you dare! => How dare you! ~ Turg'un ibora: How dare you! | A fixed phrase: How dare you!
+b Mashina o't olmayapti. = The car won't start. + doesn't
+b U boy bo'lishi mumkin, lekin baxtli emas. (o'g'il) = He may be rich, but he isn't happy. + although
+b Menga aytsang bo'lardi-ku! = You might have told me! + must
+s Asabingizga tegadigan narsa yoki odam haqida “will” va “won't” bilan gapiring. | Complain about a thing or person using will and won't. => My phone won't charge again. My brother will leave his socks everywhere. He might at least have said sorry!
+@c2-03-g
+H Direktorga rasmiy xat yozyapsiz: “uchrashuvni keyinga suramiz”. | You're writing to a director: the meeting moves to a later date.
+> The meeting has been postponed. | We've put off the meeting, OK? | The meeting's gonna be later. ~ postpone rasmiy, put off og'zaki. | postpone is formal, put off is informal.
+#Og'zaki/Informal: v:put off, look into, find out => We'll *look into* it. = Ko'rib chiqamiz.
+#Rasmiy/Formal: v:postpone, investigate, ascertain => We will *investigate* the matter. = Masalani o'rganib chiqamiz.
+#Yumshoq/Gentle: v:pass away, let sb go => His grandfather *passed away*. = Bobosi vafot etdi.
+u Bir fikr, og'zaki | One idea, informal => We've *got to sort this out*. = Buni hal qilishimiz kerak.
+u Bir fikr, rasmiy | One idea, formal => This matter *requires urgent attention*. = Bu masala shoshilinch e'tibor talab qiladi.
+u Inglizcha odob: aslida “noto'g'ri” | British politeness: really “you're wrong” => *With all due respect*, I disagree. = Hurmatim cheksiz, lekin fikringizga qo'shilmayman.
+x I regret to inform you that I'm late, mate. => Sorry I'm late, mate. ~ Uslublarni aralashtirmang. | Don't mix styles.
+b Shikoyatingizni o'rganib chiqamiz. (rasmiy) = We will investigate your complaint. + into
+b Uchrashuv keyinga surildi. (rasmiy) = The meeting has been postponed. + off
+b Bunga endi chiday olmayman. (og'zaki) = I can't put up with this. + tolerate
+s Bitta iltimosni avval do'stga, keyin direktorga ayting. | Make one request to a friend, then to a director. => Hey, can you help me out with this? I was wondering whether you could possibly assist me with this matter.
+@c2-04-g
+H Bitta gapga sig'diring: u hamshira bo'lgan, shuning uchun nima qilishni bilgan. | Pack it into one sentence: she used to be a nurse, so she knew what to do.
+> A former nurse, she knew what to do. | Former nurse she, knew what to do. | She a former nurse, knew what to do. ~ Izohlovchi + vergul + ega. | Description + comma + subject.
+#Izohlovchi/Apposition: o:A former nurse, + s:she + v:knew => Her brother, *a keen cyclist*, won. = Velosiped ishqibozi bo'lgan akasi yutdi.
+#Fe'lsiz/No verb: o:Calm as ever, + s:he + v:opened => *Afraid of waking the baby*, they whispered. = Chaqaloq uyg'onib ketmasin deb, shivirlashdi.
+#Bog'lovchi/Linker: h:if, where, however + o:necessary, late => Call me at any time, *however late*. = Qancha kech bo'lmasin, qo'ng'iroq qiling.
+#only to: v:ran, + h:only to + v:find => He ran, *only to find* the shop closed. = Yugurib bordi-yu, do'kon yopiq ekan.
+u Hech qachon qaytib: never to | It never happened again: never to => They parted, *never to* meet again. = Ular ajralishdi va qayta uchrashmadi.
+u Javobgarlar: the people responsible | Adjective after the noun => *The people responsible* were found. = Javobgarlar topildi.
+u Kerak bo'lsa: if necessary | Short clause: if necessary => I'll wait all day, *if necessary*. = Kerak bo'lsa, kun bo'yi kutaman.
+x When was young, he played chess. => When young, he played chess. ~ Yoki to'liq: When he was young. | Or the full form: When he was young.
+b Imkon bo'lsa, poyezdda boring. = Where possible, go by train. + is
+b Uyga shoshildi-yu, hech kim yo'q ekan. (o'g'il) = He hurried home, only to find nobody there. + found
+b Tajribali o'qituvchi bo'lgan Lola xotirjam qoldi. = An experienced teacher, Lola stayed calm. + was
+s Bir qarindoshingizni izohlovchi bilan tasvirlang. | Describe a relative using a phrase between commas. => My grandfather, a retired engineer, can fix anything. Calm and patient, he never raises his voice. Whatever the problem, however small, he helps.
+@c2-05-g
+H Do'stingizni yaxshi ko'rasiz, lekin ishonib bo'lmaydi. Nafis qilib ayting: | You really like your friend, but you can't trust him. Say it elegantly:
+> Much as I like him, I can't trust him. | Much I like him, I can't trust him. | As much I like him, but I can't trust him. ~ Much as = garchi juda … bo'lsa ham. | Much as = although I really…
+#Much as: h:Much as + s:I + v:like, + o:gap => *Much as* I _love_ tea, I'll have water. = Choyni juda yaxshi ko'rsam ham, suv ichaman.
+#For all: h:For all + o:his money, + s:he + v:is => *For all* his money, he is lonely. = Shuncha puliga qaramay, u yolg'iz.
+#albeit: o:useful, + h:albeit + o:expensive => It's a useful, *albeit* expensive, tool. = Bu foydali, lekin qimmat asbob.
+#if not: o:difficult, + h:if not + o:impossible => It is difficult, *if not* impossible. = Bu qiyin, balki imkonsizdir.
+u Aksincha: if anything | The opposite is true: if anything => He isn't lazy. *If anything*, he works too hard. = U dangasa emas. Aksincha, haddan ortiq ishlaydi.
+u Bundan ham ko'proq: all the more | Even more: all the more => It was *all the more* surprising because he seemed happy. = U baxtli ko'ringani uchun bu yanada hayratli edi.
+u Baribir tushunmadim: none the wiser | Still not clear: none the wiser => He explained it twice, but I was *none the wiser*. = Ikki marta tushuntirdi, baribir tushunmadim.
+x For all his money, but he is sad. => For all his money, he is sad. ~ but ortiqcha. | No but here.
+b Shuncha tajribasiga qaramay, xato qildi. (qiz) = For all her experience, she made a mistake. + but
+b Bu kichik, ammo muhim o'zgarish. = It is a small, albeit important, change. + although
+b Yuzlab, balki minglab odam keldi. = Hundreds, if not thousands, of people came. + but
+s Yaxshi ko'rgan narsangizning kamchiligini nafis ayting. | Name a flaw in something you love, elegantly. => Much as I love my city, the traffic is awful. For all its problems, it's still home. If anything, I love it more every year.
+@c2-06-g
+H “That he lied is obvious.” To'g'ri, lekin og'ir. Yengilroq qilib: | “That he lied is obvious.” Correct but heavy. Make it lighter:
+> It is obvious that he lied. | It is obvious he that lied. | Is obvious that he lied. ~ Uzun qism oxiriga o'tadi, boshiga It qo'yiladi. | The long part goes to the end and It takes its place.
+#It is… that: h:It is + o:obvious + h:that + o:gap => *It is* clear *that* we need help. = Yordam kerakligi aniq.
+#find it… to: v:find, make + h:it + o:hard + h:to + v:believe => I find *it* hard *to* believe. = Bunga ishonish menga qiyin.
+#It's no use: h:It's no use, worth + v:crying => *It's no use* _crying_. = Yig'lashdan foyda yo'q.
+u Urinib ko'rsa arziydi | A good idea: worth => *It's worth* _trying_. = Urinib ko'rsa arziydi.
+u Menimcha, rozisiz | I suppose you agree => I *take it that* you agree. = Menimcha, rozisiz.
+u Aniq aytdi | She said it clearly => She *made it clear that* she was leaving. = U ketishini aniq aytdi.
+x I find hard to believe it. => I find it hard to believe. ~ find dan keyin darhol it. | it goes right after find.
+b Undan so'rash befoyda. (o'g'il) = It's no use asking him. + ask
+b Menga erta turish qiyin. (find) = I find it difficult to get up early. + is
+b Uning haqligi aniq. (qiz) = It is clear that she is right. + what
+s “I find it…” va “It's worth…” bilan o'zingiz haqingizda ayting. | Talk about yourself with I find it… and It's worth… => I find it hard to wake up early, but it's worth trying. It's no use complaining. My mother made it clear that nobody else would wake me.
+@c2-07-g
+H “Yana bitta so'z desang, ketaman!” if siz, keskin qilib: | You're angry. One more word from your friend and you leave! Without if:
+> Say one more word and I'll leave. | Say one more word if I'll leave. | To say one more word and I leave. ~ Buyruq + and = yashirin shart. | An order + and is a hidden condition.
+#Buyruq + and/Order + and: v:Say… + h:and + s:I + h:'ll + v:leave => *Touch it and* you'll be sorry. = Tegsang, pushaymon bo'lasan.
+#or else: v:Hurry, + h:or else, otherwise + o:gap => Hurry, *or else* you'll miss it. = Shoshil, aks holda qolib ketasan.
+#Given, With: h:Given, With + o:more time, + s:we + h:could… => *Given* more time, we could have finished. = Ko'proq vaqt berilganda, tugatgan bo'lardik.
+#if + be to: h:If + s:we + h:are to + v:succeed, … => *If* we *are to* _succeed_, we must work together. = Muvaffaqiyat istasak, birga ishlashimiz kerak.
+u Gapini eshitsang… | You'd believe it from the way they talk => *To hear him talk*, you'd think he owned the place. = Gapini eshitsang, bu yer uniki deb o'ylaysan.
+u Hech bo'lmasa shu uchun: if only to | Just for this reason: if only to => Go, *if only to* please your mother. = Bor, hech bo'lmasa onangni xursand qilish uchun.
+u Muloyim iltimos: If you will | A polite request: If you will => *If you will* wait here, I'll call her. = Shu yerda kutib tursangiz, uni chaqiraman.
+x With more time was, we'd win. => With more time, we'd win. ~ With dan keyin faqat ot. | Only a noun after With.
+b Ozgina omad bilan yutamiz. = With a little luck, we'll win. + if
+b Shoshil, aks holda kechikamiz. = Hurry up, or else we'll be late. + unless
+b Yana so'rasang, aytaman. (buyruq + and) = Ask me again and I'll tell you. + if
+s if ishlatmasdan uchta shart ayting. | Give three conditions without using if. => Study every day and you'll see the difference. Hurry, or else we'll miss the start. With a bit of courage, anyone can speak English.
+@c2-08-g
+H “U tavakkal qilishni yoqtirmaydi” rasmiy tilda: He is averse… | Formal English: he doesn't like risks. He is averse…
+> He is averse to taking risks. | He is averse to take risks. | He is averse of taking risks. ~ Bu yerda to predlog, shuning uchun -ing. | Here to is a preposition, so use -ing.
+#to + -ing: o:look forward, object, be averse + h:to + v:-ing => I look forward *to* _meeting_ you. = Uchrashuvni intiqlik bilan kutaman.
+#Ot +/Noun +: o:a solution, damage, a threat + h:to => There is no *solution to* this problem. = Bu muammoning yechimi yo'q.
+#Sifat +/Adjective +: o:capable, prone + h:of, to => She is *capable of* anything. = Uning qo'lidan hamma narsa keladi.
+#Fe'l +/Verb +: v:prevent + o:sb + h:from + v:-ing => Rain *prevented* us *from* playing. = Yomg'ir o'ynashimizga xalaqit berdi.
+u Bo'lay deb turibdi: on the verge of | Very close: on the verge of => He was *on the verge of* tears. = U yig'lab yuborishiga oz qolgan edi.
+u Gap ham bo'lishi mumkin emas | Impossible => That's *out of the question*. = Bu haqda gap ham bo'lishi mumkin emas.
+u Tufayli, evaziga: by dint of | Because of effort: by dint of => He won *by dint of* hard work. = U mehnati evaziga yutdi.
+x I look forward to hear from you. => I look forward to hearing from you. ~ look forward to + -ing. | look forward to + -ing.
+b Sizdan xat kutaman. = I look forward to hearing from you. + hear
+b Shovqin uxlashimga xalaqit berdi. = The noise prevented me from sleeping. + to
+b U bunga qodir emas. (o'g'il) = He is not capable of that. + to
+s Nimani intiqlik bilan kutyapsiz? Nimaga qodirsiz? | What are you looking forward to? What are you capable of? => I'm looking forward to visiting my cousins. I'm capable of working hard, but I'm prone to leaving things late.
+@c2-09-g
+H Metro to'la. U tirsagi bilan yo'l ochib o'tdi. Inglizcha bitta fe'l bilan: | A packed metro. She used her elbows to get through. In one vivid verb:
+> She elbowed her way through. | She went by elbow through. | She made elbow through the way. ~ fe'l + her way = shu yo'l bilan o'tdi. | verb + her way = she got there by doing this.
+#Natija/Result: v:paint + o:the door + h:red => He pushed the door *open*. = U eshikni itarib ochdi.
+#into, out of: v:talk + o:sb + h:into + v:-ing => She *talked me into* buying it. = U meni sotib olishga ko'ndirdi.
+#one's way: v:worked + h:their way + o:up => They *worked their way* up. = Ular mehnat bilan ko'tarilishdi.
+#get, have, make: s:I + h:got + o:him + v:to check => I *got* him _to check_ it. = Uni tekshirishga ko'ndirdim.
+#get, have, make: s:I + h:made + o:him + v:check => I *made* him _check_ it. = Uni tekshirishga majburladim.
+u Jinni qiladi: drive sb mad | A strong effect: drive sb mad => That noise *drives me mad*. = Bu shovqin meni jinni qiladi.
+u Holatda qoldirish: leave + -ing | Leaving a state: leave + -ing => Don't *leave the engine running*. = Motorni yoniq qoldirma.
+u Rasmiy: so kind as to | Formal: so kind as to => He was *so kind as to* help me. = U menga yordam berib, mehribonlik qildi.
+x She talked me to buy it. => She talked me into buying it. ~ talk sb into + -ing. | talk sb into + -ing.
+b Ular meni qolishga ko'ndirishdi. = They talked me into staying. + stay
+b U eshikni ko'kka bo'yadi. (qiz) = She painted the door blue. + in
+b Olomon orasidan yo'l ochib o'tdik. (push) = We pushed our way through the crowd. + road
+s Kimdir sizni nimaga ko'ndirgan? Natijasi nima bo'ldi? | What did someone talk you into? What happened? => My friend talked me into joining a chess club. It kept me awake at night at first, but I worked my way up to second place.
+@c2-10-g
+H Gazeta sudlanmagan odam haqida yozyapti. Qaysi gap ehtiyotkor? | A newspaper writes about a man who has not been to court yet. The careful line:
+> He is alleged to have stolen the painting. | He stole the painting. | He is alleged that he stole the painting. ~ alleged: aytishlaricha, isbotlanmagan. | alleged: people say so, but it isn't proved.
+#Isbotsiz/Not proved: s:he + h:is alleged to + v:have stolen => He *is alleged to* _have stolen_ it. = Aytishlaricha, u o'g'irlagan.
+#Ishonmayman/I doubt it: h:the so-called + o:expert => The *so-called* expert was wrong. = “Mutaxassis” deganlari adashdi.
+#O'tmishdagi kelajak/Future in the past: s:he + h:was to + v:become => He *was to* _become_ president. = Keyinchalik u prezident bo'ladi.
+#Muloyim/Polite: s:I + h:was wondering if + o:gap => I *was wondering if* you could help. = Yordam bera olasizmi, deb so'ramoqchi edim.
+u Haqiqat: point out | A fact: point out => She *pointed out* that it was late. = U kech bo'lganini aytib o'tdi.
+u Balki noto'g'ri: claim | Maybe false: claim => He *claimed* that he was ill. = U kasalman deb da'vo qildi.
+u Istamay: admit | Unwillingly: admit => He *admitted* that he was wrong. = U xatosini tan oldi.
+x According to me, it's wrong. => In my opinion, it's wrong. ~ O'zingiz haqingizda: in my opinion. | For your own view: in my opinion.
+b Aytishlaricha, ular mamlakatdan qochgan. (allegedly) = They have allegedly left the country. / They allegedly have left the country. / They have left the country allegedly. + alleged
+b Bir narsa so'ramoqchi edim. = I was wondering if I could ask something. + wonder
+b U haq ekanini da'vo qildi. (qiz) = She claimed that she was right. + claiming
+s Yaqinda eshitgan mish-mishni ehtiyotkorlik bilan ayting. | Report a rumour you heard, carefully. => Apparently, our school is getting a new building. The work is said to be starting in spring. A so-called insider told me, so who knows!
+@c2-11-g
+H Ukangiz odatda odobli, hozir esa qo'pol gapiryapti. Unga nima deysiz? | Your brother is usually polite, but not at this moment. What do you say?
+> You're being rude. | You are rude. | You have been rude always. ~ Hozircha shunday tutyapsan: being. | It's temporary behaviour: being.
+#Hozircha/Temporary: s:you + h:are being + o:rude => You*'re being* very kind. = Hozir juda mehribonsan-ku.
+#always + -ing: s:he + h:is always + v:losing => He*'s always* _losing_ his keys. = Kalitini yo'qotgani-yo'qotgan!
+#Hikoya/Stories: s:this man + v:walks in => So this man _walks_ in and _says_ hello. = Shunda bir odam kirib, salom deydi.
+#Izi bor/You can see it: s:you + h:have been + v:crying => You*'ve been* _crying_! = Yig'labsan-ku!
+u Iltifot bilan so'rash | Asking politely => *Will* you *be using* the car tonight? = Bugun kechqurun mashina sizga kerak bo'ladimi?
+u To'xtadi, to'xtayotgan edi | stopped or was stopping => The bus *was stopping* when I ran up. = Yugurib yetganimda avtobus to'xtayotgan edi.
+u Holat uchun faqat used to | For states only used to => I *used to* be shy. = Oldin tortinchoq edim.
+x I would be shy as a child. => I used to be shy as a child. ~ would harakat uchun, holat uchun emas. | would is for actions, not states.
+b U doim shikoyat qilgani qilgan! (o'g'il) = He is always complaining! + complains
+b Bugun juda jimsan-ku. (being) = You are being very quiet today. + be
+b Men uni o'qiyotgan edim, tugatmadim. = I was reading it, but I didn't finish. + read
+s Kimning qaysi odati g'ashingizga tegadi? Oxirgi voqeani hozirgi zamonda aytib bering. | Whose habit annoys you? Tell a recent story in the present tense. => My sister is always borrowing my clothes. So yesterday I open my wardrobe, and it's empty! She was being nice all week, and now I know why.
+@c2-12-g
+H Nutqni eng kuchli tugating. Qaysi birini odamlar eslab qoladi? | You're ending a speech. Which line will people remember?
+> We came, we learned, we changed. | We came and also we learned things and then there was change. | Coming, we learned and to change. ~ Uchta bir xil qolip ritm beradi. | Three matching parts create rhythm.
+#Uchlik/Three parts: v:came, + v:learned, + v:changed => It was *fast, cheap and simple*. = Tez, arzon va oddiy edi.
+#Qarama-qarshi/Contrast: o:easy to + v:promise, + o:hard to + v:keep => It is *easy to promise*, *hard to keep*. = Va'da berish oson, bajarish qiyin.
+#Takror/Repetition: h:We need + o:… + h:We need + o:… => *We need* teachers. *We need* schools. *We need* time. = Bizga o'qituvchi kerak. Maktab kerak. Vaqt kerak.
+#Savol/Question: h:Who would + v:refuse? => *Who would* refuse? = Kim ham rad etardi?
+u Uzun gapdan keyin qisqasi | A short sentence after a long one => He waited for hours. *Nobody came.* = U soatlab kutdi. Hech kim kelmadi.
+u Eng muhim so'z oxirida | The key word last => What he lacked was *courage*. = Unga yetishmagan narsa jasorat edi.
+u Kamaytirib aytish | Understatement => “It was *a little chilly*,” said the polar explorer. = “Biroz salqin edi”, dedi qutb sayyohi.
+x She likes reading, swimming and to cook. => She likes reading, swimming and cooking. ~ Ro'yxatda shakl bir xil bo'lsin. | Keep the same form in a list.
+b Aytish oson, bajarish qiyin. = It is easy to say, hard to do. + doing
+b Unga kerak narsa vaqt edi. (qiz) = What she needed was time. + it
+b Biz yiqildik, turdik, yutdik. = We fell, we rose, we won. + winning
+s Do'stlaringizni ingliz tili o'rganishga chaqiring: 4 ta kuchli gap. | Give a tiny speech: why learn English? Four strong sentences. => We dream. We learn. We grow. It is easy to start, hard to continue. But who would refuse a bigger world?

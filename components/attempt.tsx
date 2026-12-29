@@ -2,14 +2,16 @@
 import { Check, Mic, Square, X } from "lucide-react";
 import { Fragment, useCallback, useEffect, useRef, useState } from "react";
 import { SKILL, api, buzz, clock, duration, media, remember, tr, upload, wa, when } from "@/lib/client";
-import { louder, meter } from "@/lib/audio";
+import { louder, meter, openMic, recorder } from "@/lib/audio";
 import { EXAM_PASS, PASS, courseId, isFinal } from "@/lib/course-id";
 import { wordCount } from "@/lib/grade";
 import { key } from "@/lib/i18n";
+import { isLesson } from "@/lib/lesson";
 import type { Cefr } from "@/lib/levels";
 import { isAuto as auto, type AiReview, type Integrity, type Mark, type Question, type Role, type Skill, type TableData, type TestContent } from "@/lib/types";
 import { AskChat } from "./chat";
 import { Count, Meter, Ring, confetti, sparks } from "./fx";
+import { Rule } from "./lesson";
 import { noteLevel } from "./student";
 import { Confirm, FreeAi, IntegrityTag, Unsaved, useData, useRun, useShell } from "./ui";
 
@@ -220,10 +222,10 @@ function Runner({ a, onSent, onDone }: { a: A; onSent(): void; onDone(): Promise
         <span className="tight"><h3>{tr(a.title)}</h3><span className="small mute num">{a.skill === "writing" ? tr("{n} so'z", { n: size }) : tr(isAuto ? "{n}/{total} javob" : "{n}/{total} yozildi", { n: count, total: qs.length })}</span></span>
         <span className="tag num" aria-label={tr("Sarflangan vaqt")}>{clock(seconds)} / {a.minutes}:00</span>
       </div><Meter value={part * 100} color={part >= 1 ? "var(--good)" : undefined} /></div>
-      <p className="small mute">{tr("Ishni o'zingiz bajaring. Ilovadan chiqish va tayyor matn qo'yishga urinish o'qituvchiga ko'rinadi.")}{practice && ` ${tr("Bu mashq: javobni belgilab, Tekshirish ni bossangiz, to'g'riligini darhol bilasiz. Tekshirilgan javob o'zgarmaydi.")}`}</p>
+      <p className="small mute">{tr("O'zingiz bajaring. Ilovadan chiqish va matn qo'yish o'qituvchiga ko'rinadi.")}{practice && ` ${tr("Har javobni darhol tekshirib borishingiz mumkin.")}`}</p>
       {a.skill === "listening" && c.audio && <Player sticky url={audioUrl(a)} label={a.title} onPlaying={(v) => { playing.current = v; }} />}
       {!!c.tips?.length && <details className="card"><summary><b>{tr("Maslahatlar")}</b></summary><ul className="small" style={{ paddingLeft: 20, marginBottom: 0 }}>{c.tips.map((t) => <li key={t}>{t}</li>)}</ul></details>}
-      {c.passage && (a.skill === "grammar" ? <details className="card" open><summary><b>{tr("Qoida")}</b></summary><div className="passage" style={{ marginTop: 12 }}>{c.passage}</div></details>
+      {c.passage && (a.skill === "grammar" ? <Rule id={a.test_id} text={c.passage} />
         : <article className="card passage nocopy" lang="en">{c.passage}</article>)}
       {c.cue && <article className="card passage nocopy" lang="en">{c.cue}</article>}
 
@@ -283,16 +285,14 @@ function Recorder({ attempt, n, q, has, blocked, onActive, onPick, onUpload, onS
   const record = async () => {
     onActive(true);
     let stream: MediaStream;
-    // Aks-sado filtri o'chiq: u iPhone'da ovozni juda pasaytirib yuborishi mumkin
-    try { stream = await navigator.mediaDevices.getUserMedia({ audio: { channelCount: 1, echoCancellation: false, noiseSuppression: true, autoGainControl: true } }); }
+    try { stream = await openMic(); }
     catch { onActive(false); setPhase("idle"); toast(tr("Mikrofonga ruxsat berilmadi. Telefon sozlamasidan Telegram'ga mikrofon ruxsatini bering yoki audio fayl yuklang.")); return; }
     if (gone.current) { stream.getTracks().forEach((t) => t.stop()); return; }
     try {
-      const type = ["audio/webm;codecs=opus", "audio/mp4", "audio/ogg;codecs=opus"].find((t) => MediaRecorder.isTypeSupported(t));
-      const r = new MediaRecorder(stream, { mimeType: type, audioBitsPerSecond: 48000 });
+      const r = recorder(stream);
       const parts: Blob[] = [];
       r.ondataavailable = (e) => { if (e.data.size) parts.push(e.data); };
-      r.onstop = () => { clearInterval(timer.current); stopMeter.current?.(); stream.getTracks().forEach((t) => t.stop()); void send(new Blob(parts, { type: r.mimeType || type })); };
+      r.onstop = () => { clearInterval(timer.current); stopMeter.current?.(); stream.getTracks().forEach((t) => t.stop()); void send(new Blob(parts, { type: r.mimeType })); };
       mr.current = r; r.start(1000); setPhase("rec"); setQuiet(false); setLevel(0);
       // Oxirgi 4 soniyada ovoz juda past bo'lsa, ogohlantiramiz
       let last = 0; const recent: number[] = [];
@@ -365,6 +365,7 @@ function Result({ a, role, reload, sent }: { a: A; role: Role; reload(): Promise
       </>}
       {c.model && a.status !== "in_progress" && <details className="card"><summary><b>{tr("Namuna javob")}</b></summary><p className="passage" lang="en" style={{ marginTop: 12 }}>{c.model}</p></details>}
       {low && !course!.exam && <button className="btn full" disabled={busy} onClick={() => run(async () => { const r = await api("start", { testId: a.test_id }); back(); go({ name: "attempt", id: r.id }); })}>{tr("Qayta ishlash")}</button>}
+      {!teacher && isLesson(a.test_id) && a.status !== "in_progress" && <button className="btn soft full" onClick={() => { back(); go({ name: "lesson", id: a.test_id }); }}>{tr("Darsni qaytadan ko'rish")}</button>}
 
       {teacher && a.status !== "in_progress" && !a.marks && <Grading a={a} reload={reload} />}
 

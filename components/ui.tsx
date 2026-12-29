@@ -3,6 +3,7 @@ import { Blocks, BookA, BookOpen, Check, ChevronRight, EllipsisVertical, Eye, He
 import { createContext, useCallback, useContext, useEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import { SKILL, SKILL_LIST, api, buzz, cache, changes, clock, copy, duration, openLink, tr, wa, weekday } from "@/lib/client";
 import { LEVELS, type Cefr } from "@/lib/levels";
+import { isLesson } from "@/lib/lesson";
 import { isAuto, type Integrity, type Skill } from "@/lib/types";
 import { Count, Meter, levelColor } from "./fx";
 
@@ -87,6 +88,15 @@ export function useRun() {
     try { await fn(); } catch (e) { toast((e as Error).message); } finally { lock.current = false; setBusy(false); }
   };
   return [busy, run] as const;
+}
+
+/** Testni ochadi. Grammatikada oldin qisqa dars chiqadi, boshlangan ish esa qolgan joyidan davom etadi. */
+export function useOpen() {
+  const { go } = useShell(), [busy, run] = useRun();
+  return [busy, (t: { id: string; video?: boolean; status?: string | null }, assignment?: number) => {
+    if ((isLesson(t.id) || t.video) && t.status !== "in_progress") return go({ name: "lesson", id: t.id, assignment });
+    void run(async () => go({ name: "attempt", id: (await api("start", { testId: t.id, assignmentId: assignment })).id }));
+  }] as const;
 }
 
 /** Pastdan chiqadigan oyna. `locked`: ichida yozilgan narsa bor, tashqariga bosilganda yopilmaydi. */

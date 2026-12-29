@@ -1,0 +1,177 @@
+@a2-01-g
+H Dilshod bankda ishlaydi, lekin bugun ta'tilda, baliq tutyapti. Qaysi gap to'g'ri? | Dilshod has a job in a bank, but he's on holiday, fishing. Which is right?
+> He works in a bank, but now he's fishing. | He is working in a bank, but now he fishes. | He works in a bank, but now he fishing. ~ Doimiy ish: works. Ayni hozir: is fishing. | His job: works. Right now: is fishing.
+#Doim/Always: s:he + v:works => He _works_ in a bank. = U bankda ishlaydi.
+#Doim/Always: h:Does + s:he + v:work => *Does* he _work_ on Fridays? = U juma kunlari ishlaydimi?
+#Hozir/Now: s:he + h:is + v:working => He *is* _working_ from home today. = Bugun u uydan ishlayapti.
+#Hozir/Now: h:Is + s:he + v:working => *Is* he _working_ now? = U hozir ishlayaptimi?
+u every day, usually: doimiy | every day, usually: routine => I usually _walk_ to school. = Odatda maktabga piyoda boraman.
+u now, this week: vaqtincha | now, this week: temporary => This week I*'m* _staying_ with my aunt. = Bu hafta xolamnikida turibman.
+u know, like, want: -ing olmaydi | know, like, want: no -ing => I _know_ the answer. = Javobni bilaman.
+x I am understanding you. => I understand you. ~ understand holat fe'li, -ing olmaydi. | understand is a state verb: no -ing.
+b U odatda choy ichadi, lekin hozir kofe ichyapti. = She usually drinks tea, but now she is drinking coffee. / She usually drinks tea, but she is now drinking coffee. + drink
+b Bu hafta qattiq o'qiyapman. = I am studying hard this week. + study
+b Nimani xohlaysiz? = What do you want? + are, wanting
+s Odatda nima qilasiz, bugun-chi? | What do you usually do, and today? => I usually go home after school, but today I'm playing football. My friends are waiting for me.
+@a2-02-g
+H Yo'lda ketayotib, birdan yomg'irda qoldingiz. Do'stingizga qanday aytasiz? | On your way home it suddenly started to rain. How do you tell the story?
+> I was walking home when it started to rain. | I walked home when it was starting rain. | I was walk home when it started to rain. ~ Uzun ish: was walking. Qisqasi: started. | The long action: was walking. The short one: started.
+#Uzun ish/Long action: s:I, he, she + h:was + v:walking => I *was* _reading_ at nine. = Soat to'qqizda kitob o'qiyotgan edim.
+#Uzun ish/Long action: s:you, we, they + h:were + v:walking => They *were* _sleeping_. = Ular uxlayotgan edi.
+#Birga/Together: o:uzun ish + h:when + o:qisqa ish => I was walking home *when* I saw an accident. = Uyga ketayotib, avariyani ko'rdim.
+#Birga/Together: h:While + o:uzun ish, + o:qisqa ish => *While* we were eating, the phone rang. = Ovqatlanayotganimizda telefon jiringladi.
+u Aniq bir paytda davom etgan | In progress at a moment => At ten I *was* still _working_. = Soat o'nda hali ishlayotgan edim.
+u Ketma-ket ish: hammasi oddiy | One after another: all simple => He _opened_ the door and _went_ in. = U eshikni ochib, kirdi.
+x While I was cook, she came. => While I was cooking, she came. ~ was dan keyin -ing. | Use -ing after was.
+b Men uxlayotganimda telefon jiringladi. = I was sleeping when the phone rang. + slept
+b Ular o'ynayotgan paytda yomg'ir yog'di. = It rained while they were playing. + was
+b Soat sakkizda nima qilayotgan edingiz? = What were you doing at eight? + did
+s Kecha soat sakkizda nima qilayotgan edingiz? Keyin nima bo'ldi? | What were you doing at eight yesterday? What happened? => I was doing my homework when my friend called me. We talked for an hour.
+@a2-03-g
+H Futbolkani kiyib ko'rdingiz: boshingizdan ham o'tmayapti! Nima deysiz? | You try on a T-shirt. It won't go over your head! What do you say?
+> It's too small. | It's very small enough. | It's enough small. ~ too: keragidan ortiq, foydalanib bo'lmaydi. | too means more than you want.
+#Teng/The same: h:as + o:big + h:as => My room is *as* big *as* yours. = Xonam siznikidek katta.
+#Teng emas/Not the same: h:not as + o:fast + h:as => The bus is *not as* fast *as* the train. = Avtobus poyezddek tez emas.
+#too, enough: h:too + o:heavy => This bag is *too* heavy. = Bu sumka juda og'ir, ko'tarib bo'lmaydi.
+#too, enough: o:old + h:enough => He is old *enough* to drive. = U mashina haydashga yoshi yetadi.
+#too, enough: h:enough + o:money => We have *enough* money. = Pulimiz yetarli.
+u Kamroq: less + uzun so'z | less + a long word => This phone is *less* expensive. = Bu telefon arzonroq.
+u Ancha: much + -er | A big difference: much + -er => Your house is *much* bigger. = Sizning uyingiz ancha katta.
+x He isn't enough tall. => He isn't tall enough. ~ enough sifatdan keyin turadi. | enough comes after the adjective.
+b Bu mashina unisidek tez emas. = This car isn't as fast as that one. + than
+b Suv juda sovuq, suzib bo'lmaydi. = The water is too cold to swim. + enough
+b Vaqtimiz yetarli emas. = We don't have enough time. + too
+s Ikki telefon yoki ikki shaharni solishtiring. | Compare two phones or two cities. => Navoi isn't as big as Tashkent. Tashkent is much noisier. In summer it's too hot there.
+@a2-04-g
+H Do'stingiz so'radi: “Hech tuyada yurganmisan?” Savol inglizcha qanday bo'ladi? | Your friend asks about camels. Which question is right?
+> Have you ever ridden a camel? | Did you ever ridden a camel? | Have you ever rode a camel? ~ Have + you + ever + uchinchi shakl (ridden). | Have + you + ever + third form (ridden).
++ s:I, you, we, they + h:have + v:seen (V3) => I *have* _visited_ Bukhara. = Men Buxoroda bo'lganman.
++ s:he, she, it + h:has + v:seen (V3) => She *has* _written_ a book. = U kitob yozgan.
+- s:I + h:have never + v:seen (V3) => I *have never* _eaten_ sushi. = Men hech qachon sushi yemaganman.
+? h:Have + s:you + h:ever + v:seen (V3) => *Have* you *ever* _seen_ a whale? = Hech kit ko'rganmisiz?
+u Tajriba: qachonligi aytilmaydi | Experience: no time given => He *has* _met_ a famous actor. = U mashhur aktyor bilan uchrashgan.
+u Qachonligi aytilsa: Past Simple | With a time: Past Simple => I _visited_ Bukhara in 2022. = 2022-yilda Buxoroga borganman.
+u been: borib kelgan, gone: ketgan | been: went and came back, gone: still there => She *has* _gone_ to London. = U Londonga ketgan.
+x I have seen him yesterday. => I saw him yesterday. ~ yesterday bor: Past Simple. | yesterday needs Past Simple.
+b Men hech qachon samolyotda uchmaganman. = I have never flown in a plane. + flew
+b Hech qor ko'rganmisiz? = Have you ever seen snow? + saw
+b U Parijda bo'lgan. = He has been to Paris. + have
+s Hayotingizda nimalar qilgansiz? Nima qilmagansiz? | What have you done in your life? What haven't you done? => I have visited Samarkand and Khiva. I have never seen the sea.
+@a2-05-g
+H Oyingiz so'radi: “Uy vazifasi tayyormi?” Siz uni hozirgina tugatdingiz! | Your mum asks about homework. You finished it one minute ago!
+> I've just finished it. | I just have finish it. | I've yet finished it. ~ just: hozirgina. have bilan fe'l orasida turadi. | just goes between have and the verb.
+#just, already, yet: s:I + h:have just + v:done => I *have just* _finished_. = Men hozirgina tugatdim.
+#just, already, yet: s:she + h:has already + v:left => She *has already* _left_. = U allaqachon ketgan.
+#just, already, yet: s:I + h:haven't + v:eaten + h:yet => I *haven't* _eaten_ *yet*. = Men hali ovqatlanmadim.
+#for, since: v:have lived + h:for + o:qancha vaqt => I've _lived_ here *for* ten years. = Bu yerda o'n yildan beri yashayman.
+#for, since: v:have lived + h:since + o:qachondan => I've _lived_ here *since* 2015. = Bu yerda 2015-yildan beri yashayman.
+u Savolda yet oxirida | yet at the end of a question => Have you eaten *yet*? = Ovqatlanib bo'ldingizmi?
+u Qancha vaqtdan beri? | How long? => *How long* have you known him? = Uni qachondan beri taniysiz?
+x I live here since 2015. => I have lived here since 2015. ~ O'tmishdan hozirgacha: have lived. | From the past until now: have lived.
+b Poyezd allaqachon ketgan. = The train has already left. / The train has left already. + yet
+b Men uni besh yildan beri bilaman. = I have known her for five years. + since
+b Hali kitobni o'qimadim. = I haven't read the book yet. / I haven't yet read the book. + already
+s Bugun nima qilib bo'ldingiz? Nima hali qolgan? | What have you already done today? What's left? => I've already had breakfast. I've just cleaned my room. I haven't done my homework yet.
+@a2-06-g
+H Eshik taqilladi. Hozirgina o'rningizdan turdingiz va aytdingiz: | Someone knocks at the door. You jump up and say:
+> I'll open it! | I'm going to open it! | I open it! ~ Hozirgina qaror qildingiz: will. | You decided right now: will.
+#will: s:I + h:will + v:help => I*'ll* _help_ you. = Men yordam beraman.
+#will: s:it + h:won't + v:rain => It *won't* _rain_. = Yomg'ir yog'maydi.
+#going to: s:I + h:am going to + v:study => I*'m going to* _study_ law. = Men huquqshunoslikni o'qimoqchiman.
+#Kelishilgan/Arranged: s:I + h:am + v:meeting => I*'m* _meeting_ Dina at six. = Soat oltida Dina bilan uchrashaman.
+u will: hozirgi qaror, va'da, fikr | will: a quick decision, promise, opinion => I think robots *will* _do_ this work. = Menimcha, bu ishni robotlar qiladi.
+u going to: oldingi reja yoki belgi bor | going to: a plan, or you can see it coming => Look at those clouds! It*'s going to* _rain_. = Bulutlarni qarang! Yomg'ir yog'adi.
+u -ing: vaqti kelishilgan | -ing: the time is fixed => We*'re* _flying_ to Rome on Friday. = Juma kuni Rimga uchamiz.
+x I will to call you. => I will call you. ~ will dan keyin to yo'q. | No to after will.
+b Men senga yordam beraman. = I will help you. + to
+b Bulutlarni qara, yomg'ir yog'adi. = Look at the clouds, it's going to rain. + will
+b Ertaga soat beshda uchrashamiz. = We are meeting tomorrow at five. / We are meeting at five tomorrow. + will
+s Ertangi rejangiz qanday? O'n yildan keyin nima bo'ladi? | What's your plan for tomorrow? And in ten years? => Tomorrow I'm meeting my cousin at three. We're going to play chess. I think I'll live in Tashkent in ten years.
+@a2-07-g
+H Belgida “O'tlarga bosmang!” deyilgan. Inglizcha qanday? | A sign says the grass is not for walking on. Which is right?
+> You mustn't walk on the grass. | You don't have to walk on the grass. | You mustn't to walk on the grass. ~ mustn't: mumkin emas. don't have to: shart emas. | mustn't: it's not allowed. don't have to: you're free to choose.
+#Maslahat/Advice: s:you + h:should + v:drink => You *should* _drink_ more water. = Ko'proq suv ichsangiz yaxshi bo'ladi.
+#Maslahat/Advice: s:you + h:shouldn't + v:smoke => You *shouldn't* _smoke_. = Chekmaganingiz ma'qul.
+#Majburiyat/Duty: s:I + h:must + v:go => I *must* _finish_ this today. = Buni bugun tugatishim shart.
+#Majburiyat/Duty: s:she + h:has to + v:wear => She *has to* _wear_ a uniform. = U forma kiyishga majbur.
+#Taqiq yoki erkinlik/Ban or choice: h:mustn't + v:touch => You *mustn't* _touch_ this wire. = Bu simga tegish mumkin emas.
+#Taqiq yoki erkinlik/Ban or choice: h:don't have to + v:come => You *don't have to* _come_. = Kelishingiz shart emas.
+u Kecha majbur edim: had to | Yesterday: had to => I *had to* _walk_ home. = Uyga piyoda ketishga majbur bo'ldim.
+u Maslahat so'rash | Asking for advice => What *should* I _do_? = Nima qilsam bo'ladi?
+x You should to sleep more. => You should sleep more. ~ should dan keyin to yo'q. | No to after should.
+b Ko'proq dam olishing kerak. = You should rest more. + to
+b Yakshanba kuni erta turishim shart emas. = I don't have to get up early on Sunday. + mustn't
+b Kasalxonada chekish mumkin emas. = You mustn't smoke in a hospital. + don't
+s Sinfingizda qanday qoidalar bor? | What are the rules in your class? => We must come on time. We mustn't use our phones. We don't have to wear a uniform.
+@a2-08-g
+H Ertaga yomg'ir yog'ishi mumkin. Do'stingizga nima deysiz? | It may rain tomorrow. What do you tell your friend?
+> If it rains, we'll stay at home. | If it will rain, we'll stay at home. | If it rains, we stayed at home. ~ if dan keyin will qo'yilmaydi. | No will after if.
+#Shart/The condition: h:If + s:it + v:rains, + s:we + h:will + v:stay => *If* it _rains_, we *will* _stay_ at home. = Yomg'ir yog'sa, uyda qolamiz.
+#Shart/The condition: s:we + h:will + v:stay + h:if + s:it + v:rains => We*'ll* _be_ late *if* you don't hurry. = Shoshilmasang, kechikamiz.
+#unless: h:Unless + s:you + v:hurry, + s:you + h:will + v:miss => *Unless* you _hurry_, you*'ll* _miss_ the bus. = Shoshilmasang, avtobusdan qolasan.
+u Aniq bo'ladi: when | It will happen: when => *When* I get home, I'll call you. = Uyga yetgach, qo'ng'iroq qilaman.
+u Doimiy haqiqat: ikkalasi hozirgi | Always true: both present => If you heat ice, it _melts_. = Muzni isitsang, eriydi.
+u until, before, after dan keyin ham will yo'q | No will after until, before, after => I'll wait *until* you come. = Kelguningcha kutaman.
+x If she will call, I'll tell her. => If she calls, I'll tell her. ~ if dan keyin hozirgi zamon. | Present tense after if.
+b Ko'p mashq qilsang, yutasan. = If you practise a lot, you will win. + would
+b U kelganda, sizga aytaman. = When he comes, I will tell you. + if
+b Shoshilmasak, poyezddan qolamiz. = Unless we hurry, we will miss the train. + if
+s Ertaga havo yaxshi bo'lsa, nima qilasiz? Yomon bo'lsa-chi? | What will you do if the weather is good tomorrow? And if it's bad? => If it's sunny, we'll go to the park. If it rains, I'll read a book at home.
+@a2-09-g
+H Hikoya boshlanyapti: “Bir mushuk ko'rdim. Mushuk qora edi.” | A story begins with a cat. Which is right?
+> I saw a cat. The cat was black. | I saw the cat. A cat was black. | I saw cat. Cat was black. ~ Birinchi marta: a. Keyin ikkimizga ma'lum: the. | First time: a. After that we both know it: the.
+#a, an: h:a, an + o:yangi narsa => I bought *a* book. = Men kitob oldim.
+#the: h:the + o:ma'lum narsa => *The* book is interesting. = O'sha kitob qiziqarli.
+#Artiklsiz/No article: o:umuman hammasi => I like dogs. = Men itlarni yaxshi ko'raman.
+#Ozroq/Small amounts: h:a few + o:friends (1, 2, 3) => I have *a few* friends here. = Bu yerda bir nechta do'stim bor.
+#Ozroq/Small amounts: h:a little + o:time, water => We have *a little* time. = Ozroq vaqtimiz bor.
+u Yagona narsa: the | Only one exists: the => *The* sun is hot. = Quyosh issiq.
+u Artiklsiz: go home, by bus, at work | No article: go home, by bus, at work => She goes to school by bus. = U maktabga avtobusda boradi.
+u Musiqa asbobi: the | Instruments: the => He plays *the* guitar. = U gitara chaladi.
+x I play the football. => I play football. ~ Sport o'yinida artikl yo'q. | No article with sports.
+b Men it ko'rdim. It juda katta edi. = I saw a dog. The dog was very big. + an
+b U har kuni avtobusda ishga boradi. = He goes to work by bus every day. / He goes by bus to work every day. / He goes to work every day by bus. + the
+b Menda bir nechta savol bor. = I have a few questions. + little
+s Kecha ko'rgan bitta odam yoki narsani tasvirlang. | Describe a person or thing you saw yesterday. => I saw a boy in the park. The boy had a big dog. The dog was very funny.
+@a2-10-g
+H Oshpaz bo'lishni orzu qilasiz va pishirishni yaxshi ko'rasiz. Qaysi gap to'g'ri? | You love the kitchen and dream of being a chef. Which is right?
+> I enjoy cooking, and I want to be a chef. | I enjoy to cook, and I want being a chef. | I enjoy cook, and I want be a chef. ~ enjoy + -ing, want + to. | enjoy + -ing, want + to.
+#-ing: v:enjoy, finish, mind, stop + h:-ing => I enjoy *cooking*. = Ovqat pishirish menga yoqadi.
+#to: v:want, decide, plan, hope + h:to + v:go => She decided *to stay*. = U qolishga qaror qildi.
+#Predlogdan keyin/After a preposition: o:at, in, for + h:-ing => I'm good at *drawing*. = Men rasm chizishga ustaman.
+u Yoqtirish: -ing | Liking: -ing => He loves *swimming*. = U suzishni yaxshi ko'radi.
+u Reja va istak: to | Plans and wishes: to => We hope *to win*. = Yutishga umid qilamiz.
+u Nima uchun: to | Purpose: to => I went to the shop *to buy* milk. = Sut olish uchun do'konga bordim.
+x I want go home. => I want to go home. ~ want dan keyin to kerak. | want needs to.
+b Derazani ochsangiz bo'ladimi? = Do you mind opening the window? + open
+b Biz mashina olishga qaror qildik. = We decided to buy a car. + buying
+b Yordam berganingiz uchun rahmat. = Thank you for helping me. + help
+s Nima qilishni yoqtirasiz? Nima qilmoqchisiz? | What do you enjoy? What do you want to do? => I enjoy playing chess and I'm good at drawing. I want to learn Korean.
+@a2-11-g
+H Detektiv so'radi: “Kim oynani sindirdi?” Siz bilasiz: qizil shapkali bola! | A detective asks who broke the window. It was a boy with a red hat!
+> The boy who has a red hat broke it. | The boy which has a red hat broke it. | The boy he has a red hat broke it. ~ Odam uchun who. | Use who for people.
+#Kim?/Who?: o:odam + h:who + v:… => The woman *who* lives next door is a pilot. = Qo'shni uydagi ayol uchuvchi.
+#Nima?/What?: o:narsa + h:which, that + v:… => This is the book *which* I bought. = Bu men olgan kitob.
+#Qayer?/Where?: o:joy + h:where + s:kim + v:… => This is the café *where* we met. = Bu biz uchrashgan kafe.
+#Kimning?/Whose?: o:odam + h:whose + o:narsa => I know a boy *whose* father is an astronaut. = Otasi kosmonavt bo'lgan bolani taniyman.
+u that: odam ham, narsa ham | that: people and things => The man *that* called you is here. = Sizga qo'ng'iroq qilgan odam shu yerda.
+u Tushib qolishi mumkin | You can sometimes drop it => The film I saw was great. = Men ko'rgan film zo'r edi.
+x The film which I saw it was good. => The film which I saw was good. ~ it ortiqcha: which uning o'rnida. | No it: which does its job.
+b Bu men o'qigan maktab. = This is the school where I studied. + which
+b Menga yordam bergan qiz shifokor. = The girl who helped me is a doctor. + which
+b Men yo'qotgan kalitlar shu yerda. = The keys which I lost are here. + them
+s Bitta do'stingiz va bitta sevimli joyingizni tasvirlang. | Describe a friend and a favourite place. => I have a friend who speaks three languages. The park where we play football is near my house.
+@a2-12-g
+H Ko'prikni kim qurgani noma'lum, lekin yili aniq: 1998. Qanday aytasiz? | Nobody knows who built the bridge, but we know the year: 1998.
+> The bridge was built in 1998. | The bridge built in 1998. | The bridge is build in 1998. ~ Kim qilgani muhim emas: was + built. | Who did it isn't important: was + built.
+#Hozir/Now: o:cheese + h:is, are + v:made (V3) => Cheese *is* _made_ from milk. = Pishloq sutdan tayyorlanadi.
+#O'tmish/Past: o:bridge + h:was, were + v:built (V3) => The bridge *was* _built_ in 1998. = Ko'prik 1998-yilda qurilgan.
+#used to: s:I + h:used to + v:live => I *used to* _live_ in a village. = Oldin qishloqda yashardim.
+#used to: s:she + h:didn't use to + v:like => She *didn't use to* _like_ tea. = U oldin choyni yoqtirmasdi.
+u Kim qilgani: by | Who did it: by => The book *was* _written_ *by* two students. = Kitobni ikki talaba yozgan.
+u Oldin shunday edi, endi emas: used to | True before, not now: used to => He *used to* _play_ the piano. = U oldin pianino chalardi.
+x I used to living here. => I used to live here. ~ used to dan keyin fe'lning o'zi. | Use the base verb after used to.
+b Bu mashinalar Koreyada ishlab chiqariladi. = These cars are made in Korea. + making
+b Telefonim o'g'irlandi. = My phone was stolen. + stole
+b Oldin futbol o'ynardim. = I used to play football. + playing
+s Bolaligingizda qanday edingiz? Endi-chi? | What were you like as a child? And now? => I used to be shy, but now I talk a lot. I used to play with cars. Now I play chess.

@@ -1,0 +1,198 @@
+@a1-01-g
+H Yangi sinfdoshingiz so'radi: “Who are you?” Nima deysiz? | A new classmate asks: “Who are you?” What do you say?
+> I am Dilnoza. | I Dilnoza. | I is Dilnoza. ~ “Men” va ism orasida am turishi shart. | English needs am between “I” and the name.
++ s:I + h:am => I *am* a student. = Men talabaman.
++ s:he, she, it + h:is => She *is* my sister. = U mening singlim.
++ s:you, we, they + h:are => They *are* at home. = Ular uyda.
+- s:he + h:is + h:not => He *is not* tired. = U charchamagan.
+? h:Are + s:you => *Are* you ready? = Tayyormisiz?
+u Kim ekanini aytamiz | Who someone is => My father *is* a driver. = Otam haydovchi.
+u Qanday ekanini aytamiz | What something is like => It *is* cold today. = Bugun sovuq.
+u Qayerda ekanini aytamiz | Where someone is => We *are* in Samarkand. = Biz Samarqanddamiz.
+x She my friend. => She is my friend. ~ is tushib qolgan. | The verb is is missing.
+b Men o'qituvchiman. = I am a teacher. + is
+b Ular maktabda emas. = They are not at school. + is
+b U shifokormi? = Is he a doctor? + are
+s O'zingizni tanishtiring: ism, yosh, shahar. | Introduce yourself: name, age, city. => I'm Aziz. I'm fifteen. I'm from Bukhara.
+@a1-02-g
+H Do'stingiz maqtandi: “Menda yangi telefon bor!” Inglizcha qanday bo'ladi? | Your friend has a new phone. How do they say it?
+> I have got a new phone. | I has got a new phone. | I am got a new phone. ~ I bilan have got keladi. | We use have got with I.
++ s:I, you, we, they + h:have + v:got => I *have* _got_ two brothers. = Ikkita akam bor.
++ s:he, she, it + h:has + v:got => She *has* _got_ a cat. = Uning mushugi bor.
+- s:I + h:haven't + v:got => I *haven't* _got_ a car. = Mashinam yo'q.
+- s:he + h:hasn't + v:got => He *hasn't* _got_ time. = Uning vaqti yo'q.
+? h:Have + s:you + v:got => *Have* you _got_ a pen? = Ruchkangiz bormi?
+#Egalik/Whose?: s:I + o:my => This is *my* bag. = Bu mening sumkam.
+#Egalik/Whose?: s:he + o:his => *His* name is Aziz. = Uning ismi Aziz.
+#Egalik/Whose?: s:she + o:her => *Her* name is Lola. = Uning ismi Lola.
+u Biror narsa borligini aytamiz | Things we have => We *have got* a garden. = Bizning bog'imiz bor.
+u Oila haqida gapiramiz | Family => He *has got* three sisters. = Uning uchta singlisi bor.
+u Ism bilan: 's | With a name: 's => This is Lola*'s* book. = Bu Lolaning kitobi.
+x She have got a dog. => She has got a dog. ~ he, she, it bilan has. | Use has with he, she, it.
+b Mening ikkita opam bor. = I have got two sisters. + has
+b Unda velosiped yo'q. = He hasn't got a bike. + haven't
+b Bu uning (qiz) sumkasi. = This is her bag. + his
+s Oilangizda kimlar bor? | Who is in your family? => I've got a mother, a father and two brothers. My brother has got a cat.
+@a1-03-g
+H Mehmonxonaga keldingiz. Xonada karavot bor. Qanday aytasiz? | You are in a hotel. There's a bed in the room. What do you say?
+> There is a bed. | There are a bed. | It has bed. ~ Bitta narsa uchun there is. | Use there is for one thing.
++ h:There is + o:a, an + o:lamp => *There is* a lamp on the table. = Stolda chiroq bor.
++ h:There are + o:2, 3, 4… => *There are* two beds in the room. = Xonada ikkita karavot bor.
+- h:There isn't + o:a, an => *There isn't* a garden. = Bog' yo'q.
+- h:There aren't + o:any => *There aren't* any chairs. = Stullar yo'q.
+? h:Is there + o:a, an => *Is there* a bathroom? = Hammom bormi?
+? h:Are there + o:any => *Are there* any windows? = Derazalar bormi?
+u Undoshdan oldin a | a before a consonant sound => It is *a* big house. = Bu katta uy.
+u Unli tovushdan oldin an | an before a vowel sound => There is *an* apple in the bag. = Sumkada olma bor.
+u Ko'plik: -s, -es | Plural: -s, -es => There are three box*es*. = Uchta quti bor.
+x There is two chairs. => There are two chairs. ~ Ikkita va undan ko'pi: there are. | Two or more: there are.
+b Xonada divan bor. = There is a sofa in the room. + are
+b Ko'chada mashinalar yo'q. = There aren't any cars in the street. + isn't
+b Oshxonada stol bormi? = Is there a table in the kitchen? + are
+s Xonangizda nimalar bor? | What is there in your room? => There is a bed and a desk. There are two windows.
+@a1-04-g
+H Har kuni choy ichasiz. Do'stingizga qanday aytasiz? | You have tea every day. What do you tell a friend?
+> I drink tea every day. | I drinks tea every day. | I am drink tea every day. ~ I bilan fe'l o'zgarmaydi. | With I the verb does not change.
++ s:I, you, we, they + v:work => We _live_ in Navoi. = Biz Navoiyda yashaymiz.
++ s:he, she, it + v:work + o:s => She _works_ in a bank. = U bankda ishlaydi.
+- s:I + h:don't + v:work => I *don't* _drink_ coffee. = Men kofe ichmayman.
+- s:he + h:doesn't + v:work => He *doesn't* _eat_ meat. = U go'sht yemaydi.
+? h:Do + s:you + v:work => *Do* you _like_ music? = Musiqani yoqtirasizmi?
+? h:Does + s:she + v:work => *Does* she _speak_ English? = U inglizcha gapiradimi?
+u Odat, har kuni | Habits, every day => I _get up_ at seven. = Men yettida turaman.
+u Doimiy haqiqat | Things that are always true => The sun _rises_ in the east. = Quyosh sharqdan chiqadi.
+u -o, -s, -sh, -ch dan keyin -es | -es after -o, -s, -sh, -ch => He _goes_ to school by bus. = U maktabga avtobusda boradi.
+x She doesn't likes tea. => She doesn't like tea. ~ doesn't dan keyin -s qo'yilmaydi. | No -s after doesn't.
+b Otam bankda ishlaydi. = My father works in a bank. + work
+b Men sut ichmayman. = I don't drink milk. + doesn't
+b U futbol o'ynaydimi? = Does he play football? + plays, do
+s Har kuni ertalab nima qilasiz? | What do you do every morning? => I get up at seven. I drink tea. My mother makes breakfast.
+@a1-05-g
+H Do'stingiz har doim kechikadi. U haqida nima deysiz? | Your friend is late every time. What do you say?
+> He is always late. | He always is late. | He is late always. ~ is dan keyin always turadi. | always comes after is.
+#Fe'l bilan/With a verb: s:I + h:always + v:work => I *always* _have_ breakfast. = Men doim nonushta qilaman.
+#Fe'l bilan/With a verb: s:she + h:never + v:work + o:s => She *never* _eats_ meat. = U hech qachon go'sht yemaydi.
+#To be bilan/With to be: s:he + v:is + h:often => He _is_ *often* tired. = U tez-tez charchaydi.
+#at, on, in: h:at + o:soat => I get up *at* six. = Men oltida turaman.
+#at, on, in: h:on + o:kun => We play football *on* Sunday. = Yakshanba kuni futbol o'ynaymiz.
+#at, on, in: h:in + o:oy, fasl, yil => It is hot *in* July. = Iyulda issiq bo'ladi.
+u 100%: always | 100%: always => I *always* do my homework. = Uy vazifasini doim qilaman.
+u 50%: sometimes | 50%: sometimes => We *sometimes* go to the park. = Ba'zan bog'ga boramiz.
+u 0%: never | 0%: never => He *never* drinks coffee. = U hech qachon kofe ichmaydi.
+x I don't never drink coffee. => I never drink coffee. ~ never bor joyda not kerak emas. | never is already negative.
+b Men odatda yettida turaman. = I usually get up at seven. + on
+b U hech qachon kechikmaydi. = She is never late. + not
+b Dushanba kuni maktabga boramiz. = We go to school on Monday. + in
+s Dam olish kuni odatda nima qilasiz? | What do you usually do at the weekend? => I usually get up late. I often play football. I never do homework on Sunday.
+@a1-06-g
+H Robotingiz bor. U suza oladi, lekin pishira olmaydi. Qaysi gap to'g'ri? | Your robot swims but it doesn't cook. Which one is right?
+> It can swim, but it can't cook. | It cans swim, but it can't cook. | It can swims, but it doesn't can cook. ~ can hech qachon o'zgarmaydi. | can never changes.
++ s:I, she, they + h:can + v:swim => She *can* _swim_. = U suza oladi.
+- s:I + h:can't + v:swim => I *can't* _drive_. = Men haydashni bilmayman.
+? h:Can + s:you + v:swim => *Can* you _cook_? = Ovqat pishira olasizmi?
+#Buyruq/Orders: v:Open => _Open_ your books. = Kitoblaringizni oching.
+#Buyruq/Orders: h:Don't + v:run => *Don't* _run_! = Yugurmang!
+u Qo'ldan kelishi | What we are able to do => My brother *can* _play_ the guitar. = Akam gitara chala oladi.
+u Ruxsat so'rash | Asking for permission => *Can* I _open_ the window? = Derazani ochsam maylimi?
+u Iltimos | Asking for help => *Can* you _help_ me, please? = Yordam bera olasizmi?
+x He can plays tennis. => He can play tennis. ~ can dan keyin fe'l o'zgarmaydi. | The verb does not change after can.
+b Men ingliz tilida gapira olaman. = I can speak English. + speaks
+b U velosiped haydashni bilmaydi. = She can't ride a bike. + doesn't
+b Eshikni ochmang! = Don't open the door! + not
+s Nimalar qo'lingizdan keladi? Nima kelmaydi? | What can and can't you do? => I can swim and I can cook rice. I can't drive a car.
+@a1-07-g
+H Telefon jiringladi: “Nima qilyapsan?” Hozir kitob o'qiyapsiz. | The phone rings: “What are you doing?” You have a book in your hands.
+> I am reading. | I read. | I reading. ~ Ayni hozir: am + reading. | Right now: am + reading.
++ s:I + h:am + v:reading => I *am* _reading_ a book. = Men kitob o'qiyapman.
++ s:he, she, it + h:is + v:reading => She *is* _cooking_. = U ovqat pishiryapti.
++ s:you, we, they + h:are + v:reading => They *are* _playing_. = Ular o'ynayapti.
+- s:he + h:isn't + v:reading => He *isn't* _sleeping_. = U uxlayotgani yo'q.
+? h:Are + s:you + v:reading => *Are* you _listening_? = Eshityapsizmi?
+u Ayni hozir | Right now => Look! It *is* _snowing_. = Qarang! Qor yog'yapti.
+u e tushadi: make, making | e goes: make, making => Mum *is* _making_ a cake. = Oyim tort pishiryaptilar.
+u Undosh ikkilanadi: run, running | Double it: run, running => The dog *is* _running_. = It yuguryapti.
+x I am wanting tea. => I want tea. ~ want, like, know hech qachon -ing olmaydi. | want, like, know don't take -ing.
+b Ular hozir futbol o'ynayapti. = They are playing football now. / They are now playing football. + play
+b Men uxlayotganim yo'q. = I am not sleeping. + don't
+b Nima qilyapsiz? = What are you doing? + do
+s Atrofga qarang. Kim nima qilyapti? | Look around. Who is doing what? => I am sitting. My mother is cooking. My sister is watching TV.
+@a1-08-g
+H Muzlatgich bo'sh: sut yo'q! Oyingizga nima deysiz? | The fridge is empty. No milk! What do you tell your mum?
+> We haven't got any milk. | We haven't got some milk. | We haven't got a milk. ~ Inkor gapda any keladi. | Use any in negatives.
+#some, any: h:some + o:+ gap => We've got *some* eggs. = Bizda bir nechta tuxum bor.
+#some, any: h:any + o:− gap => We haven't got *any* bread. = Bizda non yo'q.
+#some, any: h:any + o:? savol => Have we got *any* rice? = Guruch bormi?
+#How many, much/How many, much: h:How many + o:eggs (1, 2, 3) => *How many* apples do you want? = Nechta olma kerak?
+#How many, much/How many, much: h:How much + o:milk, rice, money => *How much* water do you drink? = Qancha suv ichasiz?
+u Taklif qilishda some | Offers: some => Would you like *some* tea? = Choy ichasizmi?
+u Narx so'rash | Asking the price => *How much* is this bag? = Bu sumka qancha turadi?
+u Ko'p: a lot of | A big amount: a lot of => He eats *a lot of* fruit. = U ko'p meva yeydi.
+x How much apples? => How many apples? ~ Sanasa bo'ladi: many. | You can count apples: many.
+b Bizda ozgina sut bor. = We have got some milk. + any
+b Pul yo'q. = There isn't any money. + some
+b Nechta tuxum kerak? = How many eggs do we need? + much
+s Muzlatgichingizda nima bor, nima yo'q? | What is and isn't in your fridge? => There is some milk and there are a lot of eggs. There isn't any juice.
+@a1-09-g
+H O'qituvchi so'radi: “Kecha qayerda edingiz?” Siz uyda edingiz. | Your teacher asks where you were yesterday. You were at home.
+> I was at home. | I am at home. | I were at home. ~ I bilan o'tgan zamonda was. | In the past, use was with I.
++ s:I, he, she, it + h:was => I *was* at home. = Men uyda edim.
++ s:you, we, they + h:were => They *were* at school. = Ular maktabda edi.
+- s:she + h:wasn't => She *wasn't* happy. = U xursand emasdi.
+- s:they + h:weren't => We *weren't* late. = Biz kechikmadik.
+? h:Were + s:you => *Were* you at the party? = Bazmda bormidingiz?
+u Kecha, o'tgan hafta | Yesterday, last week => It *was* cold yesterday. = Kecha sovuq edi.
+u Oldin bor edi | There was, there were => There *was* a park here. = Bu yerda park bor edi.
+u Tug'ilgan yil | Year of birth => I *was* born in 2010. = Men 2010-yilda tug'ilganman.
+x We was tired. => We were tired. ~ we, you, they bilan were. | Use were with we, you, they.
+b Kecha havo issiq edi. = It was hot yesterday. + were
+b Ular uyda emasdi. = They weren't at home. + wasn't
+b Kecha qayerda edingiz? = Where were you yesterday? + was
+s Kecha soat sakkizda qayerda edingiz? | Where were you at eight yesterday? => I was at home. My parents were in the kitchen. It was quiet.
+@a1-10-g
+H Kecha ko'chada mashhur futbolchini ko'rdingiz! Do'stingizga nima deysiz? | Yesterday you met a famous footballer! What do you tell your friend?
+> I saw him yesterday! | I see him yesterday! | I did saw him yesterday! ~ see ning o'tgan zamoni saw. | The past of see is saw.
++ s:I, she, they + v:worked (+ed) => We _played_ chess. = Biz shaxmat o'ynadik.
++ s:I, she, they + v:went, saw (V2) => She _went_ to the market. = U bozorga bordi.
+- s:I + h:didn't + v:go => I *didn't* _see_ him. = Men uni ko'rmadim.
+? h:Did + s:you + v:go => *Did* you _eat_ lunch? = Tushlik qildingizmi?
+u Tugagan ish | A finished action => I _bought_ a new bag last week. = O'tgan hafta yangi sumka oldim.
+u Ketma-ket voqea | One thing after another => He _came_ home and _made_ tea. = U uyga kelib, choy damladi.
+u Yodlang: go, went; have, had | Learn: go, went; have, had => We _had_ a great time. = Vaqtimiz zo'r o'tdi.
+x I didn't went to school. => I didn't go to school. ~ didn't dan keyin fe'l aslida turadi. | After didn't use the base verb.
+b Kecha kino ko'rdik. = We watched a film yesterday. + watch
+b U menga yozmadi. = She didn't write to me. + wrote
+b Nima yeding? = What did you eat? + ate
+s Kecha nima qildingiz? | What did you do yesterday? => I went to school. I had lunch at home. In the evening I watched a film.
+@a1-11-g
+H Fil va chumoli. Qaysi gap to'g'ri? | An elephant and an ant. Which sentence is right?
+> An elephant is bigger than an ant. | An elephant is more big than an ant. | An elephant is big than an ant. ~ Qisqa so'z: big, bigger. | A short word: big, bigger.
+#Qisqa so'z/Short words: o:small + h:er + h:than => My room is *smaller than* yours. = Mening xonam siznikidan kichik.
+#Qisqa so'z/Short words: h:the + o:small + h:est => It is *the smallest* room. = Bu eng kichik xona.
+#Uzun so'z/Long words: h:more + o:expensive + h:than => Gold is *more expensive than* silver. = Oltin kumushdan qimmat.
+#Uzun so'z/Long words: h:the most + o:expensive => This is *the most expensive* car. = Bu eng qimmat mashina.
+#Alohida/Special: o:good + h:better + h:the best => This film is *better*. = Bu film yaxshiroq.
+#Alohida/Special: o:bad + h:worse + h:the worst => The weather is *worse* today. = Bugun havo yomonroq.
+u Ikkitasini solishtirish | Comparing two => Anvar is *taller than* me. = Anvar mendan baland.
+u Hammasidan eng… | One out of all => It is *the cheapest* shop in town. = Bu shahardagi eng arzon do'kon.
+x He is more taller than me. => He is taller than me. ~ -er bor joyda more kerak emas. | With -er you don't need more.
+b Poyezd avtobusdan tezroq. = The train is faster than the bus. + more
+b Bu eng qiziqarli kitob. = This is the most interesting book. + more
+b Mening telefonim siznikidan yaxshiroq. = My phone is better than yours. + good
+s Ikki do'stingizni solishtiring. | Compare two of your friends. => Ali is taller than Jasur. Jasur is funnier. Ali is the best player in our class.
+@a1-12-g
+H Chiptani oldingiz, sumka tayyor. Ertaga sayohat! Nima deysiz? | You have a ticket and a bag. The trip is tomorrow! What do you say?
+> I am going to travel tomorrow. | I going to travel tomorrow. | I am going travel tomorrow. ~ am + going to + fe'l: uchalasi ham kerak. | You need all three: am + going to + verb.
++ s:I + h:am going to + v:visit => I *am going to* _visit_ my aunt. = Men xolamnikiga bormoqchiman.
++ s:she + h:is going to + v:buy => She *is going to* _buy_ a car. = U mashina olmoqchi.
+- s:we + h:aren't going to + v:stay => We *aren't going to* _stay_. = Biz qolmoqchi emasmiz.
+? h:Are + s:you + h:going to + v:cook => *Are* you *going to* _cook_? = Ovqat pishirmoqchimisiz?
+#would like: s:I + h:would like + o:narsa => I*'d like* a coffee. = Menga kofe bering.
+#would like: s:I + h:would like + v:to learn => I*'d like* _to learn_ Spanish. = Ispan tilini o'rganmoqchiman.
+u Reja | A plan => They *are going to* _build_ a house. = Ular uy qurmoqchi.
+u Muloyim taklif | A polite offer => *Would you like* to come? = Kelishni xohlaysizmi?
+u Birga qilaylik | Let's do it together => *Let's* _go_ to the park! = Keling, bog'ga boramiz!
+x I going to call you. => I am going to call you. ~ am tushib qolgan. | am is missing.
+b Biz ertaga suzmoqchimiz. = We are going to swim tomorrow. + is
+b U shifokor bo'lmoqchi. = She is going to be a doctor. + are
+b Menga suv bering, iltimos. = I'd like some water, please. + to
+s Bu dam olish kuni nima qilmoqchisiz? | What are you going to do this weekend? => I'm going to visit my grandmother. We're going to cook plov. I'd like to watch a film too.
