@@ -593,7 +593,7 @@ perish|halok bo'lmoq|Many sailors perish in such storms.
 salvage|qutqarib olmoq (narsani)|They tried to salvage the furniture.
 refurbish|yangidan jihozlamoq|The owner plans to refurbish the hotel.
 regeneration|qayta tiklanish (hudud)|The regeneration of the harbour took years.
-convert into|...ga aylantirmoq|They want to convert into flats the old mill.
+convert|aylantirmoq|They plan to convert the old mill into flats.
 squalor|iflos va qashshoq sharoit|The family lived in squalor.
 pristine|ozoda, tegilmagan|The car is in pristine condition.
 @U Halollik va his | Decency and feeling
@@ -1226,7 +1226,7 @@ in lieu of|...o'rniga|They gave me a ticket in lieu of money.
 refrain from|o'zini tiymoq (qilishdan)|Please refrain from smoking.
 resort to|(oxirgi chora) murojaat qilmoq|We must not resort to violence.
 dispose of|qutulmoq, tashlab yubormoq|How should I dispose of old batteries?
-deprive of|mahrum qilmoq|You cannot deprive of sleep a sick child.
+deprive|mahrum qilmoq|Noise can deprive people of their sleep.
 amount to|...ga teng bo'lmoq|His debts amount to a fortune.
 subject to|...ga bog'liq; duchor|The prices are subject to change.
 contrary to|...ga zid ravishda|Contrary to rumours, he is alive.
@@ -1391,3 +1391,481 @@ insincere|nosamimiy|His smile was insincere.
 guise|niqob, ko'rinish|They stole money under the guise of charity.
 impersonal|shaxssiz, sovuq|The letter was polite but impersonal.
 candidly|ochiqchasiga|She spoke candidly about her illness.
+
+# 10 | Kimga qaytariladi? | To whom does it return?
+@G Masofa va noaniqlik: so'zlovchi ishonmaganda
+Yozuvchi fikrning o'ziga tegishli emasligini ko'rsatadi:
+alleged, so-called, self-styled, would-be, supposed, purported: the so-called expert (men ishonmayman), a would-be actor (bo'lmoqchi bo'lgan).
+apparently, reportedly, allegedly, supposedly.
+
+be said / believed / alleged / reported to: He is alleged to have stolen it.
+according to (o'ziga nisbatan emas: “according to me” xato → in my opinion).
+
+O'tmishdagi kelajak: was to, would: He was to become president (keyin haqiqatan bo'ldi). They were to have met in May (uchrashmadilar).
+
+O'tgan zamon bilan yumshatish: I was wondering if… I had hoped that… Did you want to see me?
+
+Ot tanlash munosabatni bildiradi: claim, assertion, admission, allegation. claim (balki noto'g'ri), point out (haqiqat), admit (istamay), insist (qattiq).
+She claimed that… va She pointed out that… bir xil emas.
+--
+The writer shows that the opinion is not his or her own:
+alleged, so-called, self-styled, would-be, supposed, purported: the so-called expert (I doubt it), a would-be actor (who hopes to be one).
+apparently, reportedly, allegedly, supposedly.
+
+be said / believed / alleged / reported to: He is alleged to have stolen it.
+according to (not for yourself: “according to me” is wrong → in my opinion).
+
+Future in the past: was to, would: He was to become president (and he did). They were to have met in May (they didn't).
+
+Distance with past tenses, for politeness: I was wondering if… I had hoped that… Did you want to see me?
+
+The choice of word shows an attitude: claim (perhaps not true), point out (a fact), admit (unwillingly), insist (firmly).
+She claimed that… and She pointed out that… are not the same.
+--
+? Which sentence suggests that the writer does NOT believe the man? | He claimed that he was ill. | He pointed out that he was ill. | He mentioned his illness. ~ claim = perhaps not true
+? The ___ doctor turned out to have no training at all. | self-styled | well-known for | alleging ~ self-styled = he calls himself so
+? In 1960 she met the man who ___ to become her husband. | was | had | would ~ future in the past: was to
+? He is ___ to have hidden the money, but nothing has been proved. | alleged | alleging | claim ~ be alleged to
+? They were to ___ met in May, but the war broke out. | have | had | be ~ were to have + third form = it didn't happen
+? Which is the most polite request? | I was wondering if you could help me. | I want you to help me. | I wonder you help me. ~ distance = politeness
+? Which phrase is correct? | In my opinion, it is unfair. | According to me, it is unfair. | According to my opinion, it is unfair. ~ according to is used for others
+? The article quotes a ___ actor who works in a café until his career begins. | would-be | so-called to | has-been-to ~ would-be = hoping to be
+= He ___ admitted, after hours of questions, that he had lied. (verb: at last, unwillingly: “f… ”) | finally
+= The ship is reported to ___ sunk last night. | have
+@R Homecomings | 22
+A On the morning of 21 April 1971, schools and shops in Reykjavik were closed, and some fifteen thousand people, a fair proportion of the population, stood on the quay to watch a Danish warship come in. There were brass bands and flags. What the sailors carried ashore, wrapped in brown paper, was two books. They had been written on calfskin in the Middle Ages, collected at a time when Iceland was ruled from Copenhagen, and argued about for decades in both countries. Denmark had won its case in the sense that no court had ordered it to part with them. It gave them back all the same, and went on doing so, one manuscript after another, for the next twenty-six years.
+
+B It is seldom so harmonious. In February 1897 a British force of some twelve hundred men captured the city of Benin, in what is now Nigeria, burned a large part of it and carried off thousands of works of art, among them the plaques and heads known, not quite accurately, as the Benin Bronzes. Some were sold to pay for the expedition. They ended up in more than a hundred and thirty museums, from Berlin to Chicago. The so-called punitive expedition is described on the labels in most of these places with increasing frankness, but for a long time candour on the label was all that was offered.
+
+C The arguments for keeping such objects are not negligible. The great museums, it is said, allow a visitor to walk in one afternoon from Egypt to Japan; were each piece to go home, every people would be left alone with itself. The works have been preserved, studied and made known. Besides, to whom should they be handed? States have vanished, frontiers have moved. This last point turned out to be more than theoretical. In 2022 Germany transferred the ownership of over a thousand pieces from Benin to Nigeria, and a few months later the Nigerian president declared that they belonged not to the nation but to the Oba, the traditional ruler from whose great-great-grandfather they had been taken. Some European commentators were dismayed. Others remarked that a person who has returned a stolen bicycle is not usually consulted about who may ride it.
+
+D What strikes one about the debate is how seldom it is about the past. Nobody seriously maintains that it was right to burn the city. The question is what follows from that, and here people who agree on every fact may part company. Is a wrong done in 1897 wiped out by time, as a debt is, or does it, like a debt, gather interest? Should it matter how an object was acquired, or only where it is needed now? The marbles which Lord Elgin removed from the Parthenon at the beginning of the nineteenth century were, he claimed, taken with permission; whether a permission granted by an occupying power counts as one is a question that no document can settle.
+
+E Technology, some had hoped, would offer a way out. One can now produce a copy so exact that no visitor would notice the difference. The trouble is that the solution can be read in both directions. If the copy is as good as the original, by all means let the museum keep the copy.
+
+F Perhaps the most telling detail in the Icelandic story concerns the losers. Many Danish scholars had fought against the return and flown their flags at half mast on the day the ship sailed. A generation later their successors were working with colleagues in Reykjavik on joint editions of the same manuscripts, more closely than ever before. It had been feared that a relationship would end when the books were gone. What had ended was merely a possession.
+--
+? What was brought to Reykjavik in 1971? | Two medieval books | A warship | A collection of flags ~ two books
+? What does the writer say about the labels in museums? | They had become more honest, but nothing else had changed. | They are full of errors. | They are written by Nigerians. ~ candour on the label was all that was offered
+? Why is the bicycle mentioned? | To argue that the giver has no say in what happens next | To compare prices | To show that small thefts matter less ~ not usually consulted about who may ride it
+? What does paragraph D say about people who disagree? | They may agree completely about the facts. | They know little history. | They defend the burning of the city. ~ people who agree on every fact may part company
+? What does the writer think of copies as a solution? | The argument also works against the museums. | They are too expensive. | Visitors would be angry. ~ the solution can be read in both directions
+? What happened after the manuscripts had been returned? | Cooperation between scholars improved. | Contact between the countries ended. | The books were lost. ~ more closely than ever before
+T A court had ordered Denmark to give up the manuscripts. | False ~ no court had ordered it to part with them
+T Elgin claimed that he had been given permission. | True ~ taken with permission
+T The Oba has put the returned works on public display. | Not Given
+= The manuscripts were written on ___. | calfskin ~ written on calfskin in the Middle Ages
+@L Discussion: The canoe in room four | 10
+emma: Thank you both for coming in on a Sunday. As you know, we've had a letter about the canoe in room four. The community it was bought from in 1928 would like it back. Hugh, you've been a member of this board the longest. What's your feeling?
+george: My feeling is that it was bought. It wasn't looted. We've got the receipt. My grandfather sat on this board when it was paid for.
+isabella: Yes, and I've read the receipt. Eleven shillings and a sack of flour. In a year when they were starving, Hugh.
+george: I'm not saying that it was generous. I'm saying that it was legal. If we give back everything that somebody once sold too cheaply, we'll be left with the staircase.
+emma: Nobody's asking for everything. They're asking for one canoe.
+isabella: Could I read you a line from the letter? “We do not need it in order to look at it. We need it in order to see how it was made. The last man who knew died in 1974.”
+george: Then let them come here and study it. We'd pay for the tickets. I'd put them up in my own house.
+isabella: They'd have to take it apart, Hugh. That's what they say on page two. The ribs are fastened in a way that you can't see from outside.
+george: Take it apart? It's survived for a century because nobody was allowed to touch it!
+isabella: It's survived as an object. What they're trying to save is the knowledge.
+emma: So what we'd be returning is something that would be destroyed.
+isabella: Something that would be used. They want to build new ones. They've even offered us the first.
+george: The first new one?
+isabella: To hang in room four. With the names of the young people who made it.
+george: Hmm. My granddaughter would say that it's a better exhibit.
+emma: And what would you say?
+george: I'd say that my grandfather would turn in his grave. And then I'd say that he was a carpenter, and he'd want to know how those ribs were fastened. Oh, put it to the vote. But I want to be there when they open it.
+--
+? What is Hugh's first argument for keeping the canoe? | The museum paid for it. | It is too fragile to move. | It was a gift. ~ My feeling is that it was bought
+? Why does the receipt trouble one of the members? | The price took advantage of people in need. | It is a forgery. | It has no date. ~ In a year when they were starving
+? Why isn't it enough for the community to visit the museum? | They have to take the canoe apart. | The journey is too expensive. | They want to sail in it. ~ They'd have to take it apart
+? What does the community offer in return? | A newly built canoe | Money | An old document ~ They've even offered us the first
+? What finally changes Hugh's attitude? | His curiosity about how the canoe was built | His granddaughter's phone call | A legal argument ~ he'd want to know how those ribs were fastened
+= The canoe was bought for eleven shillings and a sack of ___. | flour ~ Eleven shillings and a sack of flour
+= The last man who knew how to build it died in ___. | 1974 ~ The last man who knew died in 1974
+= Hugh's grandfather was a ___. | carpenter ~ he was a carpenter
+@W Task 1: Where the objects are | 170 | 20
+The table below shows how four museums obtained the objects in their collections and what proportion of these objects is on display.
+
+Table: Collections of four museums
+| | Museum A | Museum B | Museum C | Museum D |
+| Number of objects | 1,900,000 | 410,000 | 62,000 | 8,500 |
+| Bought (%) | 38 | 45 | 31 | 12 |
+| Given as presents (%) | 27 | 34 | 58 | 86 |
+| Taken in wars or colonial times (%) | 21 | 9 | 4 | 0 |
+| Origin unknown (%) | 14 | 12 | 7 | 2 |
+| On display (%) | 1 | 4 | 11 | 64 |
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 170 words.
+--
+The table compares four museums with respect to the size of their collections, the ways in which the objects were obtained and the proportion that visitors can actually see.
+
+Overall, the larger the museum, the greater the share of objects that were seized or whose origin is unknown, and the smaller the share on display.
+
+Museum A possesses almost two million objects, more than four times as many as Museum B and over two hundred times as many as Museum D. Slightly more than a third of its collection was bought, but 21 per cent was taken in wars or in colonial times, and the origin of a further 14 per cent cannot be established. In Museum B, purchases were the most important source, at 45 per cent, while objects taken by force account for 9 per cent.
+
+The two smaller institutions depend mainly on presents. These make up 58 per cent of the collection of Museum C and as much as 86 per cent of that of Museum D, which has no objects from wars or colonies at all.
+
+As for display, Museum A shows a mere 1 per cent of what it owns, whereas nearly two thirds of the objects in Museum D are on view.
+@S Part 2: An object with a history | 120 | 60
+Describe an object in a museum or in your family that has an interesting history.
+
+You should say:
+• what it is and what it looks like
+• where it came from
+• who has owned it
+
+and explain why it should be kept, or perhaps given to somebody else.
+? Tell me about an object with a history. Speak for two minutes.
+? Who should own works of art: states, museums or private people?
+? Can present generations be held responsible for what their ancestors did?
+@U Tarix va mulk | History and property
+loot|talon-taroj qilmoq; o'lja|Soldiers began to loot the palace.
+plunder|talamoq|The pirates came to plunder the coast.
+restitution|qaytarib berish (mulkni)|The family demanded restitution.
+repatriate|vataniga qaytarmoq|They want to repatriate the statues.
+colonial|mustamlakachilikka oid|The house was built in colonial times.
+occupation|bosqin; kasb|The occupation lasted four years.
+sovereignty|suverenitet|The island gained full sovereignty.
+frontier|chegara (davlatlararo)|They crossed the frontier at night.
+artefact|qo'lda yasalgan qadimiy buyum|The artefact is three thousand years old.
+manuscript|qo'lyozma|The manuscript was written by monks.
+curator|muzey kuratori|The curator showed us the best pieces.
+provenance|kelib chiqish tarixi|The provenance of the ring is unknown.
+rightful|haqiqiy, qonuniy (egasi)|The bag was returned to its rightful owner.
+heir|merosxo'r|He is the only heir to the farm.
+bequeath|meros qoldirmoq|She decided to bequeath her books to the school.
+forefather|ota-bobo|My forefather came here on foot.
+harmonious|totuv, uyg'un|They have a harmonious marriage.
+concerted|kelishilgan, birgalikdagi|We must make a concerted effort.
+punitive|jazo tariqasidagi|The state took punitive measures.
+quay|bandargoh yoqasi|The ship was tied to the quay.
+@U Ishonch va masofa | Belief and distance
+assertion|qat'iy da'vo|He offered no proof for his assertion.
+admission|tan olish; kirish|Her silence was an admission of guilt.
+supposedly|go'yoki|The castle is supposedly haunted.
+reportedly|xabar qilinishicha|The singer has reportedly left the country.
+dismay|qattiq xafsala pir bo'lishi|To my dismay, the train had left.
+dismayed|xafsalasi pir bo'lgan|We were dismayed by the news.
+telling|ko'p narsani anglatuvchi|It was a small but telling detail.
+frankness|ochiqlik|I appreciate your frankness.
+maintain that|...deb turib olmoq|Both sides maintain that they are right.
+part company|yo'llari ajralmoq|We part company on this question.
+be that as it may|nima bo'lganda ham|Be that as it may, we must decide today.
+by all means|albatta, marhamat|By all means bring your sister.
+to no avail|foydasiz|He shouted, but to no avail.
+at the outset|boshidayoq|I said so at the outset.
+at length|uzoq va batafsil|They discussed the matter at length.
+in retrospect|orqaga nazar solganda|In retrospect, it was the right choice.
+on the face of it|tashqaridan qaraganda|On the face of it, the plan looks good.
+by the same token|xuddi shu sababga ko'ra|By the same token, we cannot blame her.
+beg the question|savol tug'dirmoq|These figures beg the question of who pays.
+moot|bahsli, hal bo'lmagan|Whether it is legal is a moot point.
+
+# 11 | Sukunat bormi? | Is there such a thing as silence?
+@G Zamon va turning nozik ma'nolari
+Holat fe'llari davomli shaklda (vaqtinchalik yoki kuchaygan): You're being rude (hozir shunday tutyapsan). I'm loving this book. He's thinking of leaving. I'm seeing the dentist at four.
+
+always + davomli: tez-tez va g'ashga teguvchi: He's always losing his keys.
+
+Hozirgi zamon o'tmish haqida (jonli hikoya): So this man walks in and says…
+Yangilik sarlavhalari: Minister resigns.
+
+Perfect Continuous: davomiylik va iz: You've been crying! will have been doing: By June I'll have been working here for ten years.
+
+will be doing (iltifot bilan so'rash): Will you be using the car tonight?
+
+used to va would: holat uchun faqat used to: I used to be shy (would be emas).
+
+O'tmish masofa sifatida: It's time we went. I wondered whether…
+
+Aspekt ma'noni o'zgartiradi: The bus stopped / The bus was stopping. I read the book (tugatdim) / I was reading it (balki tugatmaganman).
+--
+State verbs in the continuous (temporary or stronger): You're being rude (now). I'm loving this book. He's thinking of leaving. I'm seeing the dentist at four.
+
+always + continuous: often and annoying: He's always losing his keys.
+
+Present tense for the past (a lively story): So this man walks in and says…
+Headlines: Minister resigns.
+
+Perfect Continuous: duration and visible results: You've been crying! will have been doing: By June I'll have been working here for ten years.
+
+will be doing (a polite question about plans): Will you be using the car tonight?
+
+used to and would: for states only used to: I used to be shy (not would be).
+
+The past as distance: It's time we went. I wondered whether…
+
+The form changes the meaning: The bus stopped / The bus was stopping. I read the book (and finished it) / I was reading it (perhaps I didn't finish).
+--
+? Why ___ so difficult today? You're usually so easy-going. | are you being | are you | have you being ~ temporary behaviour → being
+? He ___ always borrowing money from me. It's so annoying! | is | has | does ~ always + continuous
+? By next spring she ___ here for twenty years. | will have been working | will be working | works ~ duration up to a future point
+? Your eyes are red. Have you been ___? | crying | cried | cry ~ activity with a visible result
+? Which sentence tells us that the book was finished? | I read the book last night. | I was reading the book last night. | I've been reading the book. ~ simple past = complete
+? ___ you be using the printer this afternoon? | Will | Do | Are ~ polite question about plans
+? When I was a child, I ___ afraid of the dark. | used to be | would be | was used to be ~ state → used to
+? She ___ her lawyer tomorrow at ten. | is seeing | sees usually | has seen ~ arranged meeting
+= The boat was ___ when they reached it, so they managed to save it. (sink) | sinking
+= By midnight they ___ been driving for fifteen hours. | had / will have
+@R Four minutes and thirty-three seconds | 22
+A In 1951 the composer John Cage visited a room at Harvard University that had been built to swallow sound. Its walls, floor and ceiling were covered with thick wedges which let nothing return to the ear. Cage had expected to hear silence. Instead he heard two sounds, one high and one low. When he described them to the engineer in charge, he was told that the high one was his nervous system in operation and the low one his blood in circulation. The explanation may not have been altogether correct as far as the high one is concerned. The conclusion he drew from it changed the course of modern music. “Until I die there will be sounds,” he wrote. “And they will continue following my death. One need not fear about the future of music.”
+
+B The following summer, in a wooden concert hall in Woodstock, New York, open at the back to the forest, the pianist David Tudor sat down at the piano and closed the lid. He opened and closed it again to mark the beginnings and ends of three movements, turned the pages of the score, and played nothing. The piece lasted four minutes and thirty-three seconds. During the first movement one could hear the wind in the trees; during the second, raindrops on the roof; during the third, people talking and walking out. “Good people of Woodstock,” somebody is reported to have shouted afterwards, “let's drive these people out of town!”
+
+C To this day the work is regularly described as four and a half minutes of silence, usually by those who wish to make fun of it. This is precisely what Cage did not think it was. He had put a frame round whatever happened to be there. If the audience heard nothing, it was because they were being an audience: they were waiting for the music and therefore not listening.
+
+D The frame is needed more urgently now than it was then. The sound recordist Gordon Hempton has spent decades searching for places in which, for a quarter of an hour, no engine can be heard. In the whole of the United States, he maintains, there are fewer than a dozen left. In 2005 he laid a small red stone on a mossy log in a rainforest in the state of Washington and declared the square inch beneath it free from noise. If one inch is to be kept quiet, he reasoned, the aircraft must avoid the sky for many miles around it. Some airlines agreed. The navy, whose jets practise nearby, has been less obliging.
+
+E What such campaigners are defending is not silence either. A healthy forest is anything but quiet. It is a place in which the faintest sounds have room: a beetle under the bark, a stream two valleys away. Noise does not add to this world; it subtracts from it. Birds beside busy roads have been found to sing higher and louder in order to be heard at all, and the subtler parts of the song are the first to be given up. The same might be said of conversation in many restaurants.
+
+F Rooms like the one at Harvard have been improved since. The quietest of them measure below zero on the scale of decibels, which means that they are quieter than the threshold of human hearing. Visitors are often eager to try them, and often equally eager to come out. Hearing their own joints move and their own eyelids close, they discover what Cage discovered. There is no such thing as silence. There is only the question of what we have been failing to hear.
+--
+? What did Cage realise in the room at Harvard? | Complete silence doesn't exist for a living person. | The engineer was lying. | Modern music has no future. ~ Until I die there will be sounds
+? What did the audience hear at the concert in Woodstock? | Natural sounds and their own voices | A piano played very softly | A recording of rain ~ raindrops on the roof
+? What is a common misunderstanding of Cage's piece? | That it consists of silence | That it is very long | That it was written by Tudor ~ regularly described as four and a half minutes of silence
+? How did Hempton hope to protect a large area? | By keeping one tiny spot quiet | By building a wall | By moving to the forest ~ the aircraft must avoid the sky for many miles around it
+? How does traffic affect birds? | They lose the finer parts of their song. | They stop singing. | They sing at night. ~ the subtler parts of the song are the first to be given up
+? What does “below zero” mean in paragraph F? | Too quiet for people to hear anything | Extremely cold | Dangerous for the ears ~ quieter than the threshold of human hearing
+T The engineer's explanation is considered completely accurate today. | False ~ may not have been altogether correct
+T The navy has stopped its flights near Hempton's stone. | False ~ has been less obliging
+T Tudor played other pieces on the same evening. | Not Given
+= Cage's piece was divided into three ___. | movements ~ the beginnings and ends of three movements
+@L Lecture: The day the ocean went quiet | 10
+alice: If you put your head under water in a busy port, it seems quiet. That's an illusion. Our ears are made for air. In fact sound travels more than four times faster in water, and much further, and for the animals that live there it's what light is for us. A whale can't see the length of its own body in murky water. But it can hear another whale tens of kilometres away.
+alice: Over the past fifty years or so, the background noise in some parts of the ocean has roughly doubled every decade, chiefly because of ships. Biologists had long suspected that this was harmful. But how could you prove it? You can't very well ask the world to stop its ships for a week, just to see what happens.
+alice: And then, in September 2001, after the attacks in New York and Washington, it did stop. Not everywhere, but in the Bay of Fundy, in Canada, there were hardly any large vessels for several days. As it happened, two teams were at work there. One was recording the calls of right whales, of which only a few hundred are left. The other, led by Rosalind Rolland, was collecting their droppings.
+alice: You may laugh. It's a serious business. Droppings contain stress hormones, and you can't take a blood sample from an animal that weighs fifty tonnes. They even had dogs on board that had been trained to sniff them out.
+alice: Only years later did somebody think of putting the two sets of data side by side. During those few days, the low-frequency noise had fallen by six decibels. And the level of stress hormones in the whales had dropped as well. In the following years, with the ships back, there was no such drop in September. It was the first evidence that the noise of ships may cause chronic stress in whales.
+alice: Now, I'm always telling you that one case isn't a proof, and I'm telling you again today. It was a small sample, collected by chance. But it raises an awkward thought. We'd been asking ourselves for years why the whales were behaving oddly. They had been living, all that time, next to a motorway. It took a catastrophe on land for anyone to hear it.
+--
+? Why does the lecturer compare sound with light? | Sea animals depend on sound as we depend on light. | Both travel at the same speed. | Whales are blind. ~ it's what light is for us
+? What made the events of September 2001 useful for research? | Shipping almost stopped. | More scientists were available. | The whales left the bay. ~ there were hardly any large vessels for several days
+? How was the whales' stress measured? | By analysing their droppings | By taking blood | By counting their calls ~ Droppings contain stress hormones
+? When was the connection discovered? | Years after the data had been collected | During the same week | Before the ships returned ~ Only years later
+? How certain is the lecturer about the result? | She points out its limits. | She calls it a proof. | She doubts the data. ~ one case isn't a proof
+= The noise in the bay had fallen by six ___. | decibels ~ fallen by six decibels
+= A right whale can weigh ___ tonnes. | fifty / 50 ~ an animal that weighs fifty tonnes
+= The droppings were found with the help of ___. | dogs ~ They even had dogs on board
+@W Task 2: A right to quiet | 270 | 40
+Write about the following topic:
+
+Noise from traffic, music and other people is an unavoidable part of life in cities, and those who dislike it should live elsewhere.
+
+To what extent do you agree or disagree?
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 270 words.
+--
+Whoever wrote this statement has, I suspect, never lived above a karaoke bar. The advice to go elsewhere sounds reasonable until one asks who can follow it. Quiet streets are expensive. In practice, the sentence means that rest is for those who can pay for it, and I disagree with it for that reason as well as for others.
+
+It is only fair to begin with the grain of truth that it contains. A city without noise would be a cemetery. Those who move into a flat beside a market and then demand that the market be closed at six deserve little sympathy, and some of the sounds that irritate us, such as children in a yard, are signs that a place is alive.
+
+Yet “unavoidable” is a word that ought to be handled with suspicion. A hundred years ago smoke was called unavoidable, and so was the smell of open sewers. Most urban noise is the product of decisions: to route lorries past a school, to allow motorcycles that are loud by design, to lay cheap asphalt instead of the quieter kind. What has been decided can be decided otherwise. Several European cities have reduced the speed limit at night to thirty kilometres an hour, and residents reported sleeping better almost at once.
+
+Nor is the matter one of taste. Prolonged noise has been linked with high blood pressure and heart disease, and it harms people even when they believe that they have got used to it. We do not advise those who dislike polluted water to drink elsewhere.
+
+I would not wish for silent cities, but for cities in which silence can be found: a park, a courtyard, a few hours of the night. That is not a luxury for sensitive souls. It is part of what makes the rest of the noise bearable.
+@S Part 3: Sound and silence | 60
+? Are cities becoming too noisy? What can be done about it?
+? Why do some people find silence uncomfortable?
+? How does music influence our behaviour in shops, cafés or at work?
+? Should there be public places where telephones are forbidden?
+? What sounds will our grandchildren never hear?
+@U Tovush va quloq | Sound and hearing
+audible|eshitiladigan|His voice was barely audible.
+inaudible|eshitilmaydigan|The announcement was inaudible.
+deafening|quloqni kar qiladigan|The noise was deafening.
+muffled|bo'g'iq (tovush)|I heard muffled voices behind the wall.
+hum|g'uvillash; xirgoyi qilmoq|We could hear the hum of the fridge.
+echo|aks sado|There is a strange echo in this room.
+resonate|aks-sado bermoq, yurakka yetmoq|His words resonate with young people.
+shrill|chiyildoq|She has a shrill laugh.
+murmur|shivirlash, shildirash|A murmur went through the crowd.
+rustle|shitirlash|We heard a rustle in the leaves.
+rumble|guldiramoq|Thunder began to rumble in the distance.
+creak|g'ijirlamoq|The old stairs creak at night.
+hush|jimlik; jim qilmoq|A hush fell over the room.
+tranquil|sokin|They spent a tranquil week by the lake.
+tranquillity|osoyishtalik|I love the tranquillity of the forest.
+acoustics|akustika|The hall has excellent acoustics.
+eardrum|quloq pardasi|The explosion damaged his eardrum.
+cacophony|tartibsiz shovqin|We woke to a cacophony of car horns.
+soundproof|tovush o'tkazmaydigan|The studio is soundproof.
+overhear|tasodifan eshitib qolmoq|I happened to overhear their plans.
+@U Idrok va e'tibor | Noticing the world
+attentive|diqqatli|She is an attentive listener.
+oblivious|bexabar, sezmaydigan|He was oblivious to the danger.
+discernible|ilg'asa bo'ladigan|There was no discernible difference.
+subtle|nozik, bilinar-bilinmas|There is a subtle change in the colour.
+conspicuous|ko'zga yaqqol tashlanadigan|He felt conspicuous in his red suit.
+inconspicuous|ko'zga tashlanmaydigan|The door is small and inconspicuous.
+glimpse|bir qur ko'rib qolish|We caught a glimpse of the queen.
+gaze|tikilib qaramoq|She liked to gaze at the stars.
+scrutinise|sinchiklab tekshirmoq|They will scrutinise every bill.
+heed|quloq solmoq (maslahatga)|He did not heed the warning.
+unnoticed|sezilmay|He left the room unnoticed.
+engrossed|berilib ketgan|She was engrossed in her book.
+immerse|sho'ng'itmoq, berilmoq|The best way is to immerse yourself in the language.
+sedentary|kam harakatli|A sedentary life is bad for the heart.
+obliging|xushfe'l, yordamga tayyor|The waiter was very obliging.
+murky|loyqa, qorong'i|We looked into the murky water.
+swallow|yutmoq|I find it hard to swallow pills.
+subtract|ayirmoq|If you subtract two from ten, you get eight.
+chiefly|asosan, avvalo|The island lives chiefly on tourism.
+by chance|tasodifan|I found the ring by chance.
+
+# 12 | Tugallanmagan asar | The unfinished
+@G Ritorika: ta'sirli gap qurish
+Uchlik (tricolon): I came, I saw, I conquered. Uchta bir xil qurilma ritm beradi.
+
+Qarama-qo'yish (antithesis): not … but …; It is easy to promise, hard to keep. To err is human, to forgive divine.
+
+Parallel qurilma: Those who can, do. Bir xil grammatik shakl: She likes reading, swimming and to cook → … and cooking.
+
+Takror (anaphora): We need teachers. We need schools. We need time.
+
+Ritorik savol: Who would refuse? Javobi ayon.
+
+Qisqa gapning kuchi: uzun gapdan keyin qisqasi: He waited for hours, checked the clock, walked to the window and back. Nobody came.
+
+Kinoya (irony) va kamaytirib aytish (understatement): “It was a little chilly,” said the polar explorer.
+
+Eng muhim so'z gap oxirida turadi: What he lacked was courage.
+
+Me'yor: bezakni kam ishlating. Fikr yo'q joyda ritorika bo'sh tovush.
+--
+Three parts (tricolon): I came, I saw, I conquered. Three equal structures give rhythm.
+
+Contrast (antithesis): not … but …; It is easy to promise, hard to keep. To err is human, to forgive divine.
+
+Parallel structure: Those who can, do. Keep the same grammatical form: She likes reading, swimming and to cook → … and cooking.
+
+Repetition (anaphora): We need teachers. We need schools. We need time.
+
+A rhetorical question: Who would refuse? The answer is clear.
+
+The power of a short sentence after a long one: He waited for hours, checked the clock, walked to the window and back. Nobody came.
+
+Irony and understatement: “It was a little chilly,” said the polar explorer.
+
+The most important word stands at the end: What he lacked was courage.
+
+Moderation: use few ornaments. Where there is no thought, rhetoric is only noise.
+--
+? Which sentence has a correct parallel structure? | She enjoys painting, dancing and singing. | She enjoys painting, dancing and to sing. | She enjoys to paint, dancing and song. ~ same form three times
+? “Who wouldn't want to live in peace?” What kind of question is this? | A rhetorical question | A request for information | An indirect question ~ the answer is clear
+? A surgeon who has just worked for twenty hours says, “I'm a bit tired.” This is an example of ___. | understatement | repetition | comparison ~ saying less than the truth
+? “We shall not wait. We shall not beg. We shall not give up.” Which device is used? | Repetition of the beginning | A rhetorical question | Understatement ~ the same words at the beginning
+? Which version puts the emphasis on “money”? | What they wanted was money. | Money they had a lot, and time. | They wanted money for years. ~ the key word at the end
+? Not by force ___ by patience did he win their trust. | but | than | and ~ not … but
+? “It is easier to begin than ___.” Which ending is parallel? | to finish | finishing | the finish of it ~ to begin … to finish
+? Which ending is the most effective after a long, slow sentence? | Then the lights went out. | Then, as one might have expected in the circumstances, the lights went out. | The lights, which were old, then went out. ~ a short sentence has force
+= To err is human; to ___, divine. | forgive
+= She was brave, honest and ___ (kindness, adjective). | kind
+@R In praise of the unfinished | 22
+A In the cafés of Berlin in the 1920s, the story goes, the psychologist Kurt Lewin noticed something odd about the waiters. They could carry the orders of a whole table in their heads, down to the last spoonful of sugar. But once the bill had been paid, they had no idea what anybody had eaten. His student Bluma Zeigarnik took the observation into the laboratory. She gave people some twenty small tasks, such as making a box or solving a puzzle, and interrupted them in the middle of half of these. Asked afterwards what they had been doing, they recalled the interrupted tasks far better than the completed ones. What is finished, it appeared, may be forgotten. What is unfinished keeps knocking.
+
+B Later attempts to repeat the result have had mixed success, so that it would be rash to call it a law. Storytellers, however, had never waited for proof. Scheherazade kept herself alive for a thousand and one nights by breaking off at dawn, and every television series that ends with a hand on a door handle is her descendant. Writers have turned the trick on themselves. Ernest Hemingway advised his younger colleagues always to stop for the day while they still knew what would happen next. The well, he explained, must never be emptied.
+
+C Then there are the works that stayed unfinished because something intervened. In 1926 Antoni Gaudí, seventy-three years old and so shabbily dressed that he was taken for a beggar, was knocked down by a tram in Barcelona. He had been working on the church of the Sagrada Família for over four decades, and less than a quarter of it was standing. When people had pressed him about the date of completion, he used to reply that his client was in no hurry. Generations of architects have been building it ever since, guided by broken plaster models, and quarrelling, not unreasonably, over whether what they are finishing is still his.
+
+D In other cases nobody knows what intervened. Franz Schubert wrote two movements of a symphony in 1822, began a third, and laid it aside, although he had six more years to live. Did he forget it, or lose heart, or see that it was complete? Several people have obligingly composed an ending. Their versions are played now and then, applauded politely and not missed. What the audience wants to hear is, it would seem, precisely the place where it stops.
+
+E We are brought up to think differently. A task is a thing to be ticked off, and a drawer full of beginnings is a reproach. There is much to be said for finishing; anyone who has lived in a house with half a roof will agree. But the attitude becomes absurd when it is applied to those things that have no end by nature. Nobody has ever finished a friendship, or a garden, or getting to know a city. Nobody has ever finished a language.
+
+F This last example may be of particular interest to anyone who has read as far as this. There are words in your own mother tongue that you will never meet, and jokes in it that you will never get. The person who speaks a foreign language perfectly does not exist; there are only people who have stopped, and people who have not. If something keeps knocking, that is no cause for despair. It is the sound of a thing that is still alive.
+--
+? What did Zeigarnik's experiment suggest? | Interrupted tasks are remembered better. | Waiters have exceptional memories. | People prefer easy tasks. ~ they recalled the interrupted tasks far better
+? What was the purpose of Hemingway's advice? | To make it easier to continue the next day | To write shorter books | To surprise the reader ~ The well, he explained, must never be emptied
+? Why was Gaudí taken for a beggar? | Because of his clothes | Because he asked for money | Because he slept in a church ~ so shabbily dressed
+? What does the writer suggest about the endings composed for Schubert's symphony? | They aren't really needed. | They are better than the original. | They are forbidden. ~ applauded politely and not missed
+? What do a friendship, a garden and a language have in common? | They can't be completed. | They require money. | They are easily forgotten. ~ things that have no end by nature
+? What is the main message of the last paragraph? | Not knowing everything is a sign that learning goes on. | Only native speakers are perfect. | It is time to stop studying. ~ people who have stopped, and people who have not
+T All later studies have confirmed Zeigarnik's result. | False ~ Later attempts to repeat the result have had mixed success
+T Schubert died soon after he had begun his third movement. | False ~ he had six more years to live
+T Gaudí met Kurt Lewin in Berlin. | Not Given
+= Gaudí was knocked down by a ___. | tram ~ knocked down by a tram in Barcelona
+@L Speech: The last lesson | 10
+george: Do sit down, all of you. I've been asked to say a few words, and I've been asked, rather firmly, by my wife, to keep it under four minutes.
+george: When you came into this room for the first time, some of you couldn't order a cup of tea. I remember one of you, I won't say who, who asked me in the first week for “a chicken”, meaning “a kitchen”. I've been looking forward to telling that story today, and I see that he's been dreading it.
+george: You've learned an alarming number of words since then. You've learned that English spelling was designed by an enemy. You've written essays about zoos, and about whether money brings happiness, and I've read all of them, and I still don't know.
+george: But that isn't what I want to talk about. I want to talk about a moment that I've seen in every one of you. It comes at some point in the second or third month. You're in the middle of a sentence, you don't know the word, and you can see that the other person is waiting. And you've got two possibilities. You can say, “Sorry, my English is bad,” and go home. Or you can say, “I don't know what it's called, but it's the thing you use when it rains.”
+george: That's it. That's the whole course. The rest is vocabulary. The person who can say, “I don't know what it's called, but,” can go anywhere in the world.
+george: I was forty before I learned it myself. I moved to a village in Portugal, a teacher of languages, mind you, and for half a year I didn't speak, because I was ashamed of making mistakes. It was the baker's daughter, who was five, who cured me. She corrected me every morning, with great severity, and then gave me a biscuit.
+george: So here is my homework, and I'm afraid there's no deadline. Go out and be corrected by five-year-olds. Be wrong in as many countries as you can. And if, one day, somebody stands in front of you, looking for a word, with that look on their face, wait. Don't finish the sentence for them. Wait. And have a biscuit ready.
+george: Thank you. That was three minutes and fifty seconds. Go and eat something.
+--
+? What mistake did one student make in the first week? | He confused two words. | He asked for the wrong tea. | He came to the wrong room. ~ meaning “a kitchen”
+? What moment does the speaker consider most important? | When a learner continues without knowing a word | When a learner passes an exam | When a learner makes no mistakes ~ I don't know what it's called, but
+? Why didn't he speak during his first months in Portugal? | He was embarrassed about his mistakes. | He didn't like the village. | Nobody talked to him. ~ I was ashamed of making mistakes
+? What did the baker's daughter teach him? | To accept being corrected | To bake biscuits | To speak without an accent ~ She corrected me every morning
+? What does he ask his students to do for others who are learning? | Give them time to find their words | Finish their sentences | Correct them severely ~ Don't finish the sentence for them
+= The speaker was ___ when he learned this lesson himself. | forty / 40 ~ I was forty before I learned it myself
+= The homework has no ___. | deadline ~ there's no deadline
+= The girl gave him a ___ every morning. | biscuit ~ then gave me a biscuit
+@W Task 2: What is education for? | 280 | 40
+Write about the following topic:
+
+Some people think that education ends when we leave school or university. Others say that a person who stops learning at twenty-five has stopped living.
+
+Discuss both views and give your own opinion.
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 280 words.
+--
+At the back of the classroom in which I am writing this hangs a poster that says, “You are never too old to learn.” It has been there for so long that the sun has bleached the word “never”. I have often thought that both versions deserve a hearing.
+
+Those who hold that education has an end are not necessarily enemies of knowledge. They may simply mean that life has a time for preparing and a time for doing. A surgeon who was for ever taking courses would never operate, and there is something faintly insulting in the assumption that a grandmother who has raised four children and run a farm still needs to be improved. Besides, the call for lifelong learning often comes from employers, and what they have in mind is less the growth of the soul than the latest software.
+
+And yet the opposing view seems to me nearer the truth, provided that we do not confuse learning with schooling. The world does not stand still for our convenience. My grandfather was trained to repair typewriters. What saved him was not the training but the habit of taking things apart in order to see how they work, which served him equally well with washing machines, telephones and, in the end, politicians. He never attended another lesson after the age of seventeen, and he never stopped learning.
+
+It follows that the most important thing a school can give is not a body of facts, half of which will be out of date, but an appetite. By that standard, an institution whose pupils burn their books on the last day has failed, whatever their marks may have been.
+
+I agree, therefore, that a person who has ceased to learn has in a sense ceased to live. But I would add that the examination has no date, that nobody will tell us our result, and that this, on the whole, is excellent news.
+@S Part 3: Learning for life | 60
+? What is the difference between being educated and being intelligent?
+? Is it ever too late to learn something completely new?
+? What have you learned about yourself while learning English?
+? If you could redesign schools from the beginning, what would you change?
+? What would you say to somebody who is just starting to learn a language?
+@U Ritorika va san'at | Rhetoric and art
+rhetoric|notiqlik san'ati; quruq gap|His speech was empty rhetoric.
+rhetorical|javob talab qilmaydigan (savol)|It was only a rhetorical question.
+eloquence|so'zamollik|She defended him with great eloquence.
+analogy|o'xshatish, qiyos|He used the analogy of a football team.
+understatement|kamaytirib aytish|To call it cold is an understatement.
+hyperbole|mubolag'a|A thousand times is hyperbole.
+narrative|hikoya, bayon|The narrative begins in 1912.
+suspense|taranglik (voqeada)|The film is full of suspense.
+symphony|simfoniya|The symphony lasts forty minutes.
+masterpiece|durdona asar|This novel is a masterpiece.
+connoisseur|nozik ta'b, bilimdon|He is a connoisseur of old carpets.
+critique|tanqidiy tahlil|She wrote a critique of the exhibition.
+acclaim|olqish, katta e'tirof|The play won international acclaim.
+mediocre|o'rtamiyona|The food was mediocre and expensive.
+sketch|qoralama rasm|He made a quick sketch of the harbour.
+descendant|avlod (nasl)|She is a descendant of the last king.
+beggar|tilanchi|The beggar sat outside the church.
+shabby|eski-tuski, uringan|He wore a shabby coat.
+ornate|juda bezakli|The mirror has an ornate frame.
+tribute|hurmat ifodasi|The concert was a tribute to her father.
+@U Yakun va davom | Endings and beginnings
+completion|tugallash|The bridge is nearing completion.
+cease|to'xtamoq (rasmiy)|The noise did not cease until dawn.
+intervene|aralashmoq|The teacher had to intervene in the fight.
+rash|o'ylamay qilingan; toshma|Don't make any rash promises.
+reproach|ta'na, tanbeh|She looked at him with silent reproach.
+despair|umidsizlik|He threw up his hands in despair.
+lose heart|umidini yo'qotmoq|Don't lose heart; you are nearly there.
+aspire|intilmoq|Many children aspire to become singers.
+aspiration|intilish, orzu|Her aspiration was to run a school.
+endeavour|harakat, urinish|I wish you luck in every endeavour.
+perseverance|sabot, chidam|Learning a language takes perseverance.
+tenacity|matonat|I admire her tenacity.
+diligent|tirishqoq|He is a diligent student.
+appetite|ishtaha|The walk gave me an appetite.
+severity|jiddiylik, qattiqlik|The severity of the winter surprised us.
+milestone|muhim bosqich|The first word is a milestone in a child's life.
+culmination|cho'qqi, yakuniy nuqta|The concert was the culmination of a year's work.
+fulfilment|qoniqish, ro'yobga chiqish|She finds fulfilment in teaching.
+unabated|susaymay|The storm continued unabated.
+for good|butunlay, umrbod|He left the city for good.
