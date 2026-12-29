@@ -46,7 +46,29 @@ O'quvchilar orasida 18 yoshga to'lmaganlar bo'lsa, ota-onasidan rozilik oling: A
 2. **O'quvchilarni taklif qilish** orqali havolani yuboring. O'quvchi havolani bosib, **Start** bossa, guruhga qo'shiladi.
 3. **Testlar** dan test tanlab, **Uyga vazifa qilib berish** ni bosing.
 
-## 8. Test va so'z qo'shish
+## 8. 12 haftalik dastur: A1 dan C2 gacha
+Har darajada 12 hafta bor, ya'ni taxminan 3 oylik ish. Hammasi bo'lib 6 daraja, 72 hafta.
+
+**O'quvchi nima qiladi**
+1. Birinchi kirganda darajasini tanlaydi va 1-haftadan boshlaydi.
+2. Har haftada 9 ta ish bor: ikkita so'z uniti (40 ta yangi so'z), Grammar, Vocabulary, Reading, Listening, Speaking, Writing va haftalik test.
+3. Haftadagi hamma ish bajarilsa, keyingi hafta ochiladi. Buning uchun so'zlarni kamida bir marta mashq qiladi, savolli ishlarda 60% oladi, Writing va Speaking'ni to'liq topshiradi. Natija past chiqsa, qayta ishlaydi.
+4. Bir haftani 5-6 kunda, kuniga 1-2 ta ishdan qilish yetarli.
+
+**Keyingi darajaga chiqish**
+- **Mashqlar** bo'limining pastida daraja imtihoni bor: 40 ta savol, 40 daqiqa. Kamida 75% to'g'ri bo'lsa, o'quvchi keyingi darajaga chiqadi va bot sizga xabar beradi.
+- Imtihonni kuniga bir marta topshirish mumkin, savollar har safar boshqacha tushadi.
+- Imtihon 12 hafta tugashini kutmaydi: bilimi yetadigan o'quvchi oldinroq topshirib, keyingi darajaga o'tadi.
+- O'quvchi o'zi yuqori darajani tanlay olmaydi, pastiga tushishi mumkin.
+
+**Siz nima qilasiz**
+- Har o'quvchidan haftasiga 2 ta ish tekshirishga keladi: Writing va Speaking. Keyingi hafta ochilishi uchun baholashingiz kutilmaydi.
+- **Guruhlar → guruh** da har o'quvchining darajasi va haftasi, **o'quvchi** sahifasida qaysi haftalari tugagani ko'rinadi. Darajasini shu yerda o'zingiz ham o'zgartirasiz.
+- **Testlar** bo'limida mashqlar haftalarga ajratilgan. Istalganini uyga vazifa qilib berasiz, hali yopiq haftadagisini ham.
+- O'zingiz qo'shgan testlar o'quvchida **Qo'shimcha mashqlar** bo'lib chiqadi.
+- Dasturdan oldingi eski tayyor mashqlar **Testlar → Arxiv** da turadi, kerak bo'lsa qaytarasiz.
+
+## 9. Test va so'z qo'shish
 Bu qo'llanma ilovaning o'zida ham bor: **Testlar** bo'limining pastida **Qo'llanma**.
 
 **Mashq ustidagi amallar.** Testlar bo'limida test yoki unitni **bosib turing** (kompyuterda sichqonchaning o'ng tugmasi yoki yonidagi uch nuqta ham bo'ladi). Shunday menyu chiqadi:
@@ -84,7 +106,7 @@ Bu qo'llanma ilovaning o'zida ham bor: **Testlar** bo'limining pastida **Qo'llan
 
 **Guruh nomini o'zgartirish:** guruhni ochib, nomi yonidagi qalamchani bosing.
 
-## 9. So'z o'yini va haftalik reyting
+## 10. So'z o'yini va haftalik reyting
 1. O'quvchi **Mashqlar → So'zlar va o'yin** ni ochib, unitni tanlaydi. So'zlarni yodlaydi, keyin **O'ynash** ni bosadi: 60 soniyada nechta so'z topsa, shuncha ball.
 2. Har unitning o'z reytingi bor: natija chiqqanda o'quvchi o'z o'rnini darhol ko'radi.
 3. **Haftalik reyting** hamma unitdagi eng yaxshi natijalarni qo'shadi. Ko'proq unit o'ynagan yuqoriga chiqadi.
@@ -93,7 +115,7 @@ Bu qo'llanma ilovaning o'zida ham bor: **Testlar** bo'limining pastida **Qo'llan
 
 Reytingda faqat guruhga qo'shilgan o'quvchilar qatnashadi. O'quvchilar bir-birining familiyasini to'liq ko'rmaydi: "Aziza K." bo'lib chiqadi.
 
-## 10. Bot logosi
+## 11. Bot logosi
 Logo ilova bilan birga keladi: `public/logo.jpg`. Yangi versiya chiqqach, siz ilovani ochganingizda bot rasmi o'zi almashadi. Bir necha daqiqada almashmasa, qo'lda qo'yasiz:
 1. **@BotFather** ga `/mybots` deb yozing va botingizni tanlang.
 2. **Edit Bot → Edit Botpic** ni bosing.
@@ -108,26 +130,26 @@ Keyin boshqa rasm qo'ysangiz, ilova unga tegmaydi.
 
 Kitobdan faqat foydalanishga haqqingiz bor so'z va testlarni kiriting. Ilovada kiritganlaringiz ochiq GitHub'ga chiqmaydi, bazada turadi.
 
-## 11. O'quvchi o'zi ishlayaptimi?
+## 12. O'quvchi o'zi ishlayaptimi?
 - O'quvchi ChatGPT'ga faqat test topshirilgandan keyin o'ta oladi. Boshlangan testi bor paytda **ChatGPT** bo'limi yopiq.
 - Javobga tayyor matn qo'yib bo'lmaydi.
 - Har bir ish yonida belgi turadi: **Shubha yo'q**, **Tekshiring** yoki **Shubhali**. Ishni ochsangiz, sababi yozilgan.
 - **Guruhlar → o'quvchi** sahifasida vaqt, ilovadan chiqishlar va **AI xulosasi** bor.
 - Belgi isbot emas. Boshqa telefondan qarab, qo'lda ko'chirilganini ilova ko'ra olmaydi. Shubha bo'lsa, AI taklif qilgan og'zaki savollarni bering.
 
-## 12. Nechta odam ishlata oladi?
+## 13. Nechta odam ishlata oladi?
 - Sinovda 200 ta o'quvchi bir vaqtda ishlaganda ilova xatosiz ishlagan (kompyuterda sinalgan, Vercel'da emas).
 - Bepul tarifda oylik chegaralar bor: Vercel'da 1 million so'rov, Neon'da 1 GB joy va taxminan 400 soat baza ishi.
 - Ko'proq o'quvchi uchun avval Vercel Pro, keyin Neon'ning pullik tarifiga o'tasiz. Kodni o'zgartirish shart emas.
 
-## 13. Til, tungi rejim va animatsiyalar
+## 14. Til, tungi rejim va animatsiyalar
 **Til va ko'rinish.** Har kim o'zi uchun tanlaydi, boshqalarga ta'sir qilmaydi:
 - Yangi o'quvchi ilovani birinchi ochganda til, ko'rinish va darajani bitta ekranda tanlaydi.
 - Keyin **Profil → Sozlamalar** da o'zgartiriladi: **O'zbekcha** yoki **English**, **Yorug'**, **Tungi** yoki **Avto** (Telegram qanday bo'lsa, shunday).
 - Bosh sahifadagi oy yoki quyosh belgisi ham rejimni almashtiradi.
 - Bot xabarlari ham tanlangan tilda keladi. Siz yozgan matnlar (guruh nomi, izoh, o'zingiz qo'shgan testlar) tarjima qilinmaydi.
 
-**Darhol tekshirish.** Mashqlar bo'limidagi Listening va Reading'da o'quvchi javobni belgilab, **Tekshirish** ni bosadi va to'g'riligini darhol biladi. Tekshirilgan javob o'zgarmaydi. Uyga vazifada bu tugma yo'q: natija topshirgandan keyin ko'rinadi.
+**Darhol tekshirish.** Mashqlar bo'limidagi savolli ishlarda o'quvchi javobni belgilab, **Tekshirish** ni bosadi va to'g'riligini darhol biladi. Tekshirilgan javob o'zgarmaydi. Uyga vazifa, haftalik test va imtihonda bu tugma yo'q: natija topshirgandan keyin ko'rinadi.
 
 **Animatsiyalar.** Daraja almashganda, javob to'g'ri chiqqanda, natija ochilganda va o'yinda ishlaydi. Telefonda "harakatni kamaytirish" yoqilgan bo'lsa, ular o'zi o'chadi.
 

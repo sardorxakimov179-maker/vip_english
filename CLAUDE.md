@@ -14,15 +14,17 @@ Egasi dasturlashni bilmaydi: u bilan o'zbekcha, sodda tilda, qadamma-qadam gapla
 ## Texnologiya
 Next.js (App Router), TypeScript, Postgres (`pg`), oddiy CSS. Ichki AI: OpenAI API (`lib/ai.ts`).
 
-- `content/*.json`: tayyor testlar (`cefr`: A1–C2) va so'z unitlari (`words.json`, 20 tadan).
+- **12 haftalik dastur.** Matni `content/course/{a1..c2}.txt` da, `node scripts/build-course.mjs` undan `content/course.json`, `content/words.json` va `content/names.json` ni yig'adi (bu uchalasini qo'lda tahrirlamang; format skript boshida yozilgan). 6 daraja × 12 hafta, haftada 2 ta unit va 7 ta test. Test ID'si: `a1-01-g` (g grammar, v vocabulary, r reading, l listening, s speaking, w writing, q haftalik test), imtihon `a1-exam`. Topshiriq turlari IELTS'ning rasmiy formatidan, matnlari original.
+- `lib/course-id.ts`: ID qoidasi, o'tish chegaralari (`PASS` 60, `EXAM_PASS` 75). `lib/course.ts`: haftalarning ochilishi, imtihon (savollar har safar bankdan tasodifiy, kuniga bir marta), keyingi daraja. Natija `progress` jadvalida (eng yaxshi foiz): `attempts` 3 oyda tozalangani uchun yo'l unga bog'lanmasin. `users.top`: o'quvchi yetgan eng yuqori daraja, o'zi undan yuqorini tanlay olmaydi. Uyga vazifa hafta qulfiga qaramaydi.
+- `content/*.json`: dasturdan oldingi tayyor testlar. Ular bir marta arxivga olingan (`meta.course`), eski vazifalar uchun saqlanadi.
 - `lib/words.ts`: unitlar. O'qituvchi qo'shgani yoki tahrirlagani `units` jadvalida, tayyor unitni ID bo'yicha almashtiradi. Holatlari: `hidden`, `archived`, `deleted` (faqat tayyor unitda, `restore` qaytaradi).
 - Test holatlari: `status` = `draft`, `published`, `hidden`, `deleted`; `archived` alohida ustun. O'quvchiga ochiqligi `lib/actions.ts` dagi `OPEN` bilan tekshiriladi. Tayyor test joyida tahrirlansa, `edited=true` bo'ladi va `content` yangilanganda ustidan yozilmaydi; `testReset` aslini tiklaydi.
 - `lib/rating.ts`, `components/rating.tsx`: haftalik reyting (dushanbadan, Toshkent vaqti). `scores` jadvalida har o'quvchining har unitdagi haftalik eng yaxshi natijasi. O'yin `components/words.tsx` da, ballni server qayta sanaydi. Ismlar faqat o'qituvchi va guruhdagi o'quvchilarga ko'rinadi, o'quvchiga familiya qisqartirilgan holda. Dushanba xabarini cron yuboradi (`announceWeek`).
-- Ikki til: matn kodda o'zbekcha yoziladi, shu matnning o'zi kalit. Brauzerda `tr("...")`, serverda `say(lang, ...)` va `html(lang, ...)`, fayl boshidagi ro'yxatlarda `key("...")`. Inglizchasi `lib/en.ts` da, tayyor testlarning bo'lim nomi, maslahat va izohlariniki `content/en.json` da. Yangi matn yozilsa, inglizchasini ham qo'shing: `tests/i18n.test.ts` etishmaganini va ortiqchasini topadi. Bir xil so'z ikki ma'noda kelsa, boshqa so'z tanlang.
+- Ikki til: matn kodda o'zbekcha yoziladi, shu matnning o'zi kalit. Brauzerda `tr("...")`, serverda `say(lang, ...)` va `html(lang, ...)`, fayl boshidagi ro'yxatlarda `key("...")`. Inglizchasi `lib/en.ts` da, tayyor testlarning bo'lim nomi, maslahat va izohlariniki `content/en.json` da, hafta, unit va dastur testlari nomlariniki `content/names.json` da (o'zi yig'iladi). Grammatika qoidasining inglizchasi testning `passageEn` maydonida. Yangi matn yozilsa, inglizchasini ham qo'shing: `tests/i18n.test.ts` etishmaganini va ortiqchasini topadi. Bir xil so'z ikki ma'noda kelsa, boshqa so'z tanlang.
 - Til va ko'rinish `users.lang`, `users.theme` da, brauzerda `vip-prefs` da (`lib/client.ts`, `components/settings.tsx`). `app/layout.tsx` dagi `LOOK` sahifa chizilishidan oldin rangni qo'yadi.
 - `components/fx.tsx`: animatsiyalar (konfetti, uchqun, halqa, daraja almashishi, tojli qahramon). Hammasi "harakatni kamaytirish" yoqilganda o'chishi kerak: CSS dagisi `globals.css` oxirida, koddagisi `still()` bilan.
 - `scripts/make-stickers.mjs` → `public/stickers/*.tgs`: botning o'z stikerlari. O'zgartirilsa, `lib/bot.ts` dagi `STICKERS` sonini oshiring. Faqat uch joyda ishlatiladi (start va guruhga qo'shilish, maqsad yoki rekord bahosi, haftaning birinchi uch o'rni): egasi hamma joyga stiker qo'yib bachkana qilmaslikni so'ragan.
-- `check` amali: mashqda bitta javobni darhol tekshiradi va qulflaydi (`attempts.checked`). To'g'ri javobning o'zini yubormaydi, uyga vazifada ishlamaydi.
+- `check` amali: mashqda bitta javobni darhol tekshiradi va qulflaydi (`attempts.checked`). To'g'ri javobning o'zini yubormaydi, uyga vazifa, haftalik test va imtihonda ishlamaydi.
 - `useData(amal, kirish, true)`: ro'yxat ekranlari oxirgi yuklanganini darhol ko'rsatadi, yangisi orqa fonda keladi. Yangi o'qish amali qo'shilsa, `lib/client.ts` dagi `READ` ga yozing, aks holda har chaqiruvda kesh tozalanadi.
 - `lib/audio.ts`: yozilgan ovozni eshitishda balandlatadi, yozishda balandlik ko'rsatkichi. `echoCancellation` o'chiq bo'lsin (iPhone'da ovozni pasaytiradi).
 - `lib/integrity.ts`: mustaqillik belgilari (ilovadan chiqish, matn qo'yish, yozish tezligi). Belgilar `attempts.signals` da.
@@ -37,7 +39,7 @@ Next.js (App Router), TypeScript, Postgres (`pg`), oddiy CSS. Ichki AI: OpenAI A
 - Vazifa izohi (`assignments.note`): har qatorda bitta ish, o'quvchiga raqamli ro'yxat bo'lib chiqadi.
 - `components/`: ekranlar. `ui.tsx` da umumiy qismlar: `HoldItem` va `Menu` (bosib turilganda chiqadigan amallar), `Sheet`, `Unsaved` (saqlanmagan o'zgarishni so'raydi), `useKept` (filtrlar joyida turadi).
 
-Muhim: topshirilmagan testda to'g'ri javob, izoh va audio matni o'quvchiga yuborilmaydi (`hideAnswers`). Dars vaqtini server cheklaydi.
+Muhim: topshirilmagan testda to'g'ri javob, izoh, namuna javob va audio matni o'quvchiga yuborilmaydi (`hideAnswers`). Dars vaqtini server cheklaydi.
 
 ## Ishga tushirish va tekshirish
 ```bash
