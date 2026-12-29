@@ -1,11 +1,12 @@
 """Listening audiolarini yaratadi (Kokoro, Apache-2.0). Faqat ishlab chiquvchi uchun.
-Usage: python make-audio.py <kokoro-multi-lang-v1_0 dir> <listening.json> <out dir> <test id> [vaqtlar.json]"""
+Usage: python make-audio.py <kokoro-multi-lang-v1_0 dir> <listening.json yoki course.json> <out dir> <test id> [vaqtlar.json]"""
 import json, re, sys, subprocess, tempfile, os
 import numpy as np, sherpa_onnx, soundfile as sf
 d, src, out, tid = sys.argv[1:5]
 # Whisper bilan sinalgan: heart 3, bella 2, michael 16, fable 25 eng tiniq. bf_emma va bf_isabella so'z oxirini buzadi.
 VOICE = dict(alice=3, emma=3, isabella=2, lily=2, daniel=16, george=25, lewis=16)
-test = next(t for t in json.load(open(src)) if t['id'] == tid)
+data = json.load(open(src))
+test = next(t for t in (data['tests'] if isinstance(data, dict) else data) if t['id'] == tid)
 def engine(lexicon):
     return sherpa_onnx.OfflineTts(sherpa_onnx.OfflineTtsConfig(model=sherpa_onnx.OfflineTtsModelConfig(
         kokoro=sherpa_onnx.OfflineTtsKokoroModelConfig(model=d+'/model.onnx', voices=d+'/voices.bin',
@@ -42,5 +43,5 @@ for who, text in test['script']:
 if len(sys.argv) > 5: json.dump(marks, open(sys.argv[5], 'w'))
 with tempfile.TemporaryDirectory() as t:
     w = os.path.join(t, 'a.wav'); sf.write(w, np.concatenate(parts), rate)
-    subprocess.run(['ffmpeg','-y','-loglevel','error','-i',w,'-af','loudnorm=I=-17:TP=-1.5','-ar','24000','-ac','1','-b:a','96k',f'{out}/{tid}.mp3'], check=True)
+    subprocess.run(['ffmpeg','-y','-loglevel','error','-i',w,'-af','loudnorm=I=-17:TP=-1.5','-ar','24000','-ac','1','-b:a','48k',f'{out}/{tid}.mp3'], check=True)
 print(tid, round(sum(map(len, parts))/rate), 's')

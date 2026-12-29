@@ -1,0 +1,1540 @@
+# 1 | Tanishuv | Getting to know you
+@G “To be”: am, is, are
+Ingliz tilida “men talabaman” degan gapda ham fe'l bo'lishi shart: I am a student. O'zbekchadagi -man, -san qo'shimchasi o'rnida to be turadi.
+
+I am (I'm)
+he, she, it is (he's, she's, it's)
+you, we, they are (you're, we're, they're)
+
+Inkor: not qo'shiladi. I'm not tired. She isn't at home. They aren't here.
+Savol: fe'l oldinga chiqadi. Are you ready? Yes, I am. Is he a doctor? No, he isn't.
+
+Ko'p uchraydigan xato: “She my sister”. To'g'risi: She is my sister.
+--
+An English sentence needs a verb, so we say “I am a student”, not “I student”.
+
+I am (I'm)
+he, she, it is (he's, she's, it's)
+you, we, they are (you're, we're, they're)
+
+Negative: add not. I'm not tired. She isn't at home. They aren't here.
+Question: the verb goes first. Are you ready? Yes, I am. Is he a doctor? No, he isn't.
+--
+? I ___ from Tashkent. | am | is | are ~ I → am
+? My brother ___ a driver. | is | am | are ~ my brother = he → is
+? They ___ my friends. | are | is | am ~ they → are
+? ___ you hungry? | Are | Is | Am ~ you → are
+? Is your mother at work? No, she ___. | isn't | aren't | is ~ No, she isn't.
+? Dilnoza and I ___ in the same class. | are | am | is ~ Dilnoza and I = we → are
+? Which sentence is correct? | He is not a student. | He not is a student. | He not a student. ~ is + not
+= We ___ happy today. (be) | are / 're
+= The books ___ on the table. (be) | are
+= ___ your father a teacher? (be) | Is
+@R My new class | 6
+Hello! My name is Kamila. I am eleven years old and I am from Samarkand. I am in a new school this year. My school is big and old, but my classroom is small.
+
+There are twelve students in my English class. My best friend is Nodir. He is twelve and he is very funny. Our teacher is Mrs Brown. She is from England. She is tall and her hair is short. Her lessons are never boring.
+
+Our English lesson is at nine o'clock in the morning. After the lesson we are always hungry, so we go to the school café. The tea there is good, but the coffee is terrible!
+--
+? How old is Kamila? | Eleven | Twelve | Nine ~ eleven years old
+? What is small? | Her classroom | Her school | Her city ~ my classroom is small
+? Who is funny? | Nodir | Kamila | Mrs Brown ~ very funny
+? Where is Mrs Brown from? | England | Samarkand | Tashkent ~ from England
+T The students are hungry after the lesson. | True ~ always hungry
+T Kamila likes the coffee in the café. | False ~ the coffee is terrible
+= Mrs Brown's hair is ___. | short ~ her hair is short
+@L At the language school | 5
+alice: Good morning. Welcome to City Language School. What is your name, please?
+daniel: Hello. My name is Tom Baker.
+alice: How do you spell your family name?
+daniel: B, A, K, E, R.
+alice: Thank you, Tom. And where are you from?
+daniel: I'm from Canada.
+alice: How old are you?
+daniel: I'm twenty-four.
+alice: And what is your job?
+daniel: I'm a nurse. I work in a hospital.
+alice: Great. Your class is in room seven. It is on the second floor.
+daniel: Is the teacher here?
+alice: Yes, she is. Her name is Anna. The class is at ten o'clock.
+daniel: Thank you very much.
+--
+? What is Tom's family name? | Baker | Barker | Brown ~ Tom Baker
+? Where is Tom from? | Canada | England | America ~ from Canada
+? What is Tom's job? | He is a nurse. | He is a teacher. | He is a doctor. ~ I'm a nurse
+? What time is the class? | Ten o'clock | Seven o'clock | Two o'clock ~ ten o'clock
+= Tom's class is in room number ___. | seven / 7 ~ room seven
+= The teacher's name is ___. | Anna ~ Her name is Anna
+@W Hello, I'm new here | 30 | 10
+You are in a new English class. Write about yourself for your classmates. Write 5 or 6 sentences.
+
+• your name and age
+• your city
+• your family
+• your best friend
+--
+Hello! My name is Jasur. I am fifteen years old. I am from Bukhara. My family is big: I have two sisters and one brother. My best friend is Timur. He is very kind and funny. We are in the same school.
+@S Nice to meet you | 20
+? What is your name? How do you spell it?
+? How old are you?
+? Where are you from?
+? Who is your best friend? What is he or she like?
+@U Salomlashish va o'zi haqida | Greetings and personal details
+hello|salom|Hello, my name is Anna.
+goodbye|xayr|Goodbye, see you on Monday.
+please|iltimos|Sit down, please.
+thank you|rahmat|Thank you for your help.
+sorry|kechirasiz|I'm sorry, I'm late.
+yes|ha|Yes, I am a student.
+age|yosh, necha yoshda|Write your name and age here.
+country|mamlakat|Uzbekistan is a beautiful country.
+address|manzil|What is your address?
+phone|telefon|My phone is on the table.
+number|raqam|What is your phone number?
+email|elektron pochta|This is my email address.
+student|talaba, o'quvchi|He is a student at this school.
+classmate|sinfdosh|My classmate is from Korea.
+spell|harflab aytmoq|How do you spell your name?
+language|til (gapiriladigan)|English is an easy language.
+surname|familiya|My surname is Karimov.
+from|-dan (qayerlik)|I am from Khiva.
+single|turmush qurmagan|My uncle is single.
+married|turmush qurgan|My aunt is married.
+@U Sonlar va ranglar | Numbers and colours
+one|bir|I have one brother.
+two|ikki|There are two cats in the garden.
+three|uch|We have three lessons today.
+ten|o'n|The bus is at ten o'clock.
+twenty|yigirma|My cousin is twenty years old.
+hundred|yuz (100)|There are a hundred people here.
+first|birinchi|Today is my first day at school.
+second|ikkinchi|My room is on the second floor.
+colour|rang|My favourite colour is green.
+red|qizil|She has a red bag.
+blue|ko'k|The sky is blue today.
+green|yashil|The grass is green in spring.
+yellow|sariq|I like yellow flowers.
+black|qora|He has black shoes.
+white|oq|The snow is white.
+brown|jigarrang|My dog is brown.
+grey|kulrang|It is a grey and rainy day.
+orange|to'q sariq|She is wearing an orange hat.
+dark|to'q, qorong'i|His jacket is dark blue.
+light|och (rang)|I like this light green colour.
+
+# 2 | Oilam | My family
+@G Have got, has got va egalik so'zlari
+Biror narsaning borligini have got bilan aytamiz.
+
+I, you, we, they have got (I've got): I've got two brothers.
+he, she, it has got (she's got): She's got a new phone.
+Inkor: I haven't got a car. He hasn't got time.
+Savol: Have you got a pen? Has she got children?
+
+Kimniki ekanini aytish: I → my, you → your, he → his, she → her, it → its, we → our, they → their.
+This is Aziz. His sister is a doctor. This is Lola. Her brother is a student.
+Ism bilan 's: Lola's book (Lolaning kitobi).
+--
+We use have got to talk about things we own and people in our family.
+
+I, you, we, they have got (I've got): I've got two brothers.
+he, she, it has got (she's got): She's got a new phone.
+Negative: I haven't got a car. He hasn't got time.
+Question: Have you got a pen? Has she got children?
+
+Possessives: I → my, you → your, he → his, she → her, it → its, we → our, they → their.
+With names use 's: Lola's book.
+--
+? My uncle ___ got a big house. | has | have | is ~ my uncle = he → has got
+? We ___ got a lesson today. | haven't | hasn't | aren't ~ we → haven't got
+? ___ your sister got a car? | Has | Have | Is ~ your sister = she → has
+? This is my aunt. ___ name is Zarina. | Her | His | Their ~ aunt = she → her
+? The children are in the garden with ___ dog. | their | his | our friends ~ children = they → their
+? This is ___ bag. | Malika's | Malikas | of Malika ~ Malika + 's
+? I've got a brother. ___ name is Otabek. | His | Her | Its ~ brother = he → his
+= My parents ___ got a small shop. (have) | have
+= Karim ___ got any brothers. He is an only child. (not have) | hasn't / has not
+= We love ___ grandmother. (we) | our
+@R Three generations | 6
+My name is Diyora and I live in a big house with my family. There are eight people in our house.
+
+My grandfather is seventy-two. He is a kind man and he has got a long white beard. My grandmother is sixty-eight. She has got a small garden and she loves her red roses.
+
+My father's name is Rustam. He is a taxi driver. My mother is a nurse. I have got two brothers and one sister. My brothers are at school, but my sister Lola is only three. She has got big brown eyes and she is always happy.
+
+We have not got a dog, but we have got two cats. Their names are Snow and Tiger. Every evening we all eat together in the kitchen.
+--
+? How many people live in the house? | Eight | Seven | Two ~ eight people
+? What has the grandmother got? | A garden | A beard | A shop ~ a small garden
+? What is Rustam's job? | Taxi driver | Nurse | Teacher ~ taxi driver
+? How old is Lola? | Three | Seven | Eight ~ is only three
+T Diyora has got two brothers. | True ~ two brothers
+T The family has got a dog. | False ~ not got a dog
+= The family eats together in the ___. | kitchen ~ eat together in the kitchen
+@L A family photo | 5
+emma: Is this your family, Ben?
+george: Yes, it is. This is my mother. Her name is Kate. She's a teacher.
+emma: She's very young! And who is this man with the glasses?
+george: That's my father. He's a cook. He has got a restaurant in the city.
+emma: Oh, nice! Have you got any brothers or sisters?
+george: I've got one sister. Here she is. Her name is Lucy. She's nineteen.
+emma: She has got beautiful long hair. Is she a student?
+george: Yes, she is. She's at university.
+emma: And whose dog is this?
+george: It's my grandmother's dog. His name is Max. He's very old, but he's very friendly.
+--
+? What is Kate's job? | Teacher | Cook | Student ~ She's a teacher
+? Who has got glasses? | Ben's father | Ben's mother | Ben's sister ~ man with the glasses
+? What has the father got in the city? | A restaurant | A school | A shop ~ got a restaurant
+? How old is Lucy? | Nineteen | Ninety | Nine ~ She's nineteen
+? Whose dog is Max? | The grandmother's | Lucy's | Ben's ~ my grandmother's dog
+= Lucy has got long ___. | hair ~ beautiful long hair
+@W My family | 30 | 10
+Write about your family. Write 5 or 6 sentences.
+
+• How many people are there in your family?
+• Who are they? What are their names?
+• What are their jobs?
+• Have you got a pet?
+--
+There are five people in my family. My father's name is Anvar. He is a builder. My mother's name is Gulnora and she is a cook. I have got one brother and one sister. Their names are Bobur and Sevara. We have got a small black cat.
+@S People in my family | 20
+? How many people are there in your family?
+? Have you got any brothers or sisters? What are their names?
+? What is your father's or mother's job?
+? Have you got a pet? What is it like?
+@U Oila a'zolari | Family members
+parents|ota-ona|My parents are at work.
+grandmother|buvi|My grandmother is very kind.
+grandfather|bobo|His grandfather is eighty.
+son|o'g'il (farzand)|They have got one son.
+daughter|qiz (farzand)|Her daughter is a doctor.
+uncle|amaki, tog'a|My uncle lives in London.
+aunt|amma, xola|My aunt has got a big garden.
+cousin|amakivachcha, xolavachcha|My cousin is my best friend.
+husband|er|Her husband is a cook.
+wife|xotin|His wife is from Spain.
+child|bola, farzand|The child is asleep.
+children|bolalar, farzandlar|The children are in the park.
+people|odamlar|There are five people in the room.
+person|kishi, shaxs|She is a nice person.
+grandson|o'g'il nabira|Her grandson is five years old.
+twins|egizaklar|The twins are ten years old.
+pet|uy hayvoni|Have you got a pet?
+together|birga|We eat together every evening.
+love|sevmoq|I love my grandparents.
+kind|mehribon|Your mother is very kind.
+@U Tashqi ko'rinish | What people look like
+neck|bo'yin|A giraffe has got a long neck.
+short|past bo'yli, qisqa|My sister is short.
+thin|ozg'in|The old man is very thin.
+strong|kuchli|My brother is strong.
+pretty|chiroyli (qiz)|She is a pretty girl.
+long|uzun|She has got long hair.
+curly|jingalak|Lola's hair is curly.
+beard|soqol|My grandfather has got a beard.
+glasses|ko'zoynak|He has got new glasses.
+nose|burun|The baby has got a small nose.
+mouth|og'iz|Open your mouth, please.
+ear|quloq|My left ear is cold.
+teeth|tishlar|Brush your teeth every day.
+arm|qo'l (yelkadan kaftgacha)|His arm is strong.
+leg|oyoq (sondan pastga)|My leg hurts.
+funny|kulgili|My uncle is very funny.
+slim|qomati kelishgan|My aunt is tall and slim.
+nice|yoqimli|Our teacher is nice.
+clever|aqlli|She is a clever student.
+lip|lab|There is ice cream on your lip.
+
+# 3 | Uyim | My home
+@G There is, there are va a, an
+Biror joyda nima borligini there is va there are bilan aytamiz.
+
+There is + bitta narsa: There is a sofa in the room.
+There are + ko'p narsa: There are two beds in the room.
+Inkor: There isn't a garden. There aren't any chairs.
+Savol: Is there a bathroom? Are there any windows?
+
+Bitta sanaladigan narsa oldida a yoki an turadi. Unli tovushdan oldin an: an apple, an old house, an hour. Undoshdan oldin a: a table, a new house.
+Ko'plik: -s qo'shiladi (chair, chairs). -s, -sh, -ch, -x dan keyin -es (boxes). Alohida yodlanadi: man, men; woman, women; child, children.
+--
+We use there is and there are to say what is in a place.
+
+There is + one thing: There is a sofa in the room.
+There are + more than one: There are two beds in the room.
+Negative: There isn't a garden. There aren't any chairs.
+Question: Is there a bathroom? Are there any windows?
+
+Use a or an before one thing. Use an before a vowel sound: an apple, an hour.
+Plural: add -s (chairs) or -es (boxes). Learn: man, men; woman, women; child, children.
+--
+? There ___ a big table in the kitchen. | is | are | be ~ a table = 1 → there is
+? There ___ four chairs in the room. | are | is | am ~ four chairs → there are
+? ___ there any books on the shelf? | Are | Is | Has ~ books → are there
+? There isn't ___ old lamp here. | an | a | any ~ an + a, e, i, o, u: an old lamp
+? I have got ___ umbrella. | an | a | two ~ umbrella → an
+? There are three ___ in the picture. | women | woman | womans ~ woman → women
+? There aren't ___ curtains in the bedroom. | any | a | an ~ there aren't + any
+= There ___ two bathrooms in this house. (be) | are
+= There are five ___ in the kitchen. (box) | boxes
+= Is ___ a garage next to the house? (there / their) | there
+@R A flat in the city | 6
+Hi Sara,
+
+I am in my new flat now! It is on the fifth floor and it is very light. There are three rooms: a living room, a bedroom and a small kitchen. There is a bathroom too, of course.
+
+In the living room there is a green sofa and there are a lot of books. There isn't a television, but that is OK. I have got my computer. My bed is next to the window, so I can see the river in the morning.
+
+There is one problem. There isn't a lift! My shopping bags are heavy and the stairs are long. But my neighbours are very nice. There is an old man next door, and his cakes are fantastic.
+
+Come and see me on Saturday!
+
+Love,
+Julia
+--
+? Which floor is the flat on? | The fifth | The third | The first ~ fifth floor
+? What colour is the sofa? | Green | Grey | Brown ~ a green sofa
+? What can Julia see from her bed? | The river | The street | The park ~ see the river
+? What is the problem? | There isn't a lift. | There isn't a bathroom. | There aren't any books. ~ There isn't a lift
+T There is a television in the living room. | False ~ isn't a television
+T The old man makes good cakes. | True ~ cakes are fantastic
+= Sara can visit Julia on ___. | Saturday ~ see me on Saturday
+@L Looking at a house | 5
+lily: Good afternoon. This is the house. Please come in.
+daniel: Thank you. How many bedrooms are there?
+lily: There are three bedrooms and two bathrooms.
+daniel: Is there a garden?
+lily: Yes, there is. It isn't very big, but there are two apple trees.
+daniel: Nice. And is there a garage for my car?
+lily: No, I'm sorry, there isn't. But you can park in the street.
+daniel: OK. Is the kitchen new?
+lily: Yes, it is new. There is a big fridge and a new cooker.
+daniel: And is there a school near here? I've got two children.
+lily: Yes. The school is in the next street. It's five minutes from here.
+daniel: Great! I like it.
+--
+? How many bedrooms are there? | Three | Two | Five ~ three bedrooms
+? What is in the garden? | Two apple trees | A garage | A big table ~ two apple trees
+? What isn't there? | A garage | A garden | A fridge ~ there isn't
+? Where is the school? | In the next street | Next to the garden | In the same street ~ in the next street
+? Does the man like the house? | Yes, he does. | No, he doesn't. | He doesn't say. ~ I like it
+= The man has got ___ children. | two / 2 ~ two children
+@W My house or flat | 35 | 10
+Write about your house or flat. Write 5 or 6 sentences. Use there is and there are.
+
+• Is it big or small?
+• What rooms are there?
+• What is there in your favourite room?
+• What isn't there?
+--
+I live in a small house with my family. There are four rooms and there is a kitchen. My favourite room is the living room. There is a big sofa and there are two old chairs. There is a picture on the wall. There isn't a garage, but there is a beautiful garden.
+@S Where I live | 20
+? Do you live in a house or a flat? Is it big?
+? What rooms are there in your home?
+? What is there in your bedroom?
+? What is your favourite room? Why?
+@U Uy va xonalar | House and rooms
+flat|kvartira|Our flat is on the third floor.
+room|xona|There are three rooms in the flat.
+bedroom|yotoqxona|My bedroom is small.
+bathroom|hammom, vannaxona|The bathroom is next to the kitchen.
+living room|mehmonxona (uyda)|The family is in the living room.
+toilet|hojatxona|Where is the toilet?
+balcony|balkon|There are flowers on the balcony.
+roof|tom|The roof of the house is red.
+stairs|zinapoya|The stairs are very old.
+lift|lift|The lift is not working.
+key|kalit|Where is my key?
+gate|darvoza|The gate is open.
+upstairs|yuqori qavatda|My room is upstairs.
+downstairs|pastki qavatda|The kitchen is downstairs.
+rent|ijara haqi|The rent is high in the city.
+near|yaqin|The school is near my house.
+next to|yonida|The bank is next to the shop.
+between|orasida|The lamp is between the beds.
+under|ostida|The cat is under the table.
+behind|orqasida|The garden is behind the house.
+@U Mebel va buyumlar | Furniture and things
+bed|karavot|My bed is next to the window.
+sofa|divan|There is a blue sofa in the room.
+lamp|chiroq (stol chirog'i)|Turn on the lamp, please.
+shelf|javon|The books are on the shelf.
+cupboard|shkaf (idish uchun)|The cups are in the cupboard.
+wardrobe|kiyim shkafi|My coat is in the wardrobe.
+mirror|oyna (ko'zgu)|There is a mirror on the wall.
+carpet|gilam|The carpet is red and black.
+curtain|parda|Close the curtain, please.
+picture|rasm|I like this picture.
+clock|devor soati|The clock says five o'clock.
+fridge|muzlatkich|The milk is in the fridge.
+cooker|gaz plita|The cooker is new.
+sink|rakovina|The plates are in the sink.
+bath|vanna|I have a hot bath in the evening.
+towel|sochiq|I need a clean towel.
+pillow|yostiq|This pillow is very soft.
+blanket|ko'rpa|The blanket is warm.
+box|quti|There is a box under the bed.
+television|televizor|The television is in the living room.
+
+# 4 | Kundalik hayot | Everyday life
+@G Hozirgi oddiy zamon (Present Simple)
+Har kuni yoki doim bo'ladigan ishlar uchun ishlatiladi.
+
+I, you, we, they + fe'l: I work. They live in Navoi.
+he, she, it + fe'l + s: She works. He lives in Navoi.
+-o, -s, -sh, -ch, -x dan keyin -es: he goes, she washes, he watches. study → studies. have → has.
+
+Inkor: I don't drink coffee. She doesn't drink coffee.
+Savol: Do you like tea? Does he like tea? Yes, he does.
+
+Diqqat: does va doesn't dan keyin -s qo'yilmaydi. “She doesn't likes” xato, She doesn't like to'g'ri.
+--
+We use the present simple for habits and things that are always true.
+
+I, you, we, they + verb: I work. They live in Navoi.
+he, she, it + verb + s: She works. He lives in Navoi.
+After -o, -s, -sh, -ch, -x add -es: he goes, she washes. study → studies. have → has.
+
+Negative: I don't drink coffee. She doesn't drink coffee.
+Question: Do you like tea? Does he like tea? Yes, he does.
+
+After does and doesn't there is no -s: She doesn't like it.
+--
+? My father ___ in a bank. | works | work | working ~ my father = he → works
+? We ___ dinner at seven. | have | has | having ~ we → have
+? She ___ TV in the evening. | watches | watch | watchs ~ watch + es
+? I ___ like cold tea. | don't | doesn't | am not ~ I → don't
+? ___ your brother play football? | Does | Do | Is ~ your brother = he → does
+? He doesn't ___ early on Sundays. | get up | gets up | getting up ~ doesn't + get up
+? What time ___ the lessons start? | do | does | are ~ the lessons = they → do
+= My sister ___ French at school. (study) | studies
+= Aziz ___ to work by bus. (go) | goes
+= They ___ meat. They are vegetarians. (not eat) | don't eat / do not eat
+@R A baker's day | 6
+Most people sleep at three o'clock in the morning, but not Bek. Bek is a baker. He gets up at half past two and goes to work on his bicycle. The streets are dark and quiet, and he likes that.
+
+At the bakery he makes bread with his friend Sanjar. They make four hundred loaves every night! At six o'clock the shop opens and the first customers come. They love Bek's hot bread.
+
+Bek finishes work at ten in the morning. He goes home, has a big breakfast and sleeps for five hours. In the afternoon he plays with his children and helps them with their homework. He goes to bed at eight in the evening.
+
+“My day is strange,” says Bek, “but my house always has fresh bread!”
+--
+? What time does Bek get up? | At half past two | At three o'clock | At six o'clock ~ half past two
+? How does he go to work? | By bicycle | By bus | On foot ~ on his bicycle
+? When does the shop open? | At six | At ten | At eight ~ the shop opens
+? What does Bek do in the afternoon? | He plays with his children. | He makes bread. | He goes to bed. ~ plays with his children
+T Bek works alone. | False ~ with his friend Sanjar
+T Bek likes the quiet streets. | True ~ he likes that
+= Bek sleeps for ___ hours after breakfast. | five / 5 ~ sleeps for five hours
+@L What do you do every day? | 5
+isabella: What do you do, Mark?
+lewis: I'm a bus driver. I work in the city centre.
+isabella: What time do you start work?
+lewis: I start at six in the morning, so I get up at five.
+isabella: That's early! Do you have breakfast at home?
+lewis: No, I don't. I have a sandwich and tea at work.
+isabella: And when do you finish?
+lewis: At two in the afternoon. Then I go to the gym.
+isabella: Every day?
+lewis: No, only on Mondays and Thursdays. My wife finishes work at five, and we cook dinner together.
+isabella: Do you watch TV in the evening?
+lewis: Not really. I read a book and go to bed at ten.
+--
+? What is Mark's job? | He is a bus driver. | He is a cook. | He is a teacher. ~ bus driver
+? What time does he get up? | At five | At six | At two ~ get up at five
+? What does he have for breakfast? | A sandwich and tea | Eggs and coffee | Nothing ~ sandwich and tea
+? When does he go to the gym? | On Mondays and Thursdays | Every day | At the weekend ~ Mondays and Thursdays
+? What does he do in the evening? | He reads a book. | He watches TV. | He works. ~ I read a book
+= Mark's wife finishes work at ___. | five / 5 ~ finishes work at five
+@W My day | 35 | 10
+Write about a normal day in your life. Write 6 or 7 sentences.
+
+• When do you get up?
+• What do you do in the morning?
+• What do you do after school or work?
+• When do you go to bed?
+--
+I get up at seven o'clock every day. I wash my face and have breakfast with my family. I go to school by bus. My lessons finish at one o'clock. After school I do my homework and play football with my friends. In the evening I help my mother. I go to bed at ten.
+@S My normal day | 25
+? What time do you get up?
+? What do you do in the morning?
+? What do you do after school or work?
+? What do you do at the weekend?
+@U Kun tartibi | Daily routine
+get up|o'rnidan turmoq|I get up at seven.
+wake up|uyg'onmoq|I wake up early in summer.
+get dressed|kiyinmoq|He gets up and I get dressed.
+have breakfast|nonushta qilmoq|We have breakfast in the kitchen.
+brush|cho'tka bilan tozalamoq|I brush my hair in the morning.
+have a shower|dush qabul qilmoq|I have a shower every day.
+go home|uyga ketmoq|We go home at five.
+go to bed|uxlashga yotmoq|Children go to bed early.
+homework|uyga vazifa|I do my homework in my room.
+housework|uy ishi|Everyone does housework on Sunday.
+finish|tugatmoq|We finish school at two.
+watch|tomosha qilmoq|They watch TV every evening.
+listen to music|musiqa tinglamoq|I listen to music on the bus.
+play games|o'yin o'ynamoq|The boys play games after school.
+rest|dam olmoq|I rest after lunch.
+weekend|hafta oxiri, dam olish kunlari|I sleep a lot at the weekend.
+late|kech|He goes to bed late.
+every day|har kuni|I drink tea every day.
+usually|odatda|I usually walk to school.
+free time|bo'sh vaqt|I play chess in my free time.
+@U Kasblar | Jobs
+driver|haydovchi|Her father is a taxi driver.
+nurse|hamshira|The nurse is very kind.
+cleaner|farrosh|The cleaner washes the floors.
+farmer|fermer, dehqon|The farmer has got ten cows.
+builder|quruvchi|My uncle is a builder.
+police officer|politsiyachi|The police officer helps people.
+shop assistant|sotuvchi|The shop assistant is friendly.
+waiter|ofitsiant|The waiter brings the food.
+singer|qo'shiqchi|She is a famous singer.
+actor|aktyor|He is a good actor.
+artist|rassom|The artist paints pictures.
+engineer|muhandis|My brother is an engineer.
+businessman|tadbirkor|The businessman has got three shops.
+secretary|kotib(a)|The secretary writes emails.
+pilot|uchuvchi|The pilot flies to London.
+hospital|shifoxona|She works in a hospital.
+factory|zavod, fabrika|They make cars in this factory.
+farm|ferma|There are cows on the farm.
+company|kompaniya|He works for a big company.
+money|pul|I need some money.
+
+# 5 | Vaqt va odatlar | Time and habits
+@G Qanchalik tez-tez: always, often, never. Vaqt: in, on, at
+Odat haqida gapirganda bu so'zlar fe'ldan oldin turadi:
+always (doim), usually (odatda), often (tez-tez), sometimes (ba'zan), never (hech qachon).
+I always have breakfast. She never eats meat.
+To be bilan esa keyin turadi: He is always late.
+
+Vaqt oldida:
+at + soat: at six o'clock, at night, at the weekend
+on + kun: on Monday, on 5 May, on Friday evening
+in + oy, fasl, yil, kun qismi: in June, in summer, in 2020, in the morning
+
+Never bor gapda not ishlatilmaydi: “I don't never” xato.
+--
+These words show how often something happens. They go before the verb:
+always, usually, often, sometimes, never.
+I always have breakfast. She never eats meat.
+They go after to be: He is always late.
+
+Before times:
+at + clock time: at six o'clock, at night, at the weekend
+on + day: on Monday, on 5 May, on Friday evening
+in + month, season, year, part of the day: in June, in summer, in the morning
+
+Never is already negative: do not say “I don't never”.
+--
+? My birthday is ___ March. | in | on | at ~ in + month
+? The lesson starts ___ half past nine. | at | in | on ~ at + time
+? We play tennis ___ Saturdays. | on | in | at ~ on + day
+? It is very hot here ___ summer. | in | on | at ~ in + season
+? Which sentence is correct? | She often walks to work. | She walks often to work. | Often she walk to work. ~ often + walks
+? Which sentence is correct? | He is always tired. | He always is tired. | Always he is tired. ~ is + always
+? I ___ drink coffee at night. I can't sleep after it. | never | always | often ~ 0% = never
+? They go to the cinema ___ Friday evening. | on | in | at ~ on + day + evening
+= My parents get up early ___ the morning. (in / on / at) | in
+= The shop is closed ___ Sunday. (in / on / at) | on
+@R Four friends, four mornings | 6
+Aziza is a student. She always gets up at six because her university is far from home. She usually has bread and tea for breakfast, but sometimes she is late and she eats an apple on the bus.
+
+Sam is a musician. He works at night, so he never gets up before eleven. His breakfast is at twelve o'clock, when other people have lunch!
+
+Mia has got a baby. She often gets up at four or five in the morning. She is always tired, but she loves the quiet time with her son before the day starts.
+
+Rustam is seventy and he doesn't work now. He gets up at seven and goes swimming in the river every morning, in summer and in winter. “I am never ill,” he says. “The cold water is my doctor.”
+--
+? Why does Aziza get up early? | Her university is far away. | She has got a baby. | She goes swimming. ~ far from home
+? Who has breakfast at twelve o'clock? | Sam | Rustam | Mia ~ breakfast is at twelve
+? Who is always tired? | Mia | Aziza | Rustam ~ always tired
+? What does Rustam do every morning? | He swims. | He works. | He goes to the doctor. ~ goes swimming
+T Aziza always has breakfast at home. | False ~ on the bus
+T Rustam swims in winter. | True ~ in summer and in winter
+= Sam is a ___. | musician ~ Sam is a musician
+@L A week at the sports club | 5
+lily: Hello, Green Park Sports Club.
+lewis: Hello. I'd like some information, please. When is the club open?
+lily: It's open every day from seven in the morning to ten at night.
+lewis: On Sundays too?
+lily: On Sundays it closes at six.
+lewis: OK. And when are the swimming lessons?
+lily: They're on Tuesdays and Fridays at half past five.
+lewis: Good. Is there a tennis class?
+lily: Yes, on Wednesday evenings. But it's always full in summer.
+lewis: And how much is it for one month?
+lily: It's thirty pounds. For students it's twenty.
+lewis: I'm a student. Great! Thank you.
+--
+? What time does the club open? | At seven | At ten | At six ~ from seven in the morning
+? What time does it close on Sundays? | At six | At ten | At half past five ~ closes at six
+? When are the swimming lessons? | Tuesdays and Fridays | Wednesdays | Sundays ~ Tuesdays and Fridays
+? When is the tennis class always full? | In summer | In winter | At the weekend ~ always full in summer
+= The tennis class is on ___ evenings. | Wednesday ~ on Wednesday evenings
+= For students the price is ___ pounds. | twenty / 20 ~ For students it's twenty
+@W My week | 40 | 12
+Write about your week. Write 6 or 7 sentences. Use always, usually, sometimes and never.
+
+• What do you do on school days or work days?
+• What do you do in the evening?
+• What do you do on Saturday and Sunday?
+--
+I go to school from Monday to Saturday. I always walk to school with my cousin. On Tuesdays and Thursdays I have English lessons. In the evening I usually do my homework and sometimes I watch a film. On Sunday I never get up early. We often visit my grandparents and have lunch together.
+@S How often? | 25
+? What do you always do in the morning?
+? What do you usually do on Sunday?
+? How often do you play sport?
+? What do you never eat or drink?
+@U Vaqt | Time and days
+week|hafta|There are seven days in a week.
+month|oy (vaqt)|June is a hot month.
+year|yil|I am in my first year at school.
+hour|soat (60 daqiqa)|The film is one hour long.
+minute|daqiqa|Wait a minute, please.
+Monday|dushanba|We have maths on Monday.
+Friday|juma|The party is on Friday.
+Sunday|yakshanba|The bank is closed on Sunday.
+yesterday|kecha|It was cold yesterday.
+tonight|bugun kechqurun|There is a good film tonight.
+afternoon|tushdan keyin|I meet my friends in the afternoon.
+night|tun|It is dark at night.
+midnight|yarim tun|He goes to bed at midnight.
+spring|bahor|The trees are green in spring.
+summer|yoz|We swim in the river in summer.
+autumn|kuz|It rains a lot in autumn.
+winter|qish|It is cold in winter.
+birthday|tug'ilgan kun|My birthday is in May.
+always|doim|She is always happy.
+never|hech qachon|I never eat fish.
+@U Sport va bo'sh vaqt | Sport and free time
+football|futbol|They play football after school.
+swimming|suzish|Swimming is good for you.
+tennis|tennis|We play tennis in the park.
+team|jamoa|Our team is very good.
+ball|to'p|Give me the ball!
+game|o'yin|It is a very good game.
+film|film|This film is very long.
+cinema|kinoteatr|The cinema is in the city centre.
+music|musiqa|What music do you like?
+song|qo'shiq|This is my favourite song.
+sing|qo'shiq aytmoq|I sing in the shower.
+dance|raqsga tushmoq|They dance at every party.
+draw|chizmoq|The child can draw a cat.
+photo|fotosurat|This is a photo of my family.
+guitar|gitara|My brother plays the guitar.
+party|ziyofat, bazm|There is a party at our house.
+club|klub, to'garak|I go to a chess club.
+often|tez-tez|I often go to the park.
+sometimes|ba'zan|We sometimes eat in a café.
+favourite|eng yaxshi ko'rgan|Blue is my favourite colour.
+
+# 6 | Qo'limdan keladi | Things I can do
+@G Can, can't va buyruq gaplar
+Qo'ldan keladigan ishni can bilan aytamiz. Hamma shaxsda bir xil: I can, she can, they can.
+Can dan keyin fe'l o'zgarmaydi: She can swim (cans yoki swims emas).
+Inkor: can't (cannot). I can't drive.
+Savol: Can you cook? Yes, I can. No, I can't.
+
+Can bilan ruxsat va iltimos ham so'raladi: Can I open the window? Can you help me, please?
+
+Buyruq va ko'rsatma: fe'lning o'zi. Turn left. Open your books.
+Taqiq: Don't + fe'l. Don't run!
+--
+Use can for things we know how to do. It is the same for everyone: I can, she can, they can.
+The verb after can does not change: She can swim.
+Negative: can't (cannot). I can't drive.
+Question: Can you cook? Yes, I can. No, I can't.
+
+We also use can to ask for permission or help: Can I open the window? Can you help me, please?
+
+Instructions use the verb alone: Turn left. Open your books.
+Negative: Don't + verb. Don't run!
+--
+? My sister can ___ very fast. | run | runs | to run ~ can + run
+? I'm sorry, I ___ hear you. It's very noisy here. | can't | can | don't can ~ can + not → can't
+? ___ you speak French? | Can | Do | Are ~ can + you + speak
+? Can he ride a horse? Yes, he ___. | can | does | is ~ Can he? Yes, he can.
+? ___ open the door! There is a big dog outside. | Don't | Not | Can't you ~ don't + open
+? ___ left at the bank. | Turn | Turns | Turning ~ turn left
+? ___ I sit here, please? | Can | Do | Am ~ can I + sit
+? Fish can ___, but they can't walk. | swim | swims | swimming ~ can + swim
+= Babies ___ walk. They are too small. (can / can't) | can't / cannot
+= ___ talk in the library, please. (not) | Don't / Do not
+@R A very special dog | 6
+Rocky is a big brown dog with a job. He lives with Helen, and Helen can't see. Every day Rocky takes her to work.
+
+Rocky can do a lot of things. He can stop at a road and wait. He can find a door, a chair or a bus stop. He can't read, of course, and he can't see the colours of the traffic lights, but he can hear cars very well. When it is dangerous, he doesn't move.
+
+At work Rocky sleeps under Helen's desk. People in the office know the rule: don't touch Rocky and don't give him food, because he is working. But at home he is a normal dog. He can run in the garden and play with a ball.
+
+“Rocky is my eyes,” says Helen, “and he is my best friend.”
+--
+? What is Helen's problem? | She can't see. | She can't hear. | She can't walk. ~ Helen can't see
+? What can Rocky find? | A bus stop | A colour | A letter ~ or a bus stop
+? Where does Rocky sleep at work? | Under the desk | Next to the door | In the garden ~ under Helen's desk
+? Why can't people touch Rocky at work? | He is working. | He is dangerous. | He is tired. ~ because he is working
+T Rocky can see the colours of traffic lights. | False ~ can't see the colours
+T Rocky plays with a ball at home. | True ~ play with a ball
+= Rocky can ___ cars very well. | hear ~ hear cars
+@L Can you help me? | 5
+emma: Excuse me. Can you help me? I'm looking for the train station.
+daniel: Yes, of course. Go straight on and turn left at the supermarket.
+emma: Left at the supermarket. OK.
+daniel: Then walk past the park. The station is on your right, next to the post office.
+emma: Is it far? Can I walk?
+daniel: Yes, you can. It's about ten minutes. Or you can take bus number five.
+emma: I've got a heavy bag. Where is the bus stop?
+daniel: It's over there, in front of the bank. But don't take bus fifteen. It goes to the airport.
+emma: Bus five, not fifteen. Thank you very much!
+daniel: You're welcome. Have a good day.
+--
+? Where does the woman want to go? | To the station | To the airport | To the park ~ looking for the train station
+? Where does she turn left? | At the supermarket | At the bank | At the park ~ turn left at the supermarket
+? What is next to the station? | The post office | The bank | The supermarket ~ next to the post office
+? Why does she want to take the bus? | Her bag is heavy. | It is raining. | She is late. ~ a heavy bag
+= The walk to the station is about ___ minutes. | ten / 10 ~ about ten minutes
+= The bus stop is in front of the ___. | bank ~ in front of the bank
+@W What I can do | 40 | 12
+Write about things you can and can't do. Write 6 or 7 sentences.
+
+• languages
+• sport
+• music
+• things in the kitchen
+• something you want to learn
+--
+I can speak Uzbek and Russian, and I can speak a little English. I can play football, but I can't swim. My sister can play the guitar very well. I can't sing! In the kitchen I can make tea and cook eggs, but I can't make bread. I want to learn to drive a car.
+@S Can you do it? | 25
+? What languages can you speak?
+? What sports can you play?
+? What can you cook?
+? What can't you do? Do you want to learn it?
+@U Shahardagi joylar | Places in town
+bank|bank|The bank opens at nine.
+supermarket|supermarket|We buy food at the supermarket.
+post office|pochta|The post office is near the station.
+library|kutubxona|You can read books in the library.
+park|bog', park|Children play in the park.
+restaurant|restoran|This restaurant is very good.
+café|kafe|We have tea in a café.
+bus stop|avtobus bekati|I wait at the bus stop.
+square|maydon|There is a market in the square.
+bookshop|kitob do'koni|I buy my books at that bookshop.
+mosque|masjid|There is an old mosque in our street.
+zoo|hayvonot bog'i|The zoo has got two bears.
+swimming pool|suzish havzasi|The swimming pool is open today.
+centre|markaz|We live in the centre of the city.
+road|yo'l|This road is very long.
+crossroads|chorraha|Turn right at the crossroads.
+left|chap|Turn left at the bank.
+right|o'ng|The school is on the right.
+straight on|to'g'riga|Go straight on for two minutes.
+far|uzoq|My school isn't far from here.
+@U Qobiliyat va harakat | Actions and abilities
+swim|suzmoq|I can swim very well.
+drive|haydamoq (mashina)|My mother can drive a bus.
+ride|minmoq (ot, velosiped)|Can you ride a bike?
+fly|uchmoq|Birds can fly.
+jump|sakramoq|The cat can jump on the table.
+climb|tirmashib chiqmoq|Can you climb that tree?
+throw|otmoq, uloqtirmoq|Throw the ball to me!
+catch|ushlab olmoq|Dogs can catch a ball.
+hear|eshitmoq|I can't hear the music.
+build|qurmoq|They can build a house in a month.
+turn|burilmoq|Turn right after the park.
+stop|to'xtamoq|Stop! There is a car.
+wait|kutmoq|Wait for me here.
+carry|ko'tarib yurmoq|Can you carry this bag?
+push|itarmoq|Push the door to open it.
+pull|tortmoq|Pull the door, please.
+bike|velosiped|My new bike is red.
+fast|tez|He can run very fast.
+slowly|sekin|Please speak slowly.
+well|yaxshi (qanday?)|She can cook very well.
+
+# 7 | Hozir nima qilyapsan? | What are you doing now?
+@G Hozirgi davomli zamon (Present Continuous)
+Ayni hozir bo'layotgan ish uchun ishlatiladi: am, is, are + fe'l + ing.
+
+I am reading. She is cooking. They are playing.
+Inkor: He isn't sleeping. Savol: Are you listening? What are you doing?
+
+Yozilishi: make → making, write → writing (e tushadi); run → running, sit → sitting (undosh ikkilanadi).
+
+Har kungi ish: I play tennis on Sundays. Hozirgi ish: I am playing tennis now.
+now, at the moment, look! so'zlari davomli zamonni ko'rsatadi.
+
+Like, know, want, need fe'llari odatda -ing bilan ishlatilmaydi: I want tea.
+--
+Use the present continuous for something happening now: am, is, are + verb + ing.
+
+I am reading. She is cooking. They are playing.
+Negative: He isn't sleeping. Question: Are you listening? What are you doing?
+
+Spelling: make → making, write → writing; run → running, sit → sitting.
+
+Every day: I play tennis on Sundays. Now: I am playing tennis now.
+Look for now, at the moment, look!
+
+We do not usually use like, know, want and need with -ing: I want tea.
+--
+? Be quiet, please. The baby ___. | is sleeping | sleeps | sleeping ~ now → is + sleeping
+? Look! It ___! | is snowing | snows | snow ~ look! → is snowing
+? What ___ you doing at the moment? | are | do | is ~ what + are + you + doing
+? My father ___ in a bank. He is at work every day. | works | is working now | working ~ every day → works
+? They ___ watching TV. They are doing their homework. | aren't | don't | isn't ~ they + aren't + watching
+? She is ___ a letter to her friend. | writing | writeing | writting ~ write → writing
+? I ___ some water, please. | want | am wanting | wanting ~ want: no -ing
+? ___ Tom running in the park now? | Is | Does | Are ~ is + Tom + running
+= We are ___ in the garden. (sit) | sitting
+= I can't talk now. I ___ dinner. (cook) | am cooking / 'm cooking
+@R A photo from the beach | 6
+Dear Grandma,
+
+I am writing to you from our hotel by the sea. It is Tuesday afternoon and the sun is shining. I am sitting on the balcony and I can see all the family.
+
+Dad is sleeping under a big umbrella. His book is on his face! Mum is swimming in the sea with Aunt Rosa. They swim every day before lunch, but today they are late.
+
+My little brother Leo is building a house in the sand. Two girls are helping him. They don't speak English, but they are laughing a lot. Leo has got four new friends here.
+
+I am not swimming today because I have got a cold. So I am drinking orange juice and drawing a picture for you.
+
+We are coming home on Sunday.
+
+Love,
+Nina
+--
+? Where is Nina now? | On the balcony | On the beach | In the sea ~ sitting on the balcony
+? What is Dad doing? | He is sleeping. | He is reading. | He is swimming. ~ Dad is sleeping
+? What is Leo making? | A house | A picture | Orange juice ~ building a house
+? Why isn't Nina swimming? | She has got a cold. | She is tired. | She can't swim. ~ got a cold
+T Mum and Aunt Rosa usually swim before lunch. | True ~ every day before lunch
+T The two girls speak English. | False ~ don't speak English
+= The family is coming home on ___. | Sunday ~ home on Sunday
+@L On the phone | 5
+george: Hi, Mum! It's me.
+isabella: Oh, hello, Peter! Where are you?
+george: I'm at the station. I'm waiting for the train. It's twenty minutes late.
+isabella: Oh dear. Is it raining there?
+george: Yes, it is, and it's cold. What are you doing?
+isabella: I'm making a cake for your sister's birthday.
+george: Lovely! And where is Dad?
+isabella: He's in the garage. He's washing the car.
+george: And Molly?
+isabella: She's in her room. She's trying on her new dress.
+george: OK. The train is coming now! See you at six.
+isabella: Bye, Peter. Have you got the present?
+george: Yes, I have. It's a watch.
+--
+? Where is Peter? | At the station | At home | In the garage ~ I'm at the station
+? What is Peter's mother doing? | Making a cake | Washing the car | Waiting for a train ~ I'm making a cake
+? Who is washing the car? | Peter's father | Peter's mother | Molly ~ He's washing the car
+? What is the weather like at the station? | Cold and rainy | Hot and sunny | Cold and dry ~ and it's cold
+= The train is ___ minutes late. | twenty / 20 ~ twenty minutes late
+= Molly's present is a ___. | watch ~ It's a watch
+@W What is happening? | 40 | 12
+You are on holiday with your family or friends. Write a short message to a friend. Say what everyone is doing now. Write 6 or 7 sentences.
+--
+Hi Malika! We are in the mountains now. It is sunny, but it is not hot. I am sitting under a tree and I am drinking tea. My father is making lunch and my mother is talking to my aunt. My brothers are playing football near the river. We are all very happy. See you on Monday!
+@S Right now | 25
+? What are you wearing today?
+? What are the people in your home doing now?
+? What is the weather like at the moment?
+? What do you usually do at this time of day?
+@U Kiyimlar | Clothes
+shirt|ko'ylak (erkaklar)|He is wearing a white shirt.
+T-shirt|futbolka|I like your green T-shirt.
+trousers|shim|These trousers are too long.
+jeans|jinsi shim|She is wearing blue jeans.
+dress|ko'ylak (ayollar)|Her dress is beautiful.
+skirt|yubka|This skirt is very short.
+coat|palto|Put on your coat. It's cold.
+jacket|kurtka|My jacket is in the car.
+sweater|sviter|This sweater is warm.
+hat|shlyapa, qalpoq|He is wearing a black hat.
+shoes|poyabzal|My shoes are new.
+boots|etik|She wears boots in winter.
+socks|paypoq|These socks are wet.
+bag|sumka|My bag is very heavy.
+scarf|sharf|I wear a scarf in winter.
+umbrella|soyabon|Take an umbrella. It's raining.
+wear|kiyib yurmoq|I wear jeans at the weekend.
+put on|kiymoq|Put on your shoes, please.
+take off|yechmoq|Take off your hat in the classroom.
+size|o'lcham|What size are you?
+@U Ob-havo va tabiat | Weather and nature
+sunny|quyoshli|It is sunny today.
+cloudy|bulutli|It is cloudy this morning.
+windy|shamolli|It is very windy on the beach.
+rainy|yomg'irli|I read books on rainy days.
+snow|qor|The snow is white and cold.
+wind|shamol|The wind is strong today.
+sky|osmon|The sky is blue.
+sea|dengiz|The sea is warm in August.
+lake|ko'l|There are fish in the lake.
+hill|tepalik|Our house is on a hill.
+field|dala|The cows are in the field.
+grass|o't, maysa|The children are sitting on the grass.
+moon|oy (osmondagi)|The moon is big tonight.
+star|yulduz|I can see a star in the sky.
+warm|iliq|It is warm in spring.
+cool|salqin|The evening is cool.
+wet|ho'l|My shoes are wet.
+dry|quruq|My hair is dry now.
+shine|porlamoq|I like it when stars shine.
+fog|tuman|I can't see the road in this fog.
+
+# 8 | Ovqat va xarid | Food and shopping
+@G Some, any, much, many
+Sanaladigan narsalar: an egg, two eggs. Sanalmaydiganlar: milk, bread, rice, money. Ularga a ham, -s ham qo'yilmaydi.
+
+some: tasdiq gapda. We have got some milk. There are some eggs.
+any: inkor va savolda. We haven't got any milk. Are there any eggs?
+Taklif va iltimosda some: Would you like some tea? Can I have some water?
+
+How many? sanaladigan uchun: How many eggs?
+How much? sanalmaydigan va narx uchun: How much rice? How much is it?
+a lot of ikkalasiga ham mos: a lot of eggs, a lot of milk.
+
+Miqdorni idish bilan aytish mumkin: a bottle of water, a cup of tea, a kilo of apples.
+--
+We can count some things: an egg, two eggs. We cannot count others: milk, bread, rice, money. Do not use a or -s with these.
+
+some: positive sentences. We have got some milk. There are some eggs.
+any: negatives and questions. We haven't got any milk. Are there any eggs?
+Offers and requests use some: Would you like some tea? Can I have some water?
+
+How many? for things we count: How many eggs?
+How much? for things we can't count and for prices: How much rice? How much is it?
+a lot of works with both.
+
+We can count containers: a bottle of water, a cup of tea, a kilo of apples.
+--
+? There isn't ___ sugar in my tea. | any | some | many ~ isn't + any
+? How ___ apples do you want? | many | much | any ~ apples: 1, 2, 3 → many
+? How ___ is this jacket? | much | many | some ~ how much = price
+? Would you like ___ cake? | some | any | many ~ would you like + some
+? We need ___ rice for dinner. | some | a | many ~ rice: some rice
+? Are there ___ bananas in the kitchen? | any | much | a ~ are there + any
+? I drink a ___ of water every morning. | bottle | loaf | kilo ~ a bottle of water
+? Which sentence is correct? | I have got a lot of homework. | I have got many homeworks. | I have got a homeworks. ~ a lot of homework
+= How ___ milk is there in the fridge? (much / many) | much
+= There aren't ___ eggs for breakfast. (some / any) | any
+@R Lunch for two dollars | 6
+Is it possible to make a good lunch for two dollars? Tanya thinks so. She is a student and she writes about cheap food on her website.
+
+“I go to the market at five in the afternoon,” she says. “The sellers want to go home, so the vegetables are very cheap. I buy tomatoes, onions and potatoes. I never buy meat because it is expensive, but I always have some eggs and cheese at home.”
+
+Today Tanya is making vegetable soup. She needs four potatoes, two onions, some carrots and a little salt. She doesn't use any oil. The soup is ready in thirty minutes, and there is enough for two days.
+
+Her friends love her food. “They bring some bread or fruit,” Tanya says, “and we all eat together. A cheap lunch is good, but lunch with friends is better.”
+--
+? When does Tanya go to the market? | At five in the afternoon | At five in the morning | At lunchtime ~ five in the afternoon
+? Why doesn't she buy meat? | It is expensive. | She doesn't like it. | The market doesn't have any. ~ because it is expensive
+? How many potatoes are in the soup? | Four | Two | Thirty ~ four potatoes
+? What do her friends bring? | Bread or fruit | Vegetables | Cheese ~ some bread or fruit
+T Tanya puts oil in her soup. | False ~ doesn't use any oil
+T There is soup for two days. | True ~ enough for two days
+= The soup takes ___ minutes. | thirty / 30 ~ ready in thirty minutes
+@L In the shop | 5
+alice: Good morning. Can I help you?
+lewis: Yes, please. I need some tomatoes.
+alice: How many would you like?
+lewis: Six, please. And a kilo of potatoes.
+alice: Here you are. Anything else?
+lewis: Have you got any fresh bread?
+alice: Sorry, we haven't got any white bread, but we've got some brown bread.
+lewis: Brown bread is fine. And how much is that cheese?
+alice: It's five pounds a kilo.
+lewis: Can I have half a kilo, please?
+alice: Of course. So, that's seven pounds twenty.
+lewis: Here's ten pounds.
+alice: Thank you. And two pounds eighty change. Would you like a bag?
+lewis: No, thanks. I've got one.
+--
+? How many tomatoes does the man buy? | Six | Five | Ten ~ Six, please
+? What kind of bread does he buy? | Brown bread | White bread | No bread ~ Brown bread is fine
+? How much cheese does he want? | Half a kilo | One kilo | Five kilos ~ half a kilo
+? How much does he pay for everything? | £7.20 | £10.00 | £2.80 ~ seven pounds twenty
+= The man also buys a kilo of ___. | potatoes ~ a kilo of potatoes
+= The man doesn't need a ___. He has got one. | bag ~ Would you like a bag
+@W My favourite food | 40 | 12
+Write about food you like. Write 6 or 7 sentences.
+
+• What is your favourite food?
+• What is in it?
+• Who makes it?
+• When do you eat it?
+• What food don't you like?
+--
+My favourite food is plov. There is rice, meat, carrots and some oil in it. My father makes it every Sunday and it is delicious. We usually eat it with tomatoes and onions, and we drink green tea. Sometimes my friends come and eat with us. I don't like fish and I never eat it.
+@S Food and drink | 25
+? What do you usually have for breakfast?
+? What is your favourite food? What is in it?
+? What food don't you like?
+? Where does your family buy food?
+@U Mahsulotlar | Food
+potato|kartoshka|I would like a potato with my fish.
+tomato|pomidor|There is a tomato in the salad.
+onion|piyoz|Cut the onion, please.
+carrot|sabzi|The horse is eating a carrot.
+vegetable|sabzavot|My favourite vegetable is the carrot.
+cheese|pishloq|I have bread and cheese for breakfast.
+butter|sariyog'|Put some butter on the bread.
+chicken|tovuq|We are having chicken for dinner.
+soup|sho'rva|This soup is very hot.
+salad|salat|I eat salad every day.
+banana|banan|The baby is eating a banana.
+grapes|uzum|These grapes are sweet.
+lemon|limon|I drink tea with lemon.
+cake|tort|This cake is for you.
+chocolate|shokolad|Do you like chocolate?
+ice cream|muzqaymoq|Two ice cream cones, please.
+biscuit|pechenye|Would you like a biscuit?
+oil|yog'|We need some oil for the salad.
+sandwich|sendvich|I have a sandwich for lunch.
+sweet|shirin|This tea is very sweet.
+@U Xarid va ichimliklar | Shopping and drinks
+tea|choy|I drink tea in the morning.
+coffee|qahva|My father drinks black coffee.
+juice|sharbat|I would like some orange juice.
+glass|stakan|A glass of water, please.
+plate|likopcha|Put the meat on the plate.
+knife|pichoq|Cut the bread with a knife.
+fork|sanchqi|I eat salad with a fork.
+spoon|qoshiq|I need a spoon for my soup.
+kilo|kilogramm|A kilo of potatoes, please.
+piece|bo'lak|Would you like a piece of cake?
+price|narx|The price of bread is low.
+pay|to'lamoq|You can pay here.
+cost|turmoq (narxi)|How much do these shoes cost?
+shop|do'kon|The shop closes at eight.
+bill|hisob (restoranda)|Can I have the bill, please?
+menu|menyu|Can we see the menu?
+fresh|yangi (mahsulot)|The bread is fresh.
+some|bir oz, bir nechta|I need some milk.
+need|kerak bo'lmoq|We need a new table.
+thirsty|chanqagan|I'm thirsty. Can I have some water?
+
+# 9 | O'sha paytda | Back then
+@G Was, were: o'tgan zamonda to be
+Am va is → was, are → were.
+
+I, he, she, it was: I was at home yesterday. It was cold.
+you, we, they were: They were at school.
+Inkor: wasn't, weren't. She wasn't happy.
+Savol: Were you at home? Yes, I was. Where was he?
+
+There is → there was, there are → there were: There was a park here.
+Tug'ilgan yil: I was born in 2010.
+
+O'tgan zamon so'zlari: yesterday, last week, last year, two days ago, in 2015.
+--
+Am and is become was. Are becomes were.
+
+I, he, she, it was: I was at home yesterday. It was cold.
+you, we, they were: They were at school.
+Negative: wasn't, weren't. She wasn't happy.
+Question: Were you at home? Yes, I was. Where was he?
+
+There is → there was, there are → there were: There was a park here.
+Birth: I was born in 2010.
+
+Past time words: yesterday, last week, last year, two days ago, in 2015.
+--
+? I ___ very tired last night. | was | were | am ~ I + was
+? My parents ___ at a wedding on Saturday. | were | was | are ~ my parents = they → were
+? ___ you at school yesterday? | Were | Was | Did ~ were + you
+? The film ___ very good. It was boring. | wasn't | weren't | isn't ~ it + wasn't
+? There ___ a lot of people at the concert. | were | was | is ~ people → there were
+? Where ___ your grandfather born? | was | were | is ~ was + he + born
+? We were in London two years ___. | ago | last | before ~ two years ago
+? Was the test difficult? No, it ___. | wasn't | weren't | isn't ~ Was it? No, it wasn't.
+= My sister ___ born in 2012. (be) | was
+= They ___ late this morning. They were early! (not be) | weren't / were not
+@R When Grandpa was a boy | 6
+My grandfather was born in a small village in 1948. There were only thirty houses in the village and there was one shop. There weren't any cars. There was one old bus to the city on Mondays.
+
+His school was very small. There were only two classrooms, and in winter they were very cold. The teacher, Mr Aliev, was a serious man, but his history lessons were wonderful. Grandpa was good at maths, but he was terrible at singing!
+
+There was no television in the village, so in the evening people were always outside. “We were poor,” Grandpa says, “but we weren't unhappy. There was always music in the street.”
+
+Today there are six hundred houses in the village and there is a big new school. The name of the school? Aliev School!
+--
+? How many houses were there in 1948? | Thirty | Six hundred | Two ~ only thirty houses
+? When was there a bus to the city? | On Mondays | Every day | In winter ~ on Mondays
+? What was Grandpa good at? | Maths | Singing | History ~ good at maths
+? Why were people outside in the evening? | There was no television. | The houses were cold. | There was a shop. ~ no television
+T Mr Aliev's lessons were boring. | False ~ history lessons were wonderful
+T The new school has got the teacher's name. | True ~ Aliev School
+= In winter the classrooms were very ___. | cold ~ they were very cold
+@L Where were you yesterday? | 5
+emma: Hi, Jack. Where were you yesterday? You weren't at work.
+lewis: No, I was at home. I was ill.
+emma: Oh, I'm sorry. Are you better now?
+lewis: Yes, thanks. It was only a headache. How was the meeting?
+emma: It was very long! We were there from nine to one.
+lewis: Four hours! Was the new manager there?
+emma: Yes, she was. Her name is Susan Hill. She was very friendly.
+lewis: Good. And how was Kate's birthday lunch?
+emma: It was great. There were fifteen people, and the cake was fantastic.
+lewis: Was it a chocolate cake?
+emma: No, it was lemon. There's a piece for you in the kitchen.
+--
+? Why wasn't Jack at work? | He was ill. | He was in a meeting. | It was his birthday. ~ I was ill
+? How long was the meeting? | Four hours | One hour | Nine hours ~ Four hours
+? What was the new manager like? | Friendly | Tired | Serious ~ She was very friendly
+? How many people were at the lunch? | Fifteen | Fifty | Five ~ fifteen people
+= It was a ___ cake. | lemon ~ No, it was lemon
+= There is a piece of cake for Jack in the ___. | kitchen ~ in the kitchen
+@W When I was seven | 40 | 12
+Write about yourself when you were seven years old. Write 6 or 7 sentences. Use was, wasn't, were and there was.
+
+• Where was your home?
+• What was your school like?
+• Who was your best friend?
+• What was your favourite game or food?
+--
+When I was seven, my home was in a small town. There was a big tree in our garden. My school was near my house and my teacher was very kind. Her name was Nargiza. My best friend was Olim. We were always together. My favourite game was football, but I wasn't very good at it.
+@S Yesterday and before | 25
+? Where were you yesterday evening?
+? Where were you born?
+? Who was your best friend when you were small?
+? What was your favourite food when you were a child?
+@U Maktab | School
+lesson|dars|The English lesson is at ten.
+classroom|sinf xonasi|Our classroom is on the first floor.
+desk|parta, ish stoli|My pencil is on the desk.
+pen|ruchka|Can I have a pen, please?
+pencil|qalam|Draw a line with a pencil.
+notebook|daftar|Write the words in your notebook.
+page|bet, sahifa|Open your books at page ten.
+board|doska|Look at the board.
+word|so'z|What does this word mean?
+sentence|gap|Write one sentence about your day.
+test|sinov, test|We have a maths test tomorrow.
+easy|oson|This exercise is easy.
+difficult|qiyin|The test was very difficult.
+maths|matematika|I like maths.
+history|tarix|Our history teacher is funny.
+science|tabiiy fanlar|We have science on Tuesdays.
+break|tanaffus|I play with my friends in the break.
+study|o'qimoq, shug'ullanmoq|I study English every evening.
+begin|boshlanmoq|My lessons begin at eight.
+end|oxir, tugash|There is a test at the end of the week.
+@U Sifatlar va his-tuyg'ular | Feelings and describing words
+sad|xafa|Why are you sad?
+ill|kasal|He is ill today.
+fine|yaxshi, joyida|I'm fine, thank you.
+great|ajoyib|The party was great!
+terrible|dahshatli, juda yomon|The weather was terrible.
+bad|yomon|It was a bad day.
+good|yaxshi (qanaqa?)|This is a good book.
+rich|boy|The king was very rich.
+poor|kambag'al|The family was poor.
+noisy|shovqinli|This street is very noisy.
+strange|g'alati|I had a strange dream last night.
+dirty|iflos|Your hands are dirty.
+interesting|qiziqarli|It is an interesting book.
+boring|zerikarli|The film was boring.
+different|boshqacha, har xil|My brother and I are very different.
+same|bir xil, o'sha|We are in the same class.
+important|muhim|Water is important for plants.
+ready|tayyor|Dinner is ready.
+born|tug'ilgan|I was born in Fergana.
+ago|oldin, avval|She was here an hour ago.
+
+# 10 | Kecha nima bo'ldi | What happened yesterday
+@G O'tgan oddiy zamon (Past Simple)
+Tugagan ishlar uchun. Hamma shaxsda bir xil.
+
+To'g'ri fe'llar: + ed. work → worked, play → played, study → studied, stop → stopped.
+Noto'g'ri fe'llar yodlanadi: go → went, have → had, see → saw, eat → ate, buy → bought, come → came, get → got, make → made, take → took, write → wrote.
+
+Inkor: didn't + fe'l. I didn't see him.
+Savol: Did + fe'l. Did you go to school? Yes, I did. What did you eat?
+
+Diqqat: did va didn't dan keyin fe'l asliga qaytadi. “I didn't went” xato, I didn't go to'g'ri.
+--
+Use the past simple for finished actions. It is the same for every person.
+
+Regular verbs: + ed. work → worked, play → played, study → studied, stop → stopped.
+Learn the irregular verbs: go → went, have → had, see → saw, eat → ate, buy → bought, come → came, get → got, make → made, take → took, write → wrote.
+
+Negative: didn't + verb. I didn't see him.
+Question: Did + verb. Did you go to school? Yes, I did. What did you eat?
+
+After did and didn't use the basic verb: I didn't go.
+--
+? We ___ to the cinema last night. | went | go | goed ~ go → went
+? She didn't ___ breakfast this morning. | have | had | has ~ didn't + have
+? ___ you see Farhod yesterday? | Did | Do | Were ~ did + you + see
+? He ___ a new phone last week. | bought | buyed | buy ~ buy → bought
+? I ___ English for three hours yesterday. | studied | studyed | study ~ study → studied
+? What time did the film ___? | start | started | starts ~ did + start
+? Did they win the game? No, they ___. | didn't | don't | weren't ~ Did they? No, they didn't.
+? The bus ___ at the station and we got off. | stopped | stoped | stop ~ stop → stopped
+= I ___ a very good film on Sunday. (see) | saw
+= They ___ us an email yesterday. (write) | wrote
+@R The wrong bag | 7
+Last Friday Carlos came home from Madrid. At the airport he took his black bag, got on a bus and went home. He was very tired, so he didn't open the bag. He had a shower and went to bed.
+
+In the morning he opened it and saw a pink dress, three books and a big box of chocolates. It wasn't his bag!
+
+There was a phone number in one of the books. Carlos called it and a woman answered. Her name was Marta. “I have got your bag!” she said. “I found your grey suit and your computer. I was very worried!”
+
+They met in a café at two o'clock. Carlos gave Marta her bag and she gave him his. Then she opened the box of chocolates, and they ate them together and talked for three hours.
+
+That was five years ago. Today Carlos and Marta are married, and they still have that black bag.
+--
+? How did Carlos go home from the airport? | By bus | By taxi | On foot ~ got on a bus
+? When did he open the bag? | In the morning | At the airport | On the bus ~ in the morning he opened it
+? What was in the wrong bag? | A dress and some books | A suit and a computer | A phone ~ a pink dress
+? Where did he find the phone number? | In a book | On the bag | In the box ~ phone number in one of the books
+T Marta had Carlos's bag. | True ~ got your bag
+T They met in the evening. | False ~ at two o'clock
+= They talked for ___ hours. | three / 3 ~ talked for three hours
+@L How was your weekend? | 5
+daniel: Hi, Laura. Did you have a good weekend?
+lily: Yes, I did, thanks. I went to the mountains with my sister.
+daniel: Lovely! How did you get there?
+lily: We went by train. It took two hours.
+daniel: Did you stay in a hotel?
+lily: No, we didn't. We stayed with my uncle. He's got a small house there.
+daniel: What did you do?
+lily: On Saturday we walked for five hours. We saw a lot of birds and we swam in a lake. The water was very cold!
+daniel: And on Sunday?
+lily: It rained all day, so we stayed at home. We cooked and played cards. What about you?
+daniel: Oh, I didn't do much. I cleaned my flat and watched a football match.
+--
+? Who did Laura go with? | Her sister | Her uncle | A friend ~ with my sister
+? How did they travel? | By train | By car | By bus ~ went by train
+? Where did they stay? | At her uncle's house | In a hotel | At the lake ~ stayed with my uncle
+? What did they do on Sunday? | They stayed at home. | They walked. | They swam. ~ so we stayed at home
+= On Saturday they walked for ___ hours. | five / 5 ~ walked for five hours
+= The man cleaned his ___. | flat ~ cleaned my flat
+@W My weekend | 45 | 12
+Write about your last weekend. Write 6 or 7 sentences.
+
+• Where did you go?
+• Who were you with?
+• What did you do?
+• What did you eat?
+• Was it a good weekend?
+--
+Last weekend I went to my grandparents' house with my family. They live in a village near Jizzakh. On Saturday I helped my grandfather in the garden and we picked apples. My grandmother made fresh bread and we ate it with butter. On Sunday I played with my cousins and swam in the river. It was a great weekend and I didn't watch TV!
+@S Last weekend | 30
+? What did you do last weekend?
+? What did you eat yesterday?
+? When did you last go to a party? Was it good?
+? What did you do on your last birthday?
+@U Fe'llar, 1-qism | Verbs, part 1
+make|yasamoq, tayyorlamoq|We make bread at home.
+do|qilmoq, bajarmoq|What do you do in the evening?
+have|ega bo'lmoq|I have two cats.
+get|olmoq, erishmoq|I get a lot of emails.
+find|topmoq|I can't find my keys.
+put|qo'ymoq|Put the book on the table.
+bring|olib kelmoq|Can you bring me a glass?
+call|qo'ng'iroq qilmoq|Call me in the evening.
+ask|so'ramoq|Can I ask a question?
+tell|aytib bermoq|Tell me about your family.
+say|aytmoq, demoq|How do you say this in English?
+talk|suhbatlashmoq|They talk on the phone every day.
+think|o'ylamoq|I think it is a good idea.
+stay|qolmoq, turmoq|We stay in a hotel in summer.
+touch|tegmoq|Don't touch the wet paint.
+change|o'zgartirmoq|I want to change my phone number.
+move|siljitmoq, ko'chmoq|Can you move your car, please?
+cut|kesmoq|Cut the cake into eight pieces.
+use|foydalanmoq|Can I use your computer?
+show|ko'rsatmoq|Show me your photos.
+@U Transport va sayohat | Transport and travel
+bus|avtobus|The bus is full.
+train|poyezd|The train leaves at six.
+plane|samolyot|The plane is very big.
+taxi|taksi|Let's take a taxi.
+ship|kema|There is a ship on the sea.
+boat|qayiq|We went on the lake in a boat.
+motorbike|mototsikl|My uncle has got a fast motorbike.
+trip|sayohat (qisqa)|The trip was fantastic.
+helicopter|vertolyot|The helicopter is flying over the city.
+tent|chodir|We slept in a tent.
+world|dunyo|I want to see the world.
+north|shimol|It is cold in the north.
+south|janub|My aunt lives in the south.
+east|sharq|The sun comes up in the east.
+west|g'arb|There are mountains in the west.
+foreign|xorijiy|She speaks two foreign languages.
+tourist|sayyoh|The tourist is looking at a map.
+get on|chiqmoq (transportga)|Get on the bus here.
+get off|tushmoq (transportdan)|We get off at the next stop.
+on foot|piyoda|I go to school on foot.
+
+# 11 | Taqqoslash | Comparing things
+@G Taqqoslash: bigger, more expensive, the best
+Ikki narsani solishtirish: sifat + er + than.
+small → smaller than, big → bigger than, easy → easier than.
+Uzun sifatlar: more + sifat. more expensive than, more interesting than.
+
+Eng zo'rini aytish: the + sifat + est yoki the most.
+the smallest, the biggest, the easiest, the most expensive.
+
+Alohida yodlanadi:
+good → better → the best
+bad → worse → the worst
+
+Anvar is taller than me. This is the cheapest shop in town.
+“More bigger” xato: ikkitasidan bittasi ishlatiladi.
+--
+To compare two things use adjective + er + than.
+small → smaller than, big → bigger than, easy → easier than.
+Long adjectives: more expensive than, more interesting than.
+
+For number one in a group use the + adjective + est or the most.
+the smallest, the biggest, the easiest, the most expensive.
+
+Learn these:
+good → better → the best
+bad → worse → the worst
+
+Anvar is taller than me. This is the cheapest shop in town.
+Never use both forms together: “more bigger” is wrong.
+--
+? A plane is ___ than a train. | faster | fast | more fast ~ fast → faster than
+? This phone is ___ than my old phone. | more expensive | expensiver | most expensive ~ more + expensive
+? Today is ___ than yesterday. | hotter | hoter | more hot ~ hot → hotter
+? My English is ___ than my French. | better | gooder | more good ~ good → better
+? It is ___ building in the city. | the tallest | taller | the most tall ~ the + tallest
+? January is ___ month of the year here. | the coldest | colder | coldest ~ the + coldest
+? I think history is ___ than maths. | more interesting | interestinger | the most interesting ~ more + interesting + than
+? The food was bad, but the coffee was ___. | worse | badder | more bad ~ bad → worse
+= My brother is ___ than me. (young) | younger
+= This is the ___ exercise on the page. (easy) | easiest
+@R Two cities, one choice | 7
+Emir has got a new job and he can work in one of two cities: Lakeside or Portown.
+
+Lakeside is smaller and quieter than Portown. The streets are cleaner and the people are friendlier. There is a beautiful lake, and flats are cheaper there. But the winters are longer and colder, and there aren't many restaurants or cinemas.
+
+Portown is the biggest city in the country. It is noisier than Lakeside, and it is more expensive. A small flat costs nine hundred dollars a month! But the city is more interesting. It has got the oldest theatre in the country, the best football team and hundreds of cafés. It is warmer too, because it is near the sea.
+
+“Lakeside is better for my money,” says Emir, “but Portown is better for my free time. I am twenty-three and I don't have children. Maybe I can live in Lakeside when I am older!”
+--
+? Which city has got cheaper flats? | Lakeside | Portown | They are the same. ~ flats are cheaper there
+? Which city is warmer? | Portown | Lakeside | They are the same. ~ It is warmer too
+? What is the oldest in the country? | Portown's theatre | Lakeside's cinema | Portown's football team ~ the oldest theatre
+? Which city does Emir probably choose now? | Portown | Lakeside | He doesn't want the job. ~ live in Lakeside when I am older
+T The people in Lakeside are friendlier. | True ~ people are friendlier
+T Winters in Lakeside are short. | False ~ the winters are longer
+= A small flat in Portown costs nine ___ dollars. | hundred ~ nine hundred dollars
+@L Which phone is better? | 5
+george: Hello. Can you help me? I want to buy a new phone.
+isabella: Of course. We've got two very good phones. This one is the Star, and this is the Moon.
+george: What's the difference?
+isabella: The Star is smaller and lighter. The Moon has got a bigger screen and a better camera.
+george: I take a lot of photos of my children. How much are they?
+isabella: The Star is two hundred pounds, and the Moon is three hundred and fifty.
+george: Hmm, the Moon is much more expensive.
+isabella: Yes, but it's faster, and the battery is better. It works for two days.
+george: And what colours have you got?
+isabella: Black, white and blue. Blue is the most popular.
+george: OK. I'd like the Moon, please. In black.
+--
+? Which phone is smaller? | The Star | The Moon | They are the same. ~ The Star is smaller
+? Why does the man need a good camera? | He takes photos of his children. | He is an artist. | He travels a lot. ~ photos of my children
+? How much is the Moon? | £350 | £200 | £250 ~ three hundred and fifty
+? Which colour do most people buy? | Blue | Black | White ~ Blue is the most popular
+= The Moon's battery works for ___ days. | two / 2 ~ works for two days
+= The man buys a ___ phone. (colour) | black ~ In black
+@W Two people I know | 45 | 12
+Write about two people in your family or two friends. Compare them. Write 6 or 7 sentences.
+
+• Who is older? Who is taller?
+• Who is funnier or quieter?
+• Who is better at sport or cooking?
+• Who is the most important person for you?
+--
+I have got two brothers, Aziz and Sardor. Aziz is older than Sardor, but Sardor is taller. Aziz is quieter and he reads a lot of books. Sardor is funnier and he has got more friends. Sardor is better at football, but Aziz is better at maths. The best cook in our family is my mother. She is the most important person for me.
+@S Bigger and better | 30
+? Who is the tallest person in your family?
+? Which is better, summer or winter? Why?
+? What is the most beautiful place in your country?
+? Is your town noisier or quieter than other towns?
+@U Hayvonlar va tabiat | Animals and nature
+animal|hayvon|The elephant is a big animal.
+cow|sigir|The cow gives us milk.
+sheep|qo'y|There are ten sheep in the field.
+goat|echki|The goat is eating our flowers.
+lion|sher|The lion is sleeping under a tree.
+tiger|yo'lbars|A tiger is bigger than a cat.
+elephant|fil|An elephant can drink a lot of water.
+monkey|maymun|The monkey is eating a banana.
+bear|ayiq|A bear sleeps in winter.
+rabbit|quyon|The rabbit has got long ears.
+mouse|sichqon|The cat is looking at the mouse.
+snake|ilon|There is a snake in the grass!
+duck|o'rdak|The duck is swimming on the lake.
+bee|asalari|There is a bee on the flower.
+plant|o'simlik|This plant is very old.
+leaf|barg|A yellow leaf is on the ground.
+frog|qurbaqa|A green frog is sitting near the water.
+wild|yovvoyi|Tigers are wild animals.
+tail|dum|The dog has got a short tail.
+wing|qanot|The bird has got a broken wing.
+@U Tasvirlovchi so'zlar | Describing things
+large|katta (hajm)|They live in a large house.
+wide|keng|The river is wide here.
+narrow|tor|This street is very narrow.
+high|baland (joy)|The mountains are high.
+low|past|The table is too low for me.
+full|to'la|The bus is full in the morning.
+soft|yumshoq|The bread is soft.
+hard|qattiq|This bed is very hard.
+round|dumaloq|We have a round table.
+modern|zamonaviy|It is a modern building.
+popular|mashhur, ommabop|Football is a popular game.
+special|maxsus, alohida|Today is a special day.
+wonderful|ajoyib, zo'r|We had a wonderful day.
+better|yaxshiroq|My new job is better.
+best|eng yaxshi|She is my best friend.
+more|ko'proq|I need more time.
+most|ko'pchilik, eng ko'p|Most children like ice cream.
+very|juda|This book is very good.
+too|ham; haddan tashqari|This coffee is too hot.
+only|faqat|I have only one brother.
+
+# 12 | Rejalar | Plans
+@G Going to va would like
+Rejani aytish: am, is, are + going to + fe'l.
+I am going to visit my aunt. She is going to buy a car.
+Inkor: We aren't going to stay. Savol: Are you going to cook? What are you going to do?
+
+Xohishni muloyim aytish: would like (I'd like).
+would like + narsa: I'd like a coffee.
+would like + to + fe'l: I'd like to learn Spanish.
+Taklif: Would you like to come? Yes, I'd love to. Sorry, I can't.
+
+Taklif qilishning boshqa yo'li: Let's + fe'l. Let's go to the park!
+
+Kelajak so'zlari: tomorrow, next week, next year, this evening.
+--
+For plans use am, is, are + going to + verb.
+I am going to visit my aunt. She is going to buy a car.
+Negative: We aren't going to stay. Question: What are you going to do?
+
+To say politely what you want use would like (I'd like).
+would like + thing: I'd like a coffee.
+would like + to + verb: I'd like to learn Spanish.
+Invitations: Would you like to come? Yes, I'd love to. Sorry, I can't.
+
+Another way to suggest something: Let's go to the park!
+
+Future time words: tomorrow, next week, next year, this evening.
+--
+? We ___ going to buy a new house next year. | are | is | do ~ we + are + going to
+? She is going to ___ medicine at university. | study | studies | studying ~ going to + study
+? What ___ you going to do tomorrow? | are | do | is ~ what + are + you + going to
+? I'd like ___ a cup of tea, please. | to have | have | having ~ would like + to + have
+? ___ you like to go to the cinema with us? | Would | Do | Are ~ would you like to
+? Let's ___ a pizza tonight! | make | to make | making ~ let's + make
+? He ___ going to come. He is ill. | isn't | doesn't | don't ~ he + isn't + going to
+? I'm going to see my friends ___ Saturday. | next | last | ago ~ future → next Saturday
+= They ___ going to travel by plane. (be) | are / 're
+= I would like ___ English in London. (learn) | to learn
+@R Summer plans | 7
+Our school asked three students about their plans for the summer.
+
+Dildora, 16: I am going to stay with my aunt in Turkey for three weeks. She has got a small hotel near the sea and I am going to help her in the kitchen. I'd like to speak better Turkish, too. I am not going to take my school books!
+
+Max, 17: I am going to work. I'd like to buy a motorbike and I need money for it. My uncle has got a garage, and I am going to wash cars there every morning. In the afternoon I am going to sleep!
+
+Yuna, 15: My family is going to move to another city in July, so this summer isn't a holiday for me. I am going to say goodbye to my friends here, and that is sad. But our new house has got a garden, and my parents are going to buy me a dog. I'd like to call him Lucky.
+--
+? Where is Dildora going to stay? | With her aunt | In a big hotel | At home ~ stay with my aunt
+? What is Dildora going to do there? | Help in the kitchen | Study | Wash cars ~ help her in the kitchen
+? Why does Max need money? | For a motorbike | For a holiday | For a garage ~ buy a motorbike
+? When is Yuna's family going to move? | In July | In three weeks | In August ~ another city in July
+T Max is going to work in the afternoon. | False ~ In the afternoon I am going to sleep
+T Yuna is going to have a dog. | True ~ buy me a dog
+= Dildora is going to be in Turkey for three ___. | weeks ~ for three weeks
+@L Let's go to the concert | 5
+lewis: Hi, Emma. Are you busy on Saturday evening?
+emma: No, I'm not. Why?
+lewis: There's a concert in the park. Would you like to come?
+emma: I'd love to! What time does it start?
+lewis: At half past seven. But let's meet before that and have something to eat.
+emma: Good idea. Where?
+lewis: At the Italian restaurant next to the park. At six?
+emma: Six is too early for me. I'm going to help my mum in the afternoon. Is half past six OK?
+lewis: Yes, that's fine.
+emma: How much are the tickets?
+lewis: They're free!
+emma: Fantastic. Is your sister going to come too?
+lewis: No, she isn't. She's going to study for an exam.
+--
+? What day is the concert? | Saturday | Sunday | Friday ~ Saturday evening
+? Where are they going to eat? | At an Italian restaurant | In the park | At Emma's house ~ At the Italian restaurant
+? What time are they going to meet? | At half past six | At six | At half past seven ~ Is half past six OK
+? What is Emma going to do in the afternoon? | Help her mother | Study | Sleep ~ help my mum
+= The concert tickets are ___. | free ~ They're free
+= The man's sister is going to study for an ___. | exam ~ study for an exam
+@W My plans | 50 | 15
+Write about your plans for next weekend or next summer. Write 7 or 8 sentences.
+
+• Where are you going to go?
+• Who are you going to be with?
+• What are you going to do?
+• What would you like to buy, see or learn?
+--
+Next summer I am going to visit my cousins in Tashkent. I am going to go there by train with my sister. We are going to stay for two weeks. I would like to see the big zoo and go to a football match. My cousin is going to teach me to swim, because there is a swimming pool near their house. I'd like to buy a present for my mother, too. It is going to be a great summer!
+@S My plans | 30
+? What are you going to do this evening?
+? What are you going to do next weekend?
+? Where would you like to travel? Why?
+? What would you like to learn next year?
+@U Texnologiya va narsalar | Technology and things
+computer|kompyuter|My computer is very slow.
+screen|ekran|The screen of my phone is broken.
+camera|fotoapparat, kamera|This camera takes good photos.
+internet|internet|I can't live without the internet.
+website|veb-sayt|This website is in English.
+password|parol|I can't remember my password.
+video|video|Watch this video about cats.
+radio|radio|I listen to the radio in the car.
+newspaper|gazeta|My father reads a newspaper every day.
+magazine|jurnal|She is reading a magazine.
+letter|xat, harf|I wrote a letter to my teacher.
+present|sovg'a|This present is for you.
+card|karta, otkritka|I sent a birthday card to my aunt.
+toy|o'yinchoq|The baby has got a new toy.
+bin|chiqindi qutisi|Put the paper in the bin.
+paper|qog'oz|I need some paper and a pen.
+scissors|qaychi|Cut the paper with scissors.
+soap|sovun|Wash your hands with soap.
+machine|mashina, apparat|The coffee machine is broken.
+idea|g'oya|That is a good idea!
+@U Fe'llar, 2-qism | Verbs, part 2
+plan|reja|What is your plan for tomorrow?
+next|keyingi|We are going to London next year.
+give back|qaytarib bermoq|Please give back my pen.
+send|yubormoq|Send me an email.
+turn on|yoqmoq|Can you turn on the light?
+sell|sotmoq|They sell fruit at the market.
+teach|o'qitmoq|I teach children to swim.
+win|yutmoq|We want to win the game.
+try|harakat qilmoq, sinab ko'rmoq|Try this soup. It's very good.
+turn off|o'chirmoq|Please turn off the TV.
+fall|yiqilmoq|Don't fall! The road is wet.
+grow|o'smoq, o'stirmoq|We grow tomatoes in our garden.
+paint|bo'yamoq|Let's paint the door blue.
+fix|tuzatmoq|Can you fix my bike?
+check|tekshirmoq|Check your answers, please.
+hurry|shoshilmoq|Hurry! The bus is coming.
+again|yana, qayta|Can you say that again, please?
+maybe|balki|Maybe it is going to rain.
+soon|tez orada|See you soon!
+something|biror narsa|I would like something to eat.

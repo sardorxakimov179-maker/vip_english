@@ -1,0 +1,1890 @@
+# 1 | Harakat va erkinlik | Movement and freedom
+@G Shart gaplarning boshqa turlari
+Aralash shart: o'tmishdagi sabab, hozirgi natija.
+If + Past Perfect, would + fe'l: If I had taken that job, I would be in Canada now.
+Aksincha, doimiy holat va o'tmishdagi natija:
+If + Past Simple, would have + uchinchi shakl: If she weren't so shy, she would have spoken to him.
+
+If o'rnini bosadigan so'zlar:
+unless (agar …masa): You won't pass unless you work.
+as long as, provided (that) (faqat shu shart bilan): You can go as long as you call me.
+in case (ehtiyot shart): Take a coat in case it gets cold.
+otherwise (aks holda): Leave now, otherwise you'll be late.
+even if (…sa ham): I'll go even if it rains.
+
+in case va if farq qiladi: I'll buy food in case they come (oldindan olaman). I'll buy food if they come (kelsa, keyin olaman).
+--
+Mixed conditional: a past cause with a present result.
+If I had taken that job, I would be in Canada now.
+Or a permanent state with a past result:
+If she weren't so shy, she would have spoken to him.
+
+Words that can replace if:
+unless (if not): You won't pass unless you work.
+as long as, provided (that): You can go as long as you call me.
+in case (as a precaution): Take a coat in case it gets cold.
+otherwise: Leave now, otherwise you'll be late.
+even if: I'll go even if it rains.
+
+I'll buy food in case they come (I buy it before). I'll buy food if they come (I wait and see).
+--
+? If I had learned to drive, I ___ on buses now. | wouldn't depend | wouldn't have depended | didn't depend ~ past cause → present result
+? If he ___ so lazy, he would have finished it yesterday. | weren't | hadn't | isn't ~ permanent state → weren't
+? You can borrow my car ___ you bring it back by six. | provided | unless | in case ~ only on this condition → provided
+? I'll write down the address ___ I forget it. | in case | unless | as long as ~ precaution → in case
+? Turn the music down, ___ the neighbours will complain. | otherwise | unless | provided ~ if not → otherwise
+? We'll go hiking ___ it snows. Nothing can stop us! | even if | unless | in case ~ it makes no difference → even if
+? If we ___ the map, we wouldn't be lost now. | had brought | brought | would bring ~ past cause → had brought
+? I won't say anything ___ you ask me to. | unless | as long as | if ~ if you don't ask → unless
+= If you had gone to bed earlier, you ___ be so tired now. (would + not) | wouldn't / would not
+= She wouldn't have said that if she ___ you better. She doesn't know you at all. (know) | knew
+@R The machine that changed Sunday afternoons | 18
+A In 1817 a German inventor called Karl Drais showed the public a strange wooden machine. It had two wheels, a seat and a handlebar, but no pedals: the rider simply pushed the ground with his feet. Newspapers laughed at it, several cities banned it from their pavements, and within a few years it had almost been forgotten.
+
+B The idea returned in the 1860s, when French makers added pedals to the front wheel. The new machines had iron wheels, and on stone streets they were so uncomfortable that the English called them “boneshakers”. In the 1870s designers discovered that a larger front wheel allowed the rider to travel further with each turn of the pedals. The result was the famous high-wheeled bicycle. It was fast and elegant, but it was also expensive and dangerous. If the front wheel hit a stone, the rider flew over the top. For this reason, it was mainly used by athletic young men who wanted to impress people.
+
+C Everything changed in 1885, when John Kemp Starley built a bicycle with two wheels of similar size and a chain that drove the back one. He called it the Rover, and its shape is almost identical to that of a modern bicycle. Three years later, John Boyd Dunlop fitted air-filled tyres to his son's tricycle. Suddenly, cycling was safe, comfortable and, as prices fell, affordable.
+
+D The social effects were enormous. A factory worker could now live several kilometres from his job. Young people from different villages could meet on Sunday afternoons without asking anyone for a horse. For women, whose movements had often been controlled by their families, the bicycle meant independence. It also changed what they wore, because long heavy skirts were impossible to ride in. In 1896 the American campaigner Susan B. Anthony said that cycling had done more for the freedom of women than anything else in the world.
+
+E The bicycle prepared the way for its own rival. Cyclists demanded smoother roads, and governments began to build them. Many of the first car makers had started out in bicycle workshops, and they borrowed not only the chain and the air-filled tyre but also the idea that ordinary people should be able to go wherever they liked. By the 1920s, in the richest countries, the car had taken over the roads that cyclists had asked for.
+
+F Today, as cities struggle with traffic and dirty air, the old machine is being discovered once more. Planners who removed bicycle lanes a generation ago are now painting them back.
+--
+? Why did the first two-wheeled machine have no lasting success? | It was mocked and forbidden in some places. | It was too expensive. | The inventor stopped making it. ~ several cities banned it
+? What was the advantage of a larger front wheel? | Greater distance with each turn | More comfort on stones | A lower price ~ travel further with each turn of the pedals
+? What was special about Starley's design? | It looked much like today's bicycles. | It had air-filled tyres. | It was made of wood. ~ almost identical to that of a modern bicycle
+? According to paragraph E, how did cyclists help cars? | They wanted better roads. | They bought the first cars. | They opposed horses. ~ Cyclists demanded smoother roads
+T High-wheeled bicycles were popular with elderly people. | False ~ mainly used by athletic young men
+T Dunlop became richer than Starley. | Not Given
+T Women's clothing changed partly because of the bicycle. | True ~ It also changed what they wore
+= The English called the French machines of the 1860s “___”. | boneshakers ~ called them “boneshakers”
+= Thanks to the bicycle, a factory ___ could live further from his job. | worker ~ A factory worker could now live
+@L Part 1: Hiring bicycles | 8
+alice: Good morning, Coastline Cycles. Tara speaking.
+lewis: Oh, hello. I'm organising a trip for some colleagues, and I'd like to ask about hiring bikes.
+alice: Certainly. How many people are there?
+lewis: Fourteen altogether. But two of them would prefer electric bikes, if you have any.
+alice: We do. Standard bikes are eighteen pounds a day, and electric ones are thirty-two.
+lewis: OK. And is there a discount for groups?
+alice: Yes, for ten people or more we take fifteen per cent off the total. What date were you thinking of?
+lewis: Saturday the ninth of June.
+alice: Let me see. Yes, that's fine. Can I take your name?
+lewis: It's Peter Lindgren. That's L, I, N, D, G, R, E, N.
+alice: Thank you. Now, helmets are included in the price, and so are locks. If you'd like a guide, that's an extra sixty pounds for the day.
+lewis: I don't think we need one. Is there a good route for beginners?
+alice: I'd recommend the old railway line to Fernbridge. It's nineteen kilometres, completely flat, and there's a café in the former station. The coast road has better views, but it's rather busy.
+lewis: The railway line sounds ideal. Do we have to pay now?
+alice: Just a deposit of fifty pounds, provided you cancel at least three days before if anything changes. Otherwise I'm afraid we keep it.
+lewis: That's reasonable. And where exactly are you?
+alice: We're behind the fish market, opposite the lighthouse. Please be here by half past nine, so that we can adjust the seats.
+--
+? How many people are going on the trip? | 14 | 12 | 40 ~ Fourteen altogether
+? What is NOT included in the price? | A guide | Helmets | Locks ~ that's an extra sixty pounds
+? Why does the woman recommend the railway line? | It is flat. | It has the best views. | It is the shortest. ~ completely flat
+? When will the customer lose the deposit? | If he cancels too late | If a bike is damaged | If it rains ~ Otherwise I'm afraid we keep it
+= An electric bike costs ___ pounds a day. | 32 / thirty-two ~ electric ones are thirty-two
+= Large groups get ___ per cent off. | 15 / fifteen ~ fifteen per cent off the total
+= The customer's surname is ___. | Lindgren ~ Peter Lindgren
+= The shop is behind the fish ___. | market ~ behind the fish market
+@W Task 2: Free public transport | 250 | 40
+Write about the following topic:
+
+Some people believe that public transport in cities should be free for everyone. Others think that passengers should pay for it.
+
+Discuss both views and give your own opinion.
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+--
+Buses and trains are essential in any large city, but people disagree about who should pay for them. While some argue that travel ought to be free, others feel that passengers should cover at least part of the cost. In my view, transport should be cheap for all and free only for certain groups.
+
+Supporters of free transport make two strong points. The first is environmental. If buses cost nothing, more drivers might leave their cars at home, which would reduce traffic and improve the air. The second is fairness. People with low incomes often live far from the centre and spend a large share of their wages on tickets. Free travel would allow them to accept jobs that are currently too far away.
+
+On the other hand, nothing is really free. If passengers do not pay, the money has to come from taxes, including those of people who live in villages and never use a city bus. There is also a risk that quality would fall. When a service has no income of its own, it is often the first to suffer when the budget is cut. Moreover, many drivers say that they avoid buses not because of the price but because they are slow and crowded.
+
+For these reasons, I believe that a balance is needed. Students, elderly people and the unemployed should travel free of charge, while others should pay a low price. The income should then be used to buy more buses and create special lanes, since speed and comfort are what persuade people to change their habits.
+
+In conclusion, although completely free transport is an attractive idea, a cheap and reliable service would probably bring greater benefits.
+@S Part 1: Getting around | 40
+? How do you usually travel to work or to your classes?
+? Do you prefer travelling alone or with other people?
+? Has public transport in your area improved in recent years?
+? Did you use to ride a bicycle as a child? Do you still ride one?
+? If you could change one thing about travel in your town, what would it be?
+@U Harakat va shahar | Mobility and cities
+vehicle|transport vositasi|No vehicle is allowed in this street.
+pedestrian|piyoda|The driver didn't see the pedestrian.
+commute|ishga qatnamoq|I commute to the city by train.
+congestion|tirbandlik|Congestion is worst at eight in the morning.
+route|yo'nalish, marshrut|This route is shorter but more dangerous.
+lane|yo'lak (yo'lda)|There is a separate lane for buses.
+tyre|shina|The front tyre is flat.
+pedal|pedal|My foot slipped off the pedal.
+brake|tormoz|He pressed the brake too late.
+steer|boshqarmoq (rulni)|It is hard to steer this old truck.
+infrastructure|infratuzilma|The country needs better infrastructure.
+affordable|hamyonbop|We need more affordable housing.
+elegant|nafis, bashang|She wore an elegant black dress.
+rival|raqib, raqobatchi|The two companies are rivals; each rival copies the other.
+ban|taqiqlamoq|The city wants to ban old diesel cars.
+identical|aynan bir xil|The two keys look identical.
+former|sobiq|The former president gave a speech.
+overtake|quvib o'tmoq|Never overtake on a bend.
+fare|yo'lkira|The bus fare has gone up again.
+toll|yo'l to'lovi|You must pay a toll to cross the bridge.
+@U Jamiyat va erkinlik | Society and freedom
+freedom|erkinlik|Young people want more freedom.
+independence|mustaqillik|The country gained its independence in 1991.
+citizen|fuqaro|Every citizen has the right to vote.
+vote|ovoz bermoq|Women in the country could not vote until 1918.
+campaign|kampaniya|They started a campaign against litter.
+protest|norozilik|Thousands joined the protest.
+govern|boshqarmoq (davlatni)|It is not easy to govern a large country.
+government|hukumat|The government has raised taxes.
+authority|hokimiyat, vakolat|You have no authority to open this letter.
+policy|siyosat|The school has a new policy on phones.
+reform|islohot|The minister promised a reform of the health system.
+equality|tenglik|They fought for equality all their lives.
+minority|ozchilik|Only a minority agreed with him.
+society|jamiyat|Society has changed a great deal.
+welfare|farovonlik, ijtimoiy ta'minot|The state is responsible for the welfare of children.
+struggle|kurashmoq, qiynalmoq|Many families struggle to pay their bills.
+movement|harakat|The movement began in small villages.
+justice|adolat|The family wants justice.
+rebel|isyonchi|He was a rebel at school.
+ordinary|oddiy|It was just an ordinary day.
+
+# 2 | Ertangi dasturxon | Tomorrow's food
+@G Kelajakning murakkab shakllari
+Future Continuous (will be doing): kelajakda aniq bir paytda davom etayotgan ish.
+This time tomorrow I'll be flying to Rome.
+
+Future Perfect (will have done): kelajakdagi muddatgacha tugab bo'lgan ish. Belgisi: by.
+By 2030 they will have built two more stations.
+
+Future Perfect Continuous (will have been doing): muddatgacha qancha davom etgani.
+In May I'll have been working here for ten years.
+
+Ehtimollik darajasi:
+is bound to (albatta bo'ladi), is likely to (ehtimol), is unlikely to (ehtimoldan yiroq), may well (bo'lishi juda mumkin).
+be about to: hozirgina bo'lay deb turibdi. The train is about to leave.
+be due to: jadval bo'yicha. The report is due to appear in June.
+--
+Future continuous (will be doing): in progress at a moment in the future.
+This time tomorrow I'll be flying to Rome.
+
+Future perfect (will have done): finished before a moment in the future. Look for by.
+By 2030 they will have built two more stations.
+
+Future perfect continuous: how long something will have lasted.
+In May I'll have been working here for ten years.
+
+How probable is it?
+is bound to (certain), is likely to, is unlikely to, may well (quite possible).
+be about to: in the next moment. The train is about to leave.
+be due to: according to a schedule. The report is due to appear in June.
+--
+? Don't call me at nine. I ___ dinner with my boss. | 'll be having | 'll have had | have ~ at nine → will be having
+? By the end of this year I ___ fifty books. | will have read | will read | will be reading ~ by → will have read
+? Next month we ___ in this house for twenty years. | will have been living | will be living | live ~ for twenty years → will have been living
+? He's so careless. He ___ to break it. | is bound | is about | is unlikely ~ certain → is bound to
+? Hurry up! The shop is about ___. | to close | closing | close ~ be about + to
+? This time next week we ___ on a beach. | will be lying | will have lain | lie ~ this time next week → will be lying
+? The new law is ___ to come into force in January. | due | bound for | about ~ schedule → due to
+? It's ___ that robots will replace all teachers. | unlikely | not probably | impossibly ~ it's unlikely that
+= By the time you arrive, we will ___ finished eating. | have
+= Prices are ___ to rise again. Most experts think so. (like) | likely
+@R Farms without fields | 18
+A From the outside it looks like any other warehouse on the edge of the city. Inside, under pink light, lettuces are growing on shelves twelve levels high. There is no soil. The roots hang in a mist of water and minerals, and computers decide when each plant should be fed. This is a vertical farm, and its supporters say that buildings like this will be feeding a large part of the world's cities by the middle of the century.
+
+B The advantages are easy to see. Because the farm is indoors, it can produce the same crop in January and July. It needs no pesticides, since insects cannot get in. Most of the water that plants release is collected and used again, so that a vertical farm may use as little as five per cent of the water that a field requires. And because the food is grown close to where it is eaten, it does not have to travel for days in refrigerated lorries.
+
+C So why is most of our food still grown outdoors? The short answer is energy. In a field, sunlight is free. In a warehouse, every ray of light has to be paid for, and even the best lamps turn only part of the electricity into light that plants can use. The rest becomes heat, which must then be removed. When electricity prices rose steeply in 2022, several well-known companies that had raised hundreds of millions of dollars were forced to close.
+
+D There is also the question of what can be grown. Salad leaves and herbs are suitable because they are light, grow quickly and are sold at a high price. Wheat, rice and potatoes are a different matter. They need far more light, and most people expect them to be cheap. One group of researchers calculated that a loaf of bread made from wheat grown entirely under lamps would cost many times more than an ordinary one.
+
+E This does not mean that the idea is worthless. In places where land is scarce or water is precious, such as Singapore or the Gulf states, indoor farming may well make sense. In very cold regions it can replace vegetables that would otherwise be flown in. Some farmers are combining the two worlds: young plants spend their first weeks indoors, where they are protected, and are then moved to the field.
+
+F Perhaps the real mistake was to ask one technology to do everything. The farms of the future will probably be a mixture: open fields for our bread, glass houses for our tomatoes, and shelves of pink light for the salad in between.
+--
+? What do supporters of vertical farms claim? | They will feed many city people by about 2050. | They will replace every field. | They are cheap to build. ~ by the middle of the century
+? Why don't vertical farms need pesticides? | Insects can't enter. | The plants grow too fast. | The light kills insects. ~ since insects cannot get in
+? What is the main disadvantage of vertical farms? | The cost of energy | A lack of workers | The quality of the food ~ The short answer is energy
+? Why are salad leaves suitable for indoor farms? | They grow fast and sell for a high price. | They need no light. | They last for months. ~ they are light, grow quickly and are sold at a high price
+? What does the writer conclude? | Different methods should be combined. | Vertical farms have failed. | Fields will disappear. ~ will probably be a mixture
+T All the water in a vertical farm is recycled. | False ~ Most of the water that plants release is collected
+T Some large vertical farming companies closed after 2022. | True ~ several well-known companies
+T People in Singapore prefer indoor vegetables. | Not Given
+= Part of the electricity used by lamps turns into ___, which must be removed. | heat ~ The rest becomes heat
+= Some farmers grow ___ plants indoors before moving them to the field. | young ~ young plants spend their first weeks indoors
+@L Part 2: Volunteering at a food bank | 8
+daniel: Good evening, everybody, and thank you for giving up your time. My name is Colin, and I run the volunteer programme at the Eastfield Food Bank. I'll tell you a little about what we do, and then I'll explain how you can help.
+daniel: We opened eleven years ago in a church hall with four shelves and a borrowed van. By the end of this month we'll have given out our two millionth meal. I'd like to say I'm proud of that, but honestly I wish we weren't needed at all.
+daniel: Most of our food comes from supermarkets. It isn't bad food. It might be a box of apples in the wrong size, or cereal with last year's football team on the packet. About a fifth comes from the public, usually tins and pasta.
+daniel: Now, there are three main jobs. The first is sorting. You'll be checking dates and packing boxes in the warehouse. It's cold in there, even in June, so bring a jumper. The second is driving. For that you need to be over twenty-five, because of the insurance. The third is working at the welcome desk. That's the hardest one, in my opinion. You don't lift anything, but people arrive feeling embarrassed or upset, and you have to know how to listen. We give two evenings of training for that.
+daniel: Whichever job you choose, we ask you to come for at least three hours a week, for a minimum of six months. That may sound like a lot, but it takes time to learn how things work here.
+daniel: At the moment we've got plenty of people for the weekends. What we really need is help on Tuesday mornings, when the biggest delivery arrives.
+daniel: If you're interested, please take a yellow form from the table. The green ones are for people who want to give money. We're happy with both, of course!
+--
+? How does Colin feel about the two millionth meal? | He has mixed feelings. | He is only proud. | He is surprised. ~ I wish we weren't needed at all
+? Why do supermarkets give away the apples? | They are the wrong size. | They are bad. | They are too expensive. ~ a box of apples in the wrong size
+? Who can work as a driver? | People over 25 | Anyone with a van | People who live nearby ~ you need to be over twenty-five
+? Which job does Colin find the most difficult? | The welcome desk | Driving | Sorting ~ That's the hardest one, in my opinion
+? When is help needed most? | On Tuesday mornings | At weekends | In the evenings ~ What we really need is help on Tuesday mornings
+= About a ___ of the food comes from the public. | fifth ~ About a fifth comes from the public
+= Volunteers should stay for at least ___ months. | six / 6 ~ a minimum of six months
+= People who want to volunteer should take a ___ form. | yellow ~ take a yellow form
+@W Task 1: Spending on food | 150 | 20
+The table below shows how much an average household in one country spent on different kinds of food per week in 2005 and 2025.
+
+Table: Weekly household spending on food (in dollars)
+| | 2005 | 2025 |
+| Meat and fish | 34 | 29 |
+| Fruit and vegetables | 18 | 27 |
+| Bread and cereals | 12 | 13 |
+| Ready meals | 9 | 24 |
+| Restaurants and takeaway | 21 | 38 |
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+--
+The table compares the amount of money that a typical household spent on five categories of food per week in 2005 and 2025.
+
+Overall, spending rose in every category except meat and fish. The most striking change was the growth in food that is not cooked at home: both ready meals and restaurant food cost households far more in 2025 than twenty years earlier.
+
+In 2005 meat and fish accounted for the largest share of the budget, at $34 a week. By 2025 this figure had fallen to $29, and restaurants and takeaway had become the most expensive category, having increased from $21 to $38. Spending on ready meals grew even faster, from only $9 to $24, which means that it more than doubled.
+
+The amount spent on fruit and vegetables also went up considerably, from $18 to $27, almost reaching the level of meat and fish. In contrast, spending on bread and cereals hardly changed over the period, rising by just one dollar to $13, and it was the lowest figure in 2025.
+@S Part 2: A meal you remember | 120 | 60
+Describe a meal that you will always remember.
+
+You should say:
+• where and when you had it
+• who you were with
+• what you ate
+
+and explain why it was so memorable.
+? Tell me about a memorable meal. Speak for one to two minutes.
+? How do you think people's eating habits will have changed by 2050?
+@U Qishloq xo'jaligi va ta'minot | Farming and supply
+agriculture|qishloq xo'jaligi|Agriculture uses most of the country's water.
+wheat|bug'doy|The wheat is ready in July.
+pesticide|pestitsid|This farm uses no pesticide at all.
+fertile|unumdor (yer)|The soil near the river is fertile.
+irrigation|sug'orish|Irrigation turned the desert green.
+livestock|chorva|They sold their livestock after the drought.
+poultry|parranda|Poultry is cheaper than beef.
+beef|mol go'shti|I don't eat beef.
+lamb|qo'zi go'shti; qo'zichoq|Roast lamb is served at weddings.
+supply|ta'minlamoq, ta'minot|The lake is our main water supply.
+lorry|yuk mashinasi|A lorry blocked the road.
+refrigerated|sovitilgan|Fish is carried in refrigerated trucks.
+greenhouse|issiqxona|Tomatoes grow all year in a greenhouse.
+mineral|mineral|Milk contains calcium, an important mineral.
+famine|ocharchilik|Thousands died in the famine.
+hunger|ochlik|Hunger is still a problem in many countries.
+surplus|ortiqcha miqdor|The farm sells its surplus at the market.
+deficit|kamomad|The country has a water deficit every summer.
+precious|qimmatbaho|Water is precious in the desert.
+output|ishlab chiqarilgan hajm|The factory's output has doubled.
+@U Kelajak va ehtimol | Future and probability
+prediction|bashorat|His prediction turned out to be wrong.
+forecast|prognoz|The weather forecast is good.
+trend|tendensiya|The trend towards smaller families continues.
+bound to|albatta (bo'ladi)|You are bound to make some mistakes.
+upcoming|yaqinlashayotgan|We are preparing for the upcoming election.
+potential|salohiyat|This player has great potential.
+breakthrough|yutuq (ilmiy)|It was a breakthrough in cancer research.
+innovation|innovatsiya|Innovation keeps the company alive.
+innovative|yangicha|They found an innovative solution.
+artificial|sun'iy|These flowers are artificial.
+sustainable|barqaror, tabiatga zararsiz|We need a more sustainable way of life.
+renewable|qayta tiklanuvchi|Wind is a renewable source of energy.
+transform|butunlay o'zgartirmoq|The internet began to transform our lives.
+revolution|inqilob|The digital revolution is not over.
+expert|mutaxassis|An expert looked at the painting.
+controversy|bahs-munozara|The new road caused a lot of controversy.
+optimistic|optimist, umidvor|She is optimistic about the future.
+pessimistic|pessimist|Don't be so pessimistic!
+steep|tik, keskin|There was a steep rise in prices.
+sceptical|shubha bilan qaraydigan|I am sceptical about his promises.
+
+# 3 | Ong va xotira | Mind and memory
+@G Aytishlaricha: is said to, is believed to have
+Yangilik va ilmiy matnda “odamlar shunday deydi” ma'nosi ikki xil beriladi:
+
+It + passive + that: It is said that he is very rich.
+Ega + passive + to: He is said to be very rich.
+
+Hozir haqida: to do, to be. She is thought to live in Spain.
+Hozir davom etayotgan: to be doing. They are believed to be hiding in the city.
+O'tmish haqida: to have done. He is reported to have left the country.
+
+Ko'p ishlatiladi: say, think, believe, know, report, expect, consider, claim, estimate.
+The population is estimated to be 4 million.
+
+supposed to: qoida yoki kutilgan narsa. You're supposed to be at school!
+--
+In news and science we say “people say that…” in two ways:
+
+It + passive + that: It is said that he is very rich.
+Subject + passive + to: He is said to be very rich.
+
+About now: to do, to be. She is thought to live in Spain.
+In progress: to be doing. They are believed to be hiding in the city.
+About the past: to have done. He is reported to have left the country.
+
+Common verbs: say, think, believe, know, report, expect, consider, claim, estimate.
+The population is estimated to be 4 million.
+
+supposed to: a rule or an expectation. You're supposed to be at school!
+--
+? The painting is believed ___ in 1650. | to have been made | to be made | that it was made ~ past → to have been made
+? It ___ that the company will close. | is reported | reports | is reporting ~ it is reported that
+? She is said ___ five languages. | to speak | speaking | that she speaks ~ is said + to speak
+? The thieves are thought ___ in the area now. | to be hiding | to have hid | hide ~ now → to be hiding
+? You are ___ to switch off your phone in here. | supposed | supposing | suppose ~ rule → supposed to
+? The bridge is ___ to have cost two billion dollars. | estimated | estimating | estimate ~ is estimated to have cost
+? He is known ___ in the army when he was young. | to have served | to serve | serving ~ past → to have served
+? It is widely ___ that sleep helps memory. | accepted | accepting | accept ~ it is accepted that
+= The new airport is expected to ___ next spring. (open) | open
+= The king is said to have ___ here in 1720. (stay) | stayed
+@R Why we forget names | 18
+A You are at a party. Somebody smiles, shakes your hand and says, “Hi, I'm Laura.” Ten seconds later you realise that you have no idea what she is called. Most people blame their memory. Psychologists, however, suspect that in many cases there was never anything to remember.
+
+B The first problem is attention. When we meet someone new, we are usually thinking about ourselves: what we should say next, whether our hand is wet, where to look. This is sometimes called the “next-in-line effect”. In experiments where people sit in a circle and take turns to speak, they are particularly bad at remembering what was said just before their own turn. The name arrives at the very moment when we are least ready to receive it.
+
+C The second problem is the nature of names. Consider a well-known experiment. Two groups are shown the same photograph of a man. One group is told that he is a baker; the other is told that his name is Mr Baker. Later, those who heard the job remember it far better than those who heard the name, although the word is exactly the same. The reason is thought to be meaning. The word “baker” brings with it flour, warm bread and early mornings. The name “Baker” brings nothing. It is simply a label, and it could easily have been a different one.
+
+D Names are also unusual because there is no replacement for them. If you cannot remember the word “sofa”, you can say “couch” or “that thing we sit on”, and the conversation continues. But if you cannot find “Laura”, no other word will do. We therefore notice this kind of failure far more often than others.
+
+E What can be done? The most effective advice is also the least exciting: listen. Before you enter a room, decide that you are going to learn three names. When you hear one, use it immediately: “Nice to meet you, Laura.” Then try to recall it a minute later, and again after ten minutes. Pulling information out of memory strengthens it more than putting it in again. Connecting the name to a picture also helps, and the sillier the picture, the better.
+
+F And if all this fails? Simply ask. Many people pretend for years that they know a neighbour's name because they are embarrassed to admit that they have forgotten it. The neighbour, in all probability, has the same problem.
+--
+? What do psychologists believe about forgotten names? | They were often never stored at all. | They show a serious illness. | They return after a few hours. ~ there was never anything to remember
+? What does the experiment with people in a circle show? | We listen badly just before we speak. | We remember the first speaker best. | Groups remember more than individuals. ~ bad at remembering what was said just before their own turn
+? Why is the job “baker” easier to remember than the name? | It is connected with other ideas. | It is a shorter word. | It was repeated more often. ~ brings with it flour, warm bread and early mornings
+? Why does the writer mention a sofa? | To show that most words can be replaced | To give an example of a silly picture | To describe the party ~ the conversation continues
+? What strengthens memory most? | Trying to recall the information | Reading it again | Writing it down ~ Pulling information out of memory strengthens it
+T People usually think about themselves when they meet someone. | True ~ we are usually thinking about ourselves
+T Women are better at remembering names than men. | Not Given
+T The writer advises readers to pretend that they remember. | False ~ Simply ask
+= The writer describes a name as simply a ___. | label ~ It is simply a label
+= The best advice is to ___ carefully. | listen ~ the least exciting: listen
+@L Part 3: Choosing a psychology topic | 9
+isabella: So, Hannah and Matt, how is the presentation on memory going? You're due to give it in two weeks, aren't you?
+emma: Yes, on the nineteenth. We've read quite a lot, but we can't agree on the focus.
+george: I'd like to talk about witnesses in court. People are believed to have very accurate memories of crimes, but actually they're often wrong.
+emma: It's interesting, but every group chooses that one. I'd rather look at music. Why can we remember the words of a song from ten years ago, but not what we had for lunch on Monday?
+isabella: That's certainly more original. Is there enough research on it?
+emma: I've found six good articles. The problem is that two of them are quite old, from the 1980s.
+isabella: Old doesn't mean useless, Hannah. If other researchers still mention them, you can too. What about you, Matt? Could you live with music?
+george: I suppose so, as long as we can do our own small experiment. Just talking about other people's work is a bit dull.
+isabella: What would you do?
+george: We could teach two groups the same ten foreign words. One group would hear them spoken, and the other would hear them sung.
+isabella: I like that. How many people would you need?
+george: I was thinking of a hundred.
+isabella: In two weeks? Be realistic. Twenty-four would be fine for a class project.
+emma: And we'd have to test them again a few days later, wouldn't we? Not just on the same day.
+isabella: Exactly. That's the part students usually forget. One more thing: get written permission from everyone who takes part. Without that, I can't accept your results.
+george: OK. I'll prepare the form tonight, and Hannah can record the words. She's got a much better voice than me!
+--
+? Why does Hannah reject Matt's topic? | Too many groups choose it. | It is too difficult. | There isn't enough research. ~ every group chooses that one
+? What does the tutor say about old articles? | They can still be used. | They should be avoided. | They are hard to find. ~ Old doesn't mean useless
+? What is Matt's condition for agreeing? | They do an experiment. | They work separately. | They change the date. ~ as long as we can do our own small experiment
+? What does the tutor think of the number 100? | It isn't realistic. | It is too small. | It is perfect. ~ Be realistic
+? What do students usually forget, according to the tutor? | To test people again later | To record the words | To choose two groups ~ That's the part students usually forget
+= The experiment will use ___ foreign words. | ten / 10 ~ the same ten foreign words
+= The tutor suggests using ___ people. | twenty-four / 24 ~ Twenty-four would be fine
+= Everyone who takes part must give written ___. | permission ~ get written permission from everyone
+@W Task 2: Learning by heart | 250 | 40
+Write about the following topic:
+
+In many schools, students are expected to learn a lot of information by heart. Some people think this is a waste of time now that everything can be found online.
+
+To what extent do you agree or disagree?
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+--
+Since any fact can be found on a phone in seconds, many people wonder why pupils still have to memorise so much. I partly agree with them: some information is not worth learning, but a certain amount of knowledge in the head remains essential.
+
+It is true that schools often ask for the wrong things. I remember learning the lengths of twenty rivers for a geography test, and I had forgotten all of them within a week. Such facts can be looked up when they are needed. The time would be better spent on understanding why cities grow near rivers, or on learning how to check whether a website can be trusted. These are skills that a phone cannot provide.
+
+However, the idea that we no longer need to remember anything is mistaken. First of all, thinking depends on knowledge. A doctor who has to search for every symptom cannot notice that two of them do not fit together. Similarly, nobody can hold a conversation in English if they have to look up every second word. We can only connect ideas that are already in our minds. Secondly, we need some knowledge in order to search well. A person who knows nothing about a subject cannot tell a good answer from a foolish one.
+
+Therefore, the question should not be whether pupils learn by heart, but what they learn in this way. Basic vocabulary, multiplication tables and key dates are useful for life, whereas long lists of details are not.
+
+In conclusion, I believe that memorising has a place in modern education, provided that schools choose carefully and spend at least as much time on understanding.
+@S Part 3: Memory and learning | 50
+? Why do some people have a better memory than others?
+? Do you think technology is making our memories weaker?
+? Should children learn poems by heart at school? Why?
+? What kinds of things do people usually remember from their childhood?
+? How can older people keep their minds active?
+@U Ong va o'rganish | The mind and learning
+psychology|psixologiya|She is studying psychology at university.
+psychologist|psixolog|The psychologist asked about my dreams.
+attention|diqqat|Pay attention to the first paragraph.
+recall|eslamoq|I can't recall his face.
+concept|tushuncha|It is a difficult concept for children.
+awareness|xabardorlik|The campaign raised awareness of the problem.
+conscious|ongli, hushida|He was hurt but conscious.
+instinct|instinkt|Birds build nests by instinct.
+intelligence|aql, intellekt|Intelligence is more than exam results.
+imagination|tasavvur|Children have a rich imagination.
+logical|mantiqiy|There must be a logical explanation.
+perception|idrok|Colour changes our perception of taste.
+distract|chalg'itmoq|Don't distract the driver.
+distraction|chalg'ituvchi narsa|My phone is a constant distraction.
+label|yorliq|Read the label on the bottle.
+strengthen|kuchaytirmoq|Exercise will strengthen your back.
+weaken|zaiflashtirmoq|Lack of sleep can weaken the body.
+by heart|yoddan|I know this poem by heart.
+tip of my tongue|til uchida|His name is on the tip of my tongue.
+cope with|uddalamoq, chidamoq|She can cope with stress very well.
+@U Ilm va tadqiqot | Science and research
+researcher|tadqiqotchi|The researcher spoke to fifty families.
+statistics|statistika|The statistics surprised us.
+finding|topilma, xulosa|The main finding was unexpected.
+conclusion|xulosa|I came to the conclusion that he was right.
+hypothesis|gipoteza|The hypothesis was tested twice.
+method|usul|This method is slow but accurate.
+accurate|aniq|The clock is not very accurate.
+accuracy|aniqlik|The accuracy of the test is ninety per cent.
+sample|namuna|They took a sample of the water.
+questionnaire|anketa|Please complete this questionnaire.
+participant|ishtirokchi|Every participant got a small gift.
+analyse|tahlil qilmoq|We need to analyse the data.
+analysis|tahlil|The analysis took three months.
+data|ma'lumotlar|The data is stored on two computers.
+demonstrate|ko'rsatib bermoq|The results demonstrate that the method works.
+indicate|bildirmoq|The figures indicate a slow recovery.
+factor|omil|Price is an important factor.
+correlation|o'zaro bog'liqlik|There is a correlation between diet and mood.
+permission|ruxsat|You need permission to take photos.
+objective|xolis; maqsad|A journalist should be objective.
+
+# 4 | Tana va ishonch | Body and belief
+@G O'tmish haqida modal fe'llar
+should have done: qilish kerak edi (afsus yoki tanbeh). You should have told me.
+could have done: imkoni bor edi, lekin bo'lmadi. We could have won.
+needn't have done: qilingan, lekin keraksiz edi. You needn't have cooked. We've eaten.
+didn't need to do: kerak emas edi (ko'pincha qilinmagan). I didn't need to cook, so I rested.
+
+must have done: aniq shunday bo'lgan. She must have left.
+can't have done: bo'lishi mumkin emas. He can't have read it already.
+may, might, could have done: balki. They might have got lost.
+
+had better (do): kuchli maslahat, ogohlantirish. You'd better see a doctor. You'd better not be late.
+would rather (do): afzal ko'rish. I'd rather stay at home.
+would rather + boshqa ega + Past: I'd rather you didn't smoke here.
+--
+should have done: it was a good idea but it didn't happen. You should have told me.
+could have done: it was possible but it didn't happen. We could have won.
+needn't have done: you did it, but it wasn't necessary. You needn't have cooked. We've eaten.
+didn't need to do: it wasn't necessary (and usually you didn't). I didn't need to cook, so I rested.
+
+must have done: certain. She must have left.
+can't have done: impossible. He can't have read it already.
+may, might, could have done: perhaps. They might have got lost.
+
+had better (do): strong advice or a warning. You'd better see a doctor. You'd better not be late.
+would rather (do): a preference. I'd rather stay at home.
+would rather + another person + past: I'd rather you didn't smoke here.
+--
+? You ___ bought milk. We've got three bottles already! | needn't have | mustn't have | can't have ~ done but not necessary → needn't have
+? It's late. We ___ go now or we'll miss the train. | had better | would rather to | should have ~ warning → had better
+? I'd rather you ___ anyone about this. | didn't tell | don't tell | not tell ~ would rather + you + past
+? She ___ have got my message. She hasn't answered. | can't | must | should ~ no answer → can't have got
+? You ___ hurt yourself! Never climb on that roof again. | could have | must have | needn't have ~ possible but didn't happen → could have
+? The museum was free, so we ___ pay. | didn't need to | needn't have | mustn't have ~ not necessary, not done → didn't need to
+? I'd rather ___ by train than fly. | travel | to travel | travelling ~ would rather + travel
+? He looks awful. He ___ have slept at all. | can't | needn't | should ~ evidence → can't have slept
+= You'd better ___ touch that. It's hot. | not
+= We ___ have booked a table. There's no room now! (good idea, not done) | should
+@R The power of an empty pill | 19
+A In 1955 the American doctor Henry Beecher published a paper called “The Powerful Placebo”. He had become interested in the subject during the Second World War, when he noticed that badly injured soldiers sometimes asked for less pain relief than he expected. After the war he collected the results of fifteen studies in which some patients had received a real medicine and others had received a harmless substitute, such as a sugar pill. About a third of the patients, he claimed, had felt better after taking the substitute.
+
+B Later scientists showed that Beecher's figure was too high. Some of his patients would have recovered without any treatment, simply because many illnesses pass. Others may have told the doctor what they thought he wanted to hear. If a study has no group that receives nothing at all, it is impossible to say how much of the improvement is due to the pill. Beecher should have asked this question, but in 1955 few people did.
+
+C Even so, the effect is real, at least for certain complaints. It is strongest where the brain plays a large part: pain, sickness, tiredness and anxiety. It cannot repair a broken leg or kill bacteria. Studies have found that when patients believe they have been given a painkiller, their brains can release chemicals of their own that reduce pain. When these natural chemicals are blocked by another drug, the benefit largely disappears.
+
+D The details are curious. Two pills tend to work better than one, and an injection better than a pill. Expensive tablets seem more powerful than cheap ones, even when both contain nothing but sugar. The behaviour of the doctor matters too. Patients who are treated warmly and given time to talk often report greater relief than those who receive exactly the same treatment in silence.
+
+E For a long time it was assumed that a placebo could only work through a lie. A study carried out at Harvard and published in 2010 suggested otherwise. Patients with a stomach condition were given pills that were clearly described as containing no medicine. They were also told that placebos could still have an effect. After three weeks they reported more improvement than a group who had received no treatment.
+
+F None of this means that doctors should hand out sugar pills. A person with a serious disease who trusts an empty tablet may lose valuable time. The lesson is perhaps a simpler one. Medicine is not only what is in the bottle. It is also the voice, the attention and the hope that come with it, and those cost very little.
+--
+? What did Beecher notice during the war? | Some injured soldiers needed fewer painkillers than expected. | Soldiers preferred sugar pills. | Many soldiers refused medicine. ~ asked for less pain relief than he expected
+? What was missing from the early studies? | A group with no treatment | Enough patients | A real medicine ~ no group that receives nothing at all
+? For which problem is a placebo LEAST likely to work? | An infection caused by bacteria | Anxiety | Tiredness ~ It cannot repair a broken leg or kill bacteria
+? What does paragraph D say about price? | Pills that cost more seem to work better. | Cheap pills are more popular. | Price has no effect. ~ Expensive tablets seem more powerful than cheap ones
+? What was surprising about the 2010 study? | Patients knew the pills contained no medicine. | The patients were doctors. | The pills cured the disease completely. ~ clearly described as containing no medicine
+T Beecher's estimate is now considered too low. | False ~ Beecher's figure was too high
+T The doctor's behaviour can influence how patients feel. | True ~ The behaviour of the doctor matters too
+T The Harvard study was repeated in several countries. | Not Given
+= A placebo is a harmless ___, such as a sugar pill. | substitute ~ a harmless substitute
+= The brain can release its own ___ that reduce pain. | chemicals ~ release chemicals of their own
+@L Part 4: Lecture on the history of handwashing | 9
+george: Today I'd like to look at one of the simplest ideas in the history of medicine: washing your hands. It seems obvious to us, but it was once so shocking that it destroyed a man's career.
+george: The man was Ignaz Semmelweis, a Hungarian doctor who worked in a large hospital in Vienna in the 1840s. The hospital had two clinics where women gave birth. In the first, the work was done by doctors and medical students. In the second, it was done by midwives. And there was a terrible difference. In the doctors' clinic, about one mother in ten died of fever. In the midwives' clinic the figure was usually much lower, around four per cent.
+george: The women knew this. Some of them begged to go to the second clinic, and a few even preferred to give birth in the street.
+george: Semmelweis tested one explanation after another. Was it the crowding? No, the second clinic was even more crowded. Was it the priest, who walked through the first clinic ringing a bell? He asked the priest to stop, and nothing changed.
+george: Then, in 1847, a friend of his died. The friend had been cut by a student's knife while examining a dead body, and his symptoms were exactly the same as the mothers'. Suddenly it was clear. The students were coming straight from dead bodies to living patients. They must have been carrying something on their hands.
+george: He ordered everyone to wash their hands in a strong chlorine solution. Within a few months, deaths in the first clinic had fallen to about two per cent.
+george: You'd think that he would have become a hero. But he couldn't explain why it worked, because nobody knew about bacteria yet. Many doctors were insulted by the idea that their hands were dirty. And Semmelweis didn't help himself. He should have published his results at once, but he waited until 1861, and he wrote angry letters to anyone who disagreed.
+george: He died in 1865, only forty-seven years old. Not long afterwards, the work of Pasteur and Lister proved that he had been right.
+--
+? Who worked in the first clinic? | Doctors and students | Midwives | Priests ~ the work was done by doctors and medical students
+? What happened when the priest stopped ringing the bell? | Nothing changed. | Fewer women died. | The women complained. ~ nothing changed
+? What gave Semmelweis the answer? | The death of a friend | A letter from Pasteur | A dream ~ a friend of his died
+? Why did many doctors reject his idea? | They felt insulted. | It was too expensive. | They had tried it before. ~ Many doctors were insulted
+? What mistake does the lecturer say Semmelweis made? | He published too late. | He washed his hands too rarely. | He trusted his students. ~ He should have published his results at once
+= In the doctors' clinic about one mother in ___ died. | ten / 10 ~ about one mother in ten died
+= Staff had to wash their hands in a strong ___ solution. | chlorine ~ a strong chlorine solution
+= Deaths in the first clinic fell to about ___ per cent. | two / 2 ~ about two per cent
+@W Task 1: How a medicine reaches the pharmacy | 150 | 20
+The table below shows the main stages in the development of a new medicine.
+
+Table: Developing a new medicine
+| Stage | What happens | Average time | Substances left |
+| 1. Laboratory research | Thousands of substances are tested | 4 years | 10,000 → 250 |
+| 2. Animal tests | Safety is checked | 1 year | 250 → 5 |
+| 3. Small human trials | 20–100 healthy volunteers | 1 year | 5 → 3 |
+| 4. Large human trials | 1,000–5,000 patients | 4 years | 3 → 1 |
+| 5. Official approval | Documents are examined | 1 year | 1 |
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+--
+The table illustrates the five stages through which a new medicine passes before it can be sold.
+
+Overall, it is a long process that takes about eleven years, and only one substance out of ten thousand reaches the end. The first and the fourth stages are by far the longest, at four years each, while every other stage lasts about a year.
+
+The process begins in the laboratory, where thousands of substances are tested. By the end of this stage their number has been reduced from 10,000 to 250. These are then tested on animals to check whether they are safe, and only five of them are accepted.
+
+In the following stage, the remaining substances are given to a small group of between 20 and 100 healthy volunteers, after which three are left. They are then tried on a much larger scale, with 1,000 to 5,000 patients. Once a single successful medicine has been identified, the documents are examined by the authorities. If everything is in order, the medicine is approved and can finally be sold.
+@S Part 1: Health | 40
+? What do you do when you feel tired or ill?
+? Do you find it easy to follow a healthy diet?
+? How often do you do physical exercise?
+? Do you prefer to go to a doctor or to treat yourself at home?
+? Do you think you should have looked after your health better in the past?
+@U Tibbiyot | Medicine
+surgery|jarrohlik operatsiyasi|He needs surgery on his knee.
+surgeon|jarroh|The surgeon worked for nine hours.
+infection|infeksiya|The cut caused an infection.
+bacteria|bakteriyalar|Bacteria can live in very hot water.
+virus|virus|The virus spreads quickly in winter.
+vaccine|vaksina|Scientists developed a vaccine in a year.
+painkiller|og'riq qoldiruvchi|This painkiller works for six hours.
+injection|ukol|The child cried after the injection.
+prescription|retsept (shifokor)|You need a prescription for this medicine.
+tablet|tabletka (dori)|Take one tablet twice a day.
+diagnosis|tashxis|The diagnosis was made too late.
+cure|davo, davolamoq|There is no cure for the common cold.
+clinic|klinika|The clinic is open until eight.
+midwife|doya|The midwife arrived just in time.
+wound|jarohat, yara|The wound healed in a week.
+heal|bitmoq (yara)|A broken bone takes weeks to heal.
+allergy|allergiya|I have an allergy to nuts.
+anxiety|xavotir, bezovtalik|Exercise can reduce anxiety.
+side effect|nojo'ya ta'sir|Sleepiness is a common side effect.
+recovery|sog'ayish, tiklanish|She made a full recovery.
+@U Ishonch va dalil | Belief and evidence
+belief|ishonch, e'tiqod|It is a common belief in the villages.
+suspicious|shubhalanuvchi|I was suspicious of the low price.
+convinced|ishonchi komil|I am convinced that he is honest.
+misunderstanding|tushunmovchilik|It was a simple misunderstanding.
+misleading|chalg'ituvchi|The headline was misleading.
+myth|afsona, uydirma|It is a myth that we use ten per cent of the brain.
+assumption|taxmin, faraz|Your assumption is wrong.
+valid|asosli, yaroqli|That is a valid argument.
+genuine|chinakam, haqiqiy|The painting is genuine.
+fake|soxta|He was selling fake watches.
+reveal|oshkor qilmoq|The letters reveal a sad story.
+substitute|o'rinbosar|Honey is a good substitute for sugar.
+chronic|surunkali|He suffers from chronic back pain.
+harmless|zararsiz|The snake is harmless.
+beneficial|foydali (ta'sirli)|A short walk is beneficial for the heart.
+reluctantly|istamaygina|He reluctantly agreed to help.
+insult|haqorat qilmoq|I didn't mean to insult you.
+dismiss|rad etmoq; ishdan bo'shatmoq|Don't dismiss the idea so quickly.
+obstacle|to'siq|Money is the main obstacle.
+reassure|tinchlantirmoq|The nurse tried to reassure the patient.
+
+# 5 | Tillar va ovoz | Languages and sound
+@G Ravishdosh oborotlar (Participle clauses)
+Ikki gapning egasi bir xil bo'lsa, birini qisqartirish mumkin.
+
+-ing: bir vaqtda yoki sabab. Walking home, I met Ali. (Uyga ketayotib)
+Not knowing what to do, she called her mother. (bilmagani uchun)
+
+Having + uchinchi shakl: oldin tugagan ish. Having finished dinner, we went out. (tugatib bo'lgach)
+
+Uchinchi shakl: majhul ma'no. Built in 1890, the house needs repairs. (1890-yilda qurilgan)
+
+Aniqlovchi gap o'rnida ham keladi:
+the man standing at the door = who is standing
+the letters sent yesterday = which were sent
+
+Xato: “Walking home, my phone rang” (telefon yurmaydi). To'g'risi: While I was walking home, my phone rang.
+--
+When two clauses have the same subject, we can shorten one.
+
+-ing: at the same time, or a reason. Walking home, I met Ali.
+Not knowing what to do, she called her mother.
+
+Having + third form: finished earlier. Having finished dinner, we went out.
+
+Third form: passive meaning. Built in 1890, the house needs repairs.
+
+They can also replace relative clauses:
+the man standing at the door = who is standing
+the letters sent yesterday = which were sent
+
+Wrong: “Walking home, my phone rang” (the phone wasn't walking). Right: While I was walking home, my phone rang.
+--
+? ___ the news, she started to cry. | Hearing | Heard | Having hear ~ when she heard → hearing
+? ___ in 1870, the bridge is still in use. | Built | Building | Having built ~ passive → built
+? ___ his homework, he went to bed. | Having finished | Finished | Being finished ~ finished first → having finished
+? ___ how to swim, he stayed on the beach. | Not knowing | Not known | Having not know ~ reason → not knowing
+? The people ___ next door are very noisy. | living | lived | are living ~ who live → living
+? The cars ___ in this factory are sold in Asia. | produced | producing | are produced ~ which are produced → produced
+? Which sentence is correct? | Opening the door, I saw a cat. | Opening the door, a cat ran out. | Opened the door, I saw a cat. ~ I opened, I saw: same subject
+? ___ from the top of the hill, the town looks tiny. | Seen | Seeing | Having seen ~ the town is seen → seen
+= ___ by a loud noise, the baby began to cry. (wake) | Woken
+= Not ___ any money, I had to walk. (have) | having
+@R The language that crosses valleys | 18
+A On La Gomera, one of the smaller Canary Islands, visitors sometimes hear what they take to be a strange bird. A long, clear note rises, falls and breaks off. A moment later, a second note answers from the other side of the valley. It is not a bird. It is two people having a conversation.
+
+B The island is only about twenty-two kilometres across, but its deep valleys make walking slow. Two farmers standing a few hundred metres apart might need an hour to reach each other. Shouting is tiring, and words soon become unclear. A whistle, on the other hand, is concentrated in a narrow range of high sound, and can be understood at distances of several kilometres. Used by the island's first inhabitants before the Spanish arrived in the fifteenth century, the system was later adapted to Spanish. It is known as Silbo Gomero.
+
+C Silbo is not a code in which one whistle means “danger” and another “dinner”. It is Spanish itself, with the sounds simplified. The vowels are reduced to two groups, high and low, and the consonants become breaks and slides in the note. This means that some words sound the same, and listeners must rely on context, just as we do on a bad phone line. Experienced whistlers can discuss anything from football to politics.
+
+D In the second half of the twentieth century Silbo almost died. Having found work abroad or in the tourist industry, many families left the countryside. Roads were built, and telephones arrived. Some parents discouraged their children from whistling, associating it with poverty. By the 1980s, only a few older people could still do it well.
+
+E What saved the language was the classroom. Alarmed by its disappearance, a group of islanders asked the regional government to act, and since 1999 every child on La Gomera has studied Silbo at school. Ten years later UNESCO added it to its list of the world's cultural heritage.
+
+F La Gomera is not alone. Whistled forms of speech have been recorded in more than seventy places, from the mountains of northern Turkey to the forests of Mexico. Almost all of them have one thing in common: steep hills or thick trees. They have become valuable to brain scientists too. Speech is mostly processed in the left half of the brain, but one study carried out in Turkey found that people listening to whistled language used both halves equally.
+--
+? Why did people on La Gomera begin to whistle? | The land made communication difficult. | They wanted to copy birds. | Speaking was forbidden. ~ its deep valleys make walking slow
+? What is Silbo based on? | Spoken Spanish | A set of fixed signals | The songs of birds ~ It is Spanish itself
+? How do listeners deal with words that sound the same? | They use the context. | They ask for a repeat. | They use hand signs. ~ listeners must rely on context
+? Why did some parents not want their children to whistle? | It reminded them of being poor. | It was too loud. | It harmed their Spanish. ~ associating it with poverty
+T La Gomera is the largest of the Canary Islands. | False ~ one of the smaller Canary Islands
+T Silbo has been taught in the island's schools since 1999. | True ~ every child on La Gomera has studied Silbo
+T Tourists can take lessons in Silbo. | Not Given
+= Whistled languages usually develop where there are steep hills or thick ___. | trees ~ steep hills or thick trees
+= In the Turkish study, listeners used both ___ of the brain equally. | halves ~ used both halves equally
+@L Part 1: Joining a language exchange | 8
+emma: Hello, International Friends. This is Ruth.
+daniel: Hi. I saw your poster at the library, and I'd like to join the language exchange.
+emma: Lovely! Can I take some details? What's your name?
+daniel: It's Youssef Amrani. Amrani is A, M, R, A, N, I.
+emma: Thank you. And which languages do you speak?
+daniel: Arabic is my first language, and I also speak French quite well. I'm hoping to improve my English and maybe start Italian.
+emma: Great, we're always short of Arabic speakers. How long have you been in the city?
+daniel: Since January, so about seven months.
+emma: And what do you do?
+daniel: I'm training to be an architect.
+emma: OK. Let me tell you how it works. We meet every Thursday evening at the Blue Door Café. You sit with a partner for an hour: thirty minutes in your language, thirty minutes in theirs. Then everybody changes tables.
+daniel: Is there a fee?
+emma: Four pounds a time, including one hot drink. Or you can pay thirty-five pounds for ten evenings.
+daniel: I'll try it once first, if that's all right.
+emma: Of course. Now, we ask people about their interests, so we can find them a good partner. What would you like to talk about?
+daniel: Hmm, films. And cycling. Not politics, please!
+emma: Ha! Noted. I have someone in mind. She's called Fiona, she's a photographer, and she's moving to Morocco in the spring.
+daniel: That's perfect. My family comes from Morocco.
+emma: Then I'll introduce you this week. We start at a quarter to seven, but new people should come fifteen minutes earlier.
+daniel: So half past six. Thanks, Ruth!
+--
+? What is Youssef's first language? | Arabic | French | Italian ~ Arabic is my first language
+? What is Youssef training to be? | An architect | A photographer | A teacher ~ I'm training to be an architect
+? What happens after an hour? | People change tables. | The meeting ends. | A film is shown. ~ Then everybody changes tables
+? Why will Fiona be a good partner? | She is moving to Morocco. | She speaks French. | She likes politics. ~ she's moving to Morocco in the spring
+= Youssef's family name is ___. | Amrani ~ Youssef Amrani
+= Ten evenings cost ___ pounds. | 35 / thirty-five ~ thirty-five pounds for ten evenings
+= Youssef should arrive on Thursday at half past ___. | six / 6 ~ So half past six
+@W Task 2: One world language | 250 | 40
+Write about the following topic:
+
+Some people think that it would be better if everyone in the world spoke the same language. Others believe that this would be a great loss.
+
+Discuss both views and give your own opinion.
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+--
+Every year several languages lose their last speakers, and some people welcome this, arguing that a single world language would make life simpler. Others see it as a tragedy. Although I understand the practical benefits of one language, I believe that we would lose far more than we would gain.
+
+The advantages are easy to imagine. Doctors, pilots and scientists could work together without misunderstanding each other, and companies would save the huge sums that they now spend on translation. Travelling would be easier, and people who have had to leave their countries could find work more quickly. Some also claim that there would be fewer wars, since people could talk directly.
+
+However, this last argument is weak. Many of the worst conflicts in history have taken place between people who spoke the same language. More importantly, a language is not only a tool for sending messages. It contains jokes, songs and ways of seeing the world that cannot be completely translated. My grandmother has at least six words for different kinds of melon, and each of them tells you when to pick it. If her dialect disappeared, that knowledge would probably disappear too.
+
+Besides, we do not have to choose. Most people on the planet already use more than one language every day. A child can speak one at home and another at school without any harm, and a shared language such as English can be used for work while local ones remain alive in families, books and theatres.
+
+In conclusion, a common language is useful, but it should be added to the ones we have, not replace them.
+@S Part 2: A language you would like to learn | 120 | 60
+Describe a language that you would like to learn (not English).
+
+You should say:
+• what language it is and where it is spoken
+• how you first became interested in it
+• how you would learn it
+
+and explain why you would like to speak it.
+? Tell me about a language you would like to learn. Speak for one to two minutes.
+? Why do some languages disappear? Should we try to save them?
+@U Til va muloqot | Language and communication
+communicate|muloqot qilmoq|Dolphins communicate with sounds.
+communication|muloqot, aloqa|Good communication is the key to success.
+whistle|hushtak|The referee blew his whistle.
+vowel|unli tovush|Every word has at least one vowel.
+consonant|undosh tovush|B is a consonant.
+dialect|sheva|My grandmother speaks a mountain dialect.
+native speaker|ona tilida so'zlashuvchi|He sounds like a native speaker.
+bilingual|ikki tilli|They are raising a bilingual child.
+interpreter|og'zaki tarjimon|The interpreter sat between the two presidents.
+gesture|imo-ishora|He made a rude gesture.
+tone of voice|ovoz ohangi|I didn't like his tone of voice.
+context|kontekst|You can guess the word from the context.
+vocabulary|so'z boyligi|Reading improves your vocabulary.
+phrase|ibora|Learn this phrase by heart.
+slang|jargon, ko'cha tili|I don't understand teenage slang.
+literally|so'zma-so'z, tom ma'noda|Don't translate it literally.
+clarify|oydinlashtirmoq|Could you clarify the last point?
+imply|shama qilmoq|Are you trying to imply that I lied?
+refer to|nazarda tutmoq; murojaat qilmoq|What does this number refer to?
+define|ta'riflamoq|It is hard to define happiness.
+@U Meros va joy | Heritage and place
+heritage|meros|The old town is part of our heritage.
+inhabitant|aholi, yashovchi|The village has only one inhabitant left.
+settler|ko'chib kelgan aholi|The first settler arrived by boat.
+origin|kelib chiqish|The origin of the word is unknown.
+preserve|asramoq, saqlab qolmoq|We must preserve these old songs.
+vanish|g'oyib bo'lmoq|The old customs may vanish.
+disappearance|yo'qolib ketish|The disappearance of the bees worried farmers.
+remote|olis|She teaches in a remote village.
+isolated|ajralib qolgan|The snow left the village isolated.
+rural|qishloqqa oid|Rural areas need more doctors.
+urban|shaharga oid|Urban life is stressful.
+region|mintaqa|It rains a lot in this region.
+regional|mintaqaviy|This is a regional dish.
+poverty|qashshoqlik|He grew up in poverty.
+wealth|boylik|Wealth isn't the same as happiness.
+migrate|ko'chib o'tmoq|These birds migrate to Africa.
+immigrant|muhojir (kelgan)|Her father was an immigrant from Italy.
+refugee|qochqin|The refugee had lost everything.
+monument|yodgorlik|They built a monument to the soldiers.
+associate|bog'lamoq (xayolan)|I associate this smell with my childhood.
+
+# 6 | Navbat va sabr | Queues and patience
+@G Gapni yetkazuvchi fe'llar: deny, urge, accuse
+say va tell o'rniga aniqroq fe'l ishlatilsa, nutq boyiydi. Har birining o'z qolipi bor.
+
+fe'l + to do: offer, refuse, promise, agree, threaten. He refused to pay.
+fe'l + odam + to do: advise, warn, urge, persuade, remind, order. She urged me to apply.
+fe'l + -ing: admit, deny, suggest, recommend. He denied taking the money.
+fe'l + odam + predlog + -ing:
+accuse sb of, blame sb for, congratulate sb on, apologise (to sb) for.
+They accused him of lying. She apologised for being late.
+fe'l + that: claim, explain, insist, complain. He claimed that he was ill.
+
+suggest dan keyin “suggest me to go” xato. To'g'risi: He suggested going, yoki He suggested that I go.
+--
+Exact reporting verbs make your language richer than say and tell. Each has its own pattern.
+
+verb + to do: offer, refuse, promise, agree, threaten. He refused to pay.
+verb + person + to do: advise, warn, urge, persuade, remind, order. She urged me to apply.
+verb + -ing: admit, deny, suggest, recommend. He denied taking the money.
+verb + person + preposition + -ing:
+accuse sb of, blame sb for, congratulate sb on, apologise (to sb) for.
+They accused him of lying. She apologised for being late.
+verb + that: claim, explain, insist, complain. He claimed that he was ill.
+
+Not “suggest me to go”: He suggested going, or He suggested that I go.
+--
+? “I didn't break it.” He denied ___ it. | breaking | to break | that break ~ deny + ing
+? “You should see a doctor.” She advised me ___ a doctor. | to see | seeing | see ~ advise + me + to see
+? “Let's take a taxi.” He suggested ___ a taxi. | taking | to take | us to take ~ suggest + ing
+? “I'm sorry I'm late.” She apologised ___ late. | for being | to be | of being ~ apologise for + ing
+? “You stole my bag!” She accused him ___ her bag. | of stealing | to steal | for steal ~ accuse sb of + ing
+? “I won't help you.” He ___ to help me. | refused | denied | insisted ~ refuse + to
+? “Well done, you passed!” They congratulated her ___ the exam. | on passing | to pass | for pass ~ congratulate sb on + ing
+? “Don't go near the water.” He warned us ___ near the water. | not to go | to not going | don't go ~ warn sb not to
+= “Yes, I took it.” The boy admitted ___ the phone. (take) | taking / having taken
+= “Please, please apply!” My teacher urged me ___ for the job. (apply) | to apply
+@R The art of standing in line | 18
+A Some years ago, a large American airport had a problem. Passengers at Houston kept complaining about how long they had to wait for their bags. The managers hired more workers, and the average waiting time fell to eight minutes, which is good by international standards. The complaints continued. Then somebody looked more carefully. The walk from the plane to the bags took one minute, so passengers were spending seven minutes simply standing there. The airport moved the arrival gates further away, so that people had to walk six times longer. By the time they reached the hall, their bags were nearly there. Complaints fell almost to zero.
+
+B The story is popular among people who study queues because it shows that what matters is not only how long we wait but how the waiting feels. Time that is filled seems shorter than time that is empty. This is why there are mirrors next to lifts and magazines in dentists' waiting rooms. People checking their hair do not check their watches.
+
+C Uncertainty makes things worse. A passenger who is told that the train will be thirty minutes late may be annoyed, but he gets a coffee and calms down. A passenger who is told nothing remains tense for the whole half-hour. Many theme parks therefore display waiting times, and it is no secret that these are often a little too long. If the sign promises forty-five minutes and you reach the front after thirty-five, you feel that you have won something.
+
+D Yet nothing upsets people as much as unfairness. In a supermarket with several tills, we are certain that the other queue is always faster. Mathematically, this is often true: if there are four queues, the chance that yours is the quickest is only one in four. A single line that feeds all the tills solves the problem. Even though it looks frighteningly long, and even when the average waiting time is the same, most customers say they prefer it, because nobody who came later can be served first.
+
+E Mobile phones have changed the picture. They fill empty time so well that some researchers believe people have become more patient in queues than they were in the 1990s. Others warn that the opposite may be true elsewhere: having grown used to instant answers, we find it harder to tolerate even a short delay on a screen.
+
+F What is certain is that we remember the end best. A pleasant last minute can rescue an unpleasant half-hour. Perhaps this is the real reason why so many shops put the sweets next to the till.
+--
+? How did the airport solve its problem? | By making passengers walk further | By hiring more workers | By giving free magazines ~ moved the arrival gates further away
+? Why are mirrors placed next to lifts? | To make waiting feel shorter | To make the space look bigger | For safety ~ People checking their hair do not check their watches
+? What do theme parks often do? | Show waiting times that are too long | Hide the waiting time | Offer free food ~ these are often a little too long
+? What is the main advantage of a single line for all tills? | It is fair. | It looks shorter. | It is always faster. ~ nobody who came later can be served first
+? According to paragraph F, what matters most? | How the wait ends | How the wait begins | How many people are waiting ~ we remember the end best
+T Hiring more workers stopped the complaints at Houston. | False ~ The complaints continued
+T With four queues, there is a 25 per cent chance that yours is the fastest. | True ~ only one in four
+T All researchers agree that phones have made us more patient. | False ~ Others warn that the opposite may be true
+T British people queue more patiently than Americans. | Not Given
+= Passengers who receive no information stay ___ while they wait. | tense ~ remains tense for the whole half-hour
+@L Part 2: Changes at the city library | 8
+isabella: Good morning, and thank you for coming to this short talk about the changes at Central Library. As many of you have complained about the queues at the front desk, I'm pleased to say that from Monday things will be different.
+isabella: First of all, you'll be able to borrow and return books at six new machines near the main entrance. You simply place the books on the glass, all together, and the screen shows you a list. There's no need to open them. Our staff have promised to stand next to the machines for the first two weeks, in case anyone needs help.
+isabella: Secondly, the ground floor. The newspaper room is moving to the second floor, where it's quieter. In its place there'll be a children's area with low shelves and a small stage. Every Saturday at eleven, a local actor will be reading stories there.
+isabella: Many of you asked us to open earlier. I'm afraid we can't afford to do that during the week, but from September we'll open at eight on Saturdays instead of ten.
+isabella: Some of you have accused us of getting rid of old books. I'd like to answer that. It's true that we've removed about nine thousand books this year, but none of them had been borrowed since 2009. We offered them to schools first, and the rest will be sold next month for fifty pence each. The money will pay for new audiobooks.
+isabella: Finally, the garden behind the building. It's been closed since the wall fell down in the storm. The repairs have cost more than we expected, but it should be ready by Easter. We're looking for volunteers to plant some trees, so please see me afterwards if you've got a spade!
+--
+? What can visitors do at the new machines? | Borrow and return books | Order coffee | Read newspapers ~ borrow and return books at six new machines
+? Where will the newspaper room be? | On the second floor | On the ground floor | In the garden ~ moving to the second floor
+? What change in opening hours is planned? | Earlier opening on Saturdays | Earlier opening every day | Later closing on Sundays ~ we'll open at eight on Saturdays
+? Which books were removed? | Those nobody had borrowed for years | All the old ones | Damaged ones ~ none of them had been borrowed since 2009
+? Why is the garden closed? | A wall fell down. | Trees are being planted. | There isn't enough money. ~ the wall fell down in the storm
+= The old books will cost ___ pence each. | 50 / fifty ~ fifty pence each
+= The money from the sale will be spent on new ___. | audiobooks ~ pay for new audiobooks
+= The garden should be ready by ___. | Easter ~ ready by Easter
+@W Task 1: Waiting times | 150 | 20
+The table below shows the average time (in minutes) that customers waited in four kinds of place in 1995, 2010 and 2025.
+
+Table: Average waiting time (minutes)
+| | 1995 | 2010 | 2025 |
+| Bank | 14 | 9 | 4 |
+| Supermarket till | 6 | 7 | 3 |
+| Post office | 11 | 12 | 13 |
+| Hospital emergency room | 48 | 75 | 126 |
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+--
+The table gives information about how long people had to wait on average in four different places in 1995, 2010 and 2025.
+
+Overall, waiting times fell in banks and supermarkets but rose in post offices and hospitals. In all three years patients in emergency rooms waited far longer than people anywhere else, and the gap grew considerably.
+
+In 1995 bank customers spent 14 minutes in the queue. This figure dropped to 9 minutes in 2010 and to only 4 in 2025. The time spent at supermarket tills rose slightly at first, from 6 to 7 minutes, but then fell by more than half to 3 minutes, which was the shortest wait in the table.
+
+By contrast, the average wait at a post office increased steadily, although by only two minutes over the whole period. The situation in emergency rooms changed dramatically. Patients waited 48 minutes in 1995, 75 minutes in 2010 and just over two hours in 2025, which is more than two and a half times as long as at the beginning.
+@S Part 3: Patience and time | 50
+? Are people today less patient than they were in the past?
+? In what situations do people in your country have to wait a long time?
+? How could public services reduce waiting times?
+? Is it right that some people can pay more in order not to wait?
+? How can parents teach children to be patient?
+@U Navbat va xizmat | Waiting and service
+patience|sabr-toqat|Teaching requires a lot of patience.
+impatient|sabrsiz|He gets impatient in traffic.
+tolerate|toqat qilmoq|I can't tolerate this noise.
+tension|taranglik|There was tension in the room.
+tense|tarang, asabiy|She looked tense before the interview.
+irritated|jahli chiqqan|He was irritated by the constant questions.
+uncertainty|noaniqlik|The uncertainty was worse than bad news.
+instant|bir zumda|She became an instant success.
+till|kassa apparati|There was a long line at the till.
+hospitality|mehmondo'stlik|Thank you for your hospitality.
+staff member|xodim|Ask a staff member for help.
+appointment|qabul vaqti|I have an appointment at the bank at two.
+priority|ustuvorlik|Safety is our first priority.
+handle|hal qilmoq, eplamoq|She can handle difficult customers.
+efficiency|samaradorlik|The new system improved efficiency.
+convenience|qulaylik|For your convenience, we open on Sundays.
+get rid of|qutulmoq|We must get rid of this old sofa.
+put up with|chidamoq|I can't put up with this heat.
+calm down|tinchlanmoq|Calm down and tell me what happened.
+turn up|yetib kelmoq, paydo bo'lmoq|He didn't turn up for the meeting.
+@U Gapni yetkazish | Reporting what people say
+accuse|ayblamoq (jinoyatda)|They accuse him of stealing the money.
+urge|undamoq|I urge you to read the contract.
+congratulate|tabriklamoq|I'd like to congratulate you on your success.
+confess|iqror bo'lmoq|He had to confess that he was lost.
+assure|ishontirib aytmoq|I assure you that it is safe.
+object to|e'tiroz bildirmoq|Many people object to the new road.
+reject|rad etmoq|They decided to reject the offer.
+approve|ma'qullamoq|My parents don't approve of my plan.
+disapprove|ma'qullamaslik|They disapprove of smoking.
+praise|maqtamoq|Teachers should praise good work.
+criticism|tanqid|He can't accept criticism.
+negotiate|muzokara qilmoq|The union will negotiate with the company.
+compromise|murosa|In the end we found a compromise.
+quarrel|janjallashmoq|The brothers often quarrel about money.
+conceal|yashirmoq|He tried to conceal his disappointment.
+beg|yolvormoq|I beg you to stay.
+swear|qasam ichmoq; so'kinmoq|I swear I didn't touch it.
+mutter|g'o'ldiramoq|I heard him mutter something.
+sigh|xo'rsinmoq|She gave a deep sigh.
+remark|gap, izoh|It was an unkind remark.
+
+# 7 | Kundalik narsalar tarixi | The history of ordinary things
+@G Nisbiy gaplar: predlog va miqdor bilan
+Rasmiy uslubda predlog which yoki whom oldiga o'tadi:
+the house in which he was born (og'zaki: the house he was born in)
+the person to whom I wrote (og'zaki: the person I wrote to)
+Predlogdan keyin who va that kelmaydi.
+
+Miqdor so'zlari bilan: some of whom, most of which, both of whom, none of which.
+She has two sons, both of whom are doctors.
+He bought ten books, most of which he has never read.
+
+when va why:
+the day when we met, the reason why he left.
+
+what = the thing that: What I need is a holiday. “All what” xato: All that I need.
+
+whoever, whatever, wherever (kim bo'lmasin, nima bo'lmasin): Take whatever you want.
+--
+In formal English the preposition goes before which or whom:
+the house in which he was born (spoken: the house he was born in)
+the person to whom I wrote (spoken: the person I wrote to)
+After a preposition we do not use who or that.
+
+With quantity words: some of whom, most of which, both of whom, none of which.
+She has two sons, both of whom are doctors.
+He bought ten books, most of which he has never read.
+
+when and why:
+the day when we met, the reason why he left.
+
+what = the thing that: What I need is a holiday. But: All that I need.
+
+whoever, whatever, wherever: it doesn't matter who, what or where. Take whatever you want.
+--
+? The office in ___ she works has no windows. | which | that | where ~ in + which
+? There were thirty guests, most of ___ I had never met. | whom | who | them ~ most of + whom (people)
+? He tried on five jackets, none of ___ fitted him. | which | them | that ~ none of + which (things)
+? ___ surprised me most was her calm voice. | What | That | Which ~ the thing that → what
+? The person ___ whom you should speak is Mr Hall. | to | that | with who ~ speak to → to whom
+? You can sit ___ you like. | wherever | whatever | whoever ~ any place → wherever
+? That's the reason ___ I called you. | why | which | because ~ the reason why
+? All ___ I want is some peace and quiet. | that | what | which it ~ all that
+= She has two brothers, both of ___ live abroad. | whom
+= The speed ___ which he works is amazing. (preposition) | at
+@R White gold | 18
+A Look at the table in almost any restaurant and you will find it: a small container of white crystals that costs next to nothing. For most of human history, however, salt was a treasure for which people travelled, fought and died.
+
+B The reason is simple. Before refrigerators, food could not be kept for long, and the most effective way to stop meat and fish from going bad was to cover them with salt. It draws water out of the food, and without water the organisms that spoil it cannot grow. A society that had salt could survive the winter, feed an army and send ships across an ocean. The body itself also needs small amounts of it, without which muscles and nerves stop working properly.
+
+C Wherever salt could be found, towns grew up around it. The name of the Austrian city of Salzburg means “salt castle”, and the wealth that paid for its churches came from nearby mines. In West Africa, camels carried heavy blocks of salt across the Sahara to regions where it was so rare that, according to some travellers, it was exchanged for gold. In Mali such journeys, although far less common, are still made today.
+
+D Governments soon noticed that everyone had to buy it. In China, salt was a source of income for the state more than two thousand years ago. In France, the hated salt tax, called the gabelle, varied so much from one region to another that thousands of people, many of whom were women and children, made a living by smuggling salt across the borders. The anger that it caused is often mentioned among the reasons for the revolution of 1789.
+
+E The most famous protest, however, took place in India. Under British rule, Indians were not allowed to make their own salt, even on their own beaches. In March 1930, Mahatma Gandhi set out on foot with seventy-eight followers. Twenty-four days and almost four hundred kilometres later, he reached the sea at Dandi, bent down and picked up a handful of salty mud. With that small action he had broken the law, and millions followed him. More than sixty thousand people were arrested, but the world had seen how unjust the system was.
+
+F Today salt is cheap, and doctors worry that we eat too much of it. Only a small part of what is produced goes into food. Most of it is used by the chemical industry, or thrown onto icy roads in winter, a use that would have astonished a camel driver in the Sahara.
+--
+? How does salt protect food? | It removes water. | It keeps food cold. | It adds minerals. ~ It draws water out of the food
+? What does the writer say about Salzburg? | Its name is connected with salt. | It had no churches. | It was built by soldiers. ~ means “salt castle”
+? Why was salt a good thing to tax? | Everybody needed it. | It was easy to carry. | Only rich people bought it. ~ everyone had to buy it
+? What was the effect of the French salt tax? | It led to smuggling. | It made salt disappear. | It ended the revolution. ~ made a living by smuggling salt
+? How did Gandhi break the law? | By picking up salt from the beach | By walking to Dandi | By refusing to pay for a ticket ~ picked up a handful of salty mud
+T Camels are no longer used to carry salt anywhere. | False ~ are still made today
+T Gandhi started his walk with seventy-eight people. | True ~ with seventy-eight followers
+T The British changed the law immediately after the walk. | Not Given
+= The French salt tax was called the ___. | gabelle ~ called the gabelle
+= Most salt today is used by the ___ industry. | chemical ~ used by the chemical industry
+@L Part 3: Planning an exhibition | 9
+alice: Right, Omar and Bella, let's talk about your exhibition on everyday objects. Which object have you chosen?
+lewis: Well, we started with a list of eight, most of which were too boring. Then we agreed on the pencil.
+emma: Actually, I wanted the umbrella, because it has such a funny history. But Omar pointed out that we'd have trouble finding old ones.
+alice: The pencil is a good choice. What will be the main idea?
+lewis: That a simple thing depends on hundreds of people. There's wood from one country, graphite from another, paint, metal, glue. Nobody could make a pencil alone.
+alice: I like that. But be careful. If you try to show everything, visitors will get lost. What do you want them to remember an hour later?
+emma: That's what I keep telling him! I think we should show one pencil in the middle, cut in half, and five or six maps around it.
+alice: Much better. And who are your visitors?
+lewis: Mostly schoolchildren, aged about nine to twelve.
+alice: Then they need something to touch. Could they make something?
+emma: We thought of letting them write a sentence with pencils from different centuries. My uncle collects them. He's got one from 1880.
+alice: Would he lend it to children?
+emma: Not that one! But he's promised us some copies.
+alice: Excellent. How are you getting on with the texts?
+lewis: I've written four, each of which is about two hundred words.
+alice: That's far too long. Nobody reads two hundred words standing up. Sixty at the most.
+lewis: Sixty? OK. That'll be harder than writing the long ones.
+alice: It always is. Now, the opening is on the third of May, so I'd like to see the final texts by the twentieth of April.
+--
+? Why didn't they choose the umbrella? | Old ones would be difficult to find. | It has a boring history. | The tutor didn't like it. ~ we'd have trouble finding old ones
+? What is the main idea of the exhibition? | Many people are needed to make a simple object. | Pencils are better than computers. | Old objects are beautiful. ~ a simple thing depends on hundreds of people
+? What does the tutor warn them about? | Showing too much | Choosing the wrong age group | Spending too much money ~ If you try to show everything, visitors will get lost
+? What will Bella's uncle provide? | Copies of old pencils | A pencil from 1880 | Maps ~ he's promised us some copies
+? What does the tutor say about the texts? | They must be much shorter. | They need more facts. | They are perfect. ~ That's far too long
+= The visitors will mostly be ___ aged nine to twelve. | schoolchildren ~ Mostly schoolchildren
+= Each text should have ___ words at the most. | sixty / 60 ~ Sixty at the most
+= The final texts must be ready by the twentieth of ___. | April ~ by the twentieth of April
+@W Task 2: Cheap products | 250 | 40
+Write about the following topic:
+
+Today people buy many cheap products and throw them away after a short time, instead of buying fewer things of better quality.
+
+Why is this happening? Is it a positive or a negative development?
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+--
+Our grandparents often kept a coat or a clock for decades, whereas many of us replace such things every year or two. There are several reasons for this change, and although it has some benefits, I consider it a negative development overall.
+
+The main cause is price. Because clothes and electronics are now made in huge factories where labour is cheap, a new shirt may cost less than a meal. When something breaks, repairing it is often more expensive than buying another one, and in many towns there is no longer anyone who can do the work. Advertising is another factor. Fashion shops change their collections every few weeks, and social media makes people feel that whatever they bought last month is already old.
+
+It is true that low prices have advantages. Families with little money can now afford shoes, toys and phones that used to be available only to the rich. New products are also often safer and use less electricity than the ones they replace.
+
+Nevertheless, the disadvantages are greater. Mountains of rubbish are growing, much of which is plastic that will remain in the ground for centuries. Water and energy are wasted on objects that will be used five or six times. In addition, somebody pays for our bargains: workers who make very cheap clothes frequently work long hours in dangerous conditions.
+
+To sum up, cheap production and constant advertising have taught us to throw things away. I believe we should return to the habit of buying less but better, and governments could help by requiring companies to make products that can be repaired.
+@S Part 2: An old object | 120 | 60
+Describe an old object that your family has kept for a long time.
+
+You should say:
+• what it is and what it looks like
+• how old it is and where it came from
+• what it is, or was, used for
+
+and explain why your family has kept it.
+? Tell me about an old object in your family. Speak for one to two minutes.
+? Why do people like to keep old things that they don't use?
+@U Savdo va boylik | Trade and value
+trade|savdo|Trade between the two countries has grown.
+merchant|savdogar|The merchant arrived with forty camels.
+goods|tovarlar|The goods were delivered on time.
+import|import qilmoq|We import coffee from Brazil.
+export|eksport qilmoq|They export cotton to Turkey.
+treasure|xazina|The divers found treasure in the wreck.
+mine|kon|His father worked in a coal mine.
+smuggle|kontrabanda qilmoq|They tried to smuggle gold across the border.
+bargain|arzon olingan narsa; savdolashmoq|This coat was a real bargain.
+revenue|daromad (kompaniya, davlat)|The company's revenue doubled in a year.
+commodity|savdo xomashyosi|Oil is the country's main commodity.
+labour|mehnat|Labour is cheap in that country.
+manufacturer|ishlab chiqaruvchi (korxona)|The manufacturer replaced the broken part.
+retail|chakana savdo|She works in retail.
+wholesale|ulgurji|We buy fruit at wholesale prices.
+luxury|hashamat|A hot shower was a luxury then.
+necessity|zarurat|A car is a necessity in the country.
+possession|mulk, buyum|This ring is my most valuable possession.
+collection|kolleksiya, to'plam|He has a collection of old maps.
+durable|chidamli|These boots are durable.
+@U Tarix va hokimiyat | History and power
+empire|imperiya|The empire fell in a single year.
+colony|mustamlaka|The country was once a British colony.
+monarch|monarx, hukmdor|The monarch lived in a palace of ice.
+army|qo'shin, armiya|The army crossed the river at night.
+battle|jang|The battle lasted three days.
+conquer|zabt etmoq|He wanted to conquer the world.
+defeat|mag'lubiyat|It was their first defeat in ten years.
+victory|g'alaba|The team celebrated its victory.
+slave|qul|The slave escaped to the north.
+peasant|dehqon (tarixiy)|The peasant had no land of his own.
+unjust|adolatsiz (tizim)|It was an unjust law.
+obey|bo'ysunmoq|Soldiers must obey orders.
+peace|tinchlik|The two countries made peace.
+treaty|bitim, shartnoma|The treaty was signed in Geneva.
+throne|taxt|She came to the throne at eighteen.
+execute|qatl etmoq; amalga oshirmoq|They planned to execute the prisoner at dawn.
+ancestry|nasl-nasab|He is proud of his Persian ancestry.
+civilisation|sivilizatsiya|It was the oldest civilisation in the region.
+era|davr, era|It was the beginning of a new era.
+abolish|bekor qilmoq (qonunni)|The king agreed to abolish the tax.
+
+# 8 | Tabiatni tiklash | Bringing nature back
+@G Artikllar va otlar: nozik joylari
+the + sifat = odamlar guruhi: the rich, the unemployed, the elderly (fe'l ko'plikda: The rich are…).
+
+Muassasalar: go to school, be in hospital, in prison (o'z maqsadida). Bino sifatida: go to the school to meet a teacher.
+
+Umumiy ma'no:
+Artiklsiz: Wolves are intelligent. Freedom is precious.
+the + birlik (tur haqida, ilmiy): The wolf is a social animal.
+
+Joy nomlari: the bilan: daryo, dengiz, tog' tizmasi, orollar guruhi (the Nile, the Alps, the Canary Islands). Artiklsiz: ko'l, bitta tog', davlat (Lake Baikal, Everest, Japan).
+
+Sanalmaydigan otlar: advice, information, news, research, furniture, progress, knowledge, equipment. Ko'plikda ishlatilmaydi va birlik fe'l oladi: The news is good. a piece of advice.
+
+Ma'nosi o'zgaradiganlar: paper (qog'oz), a paper (gazeta, maqola); experience (tajriba), an experience (voqea).
+--
+the + adjective = a group of people: the rich, the unemployed, the elderly (with a plural verb: The rich are…).
+
+Institutions: go to school, be in hospital, in prison (for their purpose). As a building: go to the school to meet a teacher.
+
+General meaning:
+No article: Wolves are intelligent. Freedom is precious.
+the + singular (a species, in science): The wolf is a social animal.
+
+Names of places. With the: rivers, seas, mountain ranges, groups of islands (the Nile, the Alps, the Canary Islands). Without: lakes, single mountains, countries (Lake Baikal, Everest, Japan).
+
+Uncountable nouns: advice, information, news, research, furniture, progress, knowledge, equipment. No plural, singular verb: The news is good. a piece of advice.
+
+Some change their meaning: paper (material), a paper (newspaper, article); experience (knowledge), an experience (event).
+--
+? ___ should pay more tax than the poor. | The rich | Rich | The riches ~ the + adjective = group
+? He broke his leg and spent a week in ___. | hospital | the hospitals | an hospital ~ as a patient → in hospital
+? ___ is the longest river in Africa. | The Nile | Nile | A Nile ~ river → the
+? They climbed ___ last summer. | Mount Elbrus | the Mount Elbrus | a Mount Elbrus ~ single mountain → no article
+? The news ___ terrible. | was | were | are ~ news + singular verb
+? She gave me ___ useful advice. | some | an | several ~ advice: uncountable
+? ___ is a fast animal which hunts at night. | The leopard | Leopard | Leopards ~ species, singular → the leopard
+? Working in Brazil was ___ that I'll never forget. | an experience | experience | some experiences of ~ event → an experience
+= Little ___ been done on this subject. (research + have) | research has
+= The unemployed ___ often invisible in the news. (be, now) | are
+@R When the wolves returned | 19
+A In January 1995, a lorry drove through the snow into Yellowstone National Park in the western United States. In the back, in metal boxes, were eight grey wolves from Canada. They were the first of thirty-one animals to be released over two winters, and the first to live in the park for almost seventy years. The last of the original wolves had been shot in the 1920s, when the government considered them a danger to be removed.
+
+B Without wolves, life had been easy for the elk, the large deer that live in the park. Their numbers had grown, and they had eaten young trees along the rivers until few were left. With fewer willows, there was less food and building material for beavers, which had almost disappeared. The disappearance of a single hunter seemed to have affected everything beneath it.
+
+C What happened after 1995 has become one of the most popular stories in ecology. The wolves reduced the number of elk. In some valleys willows and poplars grew tall again. Beavers returned, and the ponds behind their dams provided homes for fish, frogs and birds. A short film claimed that the wolves had even “changed the rivers”, since stronger banks kept the water in its place. It has been watched tens of millions of times.
+
+D Many scientists, however, find this version too neat. They point out that wolves were not the only change. In the same years the number of bears increased, winters became milder and hunters outside the park shot many elk. In several places the willows have not recovered at all. A long experiment suggested why: once the beavers had gone, the streams had cut so deeply into the ground that the roots of young trees could no longer reach the water. Bringing back the wolf did not bring back the river.
+
+E The human side is no less complicated. Tourists who come to see the wolves are estimated to spend tens of millions of dollars a year in the region. Farmers, on the other hand, sometimes lose sheep and calves. Payments are available, but only if the farmer can prove that the killer was a wolf, which is not always possible.
+
+F The lesson of Yellowstone, perhaps, is not that one animal can repair a landscape. It is that some things are far easier to break than to mend. A wolf can be shot in a second. Its absence may last for a century.
+--
+? Why had the original wolves been killed? | They were seen as dangerous. | They had a disease. | They were hunted for their fur. ~ considered them a danger to be removed
+? What had happened to the beavers before 1995? | They had almost vanished. | They had eaten all the willows. | They had been moved to Canada. ~ which had almost disappeared
+? What is the scientists' criticism of the popular story? | It ignores other changes. | It was invented by farmers. | It is too long. ~ wolves were not the only change
+? Why haven't the willows recovered in some places? | Their roots can't reach the water. | Bears eat them. | The winters are too cold. ~ could no longer reach the water
+? What must farmers do to receive money? | Show that a wolf killed the animal | Move their farms | Stop shooting wolves ~ prove that the killer was a wolf
+T Thirty-one wolves were released on the same day. | False ~ released over two winters
+T Wolf tourism brings money to the region. | True ~ spend tens of millions of dollars a year
+T Most local farmers want the wolves to be removed again. | Not Given
+= The large deer in the park are called ___. | elk ~ the elk, the large deer
+= Behind the dams of the beavers there are ___, where fish and frogs live. | ponds ~ the ponds behind their dams
+@L Part 4: Lecture on seed banks | 9
+lily: This morning we're going to talk about an unusual kind of bank. It doesn't hold money. It holds seeds.
+lily: Why would anyone want to store seeds? Think about wheat. There are thousands of varieties, but farmers today grow only a small number of them, because those produce the most food. The danger is obvious. If a new disease attacked one of the popular varieties, we'd need genes from the old ones in order to develop a plant that could resist it. If nobody had kept the old ones, that chance would be gone for ever.
+lily: There are around seventeen hundred seed banks in the world, but the best known is on the Norwegian island of Spitsbergen, about thirteen hundred kilometres from the North Pole. The Svalbard Global Seed Vault was opened in February 2008. It lies more than a hundred metres inside a mountain, and the seeds are kept at minus eighteen degrees. Even if the electricity failed, the frozen ground would keep them cold for a long time.
+lily: Now, there's a common misunderstanding here. The vault doesn't belong to one country, and Norway doesn't own the seeds. It works like a safe in a bank. Each country puts in its own box, and only that country may take it out.
+lily: Has it ever been used? Yes. In 2015, scientists from a research centre that used to be in Aleppo, in Syria, asked for some of their seeds back. Because of the war, they could no longer work in their own building. They planted the seeds in Lebanon and Morocco, grew new ones, and two years later returned some of them to the mountain.
+lily: The vault isn't perfect. In 2016 unusually warm weather melted some of the ice, and water ran into the entrance tunnel. No seeds were damaged, but the tunnel had to be rebuilt with waterproof walls. It was an uncomfortable reminder that nowhere on the planet is completely safe from climate change.
+--
+? Why do farmers grow only a few varieties of wheat? | They give the most food. | They taste the best. | They resist all diseases. ~ those produce the most food
+? Who owns the seeds in the vault? | The countries that send them | Norway | The United Nations ~ only that country may take it out
+? Why did the scientists from Aleppo need their seeds? | They couldn't work in Syria any more. | Their seeds had been stolen. | They wanted to sell them. ~ they could no longer work in their own building
+? What happened in 2016? | Water entered the tunnel. | The seeds were destroyed. | The electricity failed. ~ water ran into the entrance tunnel
+= The vault was opened in February ___. | 2008 ~ opened in February 2008
+= The seeds are kept at minus ___ degrees. | 18 / eighteen ~ at minus eighteen degrees
+= The lecturer compares the vault to a ___ in a bank. | safe ~ It works like a safe in a bank
+= The seeds from Svalbard were planted in Lebanon and ___. | Morocco ~ planted the seeds in Lebanon and Morocco
+@W Task 1: Forests | 150 | 20
+The table below shows the percentage of land covered by forest in five countries in 1990 and 2020.
+
+Table: Forest area (% of land)
+| | 1990 | 2020 |
+| Finland | 72 | 74 |
+| Brazil | 70 | 59 |
+| Vietnam | 29 | 47 |
+| Nigeria | 29 | 24 |
+| Ireland | 7 | 11 |
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+--
+The table compares the proportion of land covered by forest in five countries in 1990 and 2020.
+
+Overall, forests expanded in Finland, Vietnam and Ireland but shrank in Brazil and Nigeria. Finland had the highest figure in both years, whereas Ireland had the lowest.
+
+In 1990 the figures for Finland and Brazil were very similar, at 72 and 70 per cent respectively. Thirty years later, however, the gap between them had widened considerably. While the Finnish figure had risen slightly to 74 per cent, forests in Brazil covered only 59 per cent of the land, a fall of 11 percentage points and the largest decrease in the table.
+
+Vietnam and Nigeria also started from the same level, 29 per cent, but developed in opposite directions. In Vietnam the proportion grew by 18 points to 47 per cent, which was the most significant increase of all. In Nigeria, by contrast, it dropped to 24 per cent. Ireland's forest area rose from 7 to 11 per cent but remained small in comparison with the other countries.
+@S Part 1: Nature and animals | 40
+? Do you like spending time in nature? What do you do there?
+? Have you ever had a pet? Would you like to have one?
+? Are there many trees or parks where you live?
+? What wild animals live in your country?
+? Did you learn about nature at school? Was it interesting?
+@U Ekologiya | Ecology
+ecology|ekologiya|She teaches ecology at the university.
+ecosystem|ekotizim|The lake is a fragile ecosystem.
+habitat|yashash muhiti|The forest is the bear's natural habitat.
+predator|yirtqich|The eagle is a predator.
+prey|o'lja|The lion watched its prey.
+absence|yo'qlik|His absence was noticed at once.
+presence|mavjudlik|The presence of the police calmed everyone.
+variety|xilma-xillik, nav|This is an old variety of apple.
+fragile|mo'rt|Careful! The glass is fragile.
+restore|tiklamoq|They want to restore the old forest.
+release|qo'yib yubormoq|They will release the bird tomorrow.
+breed|ko'paymoq; zot|These birds breed in spring.
+dam|to'g'on|The dam provides electricity for the town.
+pond|hovuz|There are fish in the pond.
+marsh|botqoqlik|The path crosses a marsh.
+conservation|tabiatni muhofaza qilish|She works in wildlife conservation.
+deforestation|o'rmonlarni kesish|Deforestation causes floods.
+mild|mayin, yumshoq (ob-havo)|We had a mild winter.
+resist|qarshilik ko'rsatmoq|These plants can resist the cold.
+gene|gen|The gene for blue eyes is common here.
+@U Murakkablik va ta'sir | Complexity and effects
+complicated|murakkab|The rules are very complicated.
+complex|majmua; murakkab tuzilgan|The brain is a complex organ.
+drastic|tub, keskin choradagi|We need drastic measures to save the lake.
+considerable|ancha, salmoqli|He spent a considerable sum on books.
+dramatic|keskin, hayajonli|There was a dramatic fall in prices.
+gradual|asta-sekin bo'ladigan|The improvement was gradual.
+respectively|mos ravishda|Anna and Ben are ten and twelve respectively.
+proportion|nisbat, ulush|A large proportion of the students work.
+shrink|qisqarmoq, kichraymoq|My sweater will shrink in hot water.
+widen|kengaymoq|They plan to widen the road.
+in contrast|aksincha|In contrast, his sister is very quiet.
+whereas|holbuki, esa|He loves fish, whereas I hate it.
+overall|umuman olganda|Overall, it was a good year.
+vary|farq qilmoq|Prices vary from shop to shop.
+range|oraliq, turkum|We sell a wide range of books.
+exceed|oshib ketmoq|Don't exceed the speed limit.
+minimum|eng kam miqdor|You need a minimum of two photos.
+maximum|eng ko'p miqdor|The lift holds a maximum of eight people.
+roughly|taxminan (so'zlashuvda)|There were roughly fifty people there.
+interfere|aralashmoq, xalaqit bermoq|Don't interfere in other people's business.
+
+# 9 | Diqqat bozori | The market for attention
+@G Ta'kidlash: It is … that, What …, do/did
+Gapning muhim qismini ajratib ko'rsatish uchun:
+
+It is/was + ta'kid + that/who: It was Anna who called me. (aynan Anna)
+It was in 2010 that they met.
+
+What + gap + is/was: What I need is more time. What he did was call the police.
+
+All + gap + is: All I want is a quiet room. (faqat shu)
+
+do, does, did tasdiq gapda: I do like your idea! She did tell me. (rostdan ham) Keyin fe'l asl shaklda.
+
+The thing that…, The reason why…: The reason why I left was the noise.
+
+Ta'kid so'zlari: the very (aynan o'sha), such, so, by far.
+It is by far the best film of the year.
+--
+To give special importance to one part of a sentence:
+
+It is/was + emphasis + that/who: It was Anna who called me.
+It was in 2010 that they met.
+
+What + clause + is/was: What I need is more time. What he did was call the police.
+
+All + clause + is: All I want is a quiet room. (only this)
+
+do, does, did in positive sentences: I do like your idea! She did tell me. The verb after it is in the basic form.
+
+The thing that…, The reason why…: The reason why I left was the noise.
+
+Other words: the very, such, so, by far.
+It is by far the best film of the year.
+--
+? It was my brother ___ broke the window, not me. | who | which | what ~ it was + person + who
+? ___ annoys me is his loud voice. | What | That | It ~ what annoys me = the thing that annoys me
+? I ___ understand you, but I don't agree. | do | am | have ~ do + verb = emphasis
+? It was in Rome ___ we first met. | that | which | what ~ it was in Rome that
+? All I ___ was open the door, and the alarm rang. | did | made | was ~ all I did was + verb
+? She did ___ you about the meeting. I heard her. | tell | told | telling ~ did + tell
+? It's ___ the most expensive hotel in the city. | by far | so far | far from ~ by far + superlative
+? The ___ why he resigned was his health. | reason | cause | because ~ the reason why
+= What he needs ___ a good holiday. (be, now) | is
+= It was the noise ___ woke me up, not the light. | that / which
+@R If you are not paying | 19
+A “If you are not paying for it, you are the product.” The sentence has been repeated so often that it sounds like an old proverb. A similar idea was already expressed in a short film about television in 1973. What the newspapers, radio and television of the last century had in common with the apps of this one is their business model: they gather people's attention and sell it to advertisers.
+
+B What has changed is precision. A newspaper could tell a car company how many people bought it each morning, but not who read page seven. An app knows how long you looked at a photograph, at what point you stopped watching a video and whether you tend to shop when you are tired. It is this information, rather than your name, that makes advertising space valuable.
+
+C Since more time means more income, a great deal of talent has been spent on making us stay. One simple invention is the page that never ends. In a book, the bottom of the page is a natural place to stop. The endless page removes it. The designer who created it, Aza Raskin, has said publicly that he regrets what it has done to people. Another trick is the unpredictable reward. If every message were interesting, we would check our phones at certain times. It is precisely because most of them are not, and one occasionally is, that we check so often. Gambling machines work in much the same way.
+
+D Not everyone is worried. Some researchers point out that similar fears accompanied novels in the eighteenth century and radio in the 1930s. They also argue that studies linking screen time with unhappiness often fail to show which causes which. Do people feel worse because they spend hours online, or do they go online because they feel bad?
+
+E Others reply that the comparison is unfair. No novel ever changed its next chapter after observing the reader's face. A few countries have begun to act: France banned phones for pupils up to the age of fifteen in schools in 2018, and several governments are discussing age limits for social media.
+
+F In the meantime, the most effective defences are surprisingly low-tech. People who leave the phone in another room, turn off all but the most important notifications or set the screen to black and white report that they use it less. None of this requires great strength of character. What it requires is one small decision, made once, instead of a hundred decisions made every day.
+--
+? What did old media and modern apps have in common? | They earned money by selling attention. | They were free. | They knew their users well. ~ they gather people's attention and sell it to advertisers
+? What makes advertising on apps especially valuable? | Detailed knowledge of behaviour | Users' real names | The large screens ~ It is this information, rather than your name
+? Why is the end of a book page mentioned? | It gives readers a moment to stop. | It makes books boring. | It was invented by Raskin. ~ a natural place to stop
+? Why do we check our phones so often? | Interesting messages are rare and unpredictable. | All messages are interesting. | We are afraid of losing them. ~ most of them are not, and one occasionally is
+? What criticism of the studies is mentioned? | They don't prove cause and effect. | They are too old. | They only ask adults. ~ often fail to show which causes which
+T Aza Raskin is proud of the endless page. | False ~ he regrets what it has done to people
+T Radio was also criticised when it was new. | True ~ radio in the 1930s
+T France's rule led to better exam results. | Not Given
+= Phones were banned for French pupils up to the age of ___. | fifteen / 15 ~ up to the age of fifteen
+= Some people make their screens black and ___ in order to use them less. | white ~ set the screen to black and white
+@L Part 1: A survey about screen time | 8
+isabella: Hello! Have you got five minutes to answer some questions? I'm doing a survey about phones for my university course.
+lewis: All right, as long as it really is five minutes.
+isabella: It is, I promise. First, may I ask how old you are?
+lewis: I'm forty-three.
+isabella: And your occupation?
+lewis: I'm a bus mechanic.
+isabella: How many hours a day do you spend on your phone, roughly?
+lewis: Oh, not much. An hour, maybe. Wait, my phone can tell me. Good heavens! Three hours and ten minutes!
+isabella: Don't worry, everybody gets it wrong. The average guess is about half the real figure. What do you mainly use it for?
+lewis: It's football that takes up most of my time. I watch short videos of old matches. And I do use it for maps when I drive somewhere new.
+isabella: Do you use it in bed?
+lewis: No. What I do is leave it in the kitchen at night. My wife bought me a proper alarm clock.
+isabella: That's quite unusual. Only eleven per cent of the people I've asked do that. And is there anything you'd like to change about the way you use your phone?
+lewis: Yes. I'd like to stop looking at it during dinner. My daughter complains about it, and she's right.
+isabella: How old is she?
+lewis: She's nine.
+isabella: Last question. Would you like to receive the results? I'd need your email address.
+lewis: Why not? It's gordon, dot, pike, at, fastpost, dot, com. Pike is spelled P, I, K, E.
+isabella: Thank you very much. You'll hear from me at the beginning of July.
+--
+? How long does the man actually use his phone each day? | Over three hours | One hour | Half an hour ~ Three hours and ten minutes
+? What does he mostly do on his phone? | Watches football videos | Reads maps | Talks to his wife ~ It's football that takes up most of my time
+? Where does his phone stay at night? | In the kitchen | In the bedroom | In the car ~ leave it in the kitchen at night
+? What would he like to change? | Using the phone during dinner | Using the phone at work | Buying a new phone ~ stop looking at it during dinner
+= The man works as a bus ___. | mechanic ~ I'm a bus mechanic
+= Only ___ per cent of people do the same at night. | eleven / 11 ~ Only eleven per cent
+= The man's surname is ___. | Pike ~ Pike is spelled
+= He will get the results at the beginning of ___. | July ~ at the beginning of July
+@W Task 2: Children and advertising | 250 | 40
+Write about the following topic:
+
+Advertising that is aimed at children should be banned.
+
+To what extent do you agree or disagree with this statement?
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+--
+Children see advertisements everywhere: before cartoons, inside games and on the walls of sports halls. In my opinion, advertising directed at young children should indeed be banned, although I do not think that a complete ban for teenagers would be sensible.
+
+The strongest argument is that small children do not understand what an advertisement is. Until the age of about seven or eight, many of them cannot tell the difference between a programme and a message that is trying to sell something. When a favourite cartoon character tells them that a drink is delicious, they simply believe it. Persuading somebody who cannot recognise persuasion is unfair.
+
+Secondly, the products are often harmful. What is advertised to children is rarely apples or books. It is mostly sweets, fast food and expensive toys. My younger cousin once refused to eat anything but one brand of cereal for a month because there was a toy in every box. Parents can of course say no, but it is exhausting to fight against companies that spend millions on this work.
+
+Opponents claim that advertising pays for children's programmes and that parents, not governments, are responsible for what their children watch. The first point is partly true, but public money or subscriptions could replace this income. As for the second, parents cannot sit next to their children every minute of the day.
+
+With teenagers the situation is different. They need to learn how advertising works, and lessons at school would help them more than a ban.
+
+In conclusion, I agree that advertisements for young children should be forbidden, while older ones should be taught to look at them critically.
+@S Part 3: Advertising and technology | 50
+? Why do companies spend so much money on advertising?
+? Do you think advertisements influence what you buy?
+? Should there be an age limit for social media? Why?
+? Has technology made people closer or more distant from each other?
+? How might people use their phones differently in the future?
+@U Reklama va iste'mol | Advertising and media
+advertiser|reklama beruvchi|The advertiser paid for the whole page.
+advertising|reklama (soha)|She works in advertising.
+target|nishon, mo'ljal|Teenagers are the main target.
+persuasion|ishontirish san'ati|He used persuasion, not force.
+persuasive|ishontira oladigan|It was a very persuasive speech.
+slogan|shior|The slogan is easy to remember.
+notification|bildirishnoma|I got a notification from the bank.
+addictive|o'rgatib qo'yadigan|This game is really addictive.
+addicted|mukkasidan ketgan, qaram|He is addicted to his phone.
+gambling|qimor|He lost everything through gambling.
+reward|mukofot, rag'bat|There is a reward for finding the dog.
+temptation|vasvasa|The chocolate was a real temptation.
+tempting|jozibador, vasvasaga soluvchi|It is a tempting offer.
+deliberately|qasddan|He deliberately ignored me.
+unpredictable|oldindan aytib bo'lmaydigan|The weather here is unpredictable.
+precision|aniqlik (nozik)|The parts are cut with great precision.
+confidential|maxfiy|This information is confidential.
+profitable|foydali (daromadli)|The shop is not profitable.
+age limit|yosh chegarasi|There is an age limit for this film.
+device|qurilma|Switch off every electronic device.
+@U Fikrlash va tanqid | Thinking critically
+critical|tanqidiy; hal qiluvchi|She has a critical mind.
+prejudice|noto'g'ri fikr, xurofot|We must fight against prejudice.
+advocate|targ'ibotchi, himoyachi|She is an advocate of free education.
+supporter|tarafdor|She is a supporter of free schools.
+argue against|qarshi fikr bildirmoq|It is hard to argue against these facts.
+point out|ta'kidlab o'tmoq|May I point out one mistake?
+draw a conclusion|xulosa chiqarmoq|It is too early to draw a conclusion.
+justify|oqlamoq (asoslab)|Can you justify the price?
+reasonable|oqilona, maqbul|That is a reasonable idea.
+unreasonable|noo'rin, asossiz|It is unreasonable to expect a reply tonight.
+extent|daraja, ko'lam|I agree with you to some extent.
+partly|qisman|It was partly my fault.
+largely|asosan|The success was largely due to luck.
+hardly ever|deyarli hech qachon|We hardly ever eat out.
+merely|shunchaki, faqat|He is merely a beginner.
+precisely|aynan, aniq|That is precisely what I mean.
+somewhat|bir qadar|The film was somewhat disappointing.
+apparently|aftidan|Apparently, the shop has closed.
+presumably|ehtimol, taxminimcha|Presumably, he will call us later.
+in other words|boshqacha aytganda|In other words, we lost.
+
+# 10 | Baland binolar | Tall buildings
+@G Insholar uchun bog'lovchilar
+Qo'shimcha fikr: moreover, furthermore, in addition (nuqtadan keyin, vergul bilan). The flat is small. Moreover, it is noisy.
+besides + ot yoki -ing: Besides being small, it is noisy.
+
+Qarama-qarshilik: nevertheless, nonetheless (shunga qaramay): He was ill. Nevertheless, he came.
+whereas, while (ikki narsani taqqoslash): Tom is tall, whereas his brother is short.
+on the one hand … on the other hand.
+
+Natija: therefore, consequently, as a result. Sales fell. As a result, two shops closed.
+thus + -ing: The bridge collapsed, thus blocking the river.
+
+Misol va aniqlik: for instance, namely (ya'ni), such as. such as dan oldin ko'plik ot: fruits such as apples.
+
+Shart: provided that, unless. Sabab: since, as (gap boshida ham): Since it was late, we left.
+
+Ko'p ishlatish insholarni og'irlashtiradi: har gapni bog'lovchi bilan boshlamang.
+--
+Adding: moreover, furthermore, in addition (new sentence, with a comma). The flat is small. Moreover, it is noisy.
+besides + noun or -ing: Besides being small, it is noisy.
+
+Contrast: nevertheless, nonetheless: He was ill. Nevertheless, he came.
+whereas, while (comparing two things): Tom is tall, whereas his brother is short.
+on the one hand … on the other hand.
+
+Result: therefore, consequently, as a result. Sales fell. As a result, two shops closed.
+thus + -ing: The bridge collapsed, thus blocking the river.
+
+Examples and detail: for instance, namely, such as (after a plural noun: fruits such as apples).
+
+Reason: since, as (also at the beginning): Since it was late, we left.
+
+Too many linking words make an essay heavy. Do not start every sentence with one.
+--
+? The hotel was expensive. ___, the rooms were dirty. | Moreover | Therefore | Thus ~ second negative point → moreover
+? She had a fever. ___, she went to work. | Nevertheless | Consequently | Furthermore ~ contrast → nevertheless
+? He is very sociable, ___ his sister hates parties. | whereas | therefore | besides ~ comparing two people → whereas
+? The factory closed. ___, hundreds of people lost their jobs. | As a result | Nevertheless | For instance ~ result
+? ___ being a doctor, she writes novels. | Besides | Moreover | In addition ~ besides + ing
+? ___ nobody had a key, we waited outside. | Since | Therefore | Despite ~ reason → since
+? He failed three subjects, ___ maths, physics and French. | namely | such | thus ~ exactly these → namely
+? The storm destroyed the bridge, ___ cutting off the village. | thus | so that | therefore of ~ thus + ing
+= Large cities ___ as Tokyo have excellent public transport. | such
+= On the one hand it is cheap; on the other ___, it is far from the centre. | hand
+@R Why skyscrapers move | 19
+A Stand on the top floor of a very tall building on a stormy day and you may notice that the water in your glass is trembling. The building is moving. It is meant to. A tower that was completely stiff would have to be so heavy and expensive that nobody could afford it. Engineers therefore design tall buildings to bend slightly, much as a tree does, and then return to their original position.
+
+B The force that worries them most is not weight but wind. As a rule, wind becomes stronger with height. In addition, it does something unexpected when it meets a tower. Instead of simply pushing, it flows round the sides and forms small whirlpools, first on the left, then on the right. Consequently, the building is pulled from side to side. If the rhythm of these pulls matches the natural rhythm of the building, the movement grows, just as a child on a swing goes higher when pushed at the right moment.
+
+C Architects have several ways of “confusing the wind”. The Burj Khalifa in Dubai, at 828 metres the tallest building in the world, becomes narrower in steps as it rises, so that at every level its shape is different and the whirlpools never become organised. The Shanghai Tower twists as it climbs. According to its designers, this shape reduced the wind forces by nearly a quarter, thus saving a great deal of steel. Others have rounded corners or large openings through which the wind can pass.
+
+D Another solution is hidden inside. In Taipei 101, visitors can see a golden steel ball which weighs 660 tonnes and hangs from thick cables between the 87th and 92nd floors. When the wind pushes the tower one way, the ball swings the other way, and the movement is reduced. During a typhoon in 2015 it was filmed moving a full metre from its normal position.
+
+E Safety, however, is rarely the problem. A modern tower can move by half a metre or more without any danger. What must be controlled is the feeling of the people inside, who may suffer from something similar to seasickness long before the building itself is at risk. Office workers are thought to be less sensitive than hotel guests, since a person lying in bed notices movements that somebody walking about does not.
+
+F There is one group whose comfort nobody asks about. Window cleaners, hanging outside on ropes, simply stop work when the wind gets too strong. They know better than anyone that the building is alive.
+--
+? Why aren't tall buildings made completely stiff? | It would cost too much. | It is forbidden. | They would be ugly. ~ so heavy and expensive that nobody could afford it
+? What does the wind do when it meets a tower? | It pulls the building from side to side. | It pushes it into the ground. | It becomes weaker. ~ the building is pulled from side to side
+? Why does the writer mention a child on a swing? | To explain how movement can grow | To describe a playground on a roof | To show that towers are safe ~ goes higher when pushed at the right moment
+? What is the advantage of the Shanghai Tower's shape? | Less steel was needed. | It has more rooms. | It was faster to build. ~ thus saving a great deal of steel
+? Why do hotel guests notice the movement more than office workers? | They are often lying down. | They stay on higher floors. | They are more nervous. ~ a person lying in bed notices movements
+T The Burj Khalifa has the same width from bottom to top. | False ~ becomes narrower in steps as it rises
+T The ball in Taipei 101 can be seen by visitors. | True ~ visitors can see a golden steel ball
+T The Shanghai Tower is more expensive than Taipei 101. | Not Given
+= The steel ball in Taipei 101 weighs ___ tonnes. | 660 ~ weighs 660 tonnes
+= People in moving buildings may feel something similar to ___. | seasickness ~ something similar to seasickness
+@L Part 2: A tour of a new building | 8
+lewis: Good afternoon, and welcome to the Glasshouse, the tallest wooden building in the country. My name's Martin, and I was one of the engineers on this project.
+lewis: The building has eighteen floors and is eighty-five metres high. People often ask me whether a wooden tower is dangerous in a fire. In fact, thick pieces of wood burn slowly and in a predictable way, whereas steel can bend suddenly when it gets hot. Nevertheless, we've put sprinklers in every room, and there are two separate staircases.
+lewis: Let me tell you what you're going to see. We'll start here on the ground floor, where there's a small exhibition about how the wood was prepared. All of it came from forests less than fifty kilometres away. Please feel free to touch the models.
+lewis: Then we'll take the lift to the tenth floor, which is still empty, so you can see the wooden beams before they're covered. Please wear the helmets, and watch your step there because the floor isn't finished.
+lewis: After that we'll go right up to the roof garden. The view is wonderful, but if it's windier than forty kilometres an hour, we aren't allowed to open the door. I checked ten minutes ago and it was thirty-two, so I'm hopeful.
+lewis: From the fourth floor to the ninth there's a hotel, and from the eleventh to the seventeenth there are flats. We won't visit those, as people are already living there.
+lewis: A few practical points. The toilets are behind the reception desk. You may take photographs everywhere except on the tenth floor. And if you hear a deep creaking sound, please don't panic. Wood makes a little noise when the temperature changes. We engineers rather like it. The hotel guests, I'm told, need a night to get used to it.
+--
+? What does Martin say about wood and fire? | Thick wood burns slowly. | Wood never burns. | Steel is safer than wood. ~ thick pieces of wood burn slowly
+? What is on the ground floor? | An exhibition | A hotel | A café ~ there's a small exhibition
+? What might stop the group from visiting the roof garden? | Strong wind | Rain | Building work ~ we aren't allowed to open the door
+? Where is photography not allowed? | On the tenth floor | In the roof garden | At the reception ~ everywhere except on the tenth floor
+? What causes the creaking sound? | Changes in temperature | The lift | The wind ~ when the temperature changes
+= The building is ___ metres high. | 85 / eighty-five ~ eighty-five metres high
+= The building has two separate ___. | staircases ~ two separate staircases
+= The hotel begins on the ___ floor. | fourth / 4th ~ From the fourth floor to the ninth
+@W Task 1: Where people live | 150 | 20
+The table below shows the types of housing in which people lived in a European city in 1980 and 2020.
+
+Table: Housing in one city (% of residents)
+| | 1980 | 2020 |
+| House with a garden | 46 | 28 |
+| Flat in a low building (up to 5 floors) | 38 | 35 |
+| Flat in a tower (over 5 floors) | 12 | 31 |
+| Student or shared housing | 4 | 6 |
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+--
+The table shows what kinds of housing the residents of a European city lived in at two points in time, 1980 and 2020.
+
+Overall, there was a clear shift from houses to flats in tall buildings, whereas the proportion of people in low buildings and in shared housing changed relatively little.
+
+In 1980 houses with gardens were the most common type of home, accommodating 46 per cent of the population. Forty years later this figure had fallen to 28 per cent, the largest decrease in the table. Over the same period, the percentage of residents living in towers rose from only 12 to 31 per cent, which means that it more than doubled and overtook the figure for houses.
+
+The share of people in low buildings declined slightly, from 38 to 35 per cent. Nevertheless, this had become the largest single category by 2020. Student and shared housing remained the least common choice in both years, although it grew from 4 to 6 per cent.
+@S Part 2: A building you like | 120 | 60
+Describe a building that you like or find interesting.
+
+You should say:
+• where it is and what it looks like
+• what it is used for
+• when you first saw or visited it
+
+and explain why you find it interesting.
+? Tell me about a building that you like. Speak for one to two minutes.
+? Should cities build upwards or outwards? Why?
+@U Qurilish | Construction
+construction|qurilish|Construction of the bridge took five years.
+architect|me'mor|The architect designed a round house.
+architecture|me'morchilik|I love the architecture of old cities.
+skyscraper|osmono'par bino|The skyscraper has ninety floors.
+structure|tuzilma, inshoot|The wooden structure is very strong.
+steel|po'lat|The door is made of steel.
+concrete|beton|The walls are made of concrete.
+beam|to'sin; nur|A wooden beam supports the roof.
+foundation|poydevor, asos|They dug a deep foundation.
+staircase|zinapoya (yaxlit)|A stone staircase leads to the garden.
+storey|qavat|It is a three-storey house, and each storey has a balcony.
+cable|kabel, sim arqon|The cable is as thick as my arm.
+collapse|qulab tushmoq|The old roof may collapse.
+demolish|buzib tashlamoq|They want to demolish the cinema.
+renovate|ta'mirlab yangilamoq|We plan to renovate the kitchen.
+stiff|qattiq, egilmaydigan|The new shoes are very stiff.
+bend|egilmoq, egmoq|Bend your knees slowly.
+tremble|titramoq (yengil)|The windows began to tremble.
+swing|tebranmoq; arg'imchoq|The lamp began to swing.
+height|balandlik|She is afraid of height.
+@U Bog'lovchilar va ta'sir | Links and results
+moreover|bundan tashqari|The flat is small. Moreover, it is dark.
+furthermore|shuningdek, ustiga-ustak|Furthermore, the plan is too expensive.
+nevertheless|shunga qaramay|It was raining. Nevertheless, we went out.
+therefore|shu sababli|He was ill and therefore stayed at home.
+consequently|natijada|He lied, and consequently lost his job.
+besides|bundan tashqari (yana)|Besides English, she speaks Greek.
+namely|ya'ni, aynan|Two people were late, namely Ali and me.
+for instance|masalan|Some animals, for instance bears, sleep all winter.
+as a result|buning natijasida|It snowed and, as a result, the school closed.
+result in|olib kelmoq (natijaga)|Careless driving can result in accidents.
+lead to|sabab bo'lmoq|Stress can lead to illness.
+arise|yuzaga kelmoq|Problems may arise later.
+hazard|xavf-xatar|Ice on the road is a serious hazard.
+minimise|minimallashtirmoq|We tried to minimise the risk.
+at risk|xavf ostida|Thousands of jobs are at risk.
+force|kuch; majburlamoq|The force of the wind broke the tree.
+angle|burchak|Look at it from a different angle.
+relatively|nisbatan|The test was relatively easy.
+remarkable|diqqatga sazovor|She has a remarkable memory.
+barely|zo'rg'a|I could barely hear him.
+
+# 11 | Mahorat siri | The secret of skill
+@G Qiyoslashning murakkab shakllari
+the + qiyosiy, the + qiyosiy: The more you practise, the better you get. (qancha ko'p…, shuncha…)
+
+Farqni kuchaytirish: far, much, a lot, considerably + qiyosiy (far better). Ozgina farq: slightly, a little, a bit.
+even + qiyosiy: even colder (yanada).
+
+Karrali: twice as big as, three times as expensive as.
+not nearly as … as, nowhere near as … as: ancha kam. It isn't nearly as hard as it looks.
+
+qiyosiy and qiyosiy: more and more people, colder and colder (tobora).
+
+would rather … than; prefer doing … to doing: I prefer walking to driving.
+
+as if, as though + Past (haqiqatga to'g'ri kelmaydi): He talks as if he knew everything.
+
+like + ot, as + kasb yoki vazifa: He works as a waiter. He swims like a fish.
+--
+the + comparative, the + comparative: The more you practise, the better you get.
+
+A big difference: far, much, a lot, considerably + comparative (far better). A small one: slightly, a little, a bit.
+even + comparative: even colder.
+
+Multiples: twice as big as, three times as expensive as.
+not nearly as … as, nowhere near as … as: It isn't nearly as hard as it looks.
+
+comparative and comparative: more and more people, colder and colder.
+
+would rather … than; prefer doing … to doing: I prefer walking to driving.
+
+as if, as though + past (not true): He talks as if he knew everything.
+
+like + noun, as + job or function: He works as a waiter. He swims like a fish.
+--
+? The ___ you sleep, the worse you feel. | less | least | few ~ the less …, the worse …
+? This bag is ___ heavier than that one. I can't lift it! | far | very | more ~ far + comparative
+? The city is becoming more and ___ expensive. | more | most | much ~ more and more
+? The exam wasn't nearly ___ difficult as I had expected. | as | so much | more ~ not nearly as … as
+? She prefers reading ___ watching TV. | to | than | from ~ prefer A to B
+? He behaves as if he ___ the owner. But he isn't! | were | is being | has been ~ not true → as if + were
+? She works ___ an interpreter in Geneva. | as | like | how ~ her job → as
+? My flat is ___ big as yours. | half as | half so | the half ~ half as big as
+= The older he gets, the ___ patient he becomes. He used to shout, but now he never does. | more
+= I'd rather starve ___ eat that soup. | than
+@R Ten thousand hours? | 19
+A In 1993 the Swedish psychologist Anders Ericsson and two colleagues published a study of violin students at a music academy in Berlin. The teachers had divided the students into groups according to their ability. When the researchers asked them how much they had practised since childhood, a clear pattern appeared. By the age of twenty, the best players had spent on average around ten thousand hours practising alone, considerably more than the merely good ones.
+
+B Fifteen years later the journalist Malcolm Gladwell turned this into a rule in a book that sold millions of copies. Ten thousand hours, he wrote, was “the magic number of greatness”. The message was attractive: the harder you work, the better you become, and nobody needs to be born a genius. Teachers, coaches and parents repeated it all over the world.
+
+C Ericsson was not pleased. Ten thousand, he pointed out, was only an average. Half of the best violinists had not reached that number at twenty. Nor was there anything special about that age: the students were extremely good, but they were not yet masters. In some fields, champions had needed far fewer hours; in others, far more.
+
+D Above all, he complained that the rule left out the most important word in his work: deliberate. Hours alone achieve little. Most of us have been driving, cooking or typing for years without getting noticeably better, since we stop improving as soon as we are good enough. Deliberate practice is different. It concentrates on a particular weakness, it is just beyond what the learner can already do, and it includes immediate information about mistakes, usually from a teacher. It is also tiring and seldom enjoyable. Even the best violinists could not manage more than about four hours a day, and many of them took a nap in the afternoon.
+
+E How much does practice explain? A review of eighty-eight studies, published in 2014, gave a cautious answer. The amount of deliberate practice accounted for about a quarter of the differences between people in games such as chess, a fifth in music and less than a fifth in sport. In education the figure was only four per cent. The rest must come from elsewhere: the age at which one starts, the quality of teaching, inherited abilities, health and plain luck.
+
+F None of this is a reason to stop practising. Few people who practise well fail to improve. But it might be a reason to be kinder to ourselves, and to spend less time counting hours and more time noticing what goes wrong in them.
+--
+? What did the Berlin study show about the best violinists? | They had practised much more than the others. | They had started earlier than the others. | They had better teachers. ~ considerably more than the merely good ones
+? Why did Gladwell's rule become popular? | It suggested that anyone could succeed. | It was easy to test. | Ericsson supported it. ~ nobody needs to be born a genius
+? Which is NOT a feature of deliberate practice? | It is relaxing. | It focuses on weaknesses. | It gives quick feedback. ~ It is also tiring and seldom enjoyable
+? Why don't most drivers improve? | They stop when they are good enough. | They don't drive enough. | They are afraid. ~ we stop improving as soon as we are good enough
+? In which area did practice explain the least? | Education | Music | Chess ~ In education the figure was only four per cent
+T All of the best violinists had practised for ten thousand hours by the age of twenty. | False ~ Half of the best violinists had not reached that number
+T Many of the best violinists slept during the day. | True ~ many of them took a nap in the afternoon
+T Gladwell later apologised to Ericsson. | Not Given
+= The best violinists could practise for only about ___ hours a day. | four / 4 ~ about four hours a day
+= The 2014 review looked at ___ studies. | eighty-eight / 88 ~ A review of eighty-eight studies
+@L Part 3: Feedback on a teaching practice | 9
+george: Come in, Priya. And you, Daniel. Let's talk about the lesson you taught together on Tuesday. How do you think it went?
+alice: Well, better than the first one. The children were far calmer, and we finished on time.
+daniel: I thought the beginning was good, but in the middle I felt as if nobody was listening.
+george: What was happening at that moment?
+daniel: I was explaining the rules of the game.
+george: For how long?
+daniel: Two or three minutes, I suppose.
+george: It was seven. I timed it.
+daniel: Seven? Oh dear.
+george: It's a very common problem. The longer you explain, the less they remember. What could you have done instead?
+alice: We could have shown them. One pupil could have played a round with me in front of the class.
+george: Precisely. Now, there was something I really liked. Priya, when that boy at the back gave a wrong answer, you didn't just say no.
+alice: I asked him how he'd got it.
+george: Yes, and it turned out that he'd misread the question, but his calculation was right. The other pupils learned more from that than from the correct answer.
+daniel: What about the group work? I wasn't happy with it.
+george: Why not?
+daniel: In every group, one person did everything and the rest just watched.
+george: Then give each person a job. One reads, one writes, one checks, one reports. It isn't nearly as complicated as it sounds. For the next lesson I'd like you to choose just one thing to improve. Not five.
+alice: I'd say the instructions.
+daniel: Me too. We could write them on the board, in three short lines.
+george: Excellent. I'll visit you again on the twelfth of November. I'll be sitting at the back, as usual, and I'll bring my watch!
+--
+? How long did Daniel explain the rules? | Seven minutes | Two minutes | Three minutes ~ It was seven
+? What does Priya suggest they could have done? | Shown the game | Written a longer text | Skipped the game ~ We could have shown them
+? Why did the tutor like the way Priya treated the boy? | She found out how he was thinking. | She gave him the right answer. | She made him laugh. ~ I asked him how he'd got it
+? What was the problem with the group work? | Only one person worked in each group. | The groups were too noisy. | There wasn't enough time. ~ one person did everything and the rest just watched
+? What will they improve next time? | Their instructions | The group work | The game ~ I'd say the instructions
+= The boy had misread the question, but his ___ was right. | calculation ~ his calculation was right
+= They will write the instructions on the board in ___ short lines. | three / 3 ~ in three short lines
+= The next visit is on the twelfth of ___. | November ~ on the twelfth of November
+@W Task 2: Talent or hard work? | 250 | 40
+Write about the following topic:
+
+Some people believe that success in sport, music or art depends mainly on natural talent. Others think that anyone can reach a high level through hard work.
+
+Discuss both views and give your own opinion.
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+--
+When we watch a great pianist or a champion runner, it is tempting to think that they were simply born that way. Others insist that behind every success there are thousands of hours of work. I believe that both sides are partly right, but that for most of us effort matters far more than talent.
+
+Those who believe in talent have some evidence. Certain physical qualities cannot be learned: no amount of training will make a short person tall enough for professional basketball. Teachers also notice that some children learn a melody after hearing it twice, whereas others need a week. At the very highest level, where everybody trains hard, such differences may decide who wins.
+
+On the other hand, talent without practice is worth little. In my class there was a boy who drew beautifully at the age of ten. Everyone praised him, so he never felt that he had to improve. His friend, who was nowhere near as gifted, went to an art club three times a week. Today it is the friend who works as an illustrator. Research points in the same direction, showing that good teaching and regular, focused practice explain a great deal of success.
+
+There is also a practical reason to emphasise effort. If young people are told that everything depends on talent, those who do not succeed at once will give up. The more they believe in their own progress, the longer they will continue.
+
+In conclusion, although talent may decide who becomes a world champion, hard work can take almost anybody to a level that they would never have expected.
+@S Part 1: Skills and learning | 40
+? What skill are you most proud of? How did you learn it?
+? Is there anything you have tried to learn but found too difficult?
+? Do you prefer learning from a teacher or from videos?
+? How do you feel when someone corrects your mistakes?
+? What would you like to be better at?
+@U Mahorat va iqtidor | Skill and talent
+genius|daho|Mozart was a musical genius.
+gifted|iste'dodli|She is a gifted dancer.
+ability|qobiliyat|He has the ability to explain things simply.
+flair|layoqat, uquv|She has a flair for languages.
+effort|sa'y-harakat|It takes a lot of effort to learn a language.
+master|usta; mukammal egallamoq|He is a master of his craft.
+skilled|mohir, malakali|We need skilled workers.
+unskilled|malakasiz|Unskilled workers earn less.
+coach|murabbiy (sportda)|The coach shouted from the side.
+feedback|fikr-mulohaza|The teacher gave me useful feedback.
+weakness|zaif tomon|Chocolate is my only weakness.
+overcome|yengib o'tmoq|She managed to overcome her fear.
+determination|qat'iyat|He won through sheer determination.
+determined|qat'iyatli|She is determined to finish the race.
+motivate|rag'batlantirmoq|Good teachers motivate their students.
+motivation|motivatsiya|I have lost my motivation.
+discipline|intizom|Learning the piano requires discipline.
+inherit|meros qilib olmoq|She will inherit her uncle's house.
+outstanding|a'lo darajadagi|It was an outstanding performance.
+calculation|hisob-kitob|There is a mistake in your calculation.
+@U Taqqoslash va o'lchash | Comparing and measuring
+comparison|taqqoslash|There is no comparison between the two.
+superior|ustun, yuqoriroq|This cloth is of superior quality.
+inferior|pastroq (sifati)|The copy is inferior to the original.
+equivalent|teng qiymatli|A mile is equivalent to 1.6 kilometres.
+similarity|o'xshashlik|There is a strong similarity between the sisters.
+distinguish|farqlamoq|I can't distinguish between the twins.
+distinct|yaqqol ajralib turuvchi|The two words have distinct meanings.
+resemble|o'xshab ketmoq|You resemble your grandfather.
+pattern|naqsh; qonuniyat|There is a clear pattern in the results.
+exception|istisno|Everyone passed, with one exception.
+exceptional|favqulodda, noyob|He is a student of exceptional ability.
+unique|yagona, betakror|Every snowflake is unique.
+rank|o'rin, daraja|She holds the highest rank in the club.
+rate|sur'at, daraja|The unemployment rate has fallen.
+scale|miqyos; tarozi|The scale of the problem is enormous.
+considerably|ancha, sezilarli|The new house is considerably bigger.
+seldom|kamdan-kam|He seldom smiles.
+extremely|nihoyatda|It was extremely cold.
+enormous|ulkan|They live in an enormous house.
+tiny|mitti|There was a tiny hole in the bag.
+
+# 12 | Kichik orol, katta g'oya | Small island, big idea
+@G Rasmiy uslub: ot birikmalari
+Rasmiy yozuvda fe'l o'rniga ko'pincha ot ishlatiladi (nominalisation):
+Prices rose sharply, and people were worried. → The sharp rise in prices caused concern.
+The government decided to close the school. → The government's decision to close the school…
+
+Ko'p uchraydigan juftlar: decide → decision, grow → growth, develop → development, reduce → reduction, analyse → analysis, fail → failure, arrive → arrival, lose → loss.
+
+Rasmiy uslub qoidalari:
+qisqartma yo'q: don't → do not
+a lot of → a large number of, a great deal of
+get → become, receive, obtain
+bad → harmful, negative. big → considerable, significant
+kids → children. thing → factor, aspect
+
+Shaxssiz qurilma: It is often argued that… There is a need for… This suggests that…
+
+Ehtiyotkorlik: tend to, appear to, may, is likely to. “This proves” o'rniga “This suggests”.
+--
+Formal writing often uses a noun where speech uses a verb (nominalisation):
+Prices rose sharply, and people were worried. → The sharp rise in prices caused concern.
+The government decided to close the school. → The government's decision to close the school…
+
+Common pairs: decide → decision, grow → growth, develop → development, reduce → reduction, analyse → analysis, fail → failure, arrive → arrival, lose → loss.
+
+Rules of formal style:
+no contractions: don't → do not
+a lot of → a large number of, a great deal of
+get → become, receive, obtain
+bad → harmful, negative. big → considerable, significant
+kids → children. thing → factor, aspect
+
+Impersonal structures: It is often argued that… There is a need for… This suggests that…
+
+Careful claims: tend to, appear to, may, is likely to. “This suggests” is safer than “This proves”.
+--
+? The population grew quickly. → There was rapid population ___. | growth | growing | grown ~ grow → growth
+? Which is more formal? | A large number of children were absent. | Lots of kids weren't there. | A lot of kids didn't come. ~ children, a large number of
+? The company failed. → The ___ of the company surprised experts. | failure | failing of | fail ~ fail → failure
+? Older people ___ to vote more often than younger ones. | tend | intend | are tended ~ tend to = usually do
+? The results ___ that exercise improves sleep, but more research is needed. | suggest | prove completely | know ~ careful claim → suggest
+? They decided to build a new road. → Their ___ to build a new road was criticised. | decision | deciding | decide ~ decide → decision
+? ___ is often argued that zoos are cruel. | It | There | This ~ it is argued that
+? There is a ___ for more research in this area. | need | needing | necessary ~ there is a need for
+= The government reduced taxes. → The ___ in taxes was popular. (reduce) | reduction
+= Many people lost their jobs. → The ___ of jobs caused anger. (lose) | loss
+@R The island that runs on wind | 19
+A In 1997 the Danish government held an unusual competition. It was looking for an island that could, within ten years, produce all its energy from renewable sources. The winner was Samsø, a flat, quiet island of about four thousand people, known mainly for its early potatoes. There was no large prize. The islanders had won little more than the right to try.
+
+B At that time Samsø depended almost entirely on oil brought by ship and electricity made from coal on the mainland. Few residents had thought much about it. When Søren Hermansen, a local teacher who had been given the job of running the project, began to speak at public meetings, the first reaction was polite silence. His neighbours were not against clean energy, but they saw no reason to be the first.
+
+C Hermansen understood that arguments about the climate would not be enough. Instead, he spoke about money and jobs, and above all about ownership. Anyone could buy a share in the new wind turbines. Some farmers bought a whole one; other families joined together to buy a small part. As a result, the machines on the horizon belonged to people whom everybody knew. Complaints about noise or spoiled views, which have stopped similar projects elsewhere, were rare. “A turbine is only ugly,” one farmer remarked, “if it belongs to somebody else.”
+
+D Within a few years, eleven large turbines on land were covering the island's need for electricity. Ten more were built in the sea to the south, to balance the fuel still burned by cars, tractors and the ferry. In several villages, central heating stations that burn straw from local fields replaced hundreds of separate oil burners. By the middle of the following decade, Samsø was producing more energy from renewable sources than it consumed.
+
+E The achievement has attracted visitors from all over the world, but its limits deserve attention. Samsø is small, windy and connected by cable to the mainland, so it can buy electricity on calm days and sell it on stormy ones. A city of ten million people has no such luck. Nor has the island's success solved all its problems: young people still leave to study, and many do not return.
+
+F Hermansen himself is cautious about giving advice. What can be copied, he suggests, is not the technology but the method. Begin with what people already care about, let them own the solution, and drink a great deal of coffee together.
+--
+? What did Samsø win in 1997? | The chance to carry out the project | A large sum of money | Free turbines ~ little more than the right to try
+? How did the islanders react at first? | They weren't enthusiastic. | They were angry. | They were excited. ~ the first reaction was polite silence
+? How did Hermansen persuade people? | He talked about money, jobs and ownership. | He explained climate science. | He showed them other islands. ~ he spoke about money and jobs
+? Why were there few complaints about the turbines? | They belonged to local people. | They were silent. | They stood far from the island. ~ belonged to people whom everybody knew
+? Why does paragraph E mention a city of ten million? | To show that the model has limits | To compare prices | To describe the visitors ~ its limits deserve attention
+T Before the project, Samsø used mostly oil and coal power. | True ~ depended almost entirely on oil
+T The turbines in the sea provide the electricity for the ferry. | False ~ to balance the fuel still burned by cars, tractors and the ferry
+T The population of Samsø has grown since 1997. | Not Given
+= Some villages are heated by burning ___ from local fields. | straw ~ burn straw from local fields
+= Samsø is connected to the mainland by a ___. | cable ~ connected by cable to the mainland
+@L Part 4: Lecture on why good ideas spread | 9
+emma: In today's lecture I want to ask why some good ideas spread quickly, while others, which are just as good, take decades. I'll use two examples from nineteenth-century medicine that the surgeon and writer Atul Gawande has compared.
+emma: The first is anaesthesia, in other words, the use of gas to put a patient to sleep before an operation. It was first shown to the public in Boston in October 1846. Within about seven years it was being used in almost every hospital in America and Britain. That's astonishingly fast for a time without telephones.
+emma: The second is the use of antiseptics to kill germs. Joseph Lister published his method in 1867. It saved lives. And yet, a generation later, many surgeons were still operating in dirty coats and hardly washing their hands. Why the difference?
+emma: It wasn't the cost, and it wasn't the science. Consider what each idea did for the surgeon. Before anaesthesia, the patient was screaming, and several strong men had to hold him down. Anaesthesia solved a problem that the surgeon could see and hear. It made his own day better.
+emma: Antiseptics, on the other hand, fought an enemy that was invisible. If a patient died of infection two weeks later, nobody could point to the moment when it had gone wrong. What's more, the acid that Lister used burned the surgeons' hands. The benefit went to the patient, while the discomfort went to the doctor.
+emma: So here's the pattern. Ideas spread fast when the problem is visible and the solution helps the person who has to do the work. They spread slowly when the problem is hidden and the reward comes later, or goes to somebody else.
+emma: Think about that when we discuss climate change next week. And how do slow ideas spread in the end? Not through posters or punishments. Studies suggest that they spread from person to person, through conversations with somebody you trust. So for your homework, I'd like you to find one slow idea in your own community and to interview two people about it.
+--
+? What do the two medical ideas have in common? | Both were good. | Both spread quickly. | Both were invented in Boston. ~ just as good
+? How long did anaesthesia take to spread? | About seven years | A generation | Two weeks ~ Within about seven years
+? Why did surgeons like anaesthesia? | It made their work easier. | It was cheap. | It killed germs. ~ It made his own day better
+? What was a disadvantage of antiseptics for surgeons? | They hurt their hands. | They smelled bad. | They were expensive. ~ burned the surgeons' hands
+? How do slow ideas finally spread, according to the lecturer? | Through personal contact | Through posters | Through punishment ~ they spread from person to person
+= Lister published his method in ___. | 1867 ~ published his method in 1867
+= Antiseptics fought an enemy that was ___. | invisible ~ an enemy that was invisible
+= Students have to interview ___ people for homework. | two / 2 ~ interview two people about it
+@W Task 1: Sources of electricity | 160 | 20
+The table below shows how electricity was produced in one country in 2000, 2010 and 2025.
+
+Table: Electricity production by source (%)
+| | 2000 | 2010 | 2025 |
+| Coal | 52 | 41 | 12 |
+| Gas | 21 | 27 | 24 |
+| Nuclear | 19 | 18 | 14 |
+| Wind and solar | 1 | 6 | 41 |
+| Water | 7 | 8 | 9 |
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 160 words.
+--
+The table shows the proportion of a country's electricity that was generated from five different sources in 2000, 2010 and 2025.
+
+Overall, there was a dramatic shift from coal to wind and solar power over the period. The contribution of the other three sources, in contrast, changed only slightly.
+
+In 2000 more than half of all electricity, 52 per cent, came from coal, while wind and solar together provided only 1 per cent. Ten years later coal was still the main source, although its share had fallen to 41 per cent. By 2025 the situation had been reversed. Wind and solar had reached 41 per cent, whereas coal had dropped to just 12 per cent, less than a quarter of its original level.
+
+Gas was the second largest source throughout the period. Its share rose from 21 to 27 per cent in 2010 before declining to 24 per cent. The figure for nuclear power decreased gradually, from 19 to 14 per cent, while electricity from water showed a small but steady increase, from 7 to 9 per cent.
+@S Part 3: Community and energy | 50
+? What kinds of energy are used most in your country?
+? Why do some people oppose new projects in their area?
+? Are small communities better at solving problems than big cities?
+? How can governments encourage people to use less energy?
+? What good ideas spread too slowly in your opinion? Why?
+@U Energiya va hamjamiyat | Energy and community
+turbine|turbina|The turbine turns even in a light wind.
+nuclear|yadroviy|The nuclear power plant was closed.
+generate|hosil qilmoq|Wind can generate a lot of electricity.
+consume|iste'mol qilmoq|We consume too much sugar.
+consumption|iste'mol|Water consumption rises in summer.
+emission|chiqindi gaz chiqarish|Every country must cut its emission of greenhouse gases.
+straw|somon; naycha|The roof is made of straw.
+mainland|materik, katta yer|The ferry goes to the mainland twice a day.
+ferry|parom|We took the ferry to the island.
+resident|yashovchi, rezident|Every resident got a letter.
+ownership|egalik|The ownership of the land is not clear.
+shareholder|aksiyador|Every shareholder received a letter.
+invest|sarmoya kiritmoq|They want to invest in solar energy.
+investment|sarmoya|Education is the best investment.
+fund|jamg'arma, mablag' bilan ta'minlamoq|The city agreed to fund the project.
+cooperate|hamkorlik qilmoq|The two teams had to cooperate.
+cooperation|hamkorlik|Thank you for your cooperation.
+oppose|qarshi chiqmoq|Many residents oppose the new airport.
+initiative|tashabbus|The clean-up was her initiative.
+achievement|yutuq|Winning the race was a great achievement.
+@U Rasmiy yozuv | Formal writing
+obtain|olmoq, qo'lga kiritmoq|You must obtain a visa before you travel.
+purchase|xarid qilmoq|You can purchase tickets online.
+reduction|kamaytirish, pasayish|There was a reduction in crime.
+development|rivojlanish|The development of the drug took ten years.
+loss|yo'qotish|The loss of his job was a shock.
+failure|muvaffaqiyatsizlik|The first attempt was a failure.
+aspect|jihat|We discussed every aspect of the plan.
+issue|masala|Housing is a serious issue.
+strategy|strategiya|We need a new strategy.
+tackle|(muammoga) kirishmoq|The government must tackle poverty.
+resolve|hal etmoq (nizoni)|They managed to resolve the conflict.
+ensure|ta'minlamoq|Please ensure that the door is locked.
+enable|imkon bermoq|The money will enable us to finish the work.
+regarding|...ga oid|I am writing regarding your advertisement.
+concerning|...to'g'risida|He asked several questions concerning the price.
+thorough|puxta|The police made a thorough search.
+prior to|...dan oldin|Prior to this job, she was a teacher.
+in favour of|tarafdori, foydasiga|I am in favour of longer holidays.
+on behalf of|nomidan|I am speaking on behalf of my team.
+to sum up|xulosa qilib aytganda|To sum up, the project was a success.

@@ -1,0 +1,937 @@
+# 1 | Xaritadagi xatolar | Errors on the map
+@G Inversiya: Never have I seen…
+Inkor yoki cheklovchi ibora gap boshiga chiqsa, yordamchi fe'l egadan oldinga o'tadi (savoldagidek). Bu rasmiy va ta'sirli uslub.
+
+Never, Rarely, Seldom: Never have I seen such a mess.
+Hardly/Scarcely … when, No sooner … than: No sooner had we sat down than the phone rang.
+Not only … but also: Not only did he lie, but he also stole.
+Only after, Only when, Only then: Only when I got home did I notice it. (inversiya ikkinchi qismda)
+Not until: Not until 1920 were women allowed to vote.
+Under no circumstances, On no account, In no way: Under no circumstances should you open it.
+Little: Little did she know that…
+
+So va such bilan: So loud was the noise that nobody slept.
+--
+When a negative or limiting expression begins the sentence, the auxiliary goes before the subject, as in a question. The style is formal and emphatic.
+
+Never, Rarely, Seldom: Never have I seen such a mess.
+Hardly/Scarcely … when, No sooner … than: No sooner had we sat down than the phone rang.
+Not only … but also: Not only did he lie, but he also stole.
+Only after, Only when, Only then: Only when I got home did I notice it. (inversion in the second part)
+Not until: Not until 1920 were women allowed to vote.
+Under no circumstances, On no account, In no way: Under no circumstances should you open it.
+Little: Little did she know that…
+
+With so and such: So loud was the noise that nobody slept.
+--
+? Never ___ such a beautiful sunset. | have I seen | I have seen | I saw ~ never + have + I + seen
+? No sooner had he left ___ it started to rain. | than | when | then ~ no sooner … than
+? Not until the next day ___ what had happened. | did we learn | we learned | had we learn ~ not until … did we learn
+? Under no circumstances ___ this door. | should you open | you should open | you open ~ under no circumstances + should + you
+? Only when she spoke ___ who she was. | did I realise | I realised | I did realise ~ only when … did I realise
+? ___ did he know that the whole town was watching him. | Little | Few | Less ~ little did he know = he didn't know
+? Not only ___ late, but he also forgot the tickets. | was he | he was | did he ~ not only + was + he
+? So difficult ___ that only two people finished it. | was the test | the test was | did the test ~ so + adjective + was + subject
+= Hardly had the concert begun ___ the lights went out. | when / before
+= Rarely ___ one see such honesty in politics. (do) | does
+@R The mountains that never were | 20
+A For almost a century, travellers who opened an atlas of West Africa saw a mighty chain of mountains running from east to west across the continent. They were called the Mountains of Kong. Some maps coloured them brown, some capped them with snow, and a few showed them stretching for thousands of kilometres. There was only one difficulty. They did not exist.
+
+B Their story begins in 1798, when James Rennell, one of the most respected geographers of his day, was asked to draw the maps for a book by the explorer Mungo Park. Park had mentioned seeing two or three distant peaks. Rennell, however, had a theory about the river Niger. In order for it to flow in the direction he believed, there had to be high ground to the south that prevented it from reaching the ocean. A few peaks seen on the horizon were precisely what he needed. He joined them up.
+
+C Once printed, the mountains acquired a life of their own. Not only did other map-makers copy them, but they also improved them, adding valleys and passes that nobody had reported. Each new map appeared to confirm the previous ones. It occurred to hardly anyone that they all went back to a single source. Even when the course of the Niger was finally established in 1830, and the theory that had required the mountains collapsed, the mountains themselves remained where they were.
+
+D Not until the late 1880s did a French officer, Louis-Gustave Binger, walk through the region and look for them. “On the horizon,” he reported, “not even a ridge of hills!” Most publishers removed the range within a few years. Yet so persistent was the habit that the name still turned up in an atlas index a hundred years later.
+
+E It would be comforting to regard this as a tale of a less scientific age. In 2012, however, an Australian research ship sailed to Sandy Island in the Coral Sea, which was marked on scientific maps and on Google Earth. Where the island should have been, the crew found open water more than a thousand metres deep.
+
+F What such cases have in common is not stupidity. It is the reasonable assumption that somebody else must have checked. An error that is repeated by enough respectable people stops looking like a claim and begins to look like a fact. The map-makers of the nineteenth century were not lying. They were merely trusting each other.
+--
+? Why did Rennell draw a continuous chain of mountains? | It supported his idea about a river. | Mungo Park had crossed it. | He copied it from an older map. ~ precisely what he needed
+? What does paragraph C suggest about later maps? | They seemed to prove one another right. | They were based on new journeys. | They removed the mountains. ~ Each new map appeared to confirm the previous ones
+? What happened after 1830? | The mountains stayed on the maps. | The mountains were removed at once. | The river was renamed. ~ the mountains themselves remained where they were
+? Why does the writer mention Sandy Island? | To show that such errors still occur | To recommend a holiday | To praise modern technology ~ less scientific age
+? Which paragraph explains why people accept false information? | F | B | D | E ~ An error that is repeated by enough respectable people
+T Some maps showed snow on the Mountains of Kong. | True ~ some capped them with snow
+T Binger was the first European to see the river Niger. | Not Given
+T All publishers removed the mountains immediately after Binger's report. | False ~ Most publishers removed the range within a few years
+= Sandy Island was supposed to be in the ___ Sea. | Coral ~ Sandy Island in the Coral Sea
+= According to the writer, the map-makers were simply ___ each other. | trusting ~ They were merely trusting each other
+@L Interview: The woman who checks facts | 9
+daniel: My guest today is Judith Amsel, who has spent twenty-two years as a fact-checker for a monthly magazine. Judith, what does a normal day look like?
+isabella: A lot of phone calls. A writer hands in an article of, say, six thousand words, and I underline everything that could be wrong. In a typical article there are between two and three hundred such points.
+daniel: Three hundred! What sort of things?
+isabella: Names, dates, distances. But also statements like “the street was empty”. Was it? At what time? I once rang a bakery in Naples to ask what colour the door was.
+daniel: And what was it?
+isabella: Green. The writer had said blue. Nobody would have noticed, you might say. But if readers who live in that street see a mistake, why should they believe the rest?
+daniel: Do writers resent you?
+isabella: Some do at first. Rarely does anyone enjoy being corrected. But the good ones come round, because I save them from embarrassment. The errors that frighten me are not the strange ones, oddly enough. If something sounds unbelievable, everybody checks it. What slips through is the thing that sounds right.
+daniel: Can you give us an example?
+isabella: Quotations. A sentence that's supposed to be by Einstein or Gandhi. In my experience about half of them were never said by the person whose name is on them.
+daniel: Has the internet made your work easier?
+isabella: Faster, yes. Easier, no. Twenty years ago I had to find one reliable source. Now I find four hundred websites that all say the same thing, and it takes me an afternoon to discover that they've all copied it from one.
+daniel: So what advice would you give our listeners?
+isabella: Before you repeat something, ask how the person knows. Not whether it's true, but how they know. It's amazing how often there's silence.
+--
+? How many points does Judith check in a typical article? | 200–300 | About 60 | 6,000 ~ between two and three hundred such points
+? Why did she phone a bakery? | To check a small detail | To order something | To find a writer ~ to ask what colour the door was
+? Which errors worry her most? | Those that sound believable | Those that sound strange | Those about colours ~ What slips through is the thing that sounds right
+? What is the disadvantage of the internet for her work? | Many sites copy the same source. | It is too slow. | It has too few sources. ~ they've all copied it from one
+? What question does she recommend asking? | How do you know? | Is it true? | Who told you to say it? ~ ask how the person knows
+= Judith has been a fact-checker for ___ years. | 22 / twenty-two ~ twenty-two years as a fact-checker
+= The door of the bakery was ___. | green ~ Green
+= She says that about half of famous ___ are false. | quotations ~ Quotations
+@W Task 2: Trust and the news | 250 | 40
+Write about the following topic:
+
+It has never been easier to publish information, and never harder to know whether it is true. Some people think that governments should control what is published online. Others believe that this would do more harm than good.
+
+Discuss both views and give your own opinion.
+
+Write at least 250 words.
+--
+Never before have so many people been able to publish whatever they like, and never has it been so difficult to separate facts from fiction. While some see government control as the only solution, others fear that the cure would be worse than the disease. I share this fear, although I believe that the state does have a limited role to play.
+
+Those who favour control point to real damage. False claims about vaccines have cost lives, and invented stories have started violence between neighbours. A newspaper that publishes a lie can be taken to court; it seems inconsistent that a website with fifty times as many readers should face no consequences.
+
+However, giving a government the power to decide what is true is dangerous for an obvious reason: governments themselves sometimes lie, and they are rarely grateful to those who say so. A law that is introduced to stop dangerous medical advice today may be used to silence journalists tomorrow. Not only would criticism disappear, but people would also lose confidence in official information, precisely because nobody was allowed to question it.
+
+A better approach would combine modest rules with education. Companies could be obliged to show who has paid for a message and to stop accounts that are run by machines. This limits deception without judging opinions. At the same time, schools should teach pupils to trace a claim to its source, just as they teach them to read a map.
+
+In conclusion, the problem is serious, but the power to define truth should not be handed to any single institution. Citizens who know how to check are a safer defence than officials who know how to forbid.
+@S Part 3: Truth and information | 55
+? How can people decide whether a piece of information is reliable?
+? Why do false stories often spread faster than true ones?
+? Should children learn about the media at school? What exactly should they learn?
+? Do you think people trusted experts more in the past?
+? Is it ever acceptable for a journalist to hide the truth?
+@U Bilim va dalil | Knowledge and evidence
+credible|ishonarli|She is a credible witness.
+credibility|ishonchlilik|The scandal damaged his credibility.
+verify|tasdiqlab tekshirmoq|We need to verify these numbers.
+allegation|(isbotlanmagan) ayblov|He denied every allegation.
+allegedly|aytilishicha (isbotsiz)|He allegedly stole two cars.
+flawed|nuqsonli, xato|The study was seriously flawed.
+fallacy|mantiqiy xato, yanglish fikr|It is a fallacy that rich people are always happy.
+fabricate|to'qib chiqarmoq|He tried to fabricate evidence.
+distort|buzib ko'rsatmoq|The report distorts the facts, and headlines distort them even more.
+refute|rad qilib isbotlamoq|It is easy to refute this argument.
+substantiate|dalil bilan asoslamoq|Can you substantiate your claim?
+empirical|tajribaga asoslangan|There is no empirical evidence for this.
+hoax|aldov, firib-hazil|The bomb warning was a hoax.
+persistent|qat'iyatli, uzoq davom etadigan|He has a persistent cough.
+misconception|noto'g'ri tasavvur|It is a common misconception.
+scepticism|shubha bilan qarash|The news was met with scepticism.
+gullible|laqma, ishonuvchan|Only a gullible person would believe that.
+infer|xulosa chiqarmoq (belgidan)|What can we infer from her silence?
+insight|chuqur tushuncha|The book gives us an insight into his mind.
+discern|ajrata olmoq, ilg'amoq|I could barely discern a shape in the fog.
+@U Kashfiyot | Exploration
+expedition|ekspeditsiya|The expedition reached the pole in May.
+voyage|dengiz sayohati|The voyage lasted ninety days.
+explorer|tadqiqotchi sayyoh|The explorer kept a diary.
+territory|hudud (davlat, hayvon)|The island is French territory.
+terrain|yer sharoiti|The terrain was too rough for cars.
+ridge|tog' tizmasi qirrasi|We walked along the ridge.
+summit|cho'qqi; sammit|They reached the summit at noon.
+latitude|kenglik|Paris and Vancouver lie at a similar latitude.
+navigate|yo'l topmoq (kemada, xaritada)|Sailors used stars to navigate.
+embark on|boshlamoq (katta ishni)|She is about to embark on a new career.
+venture|tavakkalli ish; jur'at qilmoq|Few people venture into the cave.
+hardship|mashaqqat|They suffered great hardship during the war.
+perilous|xatarli|It was a perilous journey.
+uncharted|xaritaga tushirilmagan|The ship entered uncharted waters.
+vast|bepoyon|The desert is vast and empty.
+stumble upon|tasodifan topib olmoq|You may stumble upon a hidden beach.
+trace|iz; izini topmoq|The ship vanished without a trace.
+quest|izlanish, intilish|He travelled the world in a quest for truth.
+endure|bardosh bermoq|They had to endure terrible cold.
+inhospitable|yashash uchun noqulay|The north of the island is inhospitable.
+
+# 2 | Bir daqiqalik qaror | A one-minute decision
+@G Shart gaplarda inversiya va muqobil shakllar
+Rasmiy uslubda if tushib, yordamchi fe'l oldinga chiqadi:
+If I had known → Had I known, I would have come.
+If you should need help → Should you need help, call this number.
+If I were to refuse → Were I to refuse, what would happen?
+
+Were it not for / Had it not been for + ot: …bo'lmaganda edi.
+Had it not been for his help, we would have failed.
+But for + ot xuddi shu ma'noda: But for the rain, it would have been perfect.
+
+were to: ehtimoli kam faraz. If the bank were to collapse, millions would suffer.
+
+Boshqa bog'lovchilar: on condition that, supposing, assuming (that), given that (…ni hisobga olsak), lest (…masin deb, juda rasmiy).
+
+if so (agar shunday bo'lsa), if not (aks holda): Are you coming? If so, bring a coat.
+--
+In formal English we can drop if and move the auxiliary to the front:
+If I had known → Had I known, I would have come.
+If you should need help → Should you need help, call this number.
+If I were to refuse → Were I to refuse, what would happen?
+
+Were it not for / Had it not been for + noun:
+Had it not been for his help, we would have failed.
+But for + noun has the same meaning: But for the rain, it would have been perfect.
+
+were to: an unlikely possibility. If the bank were to collapse, millions would suffer.
+
+Other links: on condition that, supposing, assuming (that), given that, lest (very formal).
+
+if so, if not: Are you coming? If so, bring a coat.
+--
+? ___ I known about the strike, I would have driven. | Had | If | Have ~ had I known = if I had known
+? ___ you require any further information, please contact us. | Should | Would | Had ~ should you require = if you require
+? ___ it not for the noise, this flat would be perfect. | Were | Was | Had ~ were it not for + noun
+? But ___ her quick thinking, the fire would have spread. | for | of | with ~ but for + noun
+? If the river ___ rise by another metre, the village would be flooded. | were to | would | had to ~ unlikely → were to
+? ___ that he is only ten, his playing is astonishing. | Given | Giving | Provided ~ given that = considering that
+? You may leave early on ___ that you finish the report. | condition | case | supposition ~ on condition that
+? Is the shop open? ___, could you get some bread? | If so | If yes it | So if ~ if so = if it is open
+= Had it not ___ for the doctor, he would have died. | been
+= ___ I to win the lottery, I would still keep my job. (be) | Were
+@R The man who did nothing | 20
+A Shortly after midnight on 26 September 1983, a siren began to scream in a bunker south of Moscow. On the screen in front of Lieutenant Colonel Stanislav Petrov, a red word was flashing: LAUNCH. According to a new satellite system, the United States had fired a nuclear missile at the Soviet Union. A few moments later the system reported a second, then a third, a fourth and a fifth.
+
+B The timing could hardly have been worse. Three weeks earlier, the Soviet air force had shot down a Korean passenger plane, killing all 269 people on board, and relations between the two powers were at their lowest point for decades. Petrov's instructions were clear. He was to report the alarm to his superiors, who would have only minutes to decide whether to respond. Had he done so, it is far from certain that anybody would have questioned the computer.
+
+C He had two telephones, dozens of staff looking at him, and no time. What he also had was a doubt. If the Americans were to start a war, he reasoned, they would surely not do so with five missiles; they would send hundreds. Moreover, the system was new, and he had been involved in its development closely enough not to trust it completely. The ground radar showed nothing. He picked up the phone and reported a malfunction. Then he waited. “Twenty-three minutes later I realised that nothing had happened,” he said many years afterwards. “If there had been a real strike, I would already have known about it. It was such a relief.”
+
+D An investigation found the cause. Sunlight reflected from high clouds had fallen on the satellite at an unusual angle, and the program had interpreted it as the flame of a rocket.
+
+E Petrov was neither rewarded nor seriously punished. He was, however, criticised for failing to write everything down in the log. “I had a phone in one hand and the intercom in the other,” he explained, “and I don't have a third hand.” The affair remained secret until the 1990s, and when he died in 2017, the news took months to reach the outside world.
+
+F It is tempting to call him the man who saved the world, as the title of a film did. He disliked the phrase and insisted that he had merely been in the right place. But there is another way to put it. We design systems to make sure that people follow the rules. That night, what mattered was that somebody was able not to.
+--
+? Why was the situation in September 1983 especially dangerous? | Relations between the countries were very bad. | The computers had failed before. | Petrov was new to the job. ~ relations between the two powers were at their lowest point
+? What was Petrov supposed to do? | Inform his superiors | Fire a missile | Switch off the system ~ He was to report the alarm to his superiors
+? What made Petrov doubt the alarm? | The small number of missiles | A phone call | The weather report ~ they would surely not do so with five missiles
+? What had caused the alarm? | Reflected sunlight | A real rocket test | A human error ~ Sunlight reflected from high clouds
+? What was Petrov criticised for? | Not keeping proper notes | Disobeying an order | Speaking to journalists ~ failing to write everything down in the log
+? Which paragraph contains a general point about rules? | F | B | D | E ~ We design systems to make sure that people follow the rules
+T Petrov had taken part in developing the system. | True ~ he had been involved in its development
+T Petrov was proud to be called the man who saved the world. | False ~ He disliked the phrase
+T Petrov received money for the film about him. | Not Given
+= Petrov realised that he had been right after ___ minutes. | twenty-three / 23 ~ Twenty-three minutes later
+@L Lecture: Learning from near misses | 9
+lewis: If you want to know why flying is so safe, don't look at the crashes. There are too few of them to learn much from. Look at the flights on which nothing happened, but almost did.
+lewis: In December 1974, a passenger plane that was approaching Washington flew into a mountain. Everyone on board, ninety-two people, was killed. During the investigation, it emerged that another crew had nearly made the same mistake six weeks earlier, after misunderstanding the same instruction. They had told their own airline, which had warned its pilots. But nobody had told the others. Had that warning been shared, the accident might well have been avoided.
+lewis: As a result, in 1976 the United States set up a reporting system with an unusual feature. It isn't run by the authority that can punish pilots. It's run by NASA. Anyone, whether a pilot, a mechanic or a member of the cabin crew, can report a mistake. Names are removed, and in most cases a person who reports an error within ten days will not be fined for it. Today it receives around a hundred thousand reports a year.
+lewis: Hospitals have tried to copy the idea, with mixed results. Why? One reason is fear. Were a surgeon to admit that he had nearly operated on the wrong knee, colleagues might respect him for it, but a lawyer might also ring. Another is that in aviation the pilot shares the danger. If the plane goes down, so does he. The surgeon goes home either way.
+lewis: Some hospitals have made progress, however, by asking a different question. Instead of “Who did this?”, they ask, “What made it easy to do?” Perhaps two medicines were kept in identical bottles on the same shelf. Punish the nurse, and the bottles will still be there tomorrow for the next one.
+lewis: So here's my point. A near miss is a free lesson. The only price is that somebody has to say, out loud, “That was nearly me.”
+--
+? Why aren't crashes the best source of lessons? | There aren't enough of them. | They are kept secret. | They are all different. ~ There are too few of them to learn much from
+? What went wrong before the 1974 accident? | A warning wasn't passed on to other airlines. | The mountain wasn't on the map. | The crew ignored a warning. ~ But nobody had told the others
+? What is unusual about the American reporting system? | It is run by an organisation that can't punish. | It is only for pilots. | It publishes names. ~ It isn't run by the authority that can punish pilots
+? According to the speaker, how do surgeons differ from pilots? | They are not in danger themselves. | They work alone. | They make fewer mistakes. ~ in aviation the pilot shares the danger
+? What does the example of the bottles show? | The situation should be changed, not the person punished. | Nurses need more training. | Medicines are too expensive. ~ the bottles will still be there tomorrow
+= The reporting system was set up in ___. | 1976 ~ in 1976 the United States set up
+= Errors should be reported within ___ days. | ten / 10 ~ reports an error within ten days
+= The speaker calls a near miss a free ___. | lesson ~ A near miss is a free lesson
+@W Task 1: Causes of accidents at work | 160 | 20
+The table below shows the main causes of accidents in one company's factories in 2015 and 2025, together with the number of near misses reported by workers.
+
+Table: Accidents and reports in one company
+| | 2015 | 2025 |
+| Falls | 84 | 39 |
+| Machinery | 57 | 18 |
+| Lifting heavy objects | 63 | 58 |
+| Other causes | 41 | 22 |
+| Near misses reported | 120 | 1,940 |
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 160 words.
+--
+The table compares the number of accidents in a company's factories, by cause, in 2015 and 2025, and also shows how many near misses were reported by employees.
+
+Overall, accidents fell considerably in almost every category, while the number of near misses that workers reported increased more than sixteenfold. The exception was injuries caused by lifting, which hardly changed.
+
+In 2015 falls were the most frequent cause, accounting for 84 of the 245 accidents. By 2025 this figure had more than halved, to 39. The sharpest relative decline was in accidents involving machinery, which dropped from 57 to 18, a reduction of over two thirds. Accidents with other causes also became much rarer, falling from 41 to 22.
+
+By contrast, the number of injuries from lifting heavy objects decreased only marginally, from 63 to 58. Consequently, this had become the leading cause of accidents by 2025, when the total stood at 137.
+
+Over the same period, reports of near misses soared from 120 to 1,940. This may suggest that staff had become more willing to speak up, although the table does not show whether the two trends are connected.
+@S Part 2: A quick decision | 120 | 60
+Describe an occasion when you had to make an important decision quickly.
+
+You should say:
+• what the situation was
+• what options you had
+• what you decided and why
+
+and explain whether, looking back, it was the right decision.
+? Tell me about a quick decision you had to make. Speak for two minutes.
+? Do people make better decisions quickly or slowly?
+? What qualities does a person need to make decisions for others?
+@U Qaror va mas'uliyat | Decisions and responsibility
+dilemma|mushkul tanlov, dilemma|She faced a moral dilemma.
+deliberate over|uzoq mulohaza qilmoq|The jury had to deliberate over the evidence for days.
+discretion|ixtiyor, ehtiyotkorlik|I leave the decision to your discretion.
+liability|javobgarlik (qonuniy)|The company accepted liability for the accident.
+accountable|hisob beradigan, javobgar|Politicians must be accountable to the public.
+negligence|beparvolik (jinoiy)|He was accused of negligence.
+oversight|e'tibordan qochirish; nazorat|The error was due to an oversight.
+malfunction|nosozlik|A malfunction stopped the machine.
+glitch|kichik nosozlik|A computer glitch delayed the flights.
+override|bekor qilib o'z qarorini qo'ymoq|The pilot can override the computer.
+comply|rioya qilmoq|Every shop must comply with the law.
+compliance|qoidaga rioya|Compliance with safety rules is essential.
+breach|buzish (qoida, shartnoma)|This is a clear breach of contract.
+precaution|ehtiyot chorasi|Take an umbrella as a precaution.
+contingency|kutilmagan hol|We have a plan for every contingency.
+foresee|oldindan ko'rmoq|Nobody could foresee the crisis.
+rational|oqilona, mantiqli|Fear is not always rational.
+impulsive|o'ylamay ish qiladigan|He is impulsive and spends too much.
+hindsight|keyingi aql|With hindsight, it was a bad idea.
+at stake|xavf ostida, tikilgan|Thousands of lives were at stake.
+@U Mojaro va xavfsizlik | Conflict and security
+missile|raketa (qurol)|The missile missed its target.
+warfare|urush olib borish|Modern warfare depends on computers.
+hostile|dushmanona|They received a hostile look.
+hostility|adovat|There was open hostility between them.
+ally|ittifoqchi|France was an ally of Britain.
+alliance|ittifoq|The two parties formed an alliance.
+retaliate|qasos zarbasi bermoq|They threatened to retaliate.
+escalate|keskinlashmoq, avj olmoq|A small argument can escalate quickly.
+ceasefire|o't ochishni to'xtatish|The ceasefire lasted only a day.
+diplomatic|diplomatik|They found a diplomatic solution.
+surveillance|kuzatuv|The building is under surveillance.
+threat|tahdid|Fire is a constant threat here.
+deterrent|tiyib turuvchi vosita|A dog is a good deterrent to thieves.
+imminent|yaqin qolgan (xavf)|A storm is imminent.
+catastrophe|halokat, ofat|The flood was a catastrophe for farmers.
+casualty|qurbon, jabrlangan|There was only one casualty in the crash.
+siege|qamal|The siege of the city lasted a year.
+invade|bostirib kirmoq|They planned to invade the island.
+surrender|taslim bo'lmoq (urushda)|The army refused to surrender.
+superpower|qudratli davlat|The country became a superpower.
+
+# 3 | Vaqtni o'zgartirish | Changing the time
+@G Noreal o'tgan zamon va subjunctive
+It's (high) time + ega + Past: allaqachon qilish kerak edi. It's time we left. It's high time you grew up.
+
+would rather, would sooner + boshqa ega + Past: I'd rather you came tomorrow. O'tmish haqida: I'd rather you hadn't told him.
+
+wish/if only + would: boshqaning odatidan norozilik. I wish you would stop shouting! (o'zi haqida emas: I wish I could…)
+
+as if, as though + Past / Past Perfect: She looked as if she had seen a ghost.
+
+Subjunctive (rasmiy): suggest, recommend, insist, demand, propose, request, essential, vital, important dan keyin that + ega + fe'lning asl shakli. Hamma shaxsda bir xil:
+I suggest that he see a doctor. It is vital that she be told.
+Inkor: They demanded that he not speak.
+Britaniya og'zaki nutqida should ham ishlatiladi: that he should see.
+
+Turg'un iboralar: if need be, be that as it may, God save the King.
+--
+It's (high) time + subject + past: it should have happened already. It's time we left. It's high time you grew up.
+
+would rather, would sooner + another subject + past: I'd rather you came tomorrow. About the past: I'd rather you hadn't told him.
+
+wish/if only + would: we dislike someone's habit. I wish you would stop shouting! (about yourself: I wish I could…)
+
+as if, as though + past / past perfect: She looked as if she had seen a ghost.
+
+Subjunctive (formal): after suggest, recommend, insist, demand, propose, request, essential, vital, important use that + subject + basic verb, the same for every person:
+I suggest that he see a doctor. It is vital that she be told.
+Negative: They demanded that he not speak.
+In spoken British English should is also used: that he should see.
+
+Fixed phrases: if need be, be that as it may, God save the King.
+--
+? It's high time you ___ looking for a job. | started | start | have started ~ it's high time + past
+? The doctor recommended that she ___ in bed. | stay | stays | stayed to ~ recommend that + basic verb
+? I'd rather you ___ smoke in the car. | didn't | don't | not ~ would rather + you + past
+? It is essential that every form ___ signed. | be | is being | been ~ essential that + be
+? I wish the neighbours ___ make so much noise at night. | wouldn't | won't | don't ~ annoying habit → wish + wouldn't
+? He walked past as though he ___ us. | hadn't seen | hasn't seen | didn't saw ~ earlier, not true → hadn't seen
+? They insisted that he ___ his name to the list. | add | adds | adding ~ insist that + basic verb
+? We'll stay all night if need ___. | be | is | being ~ fixed phrase: if need be
+= I'd rather you ___ told him last night. Now he's upset. (had not) | hadn't / had not
+= The lawyer demanded that the letter ___ destroyed immediately. (be) | be
+@R An hour that nobody wanted | 20
+A Twice a year, in around seventy countries, people walk round their homes changing the clocks. Most have a vague idea that this was invented for farmers. It was not. Farmers have been among its fiercest opponents, since cows are indifferent to government decisions and the grass is still wet at the new, earlier hour.
+
+B The first serious proposals came from people who wanted more evening light for their hobbies. In 1895 George Hudson, a New Zealand post office worker who collected insects, suggested that the clocks be moved by two hours in summer. Ten years later, the English builder William Willett, riding his horse on a bright summer morning, was struck by how many blinds were still down. He was also a keen golfer who hated finishing his game in the dark. He spent the rest of his life campaigning for the idea, and died in 1915 without seeing it adopted.
+
+C It was war that succeeded where Willett had failed. In April 1916 Germany moved its clocks forward in order to save coal, and Britain followed within weeks. The measure was dropped, reintroduced, extended and dropped again in country after country, often in confusion. In the America of the early 1960s, a passenger on a thirty-five-mile bus ride from Ohio to West Virginia could, in theory, have had to change his watch seven times.
+
+D Does it save energy? In an age of coal and light bulbs, perhaps it did. Today lighting is a small part of what we use, and longer evenings encourage people to drive and to switch on the air conditioning. When the American state of Indiana adopted the system throughout its territory in 2006, researchers were able to compare bills before and after: the consumption of electricity in homes had risen slightly.
+
+E The effects on health are clearer. In the days after the clocks go forward, when everyone loses an hour, studies in several countries have found a small rise in heart attacks and road accidents. In autumn, when the hour is given back, the pattern largely disappears.
+
+F In 2018 the European Commission asked citizens for their opinion, and 84 per cent of the 4.6 million people who replied wanted the changes to end. The following year the European Parliament voted that they be abolished by 2021. It never happened. Once the governments sat down to decide whether to keep summer time or winter time for good, they discovered that nobody could agree. It is high time the question were settled, everyone says, and every March the clocks go forward again.
+--
+? What does paragraph A say about farmers? | They have opposed the idea. | They invented the idea. | They don't own clocks. ~ among its fiercest opponents
+? What did Hudson and Willett have in common? | Each wanted more light for a free-time activity. | Both were builders. | Both saw their idea adopted. ~ more evening light for their hobbies
+? Why did Germany change its clocks in 1916? | To save fuel | To please farmers | To help its soldiers sleep ~ in order to save coal
+? What did the research in Indiana find? | Homes used a little more electricity. | Homes used far less electricity. | People drove less. ~ the consumption of electricity in homes had risen slightly
+? Why hasn't the European Union ended the changes? | Countries disagree about which time to keep. | Citizens voted against it. | The Parliament refused. ~ nobody could agree
+? Which paragraph gives an example of extreme confusion? | C | B | E | F ~ change his watch seven times
+T Willett lived to see his idea introduced in Britain. | False ~ died in 1915 without seeing it adopted
+T Heart attacks rise by the same amount in autumn. | False ~ the pattern largely disappears
+T Most of the replies to the European survey came from Germany. | Not Given
+= Hudson collected ___ in his free time. | insects ~ who collected insects
+@L Discussion: Should school start later? | 9
+alice: We've got two guests this evening: Dr Tom Reyes, who studies sleep, and Karen Blunt, the head teacher of a large secondary school. Dr Reyes, you'd like schools to open later. Why?
+daniel: Because of biology. In small children the body clock runs early. At around twelve or thirteen it shifts, by about two hours. A teenager who is asked to get up at half past six feels roughly the way you or I would feel at half past four. It's high time we stopped calling that laziness.
+alice: Karen, does that match your experience?
+emma: It does. My first lesson with fifteen-year-olds is like talking to a photograph. But I'd rather we didn't pretend there's an easy solution. I looked at this three years ago.
+alice: And what did you find?
+emma: Buses, for a start. Ours also serve two primary schools, so if we moved, they'd have to move. Then there are parents who start work at eight. And sport. In December it's dark by four.
+daniel: All true. But let me mention one district in Minnesota. They moved the start from twenty past seven to half past eight back in the nineties. People made exactly the same objections. A year later, more than ninety per cent of parents wanted to keep the change.
+emma: And did the marks improve?
+daniel: Slightly. That's not the result I'd emphasise. Attendance improved, fewer students fell asleep in class, and there were fewer reports of depression.
+emma: Couldn't they simply go to bed earlier?
+daniel: You can put a teenager to bed at nine. You can't make the brain follow.
+alice: Karen, are you persuaded?
+emma: I'm halfway there. What I'd propose is that we try it with the oldest students, whose first lesson could be a study hour that they do at home. That wouldn't cost us a single bus.
+daniel: I'd be delighted to measure the results.
+--
+? What happens to the body clock at about twelve or thirteen? | It moves later. | It moves earlier. | It stops working. ~ it shifts, by about two hours
+? What does Karen say about her first lesson? | The students hardly react. | The students are noisy. | The students are often absent. ~ like talking to a photograph
+? Which problem does Karen mention first? | Buses | Working parents | Sport ~ Buses, for a start
+? Which result does Dr Reyes consider less important? | Better marks | Better attendance | Less depression ~ That's not the result I'd emphasise
+? What does Karen finally suggest? | A trial with the oldest students | A later start for everyone | An earlier bedtime ~ we try it with the oldest students
+= The school in Minnesota moved its start to half past ___. | eight / 8 ~ to half past eight
+= After a year, more than ___ per cent of parents wanted to keep the change. | ninety / 90 ~ more than ninety per cent of parents
+= In December it is dark by ___. | four / 4 ~ In December it's dark by four
+@W Task 2: Flexible hours | 250 | 40
+Write about the following topic:
+
+It is high time employers allowed all their staff to choose their own working hours.
+
+To what extent do you agree or disagree?
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+--
+The idea that everybody should work from nine to five belongs to the age of the factory, when machines had to be started and stopped at the same moment. For many of today's jobs this rule makes little sense, and I largely agree that employees should have more control over their time. However, the word “all” in the statement goes too far.
+
+The case for flexibility is strong. People differ biologically: some think clearly at six in the morning, others late at night. Were they free to choose, both groups would do better work. Flexible hours would also spread traffic more evenly across the day and make life easier for parents. A cousin of mine, who designs websites, starts at ten so that she can take her son to school. Her employer has lost nothing, and she has turned down two better-paid offers in order to keep this arrangement.
+
+Yet there are jobs in which the hour is part of the service. A surgeon cannot decide to come in after lunch, and a bakery that opens whenever the baker wakes up will soon have no customers. Even in offices, a team that never meets may work hard in different directions.
+
+What I would suggest, therefore, is that employers be required to explain, not to obey. If an employee asks for different hours, the answer should be yes unless there is a good reason, and that reason should be given in writing. Teams could agree on two or three common hours a day and leave the rest open.
+
+In short, it is indeed time that rigid hours disappeared wherever they serve no purpose, but not everywhere.
+@S Part 3: Time and work | 55
+? How has people's attitude to time changed in the last fifty years?
+? Would you rather have more money or more free time? Why?
+? Why do some people always arrive late?
+? Should shops be open twenty-four hours a day?
+? Do people in your country have a good balance between work and private life?
+@U Vaqt va tartib | Time and order
+punctual|vaqtida keladigan|She is always punctual.
+interval|oraliq, tanaffus|The trains run at regular intervals; each interval is ten minutes.
+duration|davomiylik|The duration of the course is six weeks.
+simultaneously|bir vaqtda|Two alarms rang simultaneously.
+preceding|oldingi|See the preceding page.
+forthcoming|yaqinda bo'ladigan|She spoke about her forthcoming book.
+obligation|majburiyat|You are under no obligation to buy.
+mandatory|majburiy|Helmets are mandatory on this site.
+optional|ixtiyoriy|The last question is optional.
+rigid|qat'iy, egilmas|The rules are too rigid.
+flexibility|moslashuvchanlik|The job offers great flexibility.
+extend|uzaytirmoq|Can you extend my visa?
+postpone|keyinga surmoq|They had to postpone the wedding.
+hasten|tezlashtirmoq|The scandal helped to hasten his fall.
+abrupt|to'satdan, keskin|The bus came to an abrupt stop.
+perpetual|abadiy, uzluksiz|They live in perpetual fear.
+intermittent|uzuq-yuluq|There will be intermittent rain.
+obsolete|eskirgan (iste'moldan chiqqan)|The machine is now obsolete.
+interim|vaqtinchalik (oraliqdagi)|She was appointed interim director.
+belated|kechikkan|Please accept my belated birthday wishes.
+@U Bahs va taklif | Proposing and opposing
+propose|taklif qilmoq (rasmiy)|I propose that we take a vote.
+proposal|taklif|The proposal was accepted.
+adopt|qabul qilmoq; asrab olmoq|The council decided to adopt the plan.
+fierce|shiddatli|There was fierce competition for the job.
+indifferent|befarq|He is indifferent to fashion.
+objection|e'tiroz|Does anyone have an objection?
+consensus|yakdil fikr|We finally reached a consensus.
+settle|hal qilmoq; joylashmoq|They want to settle the matter quickly.
+vague|noaniq, mavhum|His answer was vague.
+arbitrary|o'zboshimcha, asossiz|The choice seemed arbitrary.
+drawback|kamchilik|The main drawback is the price.
+merit|afzal jihat, fazilat|Each plan has its own merit.
+downside|salbiy tomoni|The downside of the job is the travelling.
+in the long run|uzoq muddatda|It will be cheaper in the long run.
+contend|da'vo qilmoq; kurashmoq|Some experts contend that the climate has always changed.
+stance|pozitsiya (fikriy)|What is your stance on nuclear power?
+dissent|norozilik, boshqacha fikr|The plan passed without dissent.
+oblige|majbur qilmoq|The law does oblige companies to publish the data.
+exempt|ozod qilingan (majburiyatdan)|Children are exempt from the fee.
+abide by|amal qilmoq (qoidaga)|You must abide by the rules.
+
+# 4 | Mayda gaplar | Small talk
+@G Tushirib qoldirish va almashtirish (Ellipsis, Substitution)
+Takrordan qochish ravon nutq belgisidir.
+
+Yordamchi fe'l bilan: She said she would call, but she didn't. I haven't seen it, but Tom has.
+to ning o'zi: You can stay if you want to. I'd love to!
+
+so / not: Is he coming? I think so. I hope not. I'm afraid so. If not, …
+“I don't think so” (I think not juda rasmiy).
+
+So do I, Neither/Nor do I: I love jazz. So do I. I can't swim. Neither can I.
+
+one, ones: I prefer the red one. that, those (rasmiy): The climate here is milder than that of Moscow.
+
+do so (rasmiy): He was asked to leave and did so at once.
+
+Same yoki the same: I'll have the same.
+
+Og'zaki nutqda bosh so'zlar tushadi: (Have you) Got a minute? (It) Doesn't matter.
+--
+Avoiding repetition is a sign of fluent English.
+
+With an auxiliary: She said she would call, but she didn't. I haven't seen it, but Tom has.
+With to alone: You can stay if you want to. I'd love to!
+
+so / not: Is he coming? I think so. I hope not. I'm afraid so. If not, …
+We say “I don't think so” (I think not is very formal).
+
+So do I, Neither/Nor do I: I love jazz. So do I. I can't swim. Neither can I.
+
+one, ones: I prefer the red one. that, those (formal): The climate here is milder than that of Moscow.
+
+do so (formal): He was asked to leave and did so at once.
+
+In speech the first words often disappear: (Have you) Got a minute? (It) Doesn't matter.
+--
+? “I've never been to China.” “___ have I.” | Neither | So | Either ~ negative → neither have I
+? “Will it rain?” “I hope ___.” | not | no | don't ~ I hope not
+? She asked me to sing, but I didn't want ___. | to | it | so ~ want to (sing)
+? The population of Tokyo is larger than ___ of London. | that | this | the one it ~ the population of London → that of London
+? He promised to help and he ___. | did | does so did | has been ~ promised → he did (help)
+? “Are they still open?” “I ___.” | don't think so | think not so | so don't think ~ I don't think so
+? Passengers who wish to leave may ___ so now. | do | make | be ~ do so = leave
+? “I'm exhausted.” “___ am I.” | So | Neither | Such ~ positive → so am I
+= “Which shoes do you want?” “The black ___.” | ones
+= I haven't finished the report, but Lola ___. She sent it an hour ago. (auxiliary) | has
+@R The conversation about nothing | 20
+A “Cold, isn't it?” says a stranger at a bus stop. “It is,” you reply. “They say there'll be snow.” “Do they?” “So I heard.” No information has been exchanged. Both of you could see that it was cold. And yet, had you said nothing, the stranger would have felt that something unpleasant had happened.
+
+B In 1923 the anthropologist Bronisław Malinowski gave this kind of talk a name: phatic communion. Having lived among the islanders of the western Pacific, he had noticed that much of what people say everywhere is not intended to carry thoughts at all. It serves to establish a bond, much as monkeys do when they clean each other's fur. A greeting is not a question about health, as anybody who answers “How are you?” with a medical report soon discovers.
+
+C Beneath the emptiness there is remarkable precision. Researchers who measured conversations in ten languages, from Danish to a language spoken in Papua New Guinea, found that the average gap between one speaker and the next is about a fifth of a second. Since it takes at least half a second to prepare even a single word, we must be planning our reply while the other person is still talking, and predicting the moment at which they will stop. A delay of a full second is already felt as trouble: ask a friend for a loan, and a pause tells you the answer before the words do.
+
+D How much silence is tolerated varies nevertheless. In Finland a pause may be a sign that one is thinking, and the person who fills it may seem shallow. In much of southern Europe and Latin America, where speakers overlap cheerfully, the same pause suggests boredom. Neither is wrong, but when the two meet, one leaves convinced that the other is cold, and the other that he was never allowed to finish.
+
+E Many people claim to hate small talk and wish we could get to the point. A few experiments give them some support: strangers who were asked to discuss deeper questions, such as what they were most grateful for, enjoyed it more than they had predicted, and so did their partners. What the experiments also show, however, is that people rarely start there. The weather is the door. One does not stand in the doorway for ever, but nor does one usually enter through the window.
+
+F As for the stranger at the bus stop, he was not asking about the temperature. He was asking whether you were friendly, and you said yes.
+--
+? What is the main purpose of the dialogue in paragraph A? | To show talk that carries no information | To describe the weather | To show a misunderstanding ~ No information has been exchanged
+? What did Malinowski notice? | Much talk is about building relationships. | Islanders rarely speak. | Monkeys can communicate ideas. ~ It serves to establish a bond
+? What must listeners do while the other person is speaking? | Prepare their answer | Keep completely silent | Repeat the words in their heads ~ we must be planning our reply
+? What can a one-second pause mean after a request? | A refusal | Agreement | Boredom ~ a pause tells you the answer before the words do
+? What does the writer mean by “The weather is the door”? | Small talk leads to deeper conversation. | People like to talk outside. | Bad weather stops conversation. ~ people rarely start there
+? Which paragraph discusses cultural differences? | D | B | C | E ~ How much silence is tolerated varies
+T The gap between speakers was measured in ten languages. | True ~ measured conversations in ten languages
+T People in the experiments regretted discussing deep questions. | False ~ enjoyed it more than they had predicted
+T Finnish people talk less than any other nation. | Not Given
+= It takes at least ___ a second to prepare a word. | half ~ it takes at least half a second
+@L Talk: How to interview strangers | 9
+george: Thank you for inviting me. I've been recording ordinary people for the radio for thirty-one years, and I've been asked to tell you how to get strangers to talk. Most young reporters think it's about asking clever questions. It isn't. I used to think so too.
+george: Let me start with a mistake. In my first year I interviewed an old shepherd in Wales. I'd prepared twenty questions, and I got through all of them, and he answered every single one, politely, with a yes or a no. When I'd packed up my equipment, he said, “Well, that's better. Now, would you like to hear about the winter I lost my brother?” And I had to stand there without a microphone.
+george: So, lesson one: put the paper away. If you've got a list, you're waiting for your turn, and people can tell. I now take three words, written on my hand.
+george: Lesson two: ask about things, not feelings. If I say, “How did you feel when the factory closed?”, people say, “Sad.” Well, of course they do. But if I say, “What did you do with your keys?”, they tell me the whole story, and the feelings come along by themselves.
+george: Lesson three is the hardest. When they stop, don't speak. Count to four. The first answer is the one they've given before. What comes after the silence is the one they haven't.
+george: Someone asked me earlier whether it's fair to use silence like that. It's a good question. I always play people the recording before it's broadcast, and if they want something taken out, I take it out. In thirty-one years only nine have asked me to do so.
+george: And one practical thing. Record the room itself for a minute, with nobody talking. Every room has its own silence, and without it you can't edit anything. My wife says it's the part of my work she likes best.
+--
+? What mistake did the speaker make in his first year? | He followed his list of questions too closely. | He forgot his microphone. | He talked about himself. ~ I got through all of them
+? Why does he avoid using a list? | It stops him from really listening. | It is difficult to read. | It makes people laugh. ~ If you've got a list, you're waiting for your turn
+? Why does he ask about keys? | Questions about objects lead to stories. | He collects keys. | People like simple questions. ~ they tell me the whole story
+? What does he do when somebody stops speaking? | He waits. | He asks the next question. | He turns off the recorder. ~ Count to four
+? What does he do before a recording is broadcast? | He lets the person hear it. | He sends it to his wife. | He writes it down. ~ I always play people the recording
+= He writes ___ words on his hand. | three / 3 ~ I now take three words
+= Only ___ people have asked him to remove something. | nine / 9 ~ only nine have asked me to do so
+= He always records a minute of ___ in the room. | silence ~ Every room has its own silence
+@W Task 1: How people keep in touch | 160 | 20
+The table below shows how often people of different ages in one country used four ways of keeping in touch with friends in 2024.
+
+Table: Ways of keeping in touch at least once a week (% of each age group)
+| | 16–24 | 25–44 | 45–64 | 65+ |
+| Text messages | 97 | 94 | 81 | 46 |
+| Voice calls | 38 | 52 | 71 | 88 |
+| Video calls | 61 | 47 | 29 | 33 |
+| Meeting in person | 72 | 49 | 51 | 66 |
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 160 words.
+--
+The table gives information about how people in four age groups kept in touch with their friends at least once a week in 2024.
+
+Overall, messages were the preferred method of everyone under 65, whereas older people relied mainly on voice calls. Meeting in person was most common among the youngest and the oldest.
+
+Text messages were used by almost all of those aged 16 to 24, at 97 per cent, and the figure for the next group was nearly as high. It then fell to 81 per cent among those aged 45 to 64 and to less than half among people over 65. Voice calls show the opposite pattern: the proportion rose steadily with age, from 38 per cent of the youngest to 88 per cent of the oldest.
+
+Video calls were twice as popular with young people as with those aged 45 to 64, at 61 and 29 per cent respectively, but there was a slight increase, to 33 per cent, in the oldest group. As for seeing friends face to face, 72 per cent of the youngest and 66 per cent of the oldest did so weekly, compared with only about half of those in between.
+@S Part 2: A conversation you remember | 120 | 60
+Describe a conversation with a stranger that you still remember.
+
+You should say:
+• where and when it took place
+• how the conversation started
+• what you talked about
+
+and explain why you still remember it.
+? Tell me about a conversation with a stranger. Speak for two minutes.
+? Why do some people find it hard to talk to strangers?
+? Is small talk important in your culture? What do people usually talk about?
+@U Muloqot va munosabat | Talk and connection
+bond|rishta, aloqa|There is a strong bond between the twins.
+rapport|o'zaro tushunish|She has a good rapport with her students.
+chat|gurunglashmoq|We had a chat about old times.
+small talk|yengil suhbat|I'm not good at small talk.
+eloquent|so'zamol, notiq|He made an eloquent speech.
+articulate|fikrini aniq aytadigan|She is an articulate young woman.
+blunt|to'g'ridan-to'g'ri (dag'al); o'tmas|He was blunt and told me I was wrong.
+tactful|odob bilan gapiradigan|Try to be more tactful next time.
+sarcastic|kinoyali|I hate his sarcastic comments.
+witty|hozirjavob|She gave a witty reply.
+sincere|samimiy|Please accept my sincere thanks.
+pause|to'xtalish, pauza|After a short pause, he went on.
+overlap|ustma-ust tushmoq|The two courses overlap in May.
+superficial|yuzaki|They had only a superficial conversation.
+confide in|sirini aytmoq|She needs a friend to confide in.
+eavesdrop|yashirincha quloq solmoq|It is rude to eavesdrop on people.
+converse|suhbat qurmoq (rasmiy)|They can converse in three languages.
+stutter|duduqlanmoq|He used to stutter as a child.
+fluency|ravonlik|Fluency comes with practice.
+get to the point|asosiy gapga o'tmoq|Please get to the point.
+@U Xulq va jamiyat | Behaviour and society
+etiquette|etiket, odob qoidalari|He knows nothing about table etiquette.
+norm|me'yor|Big families were the norm then.
+conform|umumiy qoidaga moslashmoq|She refused to conform.
+peer|tengdosh|Teenagers care about what a peer thinks.
+stereotype|stereotip|It is only a stereotype.
+taboo|taqiqlangan mavzu|Death is a taboo subject for many.
+inclusive|hammani qamrab oluvchi|The school is proud to be inclusive.
+exclude|chetda qoldirmoq|Don't exclude him from the game.
+outsider|begona|I felt like an outsider at the party.
+newcomer|yangi kelgan odam|A newcomer needs time to settle in.
+gratitude|minnatdorlik|He expressed his gratitude in a letter.
+empathy|hamdardlik|A good nurse needs empathy.
+compassion|rahm-shafqat|She treated the prisoners with compassion.
+solitude|yolg'izlik (yoqimli)|He enjoys the solitude of the mountains.
+hospitable|mehmondo'st|The villagers were very hospitable.
+courteous|xushmuomala|The staff were courteous and quick.
+arrogant|takabbur|He is too arrogant to apologise.
+humble|kamtar|She stayed humble in spite of her fame.
+stubborn|qaysar|My grandfather is as stubborn as a donkey.
+reserved|ichimdagini top, vazmin|He is rather reserved with strangers.
+
+# 5 | Asl nusxa nima? | What is the original?
+@G Murakkab majhul: need doing, get done, be made to
+need, require, want + -ing = majhul ma'no: The car needs washing (= needs to be washed).
+
+get + uchinchi shakl (og'zaki): He got fired. They got caught.
+get something done: I must get my watch repaired. have dan ko'ra harakat ko'proq seziladi.
+have something done (yoqimsiz voqea): She had her bag stolen.
+get sb to do, have sb do: I got him to help. I had him wait outside.
+
+make, see, hear majhulda to oladi: They made him pay → He was made to pay. She was seen to leave.
+let majhulda ishlatilmaydi → be allowed to.
+
+-ing va to ning majhuli: I hate being interrupted. She wants to be promoted.
+Having been warned, he was careful.
+
+Qo'sh to'ldiruvchi: They gave her a prize → She was given a prize / A prize was given to her.
+--
+need, require, want + -ing = a passive meaning: The car needs washing (= needs to be washed).
+
+get + third form (spoken): He got fired. They got caught.
+get something done: I must get my watch repaired. It suggests more effort than have.
+have something done (a bad experience): She had her bag stolen.
+get sb to do, have sb do: I got him to help. I had him wait outside.
+
+make, see and hear take to in the passive: They made him pay → He was made to pay. She was seen to leave.
+let is not used in the passive → be allowed to.
+
+Passive -ing and to: I hate being interrupted. She wants to be promoted.
+Having been warned, he was careful.
+
+Two objects: They gave her a prize → She was given a prize / A prize was given to her.
+--
+? These windows need ___. | cleaning | to clean | cleaned ~ need + ing = need to be cleaned
+? He was made ___ for the damage. | to pay | pay | paying ~ be made + to
+? I can't stand ___ what to do. | being told | telling | to tell ~ passive + ing
+? I finally got my brother ___ his room. | to tidy | tidy | tidied ~ get sb + to do
+? We ___ our car broken into last night. | had | were | made ~ have sth done (bad experience)
+? She was ___ a medal by the king. | given | giving | gave ~ she was given
+? ___ been told twice, he still forgot. | Having | Being | Had ~ having been told
+? They weren't ___ to take photos inside. | allowed | let | permitted for ~ let → be allowed to
+= The thief was seen ___ the building at midnight. (enter) | to enter / entering
+= You should get your eyes ___ once a year. (test) | tested
+@R The temple that is always new | 20
+A Every twenty years, on two neighbouring plots of land in the Japanese city of Ise, an extraordinary thing happens. Carpenters complete an exact copy of the city's most sacred shrine, down to the last wooden joint. The holy objects are carried across at night, in darkness and silence. Then the old building is taken apart. The custom goes back some thirteen hundred years, and in 2013 the shrine was rebuilt for the sixty-second time.
+
+B How old, then, is the shrine at Ise? A European visitor may feel cheated to learn that none of the wood in front of him is older than his car. A Japanese visitor is more likely to say that it has stood there since the seventh century. The question is one the ancient Greeks already enjoyed. If every plank of a ship is replaced, one after another, is it still the same ship?
+
+C In Europe, conservation has been dominated since the nineteenth century by respect for material. What matters is that this very stone was touched by that very hand. A crack may be filled, but the filling should be recognisable, so that nobody is deceived. From this point of view a perfect copy, however beautiful, is worth next to nothing. When a famous painting turns out to be the work of a clever forger, its price collapses overnight, although not a single brushstroke has changed.
+
+D At Ise it is not the object that is preserved but the knowledge. Twenty years is roughly the time in which an apprentice becomes a master. A carpenter may take part in the work first as a beginner, then as an expert, and finally as an old man who supervises others. Were the shrine built of stone, it would probably still be standing, but nobody alive would know how to build it. As it is, a chain of hands connects the present to the first carpenters without a break.
+
+E The contrast should not be exaggerated. Europe has its living crafts too: at Cologne Cathedral a permanent workshop of about a hundred people has been replacing worn stones for generations, and locals say that the world will end on the day the work is finished. Japan, for its part, possesses wooden buildings well over a thousand years old, which are protected with extreme care.
+
+F Still, Ise poses an awkward question to anyone who loves old things. When a language, a song or a recipe is handed down, we do not complain that the breath is new. Perhaps we should ask of a building, as well, not only how old it is, but whether anyone could make it again.
+--
+? What happens to the old shrine after a new one is completed? | It is taken down. | It becomes a museum. | It is moved to another city. ~ Then the old building is taken apart
+? What does the example of the Greek ship illustrate? | The problem of identity | The skill of builders | The age of the shrine ~ is it still the same ship
+? According to paragraph C, why should a repair be visible? | So that people are not misled | So that it is cheaper | So that it looks more modern ~ so that nobody is deceived
+? Why is twenty years a suitable period? | It allows skills to be passed on. | The wood lasts exactly that long. | It is a holy number. ~ the time in which an apprentice becomes a master
+? Which paragraph warns against making the difference between cultures too simple? | E | B | C | D ~ The contrast should not be exaggerated
+? What is the writer's final point? | The ability to make something matters as well as its age. | Old buildings should be replaced. | Copies are always better. ~ whether anyone could make it again
+T The holy objects are moved during a public festival in daylight. | False ~ carried across at night, in darkness and silence
+T All old wooden buildings in Japan are rebuilt every twenty years. | False ~ possesses wooden buildings well over a thousand years old
+T Foreign visitors may enter the shrine at Ise. | Not Given
+= In 2013 the shrine was rebuilt for the ___ time. | sixty-second / 62nd ~ for the sixty-second time
+@L Interview: The violin repairer | 9
+isabella: I'm in the workshop of Anton Weiss, who repairs violins, some of them three hundred years old. Anton, what's on the table?
+lewis: This one was made in Cremona in about 1720. It belongs to a player in Vienna, who had it dropped by an airline.
+isabella: Oh no! Can it be saved?
+lewis: Oh yes. The top needs opening, and there are two cracks to be glued. It'll take me about four months.
+isabella: What kind of glue do you use?
+lewis: The same as they did then. It's made from animal skin. People ask me why I don't use something stronger. But that's exactly the point. The glue has to be weaker than the wood. If the violin gets knocked, the joint opens, and I can close it again. With modern glue, the wood itself would break.
+isabella: That's rather beautiful. How much of a violin like this is original?
+lewis: Less than the owners like to hear. The neck was almost certainly replaced around 1800, when music got louder and players needed longer strings. The strings, the bridge, the pegs, they get changed all the time. The body and the scroll are his.
+isabella: And does it matter?
+lewis: To the price, enormously. To the sound? There was a famous test in a hotel room in Indianapolis. Twenty-one professional violinists wore dark glasses and played old and new instruments. Most of them preferred a new one, and they couldn't tell which was which.
+isabella: Were you shocked?
+lewis: I was relieved, because I make new ones as well! But I'll tell you something. When a player believes that he's holding a great instrument, he plays differently. So the name does change the sound, only not through the wood.
+isabella: Do you ever sign your repairs?
+lewis: Always, inside, in pencil, where only the next repairer will see it. I've found notes from 1840. One of them says, “Cold today. Bad wood.” I felt as if he were standing next to me.
+--
+? How was the violin damaged? | An airline dropped it. | The player sat on it. | It was in a fire. ~ who had it dropped by an airline
+? Why does Anton use traditional glue? | It protects the wood by giving way first. | It is cheaper. | It improves the sound. ~ The glue has to be weaker than the wood
+? Why were necks replaced around 1800? | Longer strings were needed. | The old wood was rotten. | Fashion had changed. ~ players needed longer strings
+? What did the test in Indianapolis show? | Experts couldn't identify the old instruments. | Old violins sound better. | New violins are easier to break. ~ they couldn't tell which was which
+? What does Anton say about famous names? | They influence the way musicians play. | They have no effect at all. | They are often false. ~ When a player believes that he's holding a great instrument
+= The repair will take about ___ months. | four / 4 ~ about four months
+= Anton signs his repairs in ___. | pencil ~ inside, in pencil
+= One old note said: “Cold today. Bad ___.” | wood ~ Bad wood
+@W Task 2: Old buildings | 250 | 40
+Write about the following topic:
+
+Cities spend large amounts of money on preserving old buildings. Some people think that this money should be spent on new housing instead.
+
+Discuss both views and give your own opinion.
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+--
+In a city where young families cannot find a flat, repairing the roof of a four-hundred-year-old palace may look like an insult. Yet a place that destroys its past to solve the problems of the present may regret it soon afterwards. I believe that the two aims are less opposed than they appear.
+
+The argument for housing is a moral one. People need somewhere to live before they need something to admire. Restoration is slow and requires rare skills, so a sum that saves one old theatre might provide homes for a hundred families. It is also true that not everything old is valuable; some buildings are being preserved simply because nobody dared to say that they were ugly when they were new.
+
+On the other hand, what has been pulled down cannot be put back. Old quarters give a city its character, and in many cases they also pay for themselves. In Bukhara, for instance, former merchants' houses have been turned into small hotels, and the visitors they attract support bakers, drivers and craftsmen. Preserving such buildings keeps skills alive as well as walls.
+
+More importantly, the choice is often a false one. Many historic buildings stand empty and could be made to serve as housing. Converting an old silk factory into flats provides homes and preserves the street at the same time, and it usually needs less new material than building from nothing.
+
+In conclusion, I would give priority to housing wherever a building has little historical worth. But the first question should always be whether the old building itself could be lived in. Quite often the answer is yes.
+@S Part 3: Old and new | 55
+? Why do people pay so much for original works of art?
+? Should a badly damaged historic building be rebuilt exactly as it was?
+? What traditional crafts are disappearing in your country?
+? Is a perfect copy of a painting as valuable as the original?
+? What objects from today will be in museums in two hundred years?
+@U Hunarmandchilik | Craft and conservation
+craft|hunar|Carpet-making is a dying craft.
+craftsman|hunarmand|The craftsman worked without plans.
+carpenter|duradgor|The carpenter made us a table.
+apprentice|shogird|He worked as an apprentice for five years.
+supervise|nazorat qilmoq|An engineer must supervise the work.
+restoration|ta'mirlab tiklash|The restoration of the palace took years.
+authentic|asl, haqiqiy|We ate in an authentic Uzbek teahouse.
+replica|aniq nusxa|It is a replica of the king's crown.
+forgery|qalbaki narsa|The painting was a forgery.
+crack|yoriq, darz|There is a crack in the wall.
+glue|yelim|Fix it with a little glue.
+joint|bo'g'im; birikma|The wooden joint was perfect.
+carve|o'ymoq|He can carve animals out of wood.
+varnish|lok|The varnish protects the wood.
+intricate|murakkab va nozik|The door has an intricate pattern.
+exquisite|nihoyatda nafis|She wore an exquisite silk dress.
+sacred|muqaddas|This is a sacred place.
+worn|eskirgan, yeyilgan|The steps are worn and slippery.
+decay|chirimoq|Sugar makes teeth decay.
+hand down|avloddan avlodga o'tkazmoq|They hand down the recipe to their daughters.
+@U Qiymat va mulohaza | Value and judgement
+identity|o'zlik, shaxs|The language is part of their identity.
+essence|mohiyat|Trust is the essence of friendship.
+intrinsic|ichki, o'ziga xos|Gold has little intrinsic use.
+priceless|bebaho|These letters are priceless.
+worthless|qadrsiz|The old coins turned out to be worthless.
+deceive|aldamoq|He tried to deceive his parents.
+deceptive|aldamchi|Appearances can be deceptive.
+reputation|obro'|The school has a good reputation.
+prestige|nufuz|The job brings prestige but little money.
+prestigious|nufuzli|She won a prestigious award.
+dominate|hukmron bo'lmoq|One company tries to dominate the market.
+integrity|halollik; yaxlitlik|Nobody doubts her integrity.
+awkward|noqulay|There was an awkward silence.
+contradict|zid gapirmoq|Don't contradict your grandmother.
+contradiction|ziddiyat|There is a contradiction in your story.
+paradox|paradoks|It is a paradox that we save time and never have any.
+subjective|subyektiv|Beauty is subjective.
+aesthetic|estetik|The bridge has aesthetic value, too.
+unprecedented|misli ko'rilmagan|The flood was unprecedented.
+invaluable|bebaho (yordam)|Your advice was invaluable.
+
+# 6 | Xavfni o'qish | Reading risk
+@G Ehtiyotkor til (Hedging) va modal iboralar
+Akademik yozuvda qat'iy hukmdan qochiladi.
+
+Modal: may, might, could. It may be that…
+Fe'llar: seem, appear, tend, suggest, indicate. The results appear to support this view.
+Ravishlar: presumably, arguably, possibly, to some extent, by and large.
+Iboralar: There is some evidence that… It is by no means certain that… It would seem that…
+
+Modal iboralar:
+may well: ehtimoli katta. He may well be right.
+might as well: boshqa ilojiga arziydigan ish yo'q. We might as well go home.
+can't help + -ing: o'zini tutolmaslik. I couldn't help laughing.
+be bound to, be liable to (yomon narsaga moyil): Pipes are liable to freeze.
+cannot + too: You can't be too careful (qancha ehtiyot bo'lsang, shuncha yaxshi).
+
+Haddan ortiq ehtiyotkorlik ham yomon: “It might perhaps possibly seem” kulgili.
+--
+Academic writers avoid claims that are too strong.
+
+Modals: may, might, could. It may be that…
+Verbs: seem, appear, tend, suggest, indicate. The results appear to support this view.
+Adverbs: presumably, arguably, possibly, to some extent, by and large.
+Phrases: There is some evidence that… It is by no means certain that… It would seem that…
+
+Modal expressions:
+may well: quite likely. He may well be right.
+might as well: there is nothing better to do. We might as well go home.
+can't help + -ing: be unable to stop yourself. I couldn't help laughing.
+be bound to; be liable to (something bad may happen): Pipes are liable to freeze.
+cannot + too: You can't be too careful (the more careful, the better).
+
+Too much caution is also bad: “It might perhaps possibly seem” sounds funny.
+--
+? The bus has gone. We ___ walk. | might as well | may well | can't help ~ no better option → might as well
+? She's worked so hard that she ___ win. | may well | might as well | is liable ~ quite likely → may well
+? I couldn't help ___ his letter. It was lying open. | reading | to read | read ~ can't help + ing
+? It is by no ___ certain that the treatment works. | means | way | chance ~ by no means = not at all
+? Old roofs are ___ to leak in heavy rain. | liable | likely that | able ~ something bad may happen → liable to
+? Which is the most careful claim? | Coffee may slightly reduce the risk. | Coffee prevents the disease. | Coffee always helps. ~ may + slightly
+? When you drive on ice, you can't be ___ careful. | too | enough | very ~ can't be too careful
+? The data ___ to support the theory, although the sample was small. | appear | prove | are ~ careful verb → appear to
+= There is ___ evidence that music helps patients, but it is limited. (a small amount: s…) | some
+= By and ___, the students were satisfied with the course. | large
+@R Twice as dangerous as what? | 20
+A “Eating processed meat raises the risk of bowel cancer by 18 per cent.” When a sentence like this appeared in newspapers around the world in 2015, many readers looked at their breakfast in horror. The figure was correct. It came from a serious report by the World Health Organization, and referred to people who ate fifty grams a day. What few articles added was the answer to a simple question: 18 per cent of what?
+
+B In a country such as Britain, about six people in every hundred can expect to develop this cancer at some time in their lives. Raise that by 18 per cent and you arrive at about seven. In other words, if a hundred people ate a couple of slices of bacon every day of their lives, there might be one additional case among them. The remaining ninety-three would be unaffected. This may well be a good reason to eat less bacon. It sounds rather different, however, from “18 per cent”.
+
+C Statisticians distinguish between relative risk, which compares two groups, and absolute risk, which tells you how likely something is in the first place. Both are true, but they do not have the same effect on us. A drug that reduces the danger of a heart attack “by half” is impressive. If it is then revealed that the danger falls from two in a thousand to one in a thousand, one may wonder whether the side effects are worth it. Unsurprisingly, companies tend to describe the benefits of their products in relative terms and the side effects in absolute ones.
+
+D Doctors are not immune to the confusion. The German psychologist Gerd Gigerenzer has spent decades asking medical professionals to interpret the results of screening tests. Given the figures as percentages, most of them wildly overestimate the likelihood that a patient with a positive result is actually ill. Given the same figures as natural numbers (“of every thousand women, ten have the disease…”), the majority get it right. The information is identical. It is the packaging that has improved.
+
+E Part of the trouble lies in ourselves. Dangers that are new, dramatic or beyond our control frighten us more than old and familiar ones. Sharks appear on front pages, although they kill fewer than a dozen people in a typical year; stairs, which kill many thousands, do not.
+
+F None of this is an argument for ignoring warnings. It is an argument for asking one more question. When you are told that something is twice as dangerous, find out what it is twice as dangerous as. Twice almost nothing is still almost nothing.
+--
+? What was missing from many of the newspaper articles in 2015? | The original level of risk | The source of the figure | The amount of meat ~ 18 per cent of what
+? How many extra cases would there be among a hundred people who ate bacon daily? | One | Eighteen | Seven ~ one additional case among them
+? How do companies usually describe side effects? | In absolute terms | In relative terms | Not at all ~ the side effects in absolute ones
+? What helped doctors interpret test results correctly? | Whole numbers instead of percentages | More time | Advice from a psychologist ~ Given the same figures as natural numbers
+? Why does the writer mention stairs? | They are more dangerous than they seem. | They are safer than sharks. | They are being redesigned. ~ stairs, which kill many thousands, do not
+? Which paragraph suggests that some people use the difference on purpose? | C | A | D | F ~ companies tend to describe the benefits of their products
+T The figure of 18 per cent was wrong. | False ~ The figure was correct
+T New dangers seem more frightening to us than familiar ones. | True ~ frighten us more than old and familiar ones
+T Gigerenzer trained as a doctor before he became a psychologist. | Not Given
+= The figure of 18 per cent referred to people who ate ___ grams a day. | fifty / 50 ~ people who ate fifty grams a day
+@L Lecture: Why we fear the wrong things | 9
+emma: Good morning. Let me begin with a tragic calculation. In the months after the attacks of September 2001, many Americans stopped flying and drove instead. It's easy to understand. But mile for mile, driving is far more dangerous than flying. When researchers later compared the figures, they estimated that around fifteen hundred additional people had died on the roads in the following year. Those people had been trying to avoid a risk.
+emma: So why do we get it wrong? I'd like to suggest three reasons. The first is memory. We judge how likely something is by how easily an example comes to mind. Psychologists call this the availability heuristic. Plane crashes are easy to recall because they're filmed. Nobody films a man who quietly fails to take his heart medicine.
+emma: The second is control. Most drivers, as you've probably heard, believe that they're better than average. That can't be true of all of them. When our own hands are on the wheel, the danger feels smaller, whether it is or not.
+emma: And the third is what I call the crowd in the headline. Fifty deaths in one place are a disaster. Fifty deaths in fifty places are not even news.
+emma: Now, I don't want you to conclude that ordinary people are stupid and experts are clever. When people say that they're more afraid of a nuclear accident than of coal, although coal has harmed far more people, they may be telling us something that isn't in the numbers. They didn't choose the risk, they can't see it, and it might affect their grandchildren. Those are reasonable things to care about. An expert who only counts bodies may well miss them.
+emma: So what should we do? By and large, more statistics don't help. Comparisons do. Don't tell me that the risk is one in eleven million. Tell me that it's about the same as driving to the airport. In fact, for your essay, I'd like you to choose one newspaper headline about danger and rewrite it in a way that is both honest and calm. Five hundred words, please, by the thirtieth.
+--
+? What happened after many Americans stopped flying? | More people died on the roads. | Plane tickets became cheaper. | Fewer people travelled. ~ additional people had died on the roads
+? Why are plane crashes easy to remember? | They are filmed. | They are frequent. | They are unusual. ~ because they're filmed
+? What do most drivers believe? | They drive better than average. | Driving is more dangerous than flying. | Planes should be banned. ~ they're better than average
+? What is the lecturer's opinion of ordinary people's fears? | They may contain good reasons. | They are always foolish. | They should be ignored. ~ Those are reasonable things to care about
+? What does she think helps most? | Comparisons | More numbers | Photographs ~ Comparisons do
+= Researchers estimated about ___ hundred additional deaths. | fifteen / 15 ~ around fifteen hundred additional people
+= The three reasons are memory, ___ and the crowd in the headline. | control ~ The second is control
+= Students have to rewrite a newspaper ___. | headline ~ choose one newspaper headline
+@W Task 1: What people fear and what happens | 160 | 20
+The table below shows the results of a survey in one country. People were asked which dangers worried them, and their answers are compared with the actual number of deaths per year.
+
+Table: Fears and facts
+| Danger | % of people who worry about it | Deaths per year |
+| Violent crime | 58 | 310 |
+| Plane crash | 37 | 2 |
+| Road accident | 34 | 1,850 |
+| Falling at home | 9 | 2,400 |
+| Heart disease | 28 | 61,000 |
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 160 words.
+--
+The table compares the proportion of people who worry about five dangers with the number of deaths that each of them actually causes per year.
+
+Overall, there appears to be little connection between fear and reality. The dangers that worry people most are responsible for relatively few deaths, whereas those that kill the largest numbers cause less concern.
+
+Violent crime is the most common fear, mentioned by 58 per cent of those questioned, although it accounts for only 310 deaths a year. The contrast is even more striking in the case of plane crashes: more than a third of people are afraid of them, yet they claim just two lives annually.
+
+By far the most frequent cause of death in the table is heart disease, with 61,000 cases, but only 28 per cent of people worry about it. Falls at home are the least feared danger, at 9 per cent, despite killing more people than road accidents, with 2,400 and 1,850 deaths respectively. Roads, however, worry almost four times as many people, at 34 per cent.
+@S Part 3: Risk and safety | 55
+? Are people today more afraid of danger than previous generations were?
+? Why do some people enjoy dangerous sports?
+? Should the state stop people from taking risks with their own lives?
+? How do the media influence what we are afraid of?
+? Are parents too protective of their children nowadays?
+@U Statistika va xavf | Statistics and risk
+probability|ehtimollik|The probability of rain is low.
+likelihood|ehtimol (darajasi)|There is little likelihood of success.
+statistical|statistik|It is only a statistical error.
+absolute|mutlaq|I have absolute trust in her.
+skew|(natijani) bir tomonga burmoq|One strange answer can skew the results.
+overestimate|ortiqcha baholamoq|Don't overestimate your strength.
+underestimate|yetarli baholamaslik|Never underestimate your opponent.
+margin|chegara; farq|He won by a narrow margin.
+variable|o'zgaruvchan omil|Temperature is an important variable.
+random|tasodifiy|The names were chosen in random order.
+systematic|tizimli|We need a systematic approach.
+infinite|cheksiz|She has infinite patience.
+finite|cheklangan|Oil is a finite resource.
+negligible|arzimas darajadagi|The difference is negligible.
+screening|tekshiruv (kasallikka)|Regular screening saves lives.
+immune|immunitetli; ta'sirlanmaydigan|Nobody is immune to criticism.
+additional|qo'shimcha|There is an additional charge.
+threefold|uch barobar|There was a threefold increase in sales.
+soar|keskin ko'tarilmoq|Prices began to soar.
+plummet|keskin tushib ketmoq|The temperature may plummet at night.
+@U Qo'rquv va himoya | Fear and protection
+horror|dahshat|She watched in horror.
+dread|qo'rqib kutmoq|I dread going to the dentist.
+apprehensive|xavotirda|He was apprehensive about the operation.
+wary|ehtiyotkor, hushyor|Be wary of strangers who offer money.
+cautious|ehtiyotkor|He is a cautious driver.
+reckless|bearmon, o'ylamasdan xavfga boradigan|It was reckless to swim there.
+vulnerable|zaif, himoyasiz|Old people are vulnerable to flu.
+exposure|ta'sir ostida qolish|Avoid long exposure to the sun.
+hazardous|xavfli (modda, ish)|The factory uses hazardous chemicals.
+toxic|zaharli|The smoke was toxic.
+fatal|o'limga olib keluvchi|It was a fatal mistake.
+lethal|o'ldiradigan|A small dose can be lethal.
+safeguard|himoya chorasi|The law is a safeguard against abuse.
+immunity|immunitet|The vaccine gives immunity for a year.
+alarming|xavotirli|The figures are alarming.
+alarmist|vahimachi|Don't be so alarmist!
+peril|xavf (adabiy)|The ship was in great peril.
+shield|qalqon, himoya qilmoq|He used the book as a shield.
+unaffected|ta'sirlanmagan|The north was unaffected by the storm.
+resilience|bardoshlilik|Children often show great resilience.
