@@ -439,7 +439,7 @@ hasten|tezlashtirmoq|The scandal helped to hasten his fall.
 abrupt|to'satdan, keskin|The bus came to an abrupt stop.
 perpetual|abadiy, uzluksiz|They live in perpetual fear.
 intermittent|uzuq-yuluq|There will be intermittent rain.
-obsolete|eskirgan (iste'moldan chiqqan)|The machine is now obsolete.
+outdated|eskirgan|The information on the website is outdated.
 interim|vaqtinchalik (oraliqdagi)|She was appointed interim director.
 belated|kechikkan|Please accept my belated birthday wishes.
 @U Bahs va taklif | Proposing and opposing
@@ -772,7 +772,7 @@ reputation|obro'|The school has a good reputation.
 prestige|nufuz|The job brings prestige but little money.
 prestigious|nufuzli|She won a prestigious award.
 dominate|hukmron bo'lmoq|One company tries to dominate the market.
-integrity|halollik; yaxlitlik|Nobody doubts her integrity.
+conviction|qat'iy ishonch; hukm|He spoke with great conviction.
 awkward|noqulay|There was an awkward silence.
 contradict|zid gapirmoq|Don't contradict your grandmother.
 contradiction|ziddiyat|There is a contradiction in your story.
@@ -935,3 +935,938 @@ peril|xavf (adabiy)|The ship was in great peril.
 shield|qalqon, himoya qilmoq|He used the book as a shield.
 unaffected|ta'sirlanmagan|The north was unaffected by the storm.
 resilience|bardoshlilik|Children often show great resilience.
+
+# 7 | Hidlar xotirasi | The memory of smells
+@G Gap boshiga chiqarish va munosabat ravishlari
+Munosabat ravishlari butun gapga so'zlovchining bahosini beradi: Frankly, I don't care. Admittedly, it was late. Curiously, nobody noticed. Understandably, she was angry. Fortunately, Apparently, Surely (ishonchim komil, to'g'rimi?).
+
+Surely va certainly farqi: Surely you remember him? (hayrat) He certainly remembers. (aniq)
+
+Ta'kid uchun gap bo'lagini boshga chiqarish (fronting):
+This book I have never read. Beans he hates.
+
+Joy holati + fe'l + ega (inversiya, adabiy uslub): On the wall hung a portrait. Next to him sat a dog. Ega olmosh bo'lsa, tartib o'zgarmaydi: Here comes the bus, lekin Here it comes.
+
+Sifat/ravish + as/though: Tired as he was, he went on. Try as I might, I couldn't open it.
+
+Eslatish uchun: As for me, …; When it comes to cooking, …; As far as money is concerned, …
+--
+Attitude adverbs show what the speaker thinks of the whole sentence: Frankly, I don't care. Admittedly, it was late. Curiously, nobody noticed. Understandably, she was angry. Fortunately, Apparently, Surely.
+
+surely and certainly: Surely you remember him? (surprise) He certainly remembers. (a fact)
+
+Fronting for emphasis:
+This book I have never read. Beans he hates.
+
+Place + verb + subject (literary inversion): On the wall hung a portrait. Next to him sat a dog. With a pronoun the order doesn't change: Here comes the bus, but Here it comes.
+
+Adjective/adverb + as/though: Tired as he was, he went on. Try as I might, I couldn't open it.
+
+Introducing a topic: As for me, …; When it comes to cooking, …; As far as money is concerned, …
+--
+? ___, I had forgotten all about it until you rang. That's the truth. | Frankly | Curiously to | Surely ~ honest opinion → frankly
+? On the table ___ a letter with my name on it. | lay | it lay | was it lying ~ place + verb + subject
+? Strange ___ it may seem, I have never seen the sea. | as | how | so ~ adjective + as + it may seem
+? ___ you don't believe that story? It's ridiculous! | Surely | Certainly | Sure that ~ surprise → surely
+? Try ___ I might, I couldn't remember her name. | as | how | so ~ try as I might
+? When it ___ to grammar, he is the best in the class. | comes | goes | gets ~ when it comes to
+? ___, the plan is expensive, but it will save money later. | Admittedly | Fortunately | Consequently ~ I accept a weak point → admittedly
+? Look, here ___! | he comes | comes he | does he come ~ pronoun → no inversion
+= As ___ as money is concerned, we have no problems. | far
+= As ___ me, I'd rather stay at home. (speaking about myself) | for
+@R Words for the nose | 20
+A Ask a friend to describe the smell of cinnamon, and the answer will probably be “spicy”, or “like Christmas”, or simply “like cinnamon”. Clever as we are at naming colours and shapes, most of us become helpless when it comes to smells. In one well-known type of experiment, people are given everyday items such as coffee or peanut butter to sniff with their eyes closed. Curiously, they manage to name only about half of them, although all are perfectly familiar.
+
+B For a long time this was explained by biology. Philosophers from Plato onwards had looked down on smell as a vague and animal sense, and in the nineteenth century science seemed to agree. The human nose, it was said, had grown weak when our ancestors stood up and began to rely on their eyes. In reality, our sense of smell is remarkably keen. One substance produced by bacteria in the soil, which gives the ground its scent after rain, can be detected at a concentration of a few parts per trillion.
+
+C Then came evidence from an unexpected direction. In the mountain rainforest of the Malay Peninsula live the Jahai, a people who traditionally hunt and gather their food. The linguist Asifa Majid asked them to name a series of smells and colours, and gave the same task to speakers of English. The English speakers agreed with one another about colours and produced long, confused descriptions of smells. The Jahai were equally consistent about both. Their language has about a dozen words for smells that, unlike “lemony” or “smoky”, do not refer to a particular source. One of them covers petrol, smoke and the droppings of bats, among other things. Learned in childhood, such words are used as easily as we use “red”.
+
+D What a culture pays attention to, it seems, its language makes precise. For people who must recognise a tiger or a ripe fruit before they see it, the investment is worthwhile. Understandably, those of us who buy fruit in plastic boxes have let the skill go.
+
+E In one respect, however, smell keeps its power over everyone. Signals from the eyes and ears are first sorted by a kind of central station in the brain. Those from the nose take a more direct route to the regions that deal with emotion and memory. When people are asked what a word or a picture reminds them of, most of the memories date from their teens and twenties. Memories brought back by smells are often older, going back to the first ten years of life.
+
+F Beside such a memory, words may indeed be superfluous. No sooner have we opened an old cupboard than we are standing in our grandmother's hall, six years old. What it smells of, we still cannot say.
+--
+? What do the experiments in paragraph A show? | We often can't name smells that we know well. | We confuse coffee and peanut butter. | Smells are easier to name than colours. ~ although all are perfectly familiar
+? What did nineteenth-century science claim? | Humans had lost much of their sense of smell. | Bacteria produce smells. | Plato was wrong. ~ had grown weak when our ancestors stood up
+? How did English speakers differ from the Jahai? | They didn't agree about smells. | They didn't agree about colours. | They used fewer words. ~ long, confused descriptions of smells
+? What is special about the Jahai smell words? | They don't name one source. | They are borrowed. | They describe only dangerous things. ~ do not refer to a particular source
+? How do smell memories differ from others? | They often come from early childhood. | They are less emotional. | They are easier to put into words. ~ going back to the first ten years of life
+? Which paragraph suggests that way of life influences language? | D | A | B | E ~ What a culture pays attention to
+T Plato had a high opinion of the sense of smell. | False ~ had looked down on smell as a vague and animal sense
+T The Jahai have a word that covers both petrol and smoke. | True ~ One of them covers petrol, smoke and the droppings of bats
+T Majid's experiment was repeated with children. | Not Given
+= The Jahai live in a mountain ___. | rainforest ~ In the mountain rainforest
+@L Interview: The perfume maker | 9
+lily: With me in the studio is Laurent Faye, who creates perfumes. In his trade, people like him are simply called “noses”. Laurent, were you born with an extraordinary nose?
+daniel: Not at all! My wife smells burning toast before I do. Frankly, that's the first thing everybody gets wrong. It isn't sensitivity that counts. It's memory. At school in Grasse we had to learn about five hundred raw materials by heart, and it took me the best part of three years.
+lily: How on earth does one learn a smell?
+daniel: You attach it to something. Every morning I'd smell ten little paper strips and write down whatever came into my head. One of them, for instance, was a material that experts describe as “green and metallic”. In my notebook it says, “My uncle's bicycle, wet.” Twenty-five years later I still see that bicycle.
+lily: And when somebody orders a perfume, do they tell you what they want?
+daniel: They try. A hotel once asked me for the smell of trust. Admittedly, I laughed. But then I went round asking people when they'd last felt completely safe. A surprising number of them mentioned clean sheets, and wood, and a hint of soap. So that's what the hotel smells of.
+lily: Do all your perfumes succeed?
+daniel: Oh, no. For every one in the shops there are perhaps two hundred versions in the bin. What costs time is not the first idea, it's knowing when to stop.
+lily: Is there a smell you can't stand?
+daniel: Roses, as it happens. I was ill as a boy, and there were roses by my bed. Try as I might, I can't smell them without feeling a little sick. It's rather inconvenient in my profession.
+lily: And your favourite?
+daniel: The inside of my old notebook. Paper, dust, and five hundred small mistakes.
+--
+? What does Laurent say is most important in his job? | A good memory for smells | A very sensitive nose | A knowledge of chemistry ~ It's memory
+? How did he learn the materials? | By connecting them with personal images | By repeating their names | By reading about them ~ You attach it to something
+? How did he find the smell of trust? | He asked people about feeling safe. | He visited hotels. | He used an old recipe. ~ asking people when they'd last felt completely safe
+? What does he find most difficult? | Deciding when a perfume is finished | Having a first idea | Selling a perfume ~ it's knowing when to stop
+? Why does he dislike roses? | They remind him of an illness. | They are too common. | They make him sneeze. ~ I was ill as a boy
+= The students had to learn about ___ hundred raw materials. | five / 5 ~ about five hundred raw materials
+= One material reminds him of his uncle's ___. | bicycle ~ My uncle's bicycle, wet
+= There are perhaps two hundred ___ of each perfume in the bin. | versions ~ perhaps two hundred versions in the bin
+@W Task 2: Does travel broaden the mind? | 250 | 40
+Write about the following topic:
+
+It is often said that travel broadens the mind. Others believe that modern tourism does more harm than good, both to the places visited and to the visitors themselves.
+
+Discuss both views and give your own opinion.
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+--
+“Travel is fatal to prejudice,” wrote Mark Twain, who had never seen a queue of buses outside a small mountain village. Whether his words still hold true depends, in my view, less on how far people travel than on how they do it.
+
+Those who defend travel point to the shock of discovering that one's own habits are not laws of nature. A student who spends a term in another country learns that dinner may be eaten at ten, that silence can be polite and that he himself has an accent. No book can teach this with the same force. Travel also brings income to regions which have little else to sell.
+
+Critics reply that this is not what most tourists experience. Flown to a hotel that resembles the one they left, served food they already know and guided from one famous view to the next, they return with photographs rather than ideas. Meanwhile rents in the old quarter rise, residents move out, and the place slowly turns into a stage set of itself. Admittedly, nobody intends this, but good intentions do not lower the rent.
+
+Both descriptions are accurate; they simply refer to different kinds of travel. What broadens the mind is contact, and contact takes time. For this reason, I would encourage longer and less frequent journeys, and I see nothing wrong with cities that limit the number of visitors or charge them a fee which is spent on housing.
+
+In conclusion, travel can indeed open the mind, but only that of a person who stays long enough to be confused.
+@S Part 2: A smell or sound from the past | 120 | 60
+Describe a smell, sound or taste that brings back a strong memory.
+
+You should say:
+• what it is
+• where you first experienced it
+• what it reminds you of
+
+and explain why this memory is important to you.
+? Tell me about a smell, sound or taste from your past. Speak for two minutes.
+? Which of our five senses is the most important? Why?
+? How do shops and restaurants use smells and music to influence people?
+@U Sezgilar | The senses
+scent|yoqimli hid|The scent of lemon filled the room.
+odour|hid (ko'pincha yoqimsiz)|There was a strange odour in the cellar.
+fragrance|xushbo'y hid|The flowers have a delicate fragrance.
+stench|sassiq hid|The stench of rubbish was unbearable.
+sniff|hidlamoq|The dog began to sniff the bag.
+sensation|sezgi, his|I had a strange sensation in my arm.
+sensory|sezgilarga oid|The museum offers a sensory experience.
+olfactory|hid bilishga oid|The olfactory nerve runs from the nose to the brain.
+acute|o'tkir (kuchli)|There is an acute shortage of nurses.
+detect|aniqlamoq, sezmoq|The machine can detect smoke.
+pungent|o'tkir hidli|The cheese has a pungent smell.
+faint|zaif (ovoz, hid); hushidan ketmoq|I heard a faint noise.
+vivid|yorqin, jonli|I have vivid memories of that day.
+evoke|(xotira, tuyg'u) uyg'otmoq|Old songs evoke happy memories.
+nostalgia|sog'inch, nostalgiya|He felt nostalgia for his village.
+reminiscent|eslatadigan|The taste was reminiscent of honey.
+hint|ishora; yengil ta'm|There is a hint of soap in this perfume.
+substance|modda|A sticky substance covered the floor.
+imperceptible|sezilmaydigan|The change was almost imperceptible.
+soothing|tinchlantiruvchi|The music was soothing.
+@U Munosabat bildirish | Showing attitude
+frankly|ochig'ini aytganda|Frankly, I was bored.
+admittedly|tan olish kerak|Admittedly, the idea was mine.
+curiously|qizig'i shundaki|Curiously, the door was open.
+understandably|tushunarliki|She was understandably nervous.
+undoubtedly|shubhasiz|He is undoubtedly the best player.
+arguably|bahsli bo'lsa-da, aytish mumkinki|This is arguably his finest novel.
+notably|ayniqsa, xususan|Some cities, notably Paris, have banned them.
+ironically|taqdir hazili bilan|Ironically, the fire station burned down.
+inevitably|muqarrar ravishda|Prices will inevitably rise.
+inconvenient|noqulay (vaqt, holat)|The meeting is at an inconvenient time.
+bewildered|esankiragan|He looked bewildered by the question.
+helpless|chorasiz|I felt helpless without my phone.
+contempt|nafrat, mensimaslik|She looked at him with contempt.
+admiration|qoyil qolish|I am full of admiration for her.
+resent|ranjimoq, ichida xafa bo'lmoq|He began to resent his boss.
+reluctance|istamaslik|He agreed with great reluctance.
+enthusiasm|ishtiyoq|She spoke with real enthusiasm.
+apathy|loqaydlik|Voter apathy is a problem.
+amusement|kulgi, ermak|To our amusement, the cat won.
+look down on|past nazar bilan qaramoq|Don't look down on people without a degree.
+
+# 8 | Mangu tosh | The everlasting stone
+@G Murakkab ravishdosh va with bilan oborotlar
+Egasi boshqa bo'lgan oborot (absolute clause): The work done, they went home. All things considered, it was a success. Weather permitting, we'll eat outside.
+
+with/without + ega + -ing yoki V3: With the lift broken, we had to walk. With prices rising, people buy less. He fell asleep with the light on. (sifat/ravish)
+
+Zamon: Having finished, … (oldin). Being …, (sabab): Being a foreigner, he needed a visa. Having been told… (majhul, oldin).
+
+Inkor: Not knowing what to say, I smiled. Never having seen snow, …
+
+Bog'lovchi bilan: when crossing, while waiting, although exhausted, if asked, once opened, unless told otherwise.
+
+Xato: Walking home, the rain started. (yomg'ir yurmaydi!) To'g'risi: As I was walking home, …
+
+Lekin turg'un iboralar mumkin: Judging by…, Generally speaking, Considering…, Strictly speaking.
+--
+A clause with its own subject (absolute clause): The work done, they went home. All things considered, it was a success. Weather permitting, we'll eat outside.
+
+with/without + subject + -ing or third form: With the lift broken, we had to walk. With prices rising, people buy less. He fell asleep with the light on.
+
+Time: Having finished, … (earlier). Reason: Being a foreigner, he needed a visa. Having been told… (passive, earlier).
+
+Negative: Not knowing what to say, I smiled. Never having seen snow, …
+
+After a conjunction: when crossing, while waiting, although exhausted, if asked, once opened, unless told otherwise.
+
+Mistake: Walking home, the rain started. (The rain doesn't walk!) Correct: As I was walking home, …
+
+Fixed phrases are fine: Judging by…, Generally speaking, Considering…, Strictly speaking.
+--
+? ___ the computer broken, we had to write by hand. | With | Having | By ~ with + noun + third form
+? All things ___, it was a good trip. | considered | considering | to consider ~ all things considered = fixed phrase
+? Not ___ what to do, she called her sister. | knowing | known | to know ~ not + ing
+? Once ___, the jar must be kept in the fridge. | opened | opening | open it ~ once (it is) opened
+? Which sentence is correct? | Looking out of the window, I saw a fox. | Looking out of the window, a fox appeared. | Looking out of the window, there was a fox. ~ who was looking? I → I saw
+? ___ by the noise, they are having a party. | Judging | Judged | To judging ~ judging by
+? He sat there with his eyes ___. | closed | closing by | close ~ with + noun + closed
+? ___ been warned about the dog, he stayed in the car. | Having | Being | With ~ having been warned
+= Weather ___, we will have lunch in the garden. (permit) | permitting
+= ___ having flown before, she was terrified. (at no time in her life) | Never
+@R The concrete that heals itself | 20
+A Stand in the middle of the Pantheon in Rome and look up. Above you curves a dome forty-three metres across, with a round hole in the centre through which the rain falls. Completed around the year 126, it is still the largest dome in the world made of concrete without steel inside. Nobody would dare to build it that way today. A modern concrete bridge, meanwhile, may need serious repairs after fifty years.
+
+B What did the Romans know that we do not? One part of the secret has never been lost. Instead of modern cement, they used lime mixed with volcanic ash from the area around Pozzuoli, near Naples. The writer Pliny reported that piers made of this material, once covered by the sea, became “a single mass of stone” and grew stronger every day. Modern analysis has shown that he was right. Sea water passing through the ash causes new crystals to form, binding the material more tightly together.
+
+C There remained a puzzle. Scattered through Roman concrete are small white lumps of lime. For decades these were regarded as evidence of careless mixing. This never quite made sense. Would people so particular about their materials really have been so sloppy about stirring them? In 2023 a team led by Admir Masic of the Massachusetts Institute of Technology put forward another explanation. The Romans, they argued, had used a more aggressive form of lime and mixed it hot, leaving the lumps behind.
+
+D Far from being a fault, the lumps appear to work as a repair kit. When a crack opens, it tends to run through them, since they are weaker than their surroundings. Rain entering the crack dissolves the lime, which then hardens again and closes the gap. To test the idea, the researchers made two kinds of concrete, broke them and let water run through the cracks. Two weeks later no water could pass through the Roman-style block. Through the other it was still flowing.
+
+E Interest in the discovery is more than historical. With roughly eight per cent of the world's carbon dioxide emissions coming from the production of cement, anything that makes concrete last longer would be welcome. Even so, a few cautious words are in order. We admire the Roman buildings that are still standing; those that collapsed are not there to be photographed. Nor did the Romans drive forty-tonne lorries across their domes. Modern concrete owes much of its strength to steel bars, and it is the rusting of this steel, more than any weakness of the concrete itself, that destroys our bridges.
+
+F Generally speaking, however, the lesson holds. For years, experts looked at the lumps and saw a mistake. It might be worth asking what else we have labelled as an error, simply because we did not understand what it was for.
+--
+? What is remarkable about the dome of the Pantheon? | It contains no steel. | It is closed at the top. | It was built in the last century. ~ made of concrete without steel inside
+? What effect does sea water have on Roman concrete? | It strengthens it. | It dissolves it. | It makes it lighter. ~ causes new crystals to form
+? How were the white lumps explained before 2023? | As the result of bad mixing | As decoration | As pieces of ash ~ evidence of careless mixing
+? What did the experiment show? | The Roman-style block closed its cracks. | Both blocks let water through. | Modern concrete was stronger. ~ no water could pass through the Roman-style block
+? Which warning does paragraph E give? | We only see the buildings that survived. | Roman concrete is too expensive. | The discovery may be false. ~ those that collapsed are not there to be photographed
+? Which paragraph describes how a crack is repaired? | D | B | C | E ~ Rain entering the crack dissolves the lime
+T The Romans used volcanic ash in their concrete. | True ~ lime mixed with volcanic ash
+T Modern bridges are mainly destroyed by weak concrete. | False ~ the rusting of this steel
+T Masic's team has already built a bridge with the new material. | Not Given
+= Producing cement causes about ___ per cent of carbon dioxide emissions. | eight / 8 ~ roughly eight per cent of the world's carbon dioxide emissions
+@L Lecture: Bridges that grow | 9
+emma: We usually think of a building as something that is best on the day it's finished. From then on, it only gets worse. Today I'd like to introduce you to a structure that does the opposite.
+emma: In the hills of Meghalaya, in north-eastern India, there's a great deal of rain. One village there regularly records more than eleven metres a year. During the rainy season, small streams turn into torrents, and a wooden bridge rots within a few years. So the Khasi people grow their bridges.
+emma: Here's how. On the banks of the stream stand rubber fig trees, whose roots hang down in the air. The villagers guide the young roots across the water, often along a trunk of bamboo or a hollowed-out palm. Having reached the other side, the roots grow into the soil. Then more roots are twisted round the first ones, and stones are pressed into the gaps to make a floor.
+emma: All this takes time. Depending on the tree, it may be fifteen years, or even thirty, before the bridge can be used safely. In other words, the person who plants it is probably not doing it for himself. But once established, it grows thicker and stronger every year. Some of these bridges are thought to be several hundred years old, and the biggest can carry around fifty people at a time.
+emma: What can engineers learn from this? Not, I'm afraid, how to cross the Danube. The longest one is only about fifty metres. What interests researchers is the principle. With cities getting hotter, architects in Germany are studying how living trees could be joined to buildings, providing shade and holding up a roof at the same time.
+emma: Generally speaking, though, I think the real lesson is a different one. There are no plans of these bridges and no signature on them. Each generation looks after something begun by the last, and adds a root or two. Strictly speaking, they are never finished. For next week, please read chapter four, the one on bamboo, and bring a photograph of anything in your city that improves with age.
+--
+? Why don't the Khasi build wooden bridges? | Wood rots quickly there. | There are no trees. | Wood is too expensive. ~ a wooden bridge rots within a few years
+? What do the villagers use to guide the roots? | Bamboo or palm trunks | Ropes | Metal wires ~ along a trunk of bamboo
+? What is said about the people who start a bridge? | They may never use it themselves. | They are paid by the state. | They sign their work. ~ probably not doing it for himself
+? What are German architects interested in? | Combining trees with buildings | Building long bridges | Planting fig trees in Germany ~ how living trees could be joined to buildings
+? What must students bring next week? | A photograph | A plan of a bridge | A piece of bamboo ~ bring a photograph of anything in your city
+= It may take fifteen or even ___ years before a bridge is safe. | thirty / 30 ~ or even thirty
+= The gaps in the floor are filled with ___. | stones ~ stones are pressed into the gaps
+= The biggest bridges can carry about ___ people. | fifty / 50 ~ around fifty people at a time
+@W Task 1: Building materials | 160 | 20
+The table below shows the materials used for new houses in one country in 1990 and 2025, together with the amount of carbon dioxide produced for each house.
+
+Table: Materials for new houses
+| Main material | Share of new houses 1990 (%) | Share of new houses 2025 (%) | Carbon dioxide per house (tonnes) |
+| Concrete | 48 | 39 | 62 |
+| Brick | 41 | 27 | 55 |
+| Wood | 8 | 29 | 24 |
+| Other | 3 | 5 | 47 |
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 160 words.
+--
+The table shows which materials were used to build new houses in a country in 1990 and 2025, and how much carbon dioxide the construction of one house of each type produces.
+
+Overall, concrete remained the most common material, but both concrete and brick lost ground to wood, which is by far the least polluting option.
+
+In 1990 almost nine out of ten new houses were made of either concrete or brick, at 48 and 41 per cent respectively, whereas wood accounted for a mere 8 per cent. By 2025 the share of concrete had declined to 39 per cent and that of brick, having fallen even more steeply, stood at 27 per cent. Over the same period the proportion of wooden houses more than tripled, reaching 29 per cent and overtaking brick. Other materials played a minor role in both years.
+
+As far as emissions are concerned, a concrete house is responsible for 62 tonnes of carbon dioxide and a brick one for 55. The corresponding figure for a wooden house is only 24 tonnes, considerably less than half of either.
+@S Part 3: Building for the future | 55
+? Why do modern buildings often last for a shorter time than old ones?
+? Should companies be forced to make products that can be repaired?
+? What can we learn from the way people built in the past?
+? Do people today think enough about future generations?
+? What will be left of our civilisation in two thousand years?
+@U Moddalar va xossalar | Materials and properties
+cement|sement|Mix the cement with water.
+lime|ohak|The walls were painted with lime.
+ash|kul|The volcano covered the town in ash.
+crystal|kristall|Salt forms a crystal when water dries.
+dissolve|erimoq (suvda), eritmoq|Sugar will dissolve in hot tea.
+harden|qotmoq|Leave the clay to harden.
+rust|zang; zanglamoq|The gate is covered in rust.
+rot|chirib ketmoq|Wet wood will rot.
+brittle|mo'rt|Old plastic becomes brittle.
+robust|baquvvat, mustahkam|The table is simple but robust.
+sturdy|baquvvat, pishiq|You need a sturdy ladder.
+hollow|ichi bo'sh|The tree is hollow inside.
+dense|zich|We walked through a dense forest.
+porous|g'ovak|Porous stone lets water through.
+opaque|noshaffof|The glass is opaque, so nobody can see in.
+pliable|egiluvchan|Warm wax is soft and pliable.
+raw material|xomashyo|Cotton is an important raw material.
+component|tarkibiy qism|Each component is tested.
+mixture|aralashma|Pour the mixture into a pan.
+residue|qoldiq (modda)|The soap left a white residue.
+@U Muhandislik va sabab | Engineering and causes
+withstand|dosh bermoq (bosimga)|The bridge can withstand an earthquake.
+reinforce|mustahkamlamoq|They used steel to reinforce the wall.
+dome|gumbaz|The dome is covered in gold.
+pillar|ustun|A marble pillar supports the roof.
+arch|ravoq|We walked through the stone arch.
+load|yuk|The lorry was carrying a heavy load.
+erect|tiklamoq, qurmoq|They plan to erect a statue here.
+dismantle|qismlarga ajratmoq|It took a week to dismantle the stage.
+maintenance|texnik qarov|The lift is closed for maintenance.
+prototype|dastlabki namuna|The engineers tested the prototype.
+ingenious|topqir, zo'r o'ylangan|It is an ingenious solution.
+patent|patent|He took out a patent for his invention.
+trial and error|sinab ko'rish yo'li|I learned to cook by trial and error.
+sloppy|palapartish|His work is always sloppy.
+defect|nuqson|The car had a serious defect.
+root cause|asl sabab|We must find the root cause of the problem.
+stem from|kelib chiqmoq|His fears stem from childhood.
+attributed to|sababi deb topilgan|The accident was attributed to bad weather.
+culminate in|yakunlanmoq (natija bilan)|The talks may culminate in a new treaty.
+yield|hosil; samara bermoq|The new method may yield better results.
+
+# 9 | Umumiy boylik | What belongs to everyone
+@G Miqdor so'zlari va kelishuv: nozik joylar
+each, every + birlik: Every student has a book. Each of the students has…
+both / either / neither (ikkitadan): Neither answer is right. Neither of them is / are (og'zaki) right.
+none of + ko'plik: None of them is / are coming.
+
+the number of + birlik fe'l: The number of visitors is growing. a number of + ko'plik fe'l: A number of visitors were injured.
+
+few, little = deyarli yo'q; a few, a little = biroz. quite a few = ancha ko'p. only a few.
+
+plenty of, a great deal of (sanalmaydigan), a large number of (sanaladigan).
+
+Jamoa otlari: The team is / are winning. police, people, cattle doim ko'plik: The police are here. news, economics, physics birlik.
+
+Pul, masofa, vaqt birlik: Ten miles is a long way.
+
+they birlik ma'noda: If anyone calls, tell them I'm out.
+
+Kasrlar: Two thirds of the water is…, two thirds of the houses are…
+--
+each, every + singular: Every student has a book. Each of the students has…
+both / either / neither (of two): Neither answer is right. Neither of them is / are (spoken) right.
+none of + plural: None of them is / are coming.
+
+the number of + singular verb: The number of visitors is growing. a number of + plural verb: A number of visitors were injured.
+
+few, little = almost none; a few, a little = some. quite a few = a lot. only a few.
+
+plenty of, a great deal of (uncountable), a large number of (countable).
+
+Groups: The team is / are winning. police, people, cattle are always plural: The police are here. news, economics, physics are singular.
+
+Money, distance and time are singular: Ten miles is a long way.
+
+they for one unknown person: If anyone calls, tell them I'm out.
+
+Fractions: Two thirds of the water is…, two thirds of the houses are…
+--
+? The number of cyclists ___ doubled since 2015. | has | have | are ~ the number of → singular
+? A number of trees ___ cut down last week. | were | was | is ~ a number of → plural
+? ___ of the two hotels was open. | Neither | None | Any ~ two → neither
+? Fifty dollars ___ too much for a T-shirt. | is | are | were ~ a sum of money → singular
+? We have ___ time left. Hurry! | little | few | a little ~ almost none, uncountable → little
+? Quite ___ people complained: at least thirty. | a few | few | a little ~ quite a few = a lot
+? The police ___ looking for a man in a red coat. | are | is | was ~ police → plural
+? If anybody loses ___ ticket, they must pay again. | their | its | the his ~ anybody → their
+= Every one of the houses ___ a garden. (have) | has
+= The factory uses a great ___ of water every day. | deal
+@R The rule of the winter cows | 20
+A When John Cabot reached the coast of Newfoundland in 1497, his sailors reported that the sea was so full of cod that they could be caught by lowering a basket. For almost five centuries the supply seemed infinite. Then came ships with radar and freezers, able to take in an hour what earlier boats had taken in a season. In July 1992 the Canadian government closed the fishery. Around thirty thousand people lost their work in what was then the largest mass dismissal in the country's history. The closure was supposed to last two years. More than three decades later, the stock has still not returned to its former size.
+
+B Stories like this have a name. In 1968 the biologist Garrett Hardin published an essay entitled “The Tragedy of the Commons”. Picture a field, he wrote, that is open to all. Each herdsman gains the full profit from adding one more animal, while the damage to the grass is shared by everyone. Hence each of them adds another, and another, until nothing is left. Hardin saw only two ways out: divide the field into private property, or place it under the control of the state.
+
+C The argument was elegant, and for a number of years hardly any economist questioned it. The person who did was not an economist at all. Elinor Ostrom, a political scientist from Indiana, preferred to go and look. She and her colleagues collected cases from all over the world, among them fishing grounds in Turkey, irrigation canals in Spain and forests in Japan, and found that quite a few communities had managed shared resources successfully for hundreds of years, without either owners or officials.
+
+D Her favourite example was Törbel, a village in the Swiss Alps. In a document of 1517 the villagers laid down that no one was allowed to send more cows to the common summer pastures than he could feed during the winter. The beauty of this rule is that it is easy to check, since everybody knew how much hay a neighbour had. Those who broke it had to pay a fine, part of which went to the person who had reported them.
+
+E Neither Hardin nor Ostrom claimed that success was guaranteed. By comparing cases that had worked with those that had failed, Ostrom identified several conditions. It must be clear who belongs to the group. The users themselves must be able to change the rules. Punishments should be mild at first and grow with each offence. And people must have some reason to believe that their grandchildren will still be there.
+
+F In 2009 she became the first woman to receive the Nobel Prize in economics. What works for a Swiss meadow may not work for the atmosphere, which has eight billion users who will never meet. But at the very least, she had shown that the tragedy was not a law of nature. Hardin's field, she once observed, had one peculiar feature: none of the herdsmen ever spoke to each other.
+--
+? What caused the collapse of the cod, according to the text? | Modern fishing technology | A change in the climate | Cabot's sailors ~ Then came ships with radar and freezers
+? What did Hardin believe about shared resources? | They will be destroyed without owners or state control. | People share them fairly. | Animals protect them. ~ until nothing is left
+? How did Ostrom's method differ from Hardin's? | She studied real cases. | She used mathematics. | She worked alone. ~ preferred to go and look
+? Why was the rule in Törbel effective? | It was easy to see whether people obeyed it. | It was invented by the state. | The punishment was severe. ~ it is easy to check
+? Which was one of Ostrom's conditions? | Punishments should start small. | The rules should never change. | Anyone may join the group. ~ Punishments should be mild at first
+? Which paragraph mentions a limit of Ostrom's findings? | F | C | D | B ~ may not work for the atmosphere
+T The Canadian government expected the closure to be short. | True ~ The closure was supposed to last two years
+T Ostrom was an economist from Indiana. | False ~ a political scientist from Indiana
+T Hardin congratulated Ostrom on her prize. | Not Given
+= In Törbel, part of the ___ was given to the person who had reported the offence. | fine ~ had to pay a fine
+@L Discussion: The apple trees | 9
+george: Right, item three: the orchard. As you all know, the forty apple trees by the river belong to the village as a whole. Last autumn, by the twentieth of September, not a single apple was left. And we know that one van came from the city three nights running. Sylvia?
+isabella: I've lived here for forty years, and there was never any trouble until the path was put on that walking app. A number of visitors genuinely believe that it's free fruit. So I'd put up a fence and be done with it.
+george: Neil?
+lewis: A fence costs six thousand pounds. I've asked. Besides, if you fence it off, nobody will feel responsible for it any more. Who prunes the trees every February? Volunteers. About a dozen of them. I bet none of them would turn up to work behind a locked gate.
+isabella: So we just let people steal?
+lewis: No. I'd say: everyone may eat as many as they like on the spot. But taking them away is for people who've worked. One morning of work, one basket. We could give each volunteer a basket with a number on it.
+isabella: And who's going to check?
+lewis: Everybody. That's the point. If you see somebody with a plastic bag, you'll know at once.
+george: I rather like that. It doesn't need a guard. What about the visitors, though?
+isabella: Well, if there were a sign that explained it nicely, not “Forbidden”, but whose trees they are and who looks after them... I could live with that. My grandfather planted some of those trees.
+lewis: Then put that on the sign! With his photograph.
+isabella: Oh! He'd have hated that. But all right.
+george: So: no fence, numbered baskets, and a sign. Let's try it for a year and look at it again next October. Shall we vote? All those in favour? Eleven. Against? One. Neither of the two people at the back is voting? Fine. Item four: the drains.
+--
+? What happened last autumn? | All the apples disappeared early. | The trees were cut down. | A fence was damaged. ~ not a single apple was left
+? What is Sylvia's first suggestion? | Building a fence | Putting up a sign | Hiring a guard ~ I'd put up a fence
+? Why does Neil oppose a fence? | People would stop caring for the trees. | It would look ugly. | It would hurt animals. ~ nobody will feel responsible for it any more
+? Who will be allowed to take apples home? | People who have worked in the orchard | All villagers | Nobody ~ taking them away is for people who've worked
+? What makes the rule easy to control? | Anyone can see who has a numbered basket. | There will be cameras. | The gate will be locked. ~ If you see somebody with a plastic bag
+= A fence would cost ___ thousand pounds. | six / 6 ~ A fence costs six thousand pounds
+= The volunteers prune the trees every ___. | February ~ Who prunes the trees every February
+= ___ people voted for the plan. | Eleven / 11 ~ Eleven
+@W Task 2: Whose responsibility? | 250 | 40
+Write about the following topic:
+
+Some people believe that environmental problems can only be solved by governments and large companies. Others argue that each individual has to change his or her way of life.
+
+Discuss both views and give your own opinion.
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+--
+Every spring my school organises a day on which pupils collect rubbish along the river. By autumn the banks look the same as before. Some conclude from this that individual effort is pointless and that only governments and companies can make a difference. Others insist that every change begins at home. The two sides, I think, are describing different halves of the same process.
+
+It is hard to deny that the greatest power lies with states and corporations. No family can build a railway or close a coal power station. Where the only shop sells everything in plastic, a customer who wants to avoid it has no choice to make. A single law, such as the one that removed lead from petrol, has achieved more than millions of careful drivers could have done.
+
+However, laws do not fall from the sky. Politicians rarely act before a considerable number of voters show that they care, and companies change their products when customers begin to ask for something else. Individuals also show what is possible. In streets where one house has solar panels, neighbours are more likely to install them too, which suggests that behaviour is infectious.
+
+What worries me is the use of each argument as an excuse. The citizen says that nothing he does matters, the company says that it only sells what people want, and in the end neither moves.
+
+In my opinion, the main responsibility rests with those who set the rules, since they can make the right choice the easy one. But the task of the individual is not merely to recycle bottles. It is to demand such rules, loudly and repeatedly.
+@S Part 3: Sharing and responsibility | 55
+? What things in your town belong to everybody? Are they looked after well?
+? Why do people treat public property worse than their own?
+? Are punishments or rewards more effective in changing behaviour?
+? Is it better to own things or to share them?
+? Can countries really cooperate to solve global problems?
+@U Atrof-muhit va resurslar | Environment and resources
+abundant|mo'l-ko'l|Fish were once abundant in this lake.
+abundance|mo'l-ko'llik|There is an abundance of fruit in summer.
+deplete|kamaytirib tugatmoq|We must not deplete our water reserves.
+depletion|tugab borish|The depletion of the soil worries farmers.
+barren|unumsiz, qaqroq|Nothing grows on this barren land.
+biodiversity|biologik xilma-xillik|The forest is famous for its biodiversity.
+wilderness|yovvoyi tabiat|They got lost in the wilderness.
+endanger|xavf ostiga qo'ymoq|Oil spills endanger sea birds.
+extinction|qirilib ketish|The tiger is threatened with extinction.
+reservoir|suv ombori|The reservoir is almost empty.
+lush|yam-yashil, qalin (o't)|The valley is lush and green.
+pasture|yaylov|The sheep were taken to a new pasture.
+orchard|mevali bog'|We picked apples in the orchard.
+meadow|o'tloq|The meadow was full of flowers.
+contaminate|ifloslantirmoq (zaharli)|Chemicals can contaminate the river.
+erosion|yemirilish, eroziya|Trees protect the hill from erosion.
+drought-resistant|qurg'oqchilikka chidamli|They planted drought-resistant wheat.
+replenish|qayta to'ldirmoq|Rain will replenish the lake.
+exploitation|foydalanib qolish, ekspluatatsiya|The exploitation of the forest must stop.
+ecological|ekologik|The spill was an ecological disaster.
+@U Qoida va jamoa | Rules and groups
+regulate|tartibga solmoq|The law was made to regulate prices.
+governance|boshqaruv|Good governance needs open discussion.
+collective|jamoaviy|It was a collective decision.
+communal|umumiy, birgalikdagi|The students share a communal kitchen.
+stakeholder|manfaatdor tomon|Every stakeholder was invited to the talks.
+offence|qonunbuzarlik|Parking here is an offence.
+penalty|jazo, jarima|The penalty for lying was severe.
+enforce|majburan bajartirmoq|It is difficult to enforce this rule.
+sanction|sanksiya; ruxsat|Every sanction hurt ordinary people.
+defy|bo'ysunmaslik|Few people dared to defy the king.
+lenient|yumshoq (jazoda)|The judge was too lenient.
+stringent|juda qattiq (qoida)|The hotel has stringent safety rules.
+entitled|haqli|You are entitled to a free drink.
+allocation|taqsimlash|The allocation of rooms caused a quarrel.
+reciprocal|o'zaro|They have a reciprocal agreement.
+mutual|ikki tomonlama, o'zaro|Friendship is based on mutual respect.
+self-interest|shaxsiy manfaat|He acted out of self-interest.
+altruism|beg'araz yordam, altruizm|Giving blood is an act of altruism.
+free rider|tekinxo'r|Nobody likes a free rider in the team.
+legitimate|qonuniy, asosli|She has a legitimate reason to complain.
+
+# 10 | Yutganning baxtsizligi | The winner's curse
+@G Murakkab nisbiy gaplar: whereby, whoever, in which case
+Predlog + which/whom (rasmiy): the house in which I was born; the people with whom she works.
+Miqdor + of which/whom: He has two sons, neither of whom lives here. She wrote ten books, the first of which was a failure.
+
+whereby (…ga ko'ra, orqali): a system whereby everyone pays a little.
+in which case (unday holda): It may rain, in which case we'll stay in.
+by which time, at which point: He arrived at ten, by which time everyone had left.
+
+what = the thing that: What he said was true.
+whoever, whatever, whichever, wherever, however:
+Whoever arrives first wins. Take whichever you like. However hard I try, I fail. Whatever happens, call me.
+
+Qisqa nisbiy gaplar: the first person to arrive; the problem to be solved; the man standing there; the only one left.
+
+that va which: vergul yoki predlogdan keyin that ishlatilmaydi.
+--
+Preposition + which/whom (formal): the house in which I was born; the people with whom she works.
+Quantity + of which/whom: He has two sons, neither of whom lives here. She wrote ten books, the first of which was a failure.
+
+whereby (by means of which): a system whereby everyone pays a little.
+in which case: It may rain, in which case we'll stay in.
+by which time, at which point: He arrived at ten, by which time everyone had left.
+
+what = the thing that: What he said was true.
+whoever, whatever, whichever, wherever, however:
+Whoever arrives first wins. Take whichever you like. However hard I try, I fail. Whatever happens, call me.
+
+Short relative clauses: the first person to arrive; the problem to be solved; the man standing there; the only one left.
+
+that is not used after a comma or a preposition.
+--
+? They introduced a system ___ students mark each other's work. | whereby | which | whatever ~ by means of which → whereby
+? You might be late, in ___ case take a taxi. | which | that | what ~ in which case
+? ___ hard he tries, he can't whistle. | However | Whatever | Whoever ~ however + adjective/adverb
+? She invited twenty people, most of ___ came. | whom | them | who ~ most of whom
+? ___ broke this must pay for it. | Whoever | Who | Whichever ~ any person who
+? The exam ended at one, by ___ time I was starving. | which | that | what ~ by which time
+? Valentina Tereshkova was the first woman ___ into space. | to fly | flying | who fly ~ the first … + to do
+? The chair on ___ he was sitting broke. | which | that | it ~ preposition + which
+= There are two exits, ___ of which is locked. The other one is open. | one
+= ___ happens, don't open the door! | Whatever
+@R The winner's curse | 20
+A Fill a jar with coins and pass it round a class. Then sell it by auction to whoever offers the most. When the economists Max Bazerman and William Samuelson did this with students in Boston in the early 1980s, the jars were worth eight dollars each. The students were careful, on the whole. Their average guess was just over five dollars, well below the true value. Nevertheless, the average winning bid was slightly more than ten dollars. In most cases the winner lost money.
+
+B The explanation is simple, once one has seen it. Some people guess too low and others too high, but an auction is a machine for finding the person whose mistake was the biggest. The phenomenon was first described in 1971 by three engineers in the oil industry, who had wondered why companies that won the right to drill in the Gulf of Mexico earned so little from it. They gave it the name by which it has been known ever since: the winner's curse.
+
+C Whoever understands the curse will offer less than he thinks the thing is worth. And the more rivals there are, the lower he should go, however strange that may sound, because the best of fifty guesses is likely to be further from the truth than the best of five.
+
+D Can an auction be designed in such a way that it pays to be honest? In 1961 the American economist William Vickrey proposed one. Each buyer writes down a single offer and puts it in an envelope. The highest offer wins, but the winner pays only the second highest price. At first glance the seller seems to be giving money away. Yet the rule changes everything. Since your own offer no longer determines what you pay, but only whether you win, there is nothing to be gained by offering less than your real limit, nor by offering more. Stamp collectors, it later turned out, had been using a similar method by post since the nineteenth century without calling it a theory.
+
+E Vickrey waited thirty-five years for recognition. In October 1996 he was awarded the Nobel Prize, and three days after the announcement he died. By that time governments had begun to sell the right to use radio frequencies in auctions, some of which raised billions, and a few years later search engines would be selling the space beside their results in millions of tiny auctions, each of which lasts a fraction of a second.
+
+F The curse has not been lifted, however. It appears wherever several people compete for something whose value nobody knows for certain: a football player, a rival company, a flat with a view. The feeling that accompanies it is familiar as well. You are delighted to have beaten all the others, at which point it occurs to you to wonder why none of them was willing to pay as much.
+--
+? What was surprising about the experiment with the jars? | Winners paid too much although most guesses were low. | Nobody wanted to buy the jars. | The students guessed the exact value. ~ the average winning bid was slightly more than ten dollars
+? Why does the winner often lose? | The highest guess is usually an overestimate. | The seller hides the truth. | Winners don't think. ~ the person whose mistake was the biggest
+? What should a clever buyer do if there are more rivals? | Offer less | Offer more | Offer the same ~ the lower he should go
+? What is the advantage of Vickrey's auction? | People offer what they really think. | The seller gets the highest price. | It is faster. ~ it pays to be honest
+? What happened in October 1996? | Vickrey received a prize and died soon afterwards. | Vickrey published his idea. | Search engines began to use auctions. ~ three days after the announcement he died
+? Which paragraph shows that practice came before theory? | D | B | E | F ~ without calling it a theory
+T The engineers who described the curse worked in the oil industry. | True ~ three engineers in the oil industry
+T The coins in each jar were worth ten dollars. | False ~ the jars were worth eight dollars each
+T Bazerman and Samuelson returned the money to the students. | Not Given
+= In Vickrey's auction the winner pays the ___ highest price. | second ~ the second highest price
+@L Interview: The auctioneer | 9
+alice: My guest today sells things for a living: paintings, tractors, once even a village. Gareth Lloyd, you've been an auctioneer for twenty-six years. What was the strangest thing you ever sold?
+george: A lighthouse, probably. It went to a retired dentist, who turned out to be afraid of heights. He'd come along to buy a clock!
+alice: How does that happen?
+george: You'd be surprised. People arrive with a limit in their heads. Then somebody across the room raises a hand, and it stops being about the clock. It's about him over there, in the blue tie. I call it lunch money. For the first fifty pounds above their limit, people tell themselves, “It's only a lunch.” Then another lunch.
+alice: And you encourage it?
+george: I do it slowly, whichever way you look at it. Most people think a good auctioneer is fast. With cattle, yes, twenty seconds an animal. With a painting, I wait. I look at the lady who's just been outbid, and I say nothing. Silence is worth more than any joke I know.
+alice: Do you ever feel guilty?
+george: Once. There was a young couple who wanted a house, and I could see that they'd gone well beyond what they could afford. So I brought the hammer down rather sooner than I might have done. The other man was furious.
+alice: So you do have a heart.
+george: Whatever you do, don't tell the sellers.
+alice: What advice do you have for beginners?
+george: Three things. Write your limit on your hand, in ink. Choose an odd number, two hundred and ten, not two hundred, because everyone else stops at the round one. And sit at the back, where you can see who you're up against. If there are only two of you and he looks tired, wait.
+alice: And have you ever bought anything yourself?
+george: At my own auctions we aren't allowed to. At other people's, yes. I've got eleven clocks, none of which works.
+--
+? Why was the sale of the lighthouse strange? | The buyer had come for something else. | It was sold twice. | The buyer was a sailor. ~ He'd come along to buy a clock
+? What does Gareth mean by “lunch money”? | Small amounts that people add to their limit | The money he earns | The price of a meal at the auction ~ It's only a lunch
+? What does he do when he sells a painting? | He uses silence. | He speaks very fast. | He tells jokes. ~ I wait
+? Why did he end one auction early? | To help a young couple | To catch a train | To please the seller ~ I brought the hammer down rather sooner
+? Why should buyers choose an odd number as their limit? | Others stop at round numbers. | It brings luck. | It is easier to remember. ~ everyone else stops at the round one
+= Gareth has been an auctioneer for ___ years. | twenty-six / 26 ~ an auctioneer for twenty-six years
+= He advises beginners to sit at the ___. | back ~ sit at the back
+= None of his eleven ___ works. | clocks ~ I've got eleven clocks
+@W Task 1: How households spend money | 160 | 20
+The table below shows how households with low, middle and high incomes in one country divided their spending in 2024.
+
+Table: Household spending (% of the total)
+| | Low income | Middle income | High income |
+| Housing | 41 | 32 | 22 |
+| Food | 27 | 19 | 11 |
+| Transport | 9 | 15 | 14 |
+| Leisure and holidays | 6 | 13 | 24 |
+| Savings | 1 | 9 | 21 |
+| Other | 16 | 12 | 8 |
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 160 words.
+--
+The table compares the way in which households in three income groups divided their spending in one country in 2024.
+
+Overall, the poorer a household was, the larger the share that went on basic needs. Wealthier households, on the other hand, were able to devote far more to leisure and savings.
+
+Housing and food together accounted for more than two thirds of the budget of low-income households, at 41 and 27 per cent respectively. In the middle group the combined figure was 51 per cent, and among those with high incomes it was only a third.
+
+The opposite pattern can be seen in the remaining main categories. While the poorest households spent 6 per cent on leisure and holidays, the richest spent 24 per cent, making this their largest single item. The contrast in savings is even more striking: 21 per cent in the top group, compared with a mere 1 per cent in the bottom one.
+
+Transport was the category in which the differences were smallest. Its share ranged from 9 to 15 per cent, the highest figure being that of the middle group.
+@S Part 2: Something you paid too much for | 120 | 60
+Describe something that you or someone you know paid too much for.
+
+You should say:
+• what it was
+• where and why it was bought
+• how the buyer felt at first and later
+
+and explain what can be learned from this experience.
+? Tell me about something that was too expensive. Speak for two minutes.
+? Why do people often spend more than they planned?
+? Does competition bring out the best or the worst in people?
+@U Bozor va raqobat | Markets and competition
+bid|(auksionda) narx taklifi|Her bid was the highest.
+outbid|ko'proq narx taklif qilmoq|He was determined to outbid everyone.
+bidder|auksion ishtirokchisi|The winning bidder wished to stay unknown.
+vendor|sotuvchi (rasmiy)|The vendor accepted our offer.
+adversary|raqib, muxolif|He shook hands with his old adversary.
+rivalry|raqobat|There is a friendly rivalry between the schools.
+monopoly|monopoliya|The company has a monopoly on salt.
+merger|birlashish (kompaniyalar)|The merger created the biggest bank in Asia.
+acquire|sotib olmoq, egallamoq|The museum hopes to acquire the painting.
+acquisition|xarid; egallash|The car is his latest acquisition.
+asset|aktiv, boylik|Good health is a great asset.
+turnover|savdo aylanmasi|The firm has an annual turnover of two million.
+expenditure|xarajat (rasmiy)|Public expenditure rose last year.
+lucrative|serdaromad|He signed a lucrative contract.
+affluent|badavlat|They live in an affluent area.
+frugality|tejamkorlik|Frugality was a habit of the war years.
+extravagant|isrofgar|It was an extravagant present.
+speculate|taxmin qilmoq; olib-sotarlik qilmoq|We can only speculate about the reason.
+curse|la'nat|The village believed in the curse.
+bargain over|savdolashmoq|They love to bargain over prices.
+@U Strategiya va mantiq | Strategy and logic
+phenomenon|hodisa|Lightning is a natural phenomenon.
+axiom|aksioma|It is an axiom of business that time is money.
+premise|asos bo'lgan fikr|The whole plan rests on a false premise.
+deduce|mantiqan xulosa qilmoq|From the mud, he could deduce where I had been.
+counterproductive|teskari natija beradigan|Shouting at children is counterproductive.
+counterintuitive|kutilganiga zid|The answer is counterintuitive but correct.
+threshold|chegara, ostona|He has a low pain threshold.
+fraction|ulush; kasr|It costs a fraction of the price.
+proportionate|mutanosib|The punishment must be proportionate.
+optimal|eng maqbul|This is the optimal temperature for the plant.
+tactic|taktika|Silence is a clever tactic.
+leverage|bosim o'tkazish imkoni|The union has little leverage.
+haggle|narx talashmoq|Tourists love to haggle at the market.
+concede|yon bermoq, tan olmoq|He refused to concede that he was wrong.
+concession|yon berish; imtiyoz|The government made one concession.
+trade-off|bir narsa evaziga boshqasi|There is a trade-off between speed and quality.
+at first glance|bir qarashda|At first glance, the two pictures are the same.
+restraint|o'zini tutish|He showed great restraint.
+greed|ochko'zlik|Greed destroyed the company.
+remorse|pushaymonlik|The thief showed no remorse.
+
+# 11 | Zerikishga maqtov | In praise of boredom
+@G So'z yasash va barqaror birikmalar (Word formation, Collocations)
+Bitta o'zakdan turli so'z turkumlari: create → creation, creative, creativity, creator, creatively.
+
+Ot qo'shimchalari: -tion, -ment, -ness, -ity, -ance/-ence, -ship, -hood, -al (refuse → refusal).
+Sifat: -ful, -less, -ous, -ive, -able/-ible, -al, -ic. Fe'l: -ise, -ify, en- (enrich), -en (widen).
+Inkor: un-, in- (il- legal, im- possible, ir- regular), dis-, mis- (noto'g'ri), non-.
+under- (yetarli emas), over- (haddan ortiq), re- (qayta), out- (…dan o'zmoq: outlive).
+
+Kuchli birikmalar: make a decision, make an effort, do harm, do sb a favour, take into account, pay attention, draw attention to, reach an agreement, raise a question, run a risk, bear in mind, come to terms with.
+
+Kuchaytiruvchilar: deeply concerned, highly unlikely, bitterly disappointed, utterly ridiculous, strongly recommend, sorely missed.
+
+So'z birikmasini butun holda yodlang.
+--
+One root gives several parts of speech: create → creation, creative, creativity, creator, creatively.
+
+Nouns: -tion, -ment, -ness, -ity, -ance/-ence, -ship, -hood, -al (refuse → refusal).
+Adjectives: -ful, -less, -ous, -ive, -able/-ible, -al, -ic. Verbs: -ise, -ify, en- (enrich), -en (widen).
+Negatives: un-, in- (illegal, impossible, irregular), dis-, mis- (wrongly), non-.
+under- (not enough), over- (too much), re- (again), out- (more or longer than: outlive).
+
+Strong collocations: make a decision, make an effort, do harm, do sb a favour, take into account, pay attention, draw attention to, reach an agreement, raise a question, run a risk, bear in mind, come to terms with.
+
+Intensifiers: deeply concerned, highly unlikely, bitterly disappointed, utterly ridiculous, strongly recommend, sorely missed.
+
+Learn the whole phrase, not the single word.
+--
+? We must take the weather ___ account. | into | in the | to ~ take into account
+? It is ___ unlikely that he will agree. | highly | deeply | strongly ~ highly unlikely
+? She was ___ disappointed by the result. | bitterly | highly | strongly ~ bitterly disappointed
+? The article ___ an important question. | raises | rises | lifts up ~ raise a question
+? He ___ the risk of losing his job. | runs | makes | goes ~ run a risk
+? Some trees ___ us by hundreds of years. | outlive | overlive | relive ~ out- = longer than
+? It took him years to come to ___ with the loss. | terms | words | ends ~ come to terms with
+? His ___ to apologise made things worse. | refusal | refusement | refuse ~ refuse → refusal
+= The meat was ___; it was still red inside. (cook, not enough) | undercooked
+= His handwriting is completely ___. Nobody can read it. (legible) | illegible
+@R Alone with your thoughts | 20
+A In 2014 a team led by Timothy Wilson at the University of Virginia published a series of experiments that seemed almost too simple. Volunteers were asked to sit in an empty room for between six and fifteen minutes. They had no telephone, no book and no pen, and were told to entertain themselves with their own thoughts. Most of them did not enjoy it.
+
+B For one of the experiments the researchers added a single object: a button that gave an electric shock. Everybody had tried it beforehand, and those whose results were counted had said that they would pay money to avoid feeling it again. Then they were left alone for a quarter of an hour. Two thirds of the men and a quarter of the women pressed the button at least once. One man, whose results were left out of the calculation, did so a hundred and ninety times.
+
+C Nobody quite knows what to make of this. Perhaps the participants were merely curious; an empty room with a button in it is hardly a natural situation. But it does raise an uncomfortable question. If silence is so hard to bear for fifteen minutes, what have we lost now that no one needs to bear it at all? The queue, the bus stop and the waiting room, those small deserts of the day, have been filled in.
+
+D Psychologists who study boredom regard it less as an absence than as a signal. Hunger tells us that the body lacks food; boredom tells us that the mind lacks meaning. It pushes us to look for something else. In a British study, volunteers who had first been made to copy numbers out of a telephone directory were later asked to think of uses for two plastic cups. They came up with more ideas than people who had started straight away. The effect was modest and depends on the task, but it fits what many writers and inventors report. Ideas arrive in the bath, not at the desk.
+
+E It would be a mistake to turn this into a cult. There is a kind of boredom that lasts for months, in factories, prisons and unhappy marriages, and nothing creative comes of it. People who are easily bored in everyday life are, on average, more likely to gamble, to drive recklessly and to eat when they are not hungry. The signal is useful only to those who are free to follow it.
+
+F For everyone else there is a cheap experiment, which requires neither a laboratory nor a button. The next time you have to wait, leave the phone where it is. The first two minutes will be irritating. What happens after that nobody can tell you, which is rather the point.
+--
+? What were the volunteers in the first experiments asked to do? | Think without any distraction | Read in silence | Sleep in an empty room ~ entertain themselves with their own thoughts
+? What was surprising about the experiment with the button? | People chose pain that they had wanted to avoid. | Nobody pressed the button. | Women pressed it more often than men. ~ they would pay money to avoid feeling it again
+? What does the writer mean by “small deserts of the day”? | Moments when we have nothing to do | Dry places in a city | Long working hours ~ The queue, the bus stop and the waiting room
+? What did the British study suggest? | A boring task may help creativity. | Phone books are useful. | Boredom reduces the number of ideas. ~ They came up with more ideas
+? When is boredom NOT useful? | When people can't change their situation | When it is short | When it occurs in the bath ~ useful only to those who are free to follow it
+? Which paragraph compares boredom with a physical need? | D | B | C | E ~ Hunger tells us that the body lacks food
+T One participant pressed the button 190 times. | True ~ a hundred and ninety times
+T The British study found a very strong effect. | False ~ The effect was modest
+T Wilson no longer uses a mobile phone. | Not Given
+= In the experiment with the button, people were left alone for a ___ of an hour. | quarter ~ left alone for a quarter of an hour
+@L Lecture: Drawing while listening | 9
+lewis: If you look at the notes of almost any student in this room, you'll find something in the margins. Boxes, spirals, faces. Teachers generally take it as an insult. I'd like to suggest that we should be more generous.
+lewis: In 2009 the psychologist Jackie Andrade, of the University of Plymouth, asked forty people to listen to a deliberately dull telephone message. It lasted two and a half minutes, and it was about who could and couldn't come to a party. Half of them were asked to fill in small shapes on a piece of paper while listening. The other half just listened. Nobody was told that there'd be a memory test.
+lewis: There was one, of course. And those who had been colouring in the shapes remembered twenty-nine per cent more than the others.
+lewis: Now, why might that be? Andrade's suggestion is that when we're bored, we don't simply switch off. We start to daydream, and daydreaming is hard work. It uses exactly the mental resources that we need for listening. A simple movement of the hand keeps us just busy enough not to drift away.
+lewis: Before you all put down your notes and pick up your coloured pencils, bear two things in mind. First, the shapes were already printed. Those people weren't designing anything. When the task is more demanding, or when you have to look at something, such as a graph, drawing gets in the way. Later studies have produced rather mixed results. Second, it was a very small study: twenty people in each group.
+lewis: What about checking your messages while you listen? Doesn't that keep you awake as well? I'm afraid not. Reading and listening both use language, and they compete with each other. A spiral doesn't say anything.
+lewis: So my own rule is this. If a student is drawing little boxes, I carry on. If a student is drawing me, I ask to see it afterwards. I've got quite a collection. The best one, from 1998, hangs in my kitchen.
+--
+? What is the speaker's attitude to students' drawings? | He thinks teachers should be more tolerant. | He finds them insulting. | He wants to forbid them. ~ we should be more generous
+? What did half of the people do while listening? | They filled in printed shapes. | They drew faces. | They took notes. ~ fill in small shapes on a piece of paper
+? How does Andrade explain the result? | A simple movement prevents daydreaming. | Drawing makes people happy. | Daydreaming improves memory. ~ keeps us just busy enough not to drift away
+? When is drawing unhelpful? | When the task is demanding or visual | When the talk is boring | When the room is quiet ~ drawing gets in the way
+? Why is checking messages a bad idea? | It uses language, as listening does. | It is impolite. | It makes a noise. ~ Reading and listening both use language
+= The telephone message was about a ___. | party ~ who could and couldn't come to a party
+= People who filled in shapes remembered ___ per cent more. | twenty-nine / 29 ~ remembered twenty-nine per cent more
+= The best drawing of the speaker hangs in his ___. | kitchen ~ hangs in my kitchen
+@W Task 2: Art and science | 250 | 40
+Write about the following topic:
+
+Governments should spend money on science and technology rather than on music, theatre and art, which people can pay for themselves.
+
+To what extent do you agree or disagree?
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.
+--
+Faced with a choice between a new hospital scanner and a new opera, few ministers would hesitate. It is less obvious, however, that this is the choice they actually face. I disagree with the view that public money should flow to science alone, although I accept that art must sometimes explain itself better than it does.
+
+The argument in favour of science is easy to make. Vaccines save lives, new materials save energy, and basic research, from which no company can expect a quick profit, would hardly exist without the state. Compared with this, a poem looks like a luxury, and those who enjoy it could surely buy the book.
+
+Yet the claim that people can pay for culture themselves overlooks who these people are. Without support, theatres would survive in the capital for those who can afford a ticket, while a music school in a small town would simply close. I learned the violin at such a school for the price of a few loaves of bread a month. I did not become a musician, but I did learn that something which sounds terrible in October may sound bearable in May, a lesson that has been useful in mathematics as well.
+
+Moreover, the two fields are not rivals. Scientists need imagination, and discoveries need to be told in a way that people understand. The sums are not comparable either: culture usually accounts for a tiny fraction of a national budget, so abolishing it would hardly pay for a single laboratory.
+
+In short, science deserves generous funding, but not at the expense of art. A society has to be healthy, and it also has to know what it wants to be healthy for.
+@S Part 3: Boredom and creativity | 55
+? Do you think people are bored more often or less often than in the past?
+? Should children have free time without any activities? Why?
+? Can creativity be taught at school?
+? What kinds of jobs require the most imagination?
+? Will computers ever be truly creative?
+@U Tafakkur va diqqat | Mind and attention
+boredom|zerikish|He fell asleep out of boredom.
+daydream|xayolga cho'mmoq|Don't daydream in class.
+absent-minded|parishonxotir|My absent-minded uncle lost his keys again.
+drift|oqib ketmoq, chalg'imoq|My thoughts began to drift.
+span|davomiylik, oraliq|Small children have a short attention span.
+stimulus|turtki, rag'batlantiruvchi omil|Light is a stimulus for growth.
+stimulate|jonlantirmoq, turtki bermoq|Good questions stimulate discussion.
+contemplate|mushohada qilmoq|She sat by the lake to contemplate her future.
+meditation|meditatsiya|Meditation helps him sleep.
+curiosity|qiziquvchanlik|Curiosity made me open the box.
+inquisitive|sinchkov, savolchan|She is an inquisitive child.
+originality|o'ziga xoslik|The design lacks originality.
+imaginative|tasavvurga boy|He told an imaginative story.
+inspiration|ilhom|The sea was her inspiration.
+subconscious|ong osti|The fear lies deep in his subconscious.
+alert|hushyor|Coffee keeps me alert.
+sluggish|lanj, sust|I feel sluggish after a big lunch.
+tedious|zerikarli va cho'ziq|Filling in forms is tedious.
+monotonous|bir xil, zerikarli|He spoke in a monotonous voice.
+mundane|oddiy, kundalik|She was tired of mundane tasks.
+@U Barqaror birikmalar | Strong collocations
+bear in mind|yodda tutmoq|Bear in mind that the shop closes early.
+take into account|hisobga olmoq|We must take into account the cost.
+come to terms with|(achchiq haqiqatni) qabul qilmoq|He had to come to terms with the defeat.
+come up with|o'ylab topmoq|Can you come up with a better idea?
+at the expense of|...hisobiga|He worked at the expense of his health.
+make do with|borига qanoat qilmoq|We had to make do with cold water.
+run the risk|xavfga qo'ymoq|If you wait, you run the risk of losing the ticket.
+draw attention to|e'tiborni qaratmoq|I want to draw attention to one problem.
+keep track of|kuzatib bormoq|It is hard to keep track of the time.
+lose touch|aloqani yo'qotmoq|We lose touch when people move away.
+raise awareness|xabardorlikni oshirmoq|The film helped to raise awareness.
+turn a blind eye|ko'rmaslikka olmoq|Teachers should not turn a blind eye to bullying.
+have a say|so'z huquqiga ega bo'lmoq|Pupils should have a say in the rules.
+take for granted|odatdagidek qabul qilmoq|We take for granted that water is clean.
+set an example|o'rnak bo'lmoq|Parents should set an example.
+utterly|butunlay, tamoman|The idea is utterly ridiculous.
+bitterly|qattiq (achinib)|She was bitterly disappointed.
+sorely|juda qattiq|He will be sorely missed.
+thoroughly|puxta, to'liq|Wash the rice thoroughly.
+overlook|e'tibordan chetda qoldirmoq|It is easy to overlook small mistakes.
+
+# 12 | Nom kimniki? | Who owns a name?
+@G Matnni bog'lash va zich ot birikmalari
+Rasmiy matnda ma'lumot ot atrofida to'planadi:
+People are using more water, and this worries experts. → The growing use of water is a cause for concern.
+Tartib: aniqlovchi + sifat + ot + of… + nisbiy qism: the rapid decline of small shops caused by online trade.
+
+Oldingi fikrni bitta ot bilan qaytarish: this trend, this approach, such measures, this dilemma, these findings.
+Prices doubled. This increase hit poor families hardest.
+
+the former … the latter: birinchisi … ikkinchisi. Dogs and cats: the former need walks, the latter don't.
+
+Nuqtali vergul (;) ikki bog'liq gap orasida. Ikki nuqta (:) izoh yoki ro'yxat oldidan.
+
+Ikki qismli bog'lovchilar: not so much … as, whether … or, no less … than, neither … nor.
+It was not so much a lecture as a performance.
+
+Takrorni ataylab ishlatish ham uslub: qisqa gapdan keyin uzun gap.
+--
+In formal texts the information gathers around nouns:
+People are using more water, and this worries experts. → The growing use of water is a cause for concern.
+Order: determiner + adjective + noun + of… + relative part: the rapid decline of small shops caused by online trade.
+
+One noun can sum up the previous idea: this trend, this approach, such measures, this dilemma, these findings.
+Prices doubled. This increase hit poor families hardest.
+
+the former … the latter: Dogs and cats: the former need walks, the latter don't.
+
+A semicolon (;) stands between two related sentences. A colon (:) comes before an explanation or a list.
+
+Pairs: not so much … as, whether … or, no less … than, neither … nor.
+It was not so much a lecture as a performance.
+
+Variety of length is style too: a long sentence after a short one.
+--
+? Rents doubled in a year. This ___ forced many families to leave. | increase | growing | rise up ~ one noun sums up the idea
+? He was offered tea or coffee and chose the ___, because coffee keeps him awake. | former | latter | first of ~ the first of two → the former
+? It was not so much a holiday ___ an adventure. | as | than | but ~ not so much … as
+? She had one aim___ to finish the race. | : | ; | , ~ explanation → colon
+? The ___ of the old library upset the students. | closure | closing up | close ~ close → closure
+? Neither the driver ___ the passengers were hurt. | nor | or | and ~ neither … nor
+? Which is the most formal? | The rapid growth of the city is a cause for concern. | The city's getting big fast and it's worrying. | Everyone's worried because the city's growing. ~ noun phrases, no contractions
+? The test was easy___ nobody failed it. | ; | , | : ; ~ two related sentences → semicolon
+= The team tested two drugs. The first had no effect; the ___ reduced the pain. (second of two) | latter
+= The ___ of the experiment took three years. (complete, noun) | completion
+@R The power to name | 20
+A On the morning of 14 March 1930, an eleven-year-old girl in Oxford was having breakfast while her grandfather read to her from the newspaper. A new planet had been discovered, and it had no name yet. Venetia Burney, who was interested in Greek and Roman myths, thought for a moment and suggested Pluto, after the god of the dark underworld. Her grandfather knew an astronomer, the astronomer sent a telegram, and within weeks the choice was official. She was given five pounds.
+
+B Few names have been handed out so gracefully. William Herschel, who found another planet in 1781, wished to call it the Georgian Star in honour of the king who paid him. Astronomers outside Britain were not amused, and the name Uranus, a safely dead god, eventually won. The episode illustrates a principle that has been discovered again and again: a name that flatters one side is an irritation to every other.
+
+C With storms the problem is reversed; nobody wants to be honoured. In the 1890s the Australian weather forecaster Clement Wragge took pleasure in naming violent storms after politicians he disliked, so that he could report that they were “wandering aimlessly about the Pacific”. When American forecasters began using lists of names in the 1950s, all of them were female. It took until 1979, and years of protest, before men had their share of Atlantic hurricanes. Names of storms that have killed many people are removed from the list for good.
+
+D For diseases, the consequences may be more serious still. The influenza of 1918 is known as Spanish, not because it began in Spain, but because Spanish newspapers, unlike those of countries at war, were free to write about it. In 2015 the World Health Organization recommended that new diseases no longer be named after places, people or animals. A name, it argued, can ruin the trade of a region or cause healthy pigs to be slaughtered, and by the time the error is recognised, the word is in every dictionary.
+
+E Biologists, by contrast, still enjoy remarkable freedom. Whoever first describes a species may name it almost as he pleases, and there are beetles that carry the names of actors, presidents and footballers. The rules forbid changing a name merely because it has become embarrassing, a principle that is increasingly disputed. A blind cave beetle from Slovenia, named in the 1930s after Adolf Hitler, has become so attractive to collectors of Nazi souvenirs that its survival is thought to be in danger.
+
+F To name something is not so much to describe it as to decide how it will be seen. The planet, the storm and the beetle are indifferent to what they are called. We are the ones who have to live with the word.
+--
+? Why did Venetia Burney suggest the name Pluto? | She knew ancient stories. | Her grandfather asked her to. | It was the name of an astronomer. ~ interested in Greek and Roman myths
+? What does the example of Uranus show? | Names that favour one group are rejected by others. | Kings should name planets. | British astronomers were the best. ~ a name that flatters one side
+? How did Wragge use the names of storms? | To make fun of politicians | To honour his friends | To warn sailors ~ politicians he disliked
+? Why is the influenza of 1918 called Spanish? | The Spanish press reported on it openly. | It started in Spain. | A Spanish doctor described it. ~ were free to write about it
+? What does paragraph E say about names of species? | They can't simply be changed if they become unpleasant. | They must describe the animal. | They are chosen by a committee. ~ The rules forbid changing a name
+? Which paragraph mentions economic damage caused by a name? | D | B | C | E ~ can ruin the trade of a region
+T Burney received money for her suggestion. | True ~ She was given five pounds
+T Atlantic hurricanes have had male names since the 1950s. | False ~ It took until 1979
+T The Slovenian beetle has since been given a new name. | Not Given
+= The WHO advises against naming diseases after places, people or ___. | animals ~ named after places, people or animals
+@L Lecture: Bringing a language back | 9
+emma: There are roughly seven thousand languages in the world today, and by many estimates around half of them will have disappeared by the end of this century. You'll have heard figures like that before. So today I'd like to talk about the opposite: languages that came back.
+emma: The best-known case is Hebrew. For well over a thousand years it was used for prayer and scholarship, but hardly anyone spoke it at home. In 1881 a man called Eliezer Ben-Yehuda arrived in Jerusalem and decided that his family would speak nothing else. His son, it's said, wasn't allowed to hear any other language, not even birdsong, if you believe the legend. Words were missing for ordinary things, such as ice cream or towel, so he invented them.
+emma: My second case is Hawaiian. By the early eighties there were fewer than fifty children who spoke it. Then, in 1984, a group of parents opened a nursery school where only Hawaiian was used, with the grandparents as teachers. Today thousands of children have been through such schools, some of them right up to university.
+emma: What do the two have in common? Not money, at least not at the beginning. Not so much a law, either, as a decision by parents. A language lives as long as it's used for scolding children and telling jokes. If it's only used for ceremonies, it's a museum piece.
+emma: Now, there's a serious objection. The Hebrew of today is not the Hebrew of the Bible. And some old speakers of Hawaiian complain that the young ones sound odd to them: the words are right, but the melody is English. Is that a failure? I'd say it isn't. All languages change in the mouths of children. A language that has stopped annoying the grandparents is a language that has stopped.
+emma: In the seminar we'll listen to recordings of Cornish, whose last traditional speakers died more than two centuries ago, and which now has several hundred fluent ones again. Please bring headphones.
+--
+? What is the main topic of the lecture? | Languages that have been revived | Languages that are disappearing | The origin of Hebrew ~ languages that came back
+? What did Ben-Yehuda do when a word was missing? | He created one. | He borrowed it from English. | He avoided the topic. ~ so he invented them
+? Who taught in the Hawaiian nursery school? | Grandparents | University students | Parents ~ with the grandparents as teachers
+? What does the lecturer think is essential? | Using the language in everyday family life | A strong law | A lot of money ~ used for scolding children and telling jokes
+? What does she think about changes in a revived language? | They are a sign of life. | They should be corrected. | They are caused by schools. ~ All languages change in the mouths of children
+= In the early eighties fewer than ___ children spoke Hawaiian. | fifty / 50 ~ fewer than fifty children
+= Some older speakers say that the young ones have an English ___. | melody ~ the melody is English
+= Students should bring ___ to the seminar. | headphones ~ Please bring headphones
+@W Task 1: Languages at home | 170 | 20
+The table below shows which languages people in one region spoke at home in 1970, 1995 and 2020, and how many schools taught in the regional language.
+
+Table: Language use in one region
+| | 1970 | 1995 | 2020 |
+| Only the regional language (%) | 44 | 21 | 9 |
+| Both languages (%) | 31 | 28 | 40 |
+| Only the national language (%) | 25 | 51 | 51 |
+| Schools teaching in the regional language | 3 | 12 | 86 |
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 170 words.
+--
+The table illustrates how the use of a regional and a national language at home changed between 1970 and 2020, and gives the number of schools in which the regional language was used for teaching.
+
+Overall, the proportion of people who spoke only the regional language fell dramatically. However, the decline of the language itself appears to have been halted after 1995, a period which also saw a sharp rise in the number of schools.
+
+In 1970, 44 per cent of residents used nothing but the regional language at home, and a further 31 per cent spoke both. Twenty-five years later the former figure had more than halved, to 21 per cent, while the share of those who used only the national language had doubled, from 25 to 51 per cent.
+
+Between 1995 and 2020 the picture changed. Although the first group continued to shrink, to 9 per cent, the proportion of bilingual homes grew from 28 to 40 per cent. As a result, the total share of people who used the regional language remained stable at 49 per cent.
+
+Over the same period the number of schools teaching in this language increased sevenfold, from 12 to 86.
+@S Part 3: Names and languages | 55
+? How do parents in your country choose names for their children?
+? Should streets and cities be renamed when political opinions change?
+? What does a society lose when a language disappears?
+? Should children be taught in their regional language at school?
+? Do you think there will be fewer languages in the future? Is that a problem?
+@U Til va nomlash | Language and naming
+linguistic|tilga oid|The region has great linguistic variety.
+linguist|tilshunos|The linguist recorded old songs.
+mother tongue|ona tili|Uzbek is her mother tongue.
+terminology|atamalar|Medical terminology is difficult.
+derive from|kelib chiqqan bo'lmoq (so'z)|Many English words derive from Latin.
+literal|so'zma-so'z|A literal translation sounds strange.
+figurative|ko'chma ma'nodagi|He used the word in a figurative sense.
+metaphor|metafora|Time is money is a metaphor.
+proverb|maqol|My grandmother has a proverb for everything.
+colloquial|og'zaki nutqqa xos|The word is colloquial.
+archaic|qadimiy, iste'moldan chiqqan|Some of the words are archaic.
+vernacular|mahalliy xalq tili|He wrote poems in the vernacular.
+coin a term|atama yaratmoq|It is not easy to coin a term that lasts.
+misnomer|noto'g'ri nom|To call it a palace is a misnomer.
+flatter|xushomad qilmoq|Don't try to flatter me.
+revive|qayta jonlantirmoq|They want to revive an old custom.
+revival|qayta tiklanish|The song had a revival last year.
+dominance|hukmronlik|The dominance of English worries some people.
+scholarly|ilmiy|She wrote a scholarly article.
+proficient|yaxshi biladigan, malakali|She is proficient in three languages.
+@U Jamiyat va o'zgarish | Society and change
+legacy|meros, iz (qoldirilgan)|The bridge is a legacy of the Romans.
+assimilate|singib ketmoq|Newcomers were expected to assimilate.
+integrate|qo'shilib ketmoq, birlashtirmoq|The school helps children to integrate.
+marginalised|chetga surilgan|The project helps marginalised groups.
+predominantly|asosan, ko'proq|The area is predominantly agricultural.
+demographic|demografik|The country faces demographic change.
+exodus|ommaviy ketish|The exodus from the villages continues.
+transition|o'tish davri|The transition to adult life is hard.
+steadfast|sobit, qat'iy|She was steadfast in her beliefs.
+unanimous|bir ovozdan|The vote was unanimous.
+dispute|nizo; bahslashmoq|The two countries settled the dispute.
+retain|saqlab qolmoq|The village managed to retain its charm.
+relinquish|voz kechmoq (huquq, hokimiyat)|He refused to relinquish power.
+commemorate|xotirasini nishonlamoq|The statue was built to commemorate the war.
+in honour of|sharafiga|The park was named in honour of the poet.
+stigma|tamg'a, uyat belgisi|There is still a stigma attached to divorce.
+repercussion|aks ta'sir, oqibat|The decision had more than one repercussion.
+irreversible|ortga qaytarib bo'lmaydigan|The damage is irreversible.
+halt|to'xtatmoq|Rain may halt the match.
+aimlessly|maqsadsiz|We walked aimlessly through the city.
