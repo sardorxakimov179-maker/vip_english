@@ -28,8 +28,8 @@ function keysOf(file: string) {
   return out;
 }
 export const keys = new Set(files.flatMap((f) => [...keysOf(f)]));
-// Bazadan keladigan, lekin ekranda tarjima qilinadigan nomlar: tayyor unitlar va test turlari
-const names = new Set([...units.map((u) => u.title), ...seedTests().map((t) => t.level).filter((l) => l && !/^(Part|Task|IELTS)/.test(l))]);
+// Bazadan keladigan, lekin ekranda tarjima qilinadigan nomlar: tayyor unitlar
+const names = new Set(units.map((u) => u.title));
 const slots = (s: string) => [...new Set([...s.matchAll(/\{(\w+)\}/g)].map((m) => m[1]))].sort().join();
 
 test("har bir matnning inglizchasi bor va qiymatlari mos", () => {

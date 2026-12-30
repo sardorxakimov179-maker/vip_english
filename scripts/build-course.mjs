@@ -114,7 +114,7 @@ for (const cefr of LEVELS) {
     const id = `${cefr.toLowerCase()}-${String(w.n).padStart(2, "0")}`;
     const us = w.units.map((u, i) => {
       const words = u.words.filter((x) => { const k2 = plain(x.word); if (seen.has(k2)) { dropped.push(`${id}: ${x.word} (${seen.get(k2)})`); return false; } seen.set(k2, id); return true; });
-      const unit = { id: `${cefr}-${base + k * 2 + i + 1}`, level: cefr, title: u.title, en: u.en, words }; if (words.length < 15) fail(id, `${u.title}: ${words.length} ta so'z`); allUnits.push(unit); return unit;
+      const unit = { id: `${cefr}-${base + k * 2 + i + 1}`, level: cefr, n: k * 2 + i + 1, title: u.title, en: u.en, words }; if (words.length < 15) fail(id, `${u.title}: ${words.length} ta so'z`); allUnits.push(unit); return unit;
     });
     const mine = us.flatMap((u) => u.words), g = w.tests.find((t) => t.skill === "grammar")?.questions ?? [], rest = mine.length > 30 ? mine : mine;
     const v = [...part(gaps(us[0]?.words ?? [], 8, `${id}v`).concat(gaps(us[1]?.words ?? [], 8, `${id}w`)), 1, "Gapga mos so'zni tanlang."), ...part(typed(rest, 6, `${id}y`), 17, "Inglizchasini yozing.")];
@@ -142,5 +142,7 @@ const names = { weeks: Object.fromEntries(LEVELS.map((l) => [l, out.weeks.filter
 for (const [where, uz, en] of [...out.weeks.map((w) => [`${w.level} ${w.n}-hafta`, w.uz, w.en]), ...allUnits.filter((u) => u.en).map((u) => [u.id, u.title, u.en]), ...titles]) {
   if (Object.hasOwn(names.en, uz) && names.en[uz] !== en) fail(where, `“${uz}”: ${names.en[uz]} yoki ${en}`); names.en[uz] = en;
 }
+// Ro'yxatlarda avval dastur unitlari hafta tartibida, keyin qo'shimchalari turadi. `n`: dasturdagi raqami.
+const sorted = LEVELS.flatMap((l) => { const list = allUnits.filter((u) => u.level === l); return [...list.filter((u) => u.n), ...list.filter((u) => !u.n)]; });
 if (bad.length) { console.error(`\n${bad.length} ta xato:\n${bad.join("\n")}`); process.exit(1); }
-if (!process.argv.includes("--check")) { writeFileSync("content/course.json", JSON.stringify(out)); writeFileSync("content/words.json", JSON.stringify(allUnits.map(({ en, ...u }) => u))); writeFileSync("content/names.json", JSON.stringify(names)); }
+if (!process.argv.includes("--check")) { writeFileSync("content/course.json", JSON.stringify(out)); writeFileSync("content/words.json", JSON.stringify(sorted.map(({ en, ...u }) => u))); writeFileSync("content/names.json", JSON.stringify(names)); }

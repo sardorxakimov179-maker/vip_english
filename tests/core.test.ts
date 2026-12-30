@@ -84,6 +84,27 @@ test("tayyor testlar to'liq va o'z javobi bilan to'g'ri baholanadi", () => {
   }
 });
 
+test("Reading va Listening: savollar matndagi tartibda, to'g'ri javob uzunligidan bilinmaydi", () => {
+  const squash = (s: string) => s.toLowerCase().replace(/[‘’]/g, "'").replace(/\s+/g, " ");
+  for (const l of LEVELS) for (const skill of ["reading", "listening"]) {
+    let long = 0, short = 0, all = 0, yes = 0, no = 0;
+    for (const t of seedTests().filter((x) => x.cefr === l && x.skill === skill)) {
+      const text = squash(t.content.passage ?? t.content.transcript ?? "");
+      let kind = "", at = 0;
+      for (const { prompt, options, answer, explain } of t.content.questions!) {
+        const flag = options?.[0] === "True", now = !options ? "=" : flag ? "T" : prompt.startsWith("Which paragraph") ? "P" : "?";
+        if (now !== kind) { kind = now; at = 0; }
+        if (explain) { const p = text.indexOf(squash(explain.slice(1, -1))); assert.ok(p >= at, `${t.id}: ${prompt}`); at = p; }
+        if (flag) { yes += +(answer![0] === "True"); no += +(answer![0] === "False"); }
+        else if (options) { const a = answer![0].length, rest = options.filter((o) => o !== answer![0]).map((o) => o.length); all++; long += +(a > Math.max(...rest)); short += +(a < Math.min(...rest)); }
+      }
+    }
+    // Uch variantda tasodifiy ulush 33%
+    assert.ok(long / all < 0.45 && short / all < 0.45, `${l} ${skill}: eng uzuni ${long}, eng qisqasi ${short}, jami ${all}`);
+    assert.ok(Math.abs(yes - no) <= 6, `${l} ${skill}: True ${yes}, False ${no}`);
+  }
+});
+
 test("to'liq bo'lmagan testni tasdiqlab bo'lmaydi", () => {
   assert.throws(() => cleanContent("reading", { passage: "x", questions: [{ prompt: "a", options: ["A", "B"], answer: ["C"] }] }, true));
   assert.throws(() => cleanContent("listening", { questions: [{ prompt: "a", answer: ["b"] }] }, true));
@@ -100,6 +121,8 @@ test("har darajada barcha skill va so'zlar bor", () => {
     const uz = own.flatMap((u) => u.words.map((w) => w.uz));
     assert.equal(new Set(uz).size, uz.length, `${l}: bir xil tarjima`);
   }
+  // Avval dastur unitlari 1 dan 24 gacha, keyin qo'shimchalari
+  for (const l of LEVELS) assert.deepEqual(units.filter((u) => u.level === l).map((u) => u.n ?? 0), [...Array.from({ length: 24 }, (_, i) => i + 1), ...units.filter((u) => u.level === l && !u.n).map(() => 0)]);
   const all = units.flatMap((u) => u.words);
   assert.equal(new Set(all.map((w) => w.word)).size, all.length);
   for (const w of all) assert.ok(w.example.toLowerCase().includes(w.word.toLowerCase()), w.word);

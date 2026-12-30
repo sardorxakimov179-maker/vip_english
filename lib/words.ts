@@ -3,7 +3,8 @@ import { AppError, q } from "./db";
 import { isLevel, type Cefr } from "./levels";
 
 export interface Word { word: string; uz: string; example: string }
-export interface Unit { id: string; level: Cefr; title: string; words: Word[]; own: boolean; edited: boolean; hidden: boolean; archived: boolean }
+/** `n`: 12 haftalik dasturdagi raqami (haftasiga ikkitadan), qo'shimcha va o'qituvchi unitlarida null */
+export interface Unit { id: string; level: Cefr; n: number | null; title: string; words: Word[]; own: boolean; edited: boolean; hidden: boolean; archived: boolean }
 
 const MAX = 60;
 const builtIn = new Set(seed.map((u) => u.id));
@@ -30,8 +31,8 @@ export async function allUnits(): Promise<Unit[]> {
   const saved = new Map(rows.map((r) => [r.id, r]));
   const key = (u: { level: string; title: string; words: Word[] }) => JSON.stringify([u.level, u.title, u.words.map((w) => [w.word, w.uz, w.example])]);
   return [
-    ...seed.filter((u) => !saved.get(u.id)?.deleted).map((u): Unit => { const s = saved.get(u.id); return { ...(s ?? { ...u, level: u.level as Cefr, hidden: false, archived: false }), own: false, edited: !!s && key(s) !== key(u) }; }),
-    ...rows.filter((r) => !isBuiltIn(r.id)).map((r): Unit => ({ ...r, own: true, edited: false })),
+    ...seed.filter((u) => !saved.get(u.id)?.deleted).map((u): Unit => { const s = saved.get(u.id); return { ...(s ?? { ...u, level: u.level as Cefr, hidden: false, archived: false }), n: "n" in u ? u.n ?? null : null, own: false, edited: !!s && key(s) !== key(u) }; }),
+    ...rows.filter((r) => !isBuiltIn(r.id)).map((r): Unit => ({ ...r, n: null, own: true, edited: false })),
   ];
 }
 

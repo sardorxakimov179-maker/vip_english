@@ -273,7 +273,7 @@ const student: Record<string, Action> = {
     const also = (w: Word) => [...pool.values()].filter((x) => x.word !== w.word && x.uz.toLowerCase() === w.uz.toLowerCase()).map((x) => x.word);
     return {
       level, learned: rows.filter((r) => r.box >= 3).length,
-      units: mine.map((x) => ({ id: x.id, title: x.title, count: x.words.length, seen: x.words.filter((w) => box.has(w.word)).length, learned: x.words.filter((w) => box.get(w.word) >= 3).length, score: played.find((p) => p.unit_id === x.id)?.best ?? null })),
+      units: mine.map((x) => ({ id: x.id, title: x.title, n: x.n, own: x.own, count: x.words.length, seen: x.words.filter((w) => box.has(w.word)).length, learned: x.words.filter((w) => box.get(w.word) >= 3).length, score: played.find((p) => p.unit_id === x.id)?.best ?? null })),
       session: today.slice(0, WORDS_A_DAY).map((w) => ({ ...pool.get(w)!, box: box.get(w) ?? null, also: also(pool.get(w)!) })),
       all: [...pool.values()].filter((w) => w.level === level),
     };

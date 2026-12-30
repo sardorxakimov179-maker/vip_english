@@ -47,10 +47,10 @@ E It would be comforting to regard this as a tale of a less scientific age. In 2
 
 F What such cases have in common is not stupidity. It is the reasonable assumption that somebody else must have checked. An error that is repeated by enough respectable people stops looking like a claim and begins to look like a fact. The map-makers of the nineteenth century were not lying. They were merely trusting each other.
 --
-? Why did Rennell draw a continuous chain of mountains? | It supported his idea about a river. | Mungo Park had crossed it. | He copied it from an older map. ~ precisely what he needed
-? What does paragraph C suggest about later maps? | They seemed to prove one another right. | They were based on new journeys. | They removed the mountains. ~ Each new map appeared to confirm the previous ones
-? What happened after 1830? | The mountains stayed on the maps. | The mountains were removed at once. | The river was renamed. ~ the mountains themselves remained where they were
-? Why does the writer mention Sandy Island? | To show that such errors still occur | To recommend a holiday | To praise modern technology ~ less scientific age
+? Why did Rennell draw a continuous chain of mountains? | It fitted his theory about the river. | Park had crossed it himself. | It was on an older map. ~ precisely what he needed
+? What does paragraph C suggest about later maps? | They seemed to confirm one another. | They were based on fresh journeys. | They corrected the earlier mistakes. ~ Each new map appeared to confirm the previous ones
+? What happened after 1830? | The range stayed on the maps. | The range was quickly taken off. | The river was given a new name. ~ the mountains themselves remained where they were
+? Why does the writer mention Sandy Island? | To show such errors still occur | To defend the older map-makers | To praise modern satellite maps ~ less scientific age
 ? Which paragraph explains why people accept false information? | F | B | D | E ~ An error that is repeated by enough respectable people
 T Some maps showed snow on the Mountains of Kong. | True ~ some capped them with snow
 T Binger was the first European to see the river Niger. | Not Given
@@ -74,10 +74,10 @@ daniel: So what advice would you give our listeners?
 isabella: Before you repeat something, ask how the person knows. Not whether it's true, but how they know. It's amazing how often there's silence.
 --
 ? How many points does Judith check in a typical article? | 200–300 | About 60 | 6,000 ~ between two and three hundred such points
-? Why did she phone a bakery? | To check a small detail | To order something | To find a writer ~ to ask what colour the door was
-? Which errors worry her most? | Those that sound believable | Those that sound strange | Those about colours ~ What slips through is the thing that sounds right
-? What is the disadvantage of the internet for her work? | Many sites copy the same source. | It is too slow. | It has too few sources. ~ they've all copied it from one
-? What question does she recommend asking? | How do you know? | Is it true? | Who told you to say it? ~ ask how the person knows
+? Why did she phone a bakery? | To check a small detail | To order something for lunch | To trace a missing writer ~ to ask what colour the door was
+? Which errors worry her most? | The believable ones | The strange-sounding ones | The ones about colours ~ What slips through is the thing that sounds right
+? What is the disadvantage of the internet for her work? | Sites copy one another. | It has slowed her down. | Reliable sources have vanished. ~ they've all copied it from one
+? What question does she recommend asking? | How do you know? | Is it really true? | Who else agrees? ~ ask how the person knows
 = Judith has been a fact-checker for ___ years. | 22 / twenty-two ~ twenty-two years as a fact-checker
 = The door of the bakery was ___. | green ~ Green
 = She says that about half of famous ___ are false. | quotations ~ Quotations
@@ -187,7 +187,7 @@ if so, if not: Are you coming? If so, bring a coat.
 ? If the river ___ rise by another metre, the village would be flooded. | were to | would | had to ~ unlikely → were to
 ? ___ that he is only ten, his playing is astonishing. | Given | Giving | Provided ~ given that = considering that
 ? You may leave early on ___ that you finish the report. | condition | case | supposition ~ on condition that
-? Is the shop open? ___, could you get some bread? | If so | If yes it | So if ~ if so = if it is open
+? Is the shop open? ___, could you get some bread? | If so | Even so | So that ~ if so = if it is open
 = Had it not ___ for the doctor, he would have died. | been
 = ___ I to win the lottery, I would still keep my job. (be) | Were
 @R The man who did nothing | 20
@@ -203,11 +203,11 @@ E Petrov was neither rewarded nor seriously punished. He was, however, criticise
 
 F It is tempting to call him the man who saved the world, as the title of a film did. He disliked the phrase and insisted that he had merely been in the right place. But there is another way to put it. We design systems to make sure that people follow the rules. That night, what mattered was that somebody was able not to.
 --
-? Why was the situation in September 1983 especially dangerous? | Relations between the countries were very bad. | The computers had failed before. | Petrov was new to the job. ~ relations between the two powers were at their lowest point
-? What was Petrov supposed to do? | Inform his superiors | Fire a missile | Switch off the system ~ He was to report the alarm to his superiors
-? What made Petrov doubt the alarm? | The small number of missiles | A phone call | The weather report ~ they would surely not do so with five missiles
-? What had caused the alarm? | Reflected sunlight | A real rocket test | A human error ~ Sunlight reflected from high clouds
-? What was Petrov criticised for? | Not keeping proper notes | Disobeying an order | Speaking to journalists ~ failing to write everything down in the log
+? Why was the situation in September 1983 especially dangerous? | The two powers were on bad terms. | The computers had already failed twice. | Petrov had only just taken up the job. ~ relations between the two powers were at their lowest point
+? What was Petrov supposed to do? | Inform his superiors | Order a counter-attack | Shut the system down ~ He was to report the alarm to his superiors
+? What made Petrov doubt the alarm? | The small number of missiles | The tone of a phone call | The report of a colleague abroad ~ they would surely not do so with five missiles
+? What had caused the alarm? | Sunlight reflected by high clouds | A secret rocket test | A mistake by his staff ~ Sunlight reflected from high clouds
+? What was Petrov criticised for? | Failing to write everything in the log | Disobeying a direct order | Talking to journalists ~ failing to write everything down in the log
 ? Which paragraph contains a general point about rules? | F | B | D | E ~ We design systems to make sure that people follow the rules
 T Petrov had taken part in developing the system. | True ~ he had been involved in its development
 T Petrov was proud to be called the man who saved the world. | False ~ He disliked the phrase
@@ -221,11 +221,11 @@ lewis: Hospitals have tried to copy the idea, with mixed results. Why? One reaso
 lewis: Some hospitals have made progress, however, by asking a different question. Instead of “Who did this?”, they ask, “What made it easy to do?” Perhaps two medicines were kept in identical bottles on the same shelf. Punish the nurse, and the bottles will still be there tomorrow for the next one.
 lewis: So here's my point. A near miss is a free lesson. The only price is that somebody has to say, out loud, “That was nearly me.”
 --
-? Why aren't crashes the best source of lessons? | There aren't enough of them. | They are kept secret. | They are all different. ~ There are too few of them to learn much from
-? What went wrong before the 1974 accident? | A warning wasn't passed on to other airlines. | The mountain wasn't on the map. | The crew ignored a warning. ~ But nobody had told the others
-? What is unusual about the American reporting system? | It is run by an organisation that can't punish. | It is only for pilots. | It publishes names. ~ It isn't run by the authority that can punish pilots
-? According to the speaker, how do surgeons differ from pilots? | They are not in danger themselves. | They work alone. | They make fewer mistakes. ~ in aviation the pilot shares the danger
-? What does the example of the bottles show? | The situation should be changed, not the person punished. | Nurses need more training. | Medicines are too expensive. ~ the bottles will still be there tomorrow
+? Why aren't crashes the best source of lessons? | There are too few of them to learn from. | They are kept secret. | They have nothing in common. ~ There are too few of them to learn much from
+? What went wrong before the 1974 accident? | A warning reached one airline but not the others. | A mountain was missing from the map. | The crew ignored a warning. ~ But nobody had told the others
+? What is unusual about the American reporting system? | It can't punish anyone. | It accepts reports only from pilots. | It publishes everyone's name. ~ It isn't run by the authority that can punish pilots
+? According to the speaker, how do surgeons differ from pilots? | Their own lives are not in danger. | They admit their mistakes openly. | They rarely work under pressure. ~ in aviation the pilot shares the danger
+? What does the example of the bottles show? | Change conditions, not people. | Nurses require longer training. | Cheaper medicines are less safe. ~ the bottles will still be there tomorrow
 = The reporting system was set up in ___. | 1976 ~ in 1976 the United States set up
 = Errors should be reported within ___ days. | ten / 10 ~ reports an error within ten days
 = The speaker calls a near miss a free ___. | lesson ~ A near miss is a free lesson
@@ -341,12 +341,12 @@ In spoken British English should is also used: that he should see.
 Fixed phrases: if need be, be that as it may, God save the King.
 --
 ? It's high time you ___ looking for a job. | started | start | have started ~ it's high time + past
-? The doctor recommended that she ___ in bed. | stay | stays | stayed to ~ recommend that + basic verb
+? The doctor recommended that she ___ in bed. | stay | staying | to stay ~ recommend that + basic verb
 ? I'd rather you ___ smoke in the car. | didn't | don't | not ~ would rather + you + past
 ? It is essential that every form ___ signed. | be | is being | been ~ essential that + be
 ? I wish the neighbours ___ make so much noise at night. | wouldn't | won't | don't ~ annoying habit → wish + wouldn't
 ? He walked past as though he ___ us. | hadn't seen | hasn't seen | didn't saw ~ earlier, not true → hadn't seen
-? They insisted that he ___ his name to the list. | add | adds | adding ~ insist that + basic verb
+? They insisted that he ___ his name to the list. | add | adding | to add ~ insist that + basic verb
 ? We'll stay all night if need ___. | be | is | being ~ fixed phrase: if need be
 = I'd rather you ___ told him last night. Now he's upset. (had not) | hadn't / had not
 = The lawyer demanded that the letter ___ destroyed immediately. (be) | be
@@ -363,11 +363,11 @@ E The effects on health are clearer. In the days after the clocks go forward, wh
 
 F In 2018 the European Commission asked citizens for their opinion, and 84 per cent of the 4.6 million people who replied wanted the changes to end. The following year the European Parliament voted that they be abolished by 2021. It never happened. Once the governments sat down to decide whether to keep summer time or winter time for good, they discovered that nobody could agree. It is high time the question were settled, everyone says, and every March the clocks go forward again.
 --
-? What does paragraph A say about farmers? | They have opposed the idea. | They invented the idea. | They don't own clocks. ~ among its fiercest opponents
-? What did Hudson and Willett have in common? | Each wanted more light for a free-time activity. | Both were builders. | Both saw their idea adopted. ~ more evening light for their hobbies
-? Why did Germany change its clocks in 1916? | To save fuel | To please farmers | To help its soldiers sleep ~ in order to save coal
-? What did the research in Indiana find? | Homes used a little more electricity. | Homes used far less electricity. | People drove less. ~ the consumption of electricity in homes had risen slightly
-? Why hasn't the European Union ended the changes? | Countries disagree about which time to keep. | Citizens voted against it. | The Parliament refused. ~ nobody could agree
+? What does paragraph A say about farmers? | They have been against it from the start. | They were the first to ask for it. | They have never noticed it. ~ among its fiercest opponents
+? What did Hudson and Willett have in common? | Both had a hobby in mind. | Both worked as builders. | Both saw their plan adopted. ~ more evening light for their hobbies
+? Why did Germany change its clocks in 1916? | To save fuel | To please its farmers | To confuse its enemies ~ in order to save coal
+? What did the research in Indiana find? | Homes used slightly more power. | Homes used far less power. | People left their cars at home. ~ the consumption of electricity in homes had risen slightly
+? Why hasn't the European Union ended the changes? | Governments can't choose a time. | Most citizens wanted to keep them. | The Parliament voted against it. ~ nobody could agree
 ? Which paragraph gives an example of extreme confusion? | C | B | E | F ~ change his watch seven times
 T Willett lived to see his idea introduced in Britain. | False ~ died in 1915 without seeing it adopted
 T Heart attacks rise by the same amount in autumn. | False ~ the pattern largely disappears
@@ -389,14 +389,14 @@ alice: Karen, are you persuaded?
 emma: I'm halfway there. What I'd propose is that we try it with the oldest students, whose first lesson could be a study hour that they do at home. That wouldn't cost us a single bus.
 daniel: I'd be delighted to measure the results.
 --
-? What happens to the body clock at about twelve or thirteen? | It moves later. | It moves earlier. | It stops working. ~ it shifts, by about two hours
-? What does Karen say about her first lesson? | The students hardly react. | The students are noisy. | The students are often absent. ~ like talking to a photograph
+? What happens to the body clock at about twelve or thirteen? | It runs later. | It runs earlier. | It stops working. ~ it shifts, by about two hours
+? What does Karen say about her first lesson? | The students hardly react to anything she says. | The students talk all the time. | The students are often absent. ~ like talking to a photograph
 ? Which problem does Karen mention first? | Buses | Working parents | Sport ~ Buses, for a start
 ? Which result does Dr Reyes consider less important? | Better marks | Better attendance | Less depression ~ That's not the result I'd emphasise
-? What does Karen finally suggest? | A trial with the oldest students | A later start for everyone | An earlier bedtime ~ we try it with the oldest students
+? What does Karen finally suggest? | A trial with the oldest students | A later start for the whole school | An earlier bedtime for teenagers ~ we try it with the oldest students
+= In December it is dark by ___. | four / 4 ~ In December it's dark by four
 = The school in Minnesota moved its start to half past ___. | eight / 8 ~ to half past eight
 = After a year, more than ___ per cent of parents wanted to keep the change. | ninety / 90 ~ more than ninety per cent of parents
-= In December it is dark by ___. | four / 4 ~ In December it's dark by four
 @W Task 2: Flexible hours | 250 | 40
 Write about the following topic:
 
@@ -503,8 +503,8 @@ In speech the first words often disappear: (Have you) Got a minute? (It) Doesn't
 ? “I've never been to China.” “___ have I.” | Neither | So | Either ~ negative → neither have I
 ? “Will it rain?” “I hope ___.” | not | no | don't ~ I hope not
 ? She asked me to sing, but I didn't want ___. | to | it | so ~ want to (sing)
-? The population of Tokyo is larger than ___ of London. | that | this | the one it ~ the population of London → that of London
-? He promised to help and he ___. | did | does so did | has been ~ promised → he did (help)
+? The population of Tokyo is larger than ___ of London. | that | this | those ~ the population of London → that of London
+? He promised to help and he ___. | did | has | was ~ promised → he did (help)
 ? “Are they still open?” “I ___.” | don't think so | think not so | so don't think ~ I don't think so
 ? Passengers who wish to leave may ___ so now. | do | make | be ~ do so = leave
 ? “I'm exhausted.” “___ am I.” | So | Neither | Such ~ positive → so am I
@@ -523,11 +523,11 @@ E Many people claim to hate small talk and wish we could get to the point. A few
 
 F As for the stranger at the bus stop, he was not asking about the temperature. He was asking whether you were friendly, and you said yes.
 --
-? What is the main purpose of the dialogue in paragraph A? | To show talk that carries no information | To describe the weather | To show a misunderstanding ~ No information has been exchanged
-? What did Malinowski notice? | Much talk is about building relationships. | Islanders rarely speak. | Monkeys can communicate ideas. ~ It serves to establish a bond
-? What must listeners do while the other person is speaking? | Prepare their answer | Keep completely silent | Repeat the words in their heads ~ we must be planning our reply
+? What is the main purpose of the dialogue in paragraph A? | To show talk without content | To explain the local weather | To illustrate a misunderstanding ~ No information has been exchanged
+? What did Malinowski notice? | Talk often builds relationships. | Islanders seldom talk to strangers. | Monkeys can exchange ideas. ~ It serves to establish a bond
+? What must listeners do while the other person is speaking? | Prepare their answer | Keep completely silent | Count the seconds ~ we must be planning our reply
 ? What can a one-second pause mean after a request? | A refusal | Agreement | Boredom ~ a pause tells you the answer before the words do
-? What does the writer mean by “The weather is the door”? | Small talk leads to deeper conversation. | People like to talk outside. | Bad weather stops conversation. ~ people rarely start there
+? What does the writer mean by “The weather is the door”? | It lets people move on to deeper subjects. | It is best discussed outdoors. | It puts an end to conversations. ~ people rarely start there
 ? Which paragraph discusses cultural differences? | D | B | C | E ~ How much silence is tolerated varies
 T The gap between speakers was measured in ten languages. | True ~ measured conversations in ten languages
 T People in the experiments regretted discussing deep questions. | False ~ enjoyed it more than they had predicted
@@ -542,11 +542,11 @@ george: Lesson three is the hardest. When they stop, don't speak. Count to four.
 george: Someone asked me earlier whether it's fair to use silence like that. It's a good question. I always play people the recording before it's broadcast, and if they want something taken out, I take it out. In thirty-one years only nine have asked me to do so.
 george: And one practical thing. Record the room itself for a minute, with nobody talking. Every room has its own silence, and without it you can't edit anything. My wife says it's the part of my work she likes best.
 --
-? What mistake did the speaker make in his first year? | He followed his list of questions too closely. | He forgot his microphone. | He talked about himself. ~ I got through all of them
-? Why does he avoid using a list? | It stops him from really listening. | It is difficult to read. | It makes people laugh. ~ If you've got a list, you're waiting for your turn
-? Why does he ask about keys? | Questions about objects lead to stories. | He collects keys. | People like simple questions. ~ they tell me the whole story
-? What does he do when somebody stops speaking? | He waits. | He asks the next question. | He turns off the recorder. ~ Count to four
-? What does he do before a recording is broadcast? | He lets the person hear it. | He sends it to his wife. | He writes it down. ~ I always play people the recording
+? What mistake did the speaker make in his first year? | He kept to the questions he had prepared. | He left his microphone at home. | He talked about himself too much. ~ I got through all of them
+? Why does he avoid using a list? | It stops him listening. | It makes people laugh at him. | It is hard to read in the dark. ~ If you've got a list, you're waiting for your turn
+? Why does he ask about keys? | Objects lead people to stories. | He has collected keys for years. | Simple questions save time. ~ they tell me the whole story
+? What does he do when somebody stops speaking? | He says nothing and waits. | He repeats the question. | He stops recording. ~ Count to four
+? What does he do before a recording is broadcast? | He lets the person hear it. | He plays it to his wife first. | He has it typed out in full. ~ I always play people the recording
 = He writes ___ words on his hand. | three / 3 ~ I now take three words
 = Only ___ people have asked him to remove something. | nine / 9 ~ only nine have asked me to do so
 = He always records a minute of ___ in the room. | silence ~ Every room has its own silence
@@ -665,7 +665,7 @@ Two objects: They gave her a prize → She was given a prize / A prize was given
 ? We ___ our car broken into last night. | had | were | made ~ have sth done (bad experience)
 ? She was ___ a medal by the king. | given | giving | gave ~ she was given
 ? ___ been told twice, he still forgot. | Having | Being | Had ~ having been told
-? They weren't ___ to take photos inside. | allowed | let | permitted for ~ let → be allowed to
+? They weren't ___ to take photos inside. | allowed | let | agreed ~ let → be allowed to
 = The thief was seen ___ the building at midnight. (enter) | to enter / entering
 = You should get your eyes ___ once a year. (test) | tested
 @R The temple that is always new | 20
@@ -681,12 +681,12 @@ E The contrast should not be exaggerated. Europe has its living crafts too: at C
 
 F Still, Ise poses an awkward question to anyone who loves old things. When a language, a song or a recipe is handed down, we do not complain that the breath is new. Perhaps we should ask of a building, as well, not only how old it is, but whether anyone could make it again.
 --
-? What happens to the old shrine after a new one is completed? | It is taken down. | It becomes a museum. | It is moved to another city. ~ Then the old building is taken apart
-? What does the example of the Greek ship illustrate? | The problem of identity | The skill of builders | The age of the shrine ~ is it still the same ship
-? According to paragraph C, why should a repair be visible? | So that people are not misled | So that it is cheaper | So that it looks more modern ~ so that nobody is deceived
-? Why is twenty years a suitable period? | It allows skills to be passed on. | The wood lasts exactly that long. | It is a holy number. ~ the time in which an apprentice becomes a master
+? What happens to the old shrine after a new one is completed? | It is taken apart piece by piece. | It becomes a museum. | It is moved elsewhere. ~ Then the old building is taken apart
+? What does the example of the Greek ship illustrate? | The problem of identity | The skill of Greek carpenters | The great age of the shrine ~ is it still the same ship
+? According to paragraph C, why should a repair be visible? | So that nobody is misled | So that the work costs less | So that it looks up to date ~ so that nobody is deceived
+? Why is twenty years a suitable period? | It gives each generation time to teach the next. | The wood lasts for exactly that long. | It has a special religious meaning. ~ the time in which an apprentice becomes a master
 ? Which paragraph warns against making the difference between cultures too simple? | E | B | C | D ~ The contrast should not be exaggerated
-? What is the writer's final point? | The ability to make something matters as well as its age. | Old buildings should be replaced. | Copies are always better. ~ whether anyone could make it again
+? What is the writer's final point? | The ability to remake things matters. | Old buildings ought to be replaced. | A copy is always as good as the original. ~ whether anyone could make it again
 T The holy objects are moved during a public festival in daylight. | False ~ carried across at night, in darkness and silence
 T All old wooden buildings in Japan are rebuilt every twenty years. | False ~ possesses wooden buildings well over a thousand years old
 T Foreign visitors may enter the shrine at Ise. | Not Given
@@ -707,11 +707,11 @@ lewis: I was relieved, because I make new ones as well! But I'll tell you someth
 isabella: Do you ever sign your repairs?
 lewis: Always, inside, in pencil, where only the next repairer will see it. I've found notes from 1840. One of them says, “Cold today. Bad wood.” I felt as if he were standing next to me.
 --
-? How was the violin damaged? | An airline dropped it. | The player sat on it. | It was in a fire. ~ who had it dropped by an airline
-? Why does Anton use traditional glue? | It protects the wood by giving way first. | It is cheaper. | It improves the sound. ~ The glue has to be weaker than the wood
-? Why were necks replaced around 1800? | Longer strings were needed. | The old wood was rotten. | Fashion had changed. ~ players needed longer strings
-? What did the test in Indianapolis show? | Experts couldn't identify the old instruments. | Old violins sound better. | New violins are easier to break. ~ they couldn't tell which was which
-? What does Anton say about famous names? | They influence the way musicians play. | They have no effect at all. | They are often false. ~ When a player believes that he's holding a great instrument
+? How was the violin damaged? | An airline dropped it. | Its owner sat on it. | It was damaged in a fire. ~ who had it dropped by an airline
+? Why does Anton use traditional glue? | It gives way before the wood does. | It costs less than modern glue. | It gives the violin a warmer sound. ~ The glue has to be weaker than the wood
+? Why were necks replaced around 1800? | Music had changed, and longer strings were needed. | The old wood had gone rotten. | The makers wanted lighter ones. ~ players needed longer strings
+? What did the test in Indianapolis show? | Experts can't tell old from new. | Old violins have a richer sound. | New violins are easier to break. ~ they couldn't tell which was which
+? What does Anton say about famous names? | They affect how people play. | They make no difference at all. | They are usually invented. ~ When a player believes that he's holding a great instrument
 = The repair will take about ___ months. | four / 4 ~ about four months
 = Anton signs his repairs in ___. | pencil ~ inside, in pencil
 = One old note said: “Cold today. Bad ___.” | wood ~ Bad wood
@@ -820,7 +820,7 @@ Too much caution is also bad: “It might perhaps possibly seem” sounds funny.
 ? She's worked so hard that she ___ win. | may well | might as well | is liable ~ quite likely → may well
 ? I couldn't help ___ his letter. It was lying open. | reading | to read | read ~ can't help + ing
 ? It is by no ___ certain that the treatment works. | means | way | chance ~ by no means = not at all
-? Old roofs are ___ to leak in heavy rain. | liable | likely that | able ~ something bad may happen → liable to
+? Old roofs are ___ to leak in heavy rain. | liable | possible | able ~ something bad may happen → liable to
 ? Which is the most careful claim? | Coffee may slightly reduce the risk. | Coffee prevents the disease. | Coffee always helps. ~ may + slightly
 ? When you drive on ice, you can't be ___ careful. | too | enough | very ~ can't be too careful
 ? The data ___ to support the theory, although the sample was small. | appear | prove | are ~ careful verb → appear to
@@ -839,11 +839,11 @@ E Part of the trouble lies in ourselves. Dangers that are new, dramatic or beyon
 
 F None of this is an argument for ignoring warnings. It is an argument for asking one more question. When you are told that something is twice as dangerous, find out what it is twice as dangerous as. Twice almost nothing is still almost nothing.
 --
-? What was missing from many of the newspaper articles in 2015? | The original level of risk | The source of the figure | The amount of meat ~ 18 per cent of what
+? What was missing from many of the newspaper articles in 2015? | The starting level of risk | The organisation behind the figure | The amount of meat people ate ~ 18 per cent of what
 ? How many extra cases would there be among a hundred people who ate bacon daily? | One | Eighteen | Seven ~ one additional case among them
-? How do companies usually describe side effects? | In absolute terms | In relative terms | Not at all ~ the side effects in absolute ones
-? What helped doctors interpret test results correctly? | Whole numbers instead of percentages | More time | Advice from a psychologist ~ Given the same figures as natural numbers
-? Why does the writer mention stairs? | They are more dangerous than they seem. | They are safer than sharks. | They are being redesigned. ~ stairs, which kill many thousands, do not
+? How do companies usually describe side effects? | In absolute terms | In relative terms | In very small print ~ the side effects in absolute ones
+? What helped doctors interpret test results correctly? | Seeing the data as whole numbers | Having more time to think about it | Getting advice from a psychologist ~ Given the same figures as natural numbers
+? Why does the writer mention stairs? | They kill many people without making the news. | They are becoming far safer now. | They frighten older people most. ~ stairs, which kill many thousands, do not
 ? Which paragraph suggests that some people use the difference on purpose? | C | A | D | F ~ companies tend to describe the benefits of their products
 T The figure of 18 per cent was wrong. | False ~ The figure was correct
 T New dangers seem more frightening to us than familiar ones. | True ~ frighten us more than old and familiar ones
@@ -857,11 +857,11 @@ emma: And the third is what I call the crowd in the headline. Fifty deaths in on
 emma: Now, I don't want you to conclude that ordinary people are stupid and experts are clever. When people say that they're more afraid of a nuclear accident than of coal, although coal has harmed far more people, they may be telling us something that isn't in the numbers. They didn't choose the risk, they can't see it, and it might affect their grandchildren. Those are reasonable things to care about. An expert who only counts bodies may well miss them.
 emma: So what should we do? By and large, more statistics don't help. Comparisons do. Don't tell me that the risk is one in eleven million. Tell me that it's about the same as driving to the airport. In fact, for your essay, I'd like you to choose one newspaper headline about danger and rewrite it in a way that is both honest and calm. Five hundred words, please, by the thirtieth.
 --
-? What happened after many Americans stopped flying? | More people died on the roads. | Plane tickets became cheaper. | Fewer people travelled. ~ additional people had died on the roads
-? Why are plane crashes easy to remember? | They are filmed. | They are frequent. | They are unusual. ~ because they're filmed
-? What do most drivers believe? | They drive better than average. | Driving is more dangerous than flying. | Planes should be banned. ~ they're better than average
-? What is the lecturer's opinion of ordinary people's fears? | They may contain good reasons. | They are always foolish. | They should be ignored. ~ Those are reasonable things to care about
-? What does she think helps most? | Comparisons | More numbers | Photographs ~ Comparisons do
+? What happened after many Americans stopped flying? | More people died on the roads. | Plane tickets became much cheaper. | Far fewer people went on trips. ~ additional people had died on the roads
+? Why are plane crashes easy to remember? | There are always pictures of them. | They are frequent. | They are expensive. ~ because they're filmed
+? What do most drivers believe? | They drive better than most. | They drive too fast at night. | They would be safer in a plane. ~ they're better than average
+? What is the lecturer's opinion of ordinary people's fears? | They may contain good reasons. | They are nearly always foolish. | They come from reading headlines. ~ Those are reasonable things to care about
+? What does she think helps most? | Comparisons | More statistics | Shocking photographs ~ Comparisons do
 = Researchers estimated about ___ hundred additional deaths. | fifteen / 15 ~ around fifteen hundred additional people
 = The three reasons are memory, ___ and the crowd in the headline. | control ~ The second is control
 = Students have to rewrite a newspaper ___. | headline ~ choose one newspaper headline
@@ -964,10 +964,10 @@ Adjective/adverb + as/though: Tired as he was, he went on. Try as I might, I cou
 
 Introducing a topic: As for me, …; When it comes to cooking, …; As far as money is concerned, …
 --
-? ___, I had forgotten all about it until you rang. That's the truth. | Frankly | Curiously to | Surely ~ honest opinion → frankly
+? ___, I had forgotten all about it until you rang. That's the truth. | Frankly | Surely | Hopefully ~ honest opinion → frankly
 ? On the table ___ a letter with my name on it. | lay | it lay | was it lying ~ place + verb + subject
 ? Strange ___ it may seem, I have never seen the sea. | as | how | so ~ adjective + as + it may seem
-? ___ you don't believe that story? It's ridiculous! | Surely | Certainly | Sure that ~ surprise → surely
+? ___ you don't believe that story? It's ridiculous! | Surely | Hardly | Mostly ~ surprise → surely
 ? Try ___ I might, I couldn't remember her name. | as | how | so ~ try as I might
 ? When it ___ to grammar, he is the best in the class. | comes | goes | gets ~ when it comes to
 ? ___, the plan is expensive, but it will save money later. | Admittedly | Fortunately | Consequently ~ I accept a weak point → admittedly
@@ -987,11 +987,11 @@ E In one respect, however, smell keeps its power over everyone. Signals from the
 
 F Beside such a memory, words may indeed be superfluous. No sooner have we opened an old cupboard than we are standing in our grandmother's hall, six years old. What it smells of, we still cannot say.
 --
-? What do the experiments in paragraph A show? | We often can't name smells that we know well. | We confuse coffee and peanut butter. | Smells are easier to name than colours. ~ although all are perfectly familiar
-? What did nineteenth-century science claim? | Humans had lost much of their sense of smell. | Bacteria produce smells. | Plato was wrong. ~ had grown weak when our ancestors stood up
-? How did English speakers differ from the Jahai? | They didn't agree about smells. | They didn't agree about colours. | They used fewer words. ~ long, confused descriptions of smells
-? What is special about the Jahai smell words? | They don't name one source. | They are borrowed. | They describe only dangerous things. ~ do not refer to a particular source
-? How do smell memories differ from others? | They often come from early childhood. | They are less emotional. | They are easier to put into words. ~ going back to the first ten years of life
+? What do the experiments in paragraph A show? | Familiar smells are hard to name. | Coffee is often taken for peanut butter. | Smells are easier to name than colours. ~ although all are perfectly familiar
+? What did nineteenth-century science claim? | The human nose had grown weak. | Smells were caused by bacteria. | Plato had valued smell too highly. ~ had grown weak when our ancestors stood up
+? How did English speakers differ from the Jahai? | They disagreed about smells. | They disagreed about colours. | They gave far shorter answers. ~ long, confused descriptions of smells
+? What is special about the Jahai smell words? | They aren't tied to one particular source. | They come from other languages. | They describe only dangerous things. ~ do not refer to a particular source
+? How do smell memories differ from others? | They often go back further. | They tend to be less emotional. | They are easier to put into words. ~ going back to the first ten years of life
 ? Which paragraph suggests that way of life influences language? | D | A | B | E ~ What a culture pays attention to
 T Plato had a high opinion of the sense of smell. | False ~ had looked down on smell as a vague and animal sense
 T The Jahai have a word that covers both petrol and smoke. | True ~ One of them covers petrol, smoke and the droppings of bats
@@ -1011,11 +1011,11 @@ daniel: Roses, as it happens. I was ill as a boy, and there were roses by my bed
 lily: And your favourite?
 daniel: The inside of my old notebook. Paper, dust, and five hundred small mistakes.
 --
-? What does Laurent say is most important in his job? | A good memory for smells | A very sensitive nose | A knowledge of chemistry ~ It's memory
-? How did he learn the materials? | By connecting them with personal images | By repeating their names | By reading about them ~ You attach it to something
-? How did he find the smell of trust? | He asked people about feeling safe. | He visited hotels. | He used an old recipe. ~ asking people when they'd last felt completely safe
-? What does he find most difficult? | Deciding when a perfume is finished | Having a first idea | Selling a perfume ~ it's knowing when to stop
-? Why does he dislike roses? | They remind him of an illness. | They are too common. | They make him sneeze. ~ I was ill as a boy
+? What does Laurent say is most important in his job? | A trained memory | A very sensitive nose | A knowledge of chemistry ~ It's memory
+? How did he learn the materials? | He linked them to images. | He repeated their names aloud. | He read about their origins. ~ You attach it to something
+? How did he find the smell of trust? | He asked when people felt safe. | He spent a night in the hotel. | He adapted a very old recipe. ~ asking people when they'd last felt completely safe
+? What does he find most difficult? | Judging that it is finished | Having the very first idea | Finding someone to buy it ~ it's knowing when to stop
+? Why does he dislike roses? | They recall an illness. | They are far too common. | They make him sneeze. ~ I was ill as a boy
 = The students had to learn about ___ hundred raw materials. | five / 5 ~ about five hundred raw materials
 = One material reminds him of his uncle's ___. | bicycle ~ My uncle's bicycle, wet
 = There are perhaps two hundred ___ of each perfume in the bin. | versions ~ perhaps two hundred versions in the bin
@@ -1127,8 +1127,8 @@ Fixed phrases are fine: Judging by…, Generally speaking, Considering…, Stric
 ? Not ___ what to do, she called her sister. | knowing | known | to know ~ not + ing
 ? Once ___, the jar must be kept in the fridge. | opened | opening | open it ~ once (it is) opened
 ? Which sentence is correct? | Looking out of the window, I saw a fox. | Looking out of the window, a fox appeared. | Looking out of the window, there was a fox. ~ who was looking? I → I saw
-? ___ by the noise, they are having a party. | Judging | Judged | To judging ~ judging by
-? He sat there with his eyes ___. | closed | closing by | close ~ with + noun + closed
+? ___ by the noise, they are having a party. | Judging | Judged | Judge ~ judging by
+? He sat there with his eyes ___. | closed | close | to close ~ with + noun + closed
 ? ___ been warned about the dog, he stayed in the car. | Having | Being | With ~ having been warned
 = Weather ___, we will have lunch in the garden. (permit) | permitting
 = ___ having flown before, she was terrified. (at no time in her life) | Never
@@ -1145,11 +1145,11 @@ E Interest in the discovery is more than historical. With roughly eight per cent
 
 F Generally speaking, however, the lesson holds. For years, experts looked at the lumps and saw a mistake. It might be worth asking what else we have labelled as an error, simply because we did not understand what it was for.
 --
-? What is remarkable about the dome of the Pantheon? | It contains no steel. | It is closed at the top. | It was built in the last century. ~ made of concrete without steel inside
+? What is remarkable about the dome of the Pantheon? | There is no steel inside the concrete. | It is closed at the top. | It needs repairs every fifty years. ~ made of concrete without steel inside
 ? What effect does sea water have on Roman concrete? | It strengthens it. | It dissolves it. | It makes it lighter. ~ causes new crystals to form
-? How were the white lumps explained before 2023? | As the result of bad mixing | As decoration | As pieces of ash ~ evidence of careless mixing
-? What did the experiment show? | The Roman-style block closed its cracks. | Both blocks let water through. | Modern concrete was stronger. ~ no water could pass through the Roman-style block
-? Which warning does paragraph E give? | We only see the buildings that survived. | Roman concrete is too expensive. | The discovery may be false. ~ those that collapsed are not there to be photographed
+? How were the white lumps explained before 2023? | As a sign of poor mixing | As a form of decoration | As pieces of volcanic ash ~ evidence of careless mixing
+? What did the experiment show? | The Roman-style block sealed itself. | Water passed through both of the blocks. | The modern block proved to be stronger. ~ no water could pass through the Roman-style block
+? Which warning does paragraph E give? | We judge only by the buildings that have survived. | Roman methods cost far too much. | The discovery may turn out to be false. ~ those that collapsed are not there to be photographed
 ? Which paragraph describes how a crack is repaired? | D | B | C | E ~ Rain entering the crack dissolves the lime
 T The Romans used volcanic ash in their concrete. | True ~ lime mixed with volcanic ash
 T Modern bridges are mainly destroyed by weak concrete. | False ~ the rusting of this steel
@@ -1163,13 +1163,13 @@ emma: All this takes time. Depending on the tree, it may be fifteen years, or ev
 emma: What can engineers learn from this? Not, I'm afraid, how to cross the Danube. The longest one is only about fifty metres. What interests researchers is the principle. With cities getting hotter, architects in Germany are studying how living trees could be joined to buildings, providing shade and holding up a roof at the same time.
 emma: Generally speaking, though, I think the real lesson is a different one. There are no plans of these bridges and no signature on them. Each generation looks after something begun by the last, and adds a root or two. Strictly speaking, they are never finished. For next week, please read chapter four, the one on bamboo, and bring a photograph of anything in your city that improves with age.
 --
-? Why don't the Khasi build wooden bridges? | Wood rots quickly there. | There are no trees. | Wood is too expensive. ~ a wooden bridge rots within a few years
-? What do the villagers use to guide the roots? | Bamboo or palm trunks | Ropes | Metal wires ~ along a trunk of bamboo
-? What is said about the people who start a bridge? | They may never use it themselves. | They are paid by the state. | They sign their work. ~ probably not doing it for himself
-? What are German architects interested in? | Combining trees with buildings | Building long bridges | Planting fig trees in Germany ~ how living trees could be joined to buildings
+? Why don't the Khasi build wooden bridges? | Wood doesn't last long in such a wet place. | There are too few trees. | Wood has to be imported. ~ a wooden bridge rots within a few years
+? What do the villagers use to guide the roots? | Bamboo or palm trunks | Ropes made of grass | Long metal wires ~ along a trunk of bamboo
+? What is said about the people who start a bridge? | They may never use it. | They are paid by the state. | They put their names on it. ~ probably not doing it for himself
+? What are German architects interested in? | Combining trees with buildings | Building bridges longer than fifty metres | Planting rubber figs in Germany ~ how living trees could be joined to buildings
 ? What must students bring next week? | A photograph | A plan of a bridge | A piece of bamboo ~ bring a photograph of anything in your city
-= It may take fifteen or even ___ years before a bridge is safe. | thirty / 30 ~ or even thirty
 = The gaps in the floor are filled with ___. | stones ~ stones are pressed into the gaps
+= It may take fifteen or even ___ years before a bridge is safe. | thirty / 30 ~ or even thirty
 = The biggest bridges can carry about ___ people. | fifty / 50 ~ around fifty people at a time
 @W Task 1: Building materials | 160 | 20
 The table below shows the materials used for new houses in one country in 1990 and 2025, together with the amount of carbon dioxide produced for each house.
@@ -1286,7 +1286,7 @@ Fractions: Two thirds of the water is…, two thirds of the houses are…
 ? We have ___ time left. Hurry! | little | few | a little ~ almost none, uncountable → little
 ? Quite ___ people complained: at least thirty. | a few | few | a little ~ quite a few = a lot
 ? The police ___ looking for a man in a red coat. | are | is | was ~ police → plural
-? If anybody loses ___ ticket, they must pay again. | their | its | the his ~ anybody → their
+? If anybody loses ___ ticket, they must pay again. | their | its | whose ~ anybody → their
 = Every one of the houses ___ a garden. (have) | has
 = The factory uses a great ___ of water every day. | deal
 @R The rule of the winter cows | 20
@@ -1302,11 +1302,11 @@ E Neither Hardin nor Ostrom claimed that success was guaranteed. By comparing ca
 
 F In 2009 she became the first woman to receive the Nobel Prize in economics. What works for a Swiss meadow may not work for the atmosphere, which has eight billion users who will never meet. But at the very least, she had shown that the tragedy was not a law of nature. Hardin's field, she once observed, had one peculiar feature: none of the herdsmen ever spoke to each other.
 --
-? What caused the collapse of the cod, according to the text? | Modern fishing technology | A change in the climate | Cabot's sailors ~ Then came ships with radar and freezers
-? What did Hardin believe about shared resources? | They will be destroyed without owners or state control. | People share them fairly. | Animals protect them. ~ until nothing is left
-? How did Ostrom's method differ from Hardin's? | She studied real cases. | She used mathematics. | She worked alone. ~ preferred to go and look
-? Why was the rule in Törbel effective? | It was easy to see whether people obeyed it. | It was invented by the state. | The punishment was severe. ~ it is easy to check
-? Which was one of Ostrom's conditions? | Punishments should start small. | The rules should never change. | Anyone may join the group. ~ Punishments should be mild at first
+? What caused the collapse of the cod, according to the text? | Modern fishing technology | A sudden change in the climate | The baskets of Cabot's sailors ~ Then came ships with radar and freezers
+? What did Hardin believe about shared resources? | They end up being destroyed. | Users tend to share them fairly. | They recover if left alone. ~ until nothing is left
+? How did Ostrom's method differ from Hardin's? | She studied real cases. | She relied on mathematics. | She worked without colleagues. ~ preferred to go and look
+? Why was the rule in Törbel effective? | Everyone could see whether it was being obeyed. | It had been written by the state. | Breaking it meant losing one's land. ~ it is easy to check
+? Which was one of Ostrom's conditions? | Penalties should start small. | The rules should never change. | Anyone may join the group. ~ Punishments should be mild at first
 ? Which paragraph mentions a limit of Ostrom's findings? | F | C | D | B ~ may not work for the atmosphere
 T The Canadian government expected the closure to be short. | True ~ The closure was supposed to last two years
 T Ostrom was an economist from Indiana. | False ~ a political scientist from Indiana
@@ -1327,11 +1327,11 @@ lewis: Then put that on the sign! With his photograph.
 isabella: Oh! He'd have hated that. But all right.
 george: So: no fence, numbered baskets, and a sign. Let's try it for a year and look at it again next October. Shall we vote? All those in favour? Eleven. Against? One. Neither of the two people at the back is voting? Fine. Item four: the drains.
 --
-? What happened last autumn? | All the apples disappeared early. | The trees were cut down. | A fence was damaged. ~ not a single apple was left
+? What happened last autumn? | All the apples had gone by late September. | Some of the trees were cut down. | A fence beside the river was damaged. ~ not a single apple was left
 ? What is Sylvia's first suggestion? | Building a fence | Putting up a sign | Hiring a guard ~ I'd put up a fence
-? Why does Neil oppose a fence? | People would stop caring for the trees. | It would look ugly. | It would hurt animals. ~ nobody will feel responsible for it any more
-? Who will be allowed to take apples home? | People who have worked in the orchard | All villagers | Nobody ~ taking them away is for people who've worked
-? What makes the rule easy to control? | Anyone can see who has a numbered basket. | There will be cameras. | The gate will be locked. ~ If you see somebody with a plastic bag
+? Why does Neil oppose a fence? | People would stop caring. | It would spoil the view. | Volunteers would have to pay for it. ~ nobody will feel responsible for it any more
+? Who will be allowed to take apples home? | Those who have helped | Every villager | Visitors with the app ~ taking them away is for people who've worked
+? What makes the rule easy to control? | The baskets are numbered. | The path is watched by cameras. | The gate is locked at night. ~ If you see somebody with a plastic bag
 = A fence would cost ___ thousand pounds. | six / 6 ~ A fence costs six thousand pounds
 = The volunteers prune the trees every ___. | February ~ Who prunes the trees every February
 = ___ people voted for the plan. | Eleven / 11 ~ Eleven
@@ -1440,7 +1440,7 @@ that is not used after a comma or a preposition.
 ? She invited twenty people, most of ___ came. | whom | them | who ~ most of whom
 ? ___ broke this must pay for it. | Whoever | Who | Whichever ~ any person who
 ? The exam ended at one, by ___ time I was starving. | which | that | what ~ by which time
-? Valentina Tereshkova was the first woman ___ into space. | to fly | flying | who fly ~ the first … + to do
+? Valentina Tereshkova was the first woman ___ into space. | to fly | fly | who fly ~ the first … + to do
 ? The chair on ___ he was sitting broke. | which | that | it ~ preposition + which
 = There are two exits, ___ of which is locked. The other one is open. | one
 = ___ happens, don't open the door! | Whatever
@@ -1457,15 +1457,15 @@ E Vickrey waited thirty-five years for recognition. In October 1996 he was award
 
 F The curse has not been lifted, however. It appears wherever several people compete for something whose value nobody knows for certain: a football player, a rival company, a flat with a view. The feeling that accompanies it is familiar as well. You are delighted to have beaten all the others, at which point it occurs to you to wonder why none of them was willing to pay as much.
 --
-? What was surprising about the experiment with the jars? | Winners paid too much although most guesses were low. | Nobody wanted to buy the jars. | The students guessed the exact value. ~ the average winning bid was slightly more than ten dollars
-? Why does the winner often lose? | The highest guess is usually an overestimate. | The seller hides the truth. | Winners don't think. ~ the person whose mistake was the biggest
+? What was surprising about the experiment with the jars? | Winners lost although most guessed low. | Hardly anybody wanted to buy the jars. | The students guessed the exact value. ~ the average winning bid was slightly more than ten dollars
+? Why does the winner often lose? | The top guess is usually too high. | The seller conceals what he knows. | Rivals agree on a price beforehand. ~ the person whose mistake was the biggest
 ? What should a clever buyer do if there are more rivals? | Offer less | Offer more | Offer the same ~ the lower he should go
-? What is the advantage of Vickrey's auction? | People offer what they really think. | The seller gets the highest price. | It is faster. ~ it pays to be honest
-? What happened in October 1996? | Vickrey received a prize and died soon afterwards. | Vickrey published his idea. | Search engines began to use auctions. ~ three days after the announcement he died
+? What is the advantage of Vickrey's auction? | Buyers gain nothing by hiding their limit. | The seller earns the most. | It is over more quickly. ~ it pays to be honest
+? What happened in October 1996? | Vickrey won a prize and soon died. | Vickrey first published his idea. | Search engines began to hold auctions. ~ three days after the announcement he died
 ? Which paragraph shows that practice came before theory? | D | B | E | F ~ without calling it a theory
-T The engineers who described the curse worked in the oil industry. | True ~ three engineers in the oil industry
 T The coins in each jar were worth ten dollars. | False ~ the jars were worth eight dollars each
 T Bazerman and Samuelson returned the money to the students. | Not Given
+T The engineers who described the curse worked in the oil industry. | True ~ three engineers in the oil industry
 = In Vickrey's auction the winner pays the ___ highest price. | second ~ the second highest price
 @L Interview: The auctioneer | 9
 alice: My guest today sells things for a living: paintings, tractors, once even a village. Gareth Lloyd, you've been an auctioneer for twenty-six years. What was the strangest thing you ever sold?
@@ -1483,11 +1483,11 @@ george: Three things. Write your limit on your hand, in ink. Choose an odd numbe
 alice: And have you ever bought anything yourself?
 george: At my own auctions we aren't allowed to. At other people's, yes. I've got eleven clocks, none of which works.
 --
-? Why was the sale of the lighthouse strange? | The buyer had come for something else. | It was sold twice. | The buyer was a sailor. ~ He'd come along to buy a clock
-? What does Gareth mean by “lunch money”? | Small amounts that people add to their limit | The money he earns | The price of a meal at the auction ~ It's only a lunch
-? What does he do when he sells a painting? | He uses silence. | He speaks very fast. | He tells jokes. ~ I wait
-? Why did he end one auction early? | To help a young couple | To catch a train | To please the seller ~ I brought the hammer down rather sooner
-? Why should buyers choose an odd number as their limit? | Others stop at round numbers. | It brings luck. | It is easier to remember. ~ everyone else stops at the round one
+? Why was the sale of the lighthouse strange? | The buyer had come for a clock. | The same man bought it twice. | The buyer had once been a sailor. ~ He'd come along to buy a clock
+? What does Gareth mean by “lunch money”? | Small steps beyond one's limit | The commission he earns on a sale | What buyers pay for their meal ~ It's only a lunch
+? What does he do when he sells a painting? | He stays silent. | He speaks very fast. | He tells a few jokes. ~ I wait
+? Why did he end one auction early? | To protect a couple | To catch his train | To please the seller ~ I brought the hammer down rather sooner
+? Why should buyers choose an odd number as their limit? | Others stop at round ones. | Odd numbers bring good luck. | They are easier to remember. ~ everyone else stops at the round one
 = Gareth has been an auctioneer for ___ years. | twenty-six / 26 ~ an auctioneer for twenty-six years
 = He advises beginners to sit at the ___. | back ~ sit at the back
 = None of his eleven ___ works. | clocks ~ I've got eleven clocks
@@ -1602,7 +1602,7 @@ Learn the whole phrase, not the single word.
 ? We must take the weather ___ account. | into | in the | to ~ take into account
 ? It is ___ unlikely that he will agree. | highly | deeply | strongly ~ highly unlikely
 ? She was ___ disappointed by the result. | bitterly | highly | strongly ~ bitterly disappointed
-? The article ___ an important question. | raises | rises | lifts up ~ raise a question
+? The article ___ an important question. | raises | rises | arises ~ raise a question
 ? He ___ the risk of losing his job. | runs | makes | goes ~ run a risk
 ? Some trees ___ us by hundreds of years. | outlive | overlive | relive ~ out- = longer than
 ? It took him years to come to ___ with the loss. | terms | words | ends ~ come to terms with
@@ -1622,11 +1622,11 @@ E It would be a mistake to turn this into a cult. There is a kind of boredom tha
 
 F For everyone else there is a cheap experiment, which requires neither a laboratory nor a button. The next time you have to wait, leave the phone where it is. The first two minutes will be irritating. What happens after that nobody can tell you, which is rather the point.
 --
-? What were the volunteers in the first experiments asked to do? | Think without any distraction | Read in silence | Sleep in an empty room ~ entertain themselves with their own thoughts
-? What was surprising about the experiment with the button? | People chose pain that they had wanted to avoid. | Nobody pressed the button. | Women pressed it more often than men. ~ they would pay money to avoid feeling it again
-? What does the writer mean by “small deserts of the day”? | Moments when we have nothing to do | Dry places in a city | Long working hours ~ The queue, the bus stop and the waiting room
-? What did the British study suggest? | A boring task may help creativity. | Phone books are useful. | Boredom reduces the number of ideas. ~ They came up with more ideas
-? When is boredom NOT useful? | When people can't change their situation | When it is short | When it occurs in the bath ~ useful only to those who are free to follow it
+? What were the volunteers in the first experiments asked to do? | Keep themselves busy with their own thoughts | Read a book in silence | Sleep in an empty room ~ entertain themselves with their own thoughts
+? What was surprising about the experiment with the button? | People chose pain they disliked. | Nobody dared to press the button. | More women than men pressed it. ~ they would pay money to avoid feeling it again
+? What does the writer mean by “small deserts of the day”? | Moments with nothing to do | Dry, empty places in a city | Long hours at one's desk ~ The queue, the bus stop and the waiting room
+? What did the British study suggest? | Dull tasks may aid creativity. | Directories are still useful. | Boredom reduces the flow of ideas. ~ They came up with more ideas
+? When is boredom NOT useful? | When people are trapped in it | When it only lasts a short time | When it occurs in the bath ~ useful only to those who are free to follow it
 ? Which paragraph compares boredom with a physical need? | D | B | C | E ~ Hunger tells us that the body lacks food
 T One participant pressed the button 190 times. | True ~ a hundred and ninety times
 T The British study found a very strong effect. | False ~ The effect was modest
@@ -1641,11 +1641,11 @@ lewis: Before you all put down your notes and pick up your coloured pencils, bea
 lewis: What about checking your messages while you listen? Doesn't that keep you awake as well? I'm afraid not. Reading and listening both use language, and they compete with each other. A spiral doesn't say anything.
 lewis: So my own rule is this. If a student is drawing little boxes, I carry on. If a student is drawing me, I ask to see it afterwards. I've got quite a collection. The best one, from 1998, hangs in my kitchen.
 --
-? What is the speaker's attitude to students' drawings? | He thinks teachers should be more tolerant. | He finds them insulting. | He wants to forbid them. ~ we should be more generous
-? What did half of the people do while listening? | They filled in printed shapes. | They drew faces. | They took notes. ~ fill in small shapes on a piece of paper
-? How does Andrade explain the result? | A simple movement prevents daydreaming. | Drawing makes people happy. | Daydreaming improves memory. ~ keeps us just busy enough not to drift away
-? When is drawing unhelpful? | When the task is demanding or visual | When the talk is boring | When the room is quiet ~ drawing gets in the way
-? Why is checking messages a bad idea? | It uses language, as listening does. | It is impolite. | It makes a noise. ~ Reading and listening both use language
+? What is the speaker's attitude to students' drawings? | Teachers should be tolerant of them. | They are an insult to the teacher. | They show that the course is too dull. ~ we should be more generous
+? What did half of the people do while listening? | Filled in printed shapes | Drew one another's faces | Took notes on the message ~ fill in small shapes on a piece of paper
+? How does Andrade explain the result? | Small movements prevent daydreaming. | Drawing puts people in a good mood. | Daydreaming strengthens the memory. ~ keeps us just busy enough not to drift away
+? When is drawing unhelpful? | When there is something to look at | When the talk is rather boring | When the room is completely quiet ~ drawing gets in the way
+? Why is checking messages a bad idea? | It uses language too. | It seems impolite. | It makes a noise. ~ Reading and listening both use language
 = The telephone message was about a ___. | party ~ who could and couldn't come to a party
 = People who filled in shapes remembered ___ per cent more. | twenty-nine / 29 ~ remembered twenty-nine per cent more
 = The best drawing of the speaker hangs in his ___. | kitchen ~ hangs in my kitchen
@@ -1750,10 +1750,10 @@ It was not so much a lecture as a performance.
 
 Variety of length is style too: a long sentence after a short one.
 --
-? Rents doubled in a year. This ___ forced many families to leave. | increase | growing | rise up ~ one noun sums up the idea
-? He was offered tea or coffee and chose the ___, because coffee keeps him awake. | former | latter | first of ~ the first of two → the former
+? Rents doubled in a year. This ___ forced many families to leave. | increase | growing | risen ~ one noun sums up the idea
+? He was offered tea or coffee and chose the ___, because coffee keeps him awake. | former | latter | either ~ the first of two → the former
 ? It was not so much a holiday ___ an adventure. | as | than | but ~ not so much … as
-? She had one aim___ to finish the race. | : | ; | , ~ explanation → colon
+? She had one aim___ to finish the race. | closure | closeness | close ~ explanation → colon
 ? The ___ of the old library upset the students. | closure | closing up | close ~ close → closure
 ? Neither the driver ___ the passengers were hurt. | nor | or | and ~ neither … nor
 ? Which is the most formal? | The rapid growth of the city is a cause for concern. | The city's getting big fast and it's worrying. | Everyone's worried because the city's growing. ~ noun phrases, no contractions
@@ -1773,11 +1773,11 @@ E Biologists, by contrast, still enjoy remarkable freedom. Whoever first describ
 
 F To name something is not so much to describe it as to decide how it will be seen. The planet, the storm and the beetle are indifferent to what they are called. We are the ones who have to live with the word.
 --
-? Why did Venetia Burney suggest the name Pluto? | She knew ancient stories. | Her grandfather asked her to. | It was the name of an astronomer. ~ interested in Greek and Roman myths
-? What does the example of Uranus show? | Names that favour one group are rejected by others. | Kings should name planets. | British astronomers were the best. ~ a name that flatters one side
-? How did Wragge use the names of storms? | To make fun of politicians | To honour his friends | To warn sailors ~ politicians he disliked
-? Why is the influenza of 1918 called Spanish? | The Spanish press reported on it openly. | It started in Spain. | A Spanish doctor described it. ~ were free to write about it
-? What does paragraph E say about names of species? | They can't simply be changed if they become unpleasant. | They must describe the animal. | They are chosen by a committee. ~ The rules forbid changing a name
+? Why did Venetia Burney suggest the name Pluto? | She was fond of ancient myths. | Her grandfather insisted on it. | An astronomer had mentioned it. ~ interested in Greek and Roman myths
+? What does the example of Uranus show? | A name that honours one side annoys the others. | Kings have the right to name planets. | Discoverers rarely agree on names. ~ a name that flatters one side
+? How did Wragge use the names of storms? | To mock politicians | To honour his friends | To warn sailors ~ politicians he disliked
+? Why is the influenza of 1918 called Spanish? | Spain's press was free to report it. | Spain was the country where it started. | Spanish doctors were first to describe it. ~ were free to write about it
+? What does paragraph E say about names of species? | An awkward name can't simply be dropped. | They have to describe the animal's appearance. | They are chosen by an international committee. ~ The rules forbid changing a name
 ? Which paragraph mentions economic damage caused by a name? | D | B | C | E ~ can ruin the trade of a region
 T Burney received money for her suggestion. | True ~ She was given five pounds
 T Atlantic hurricanes have had male names since the 1950s. | False ~ It took until 1979
@@ -1791,11 +1791,11 @@ emma: What do the two have in common? Not money, at least not at the beginning. 
 emma: Now, there's a serious objection. The Hebrew of today is not the Hebrew of the Bible. And some old speakers of Hawaiian complain that the young ones sound odd to them: the words are right, but the melody is English. Is that a failure? I'd say it isn't. All languages change in the mouths of children. A language that has stopped annoying the grandparents is a language that has stopped.
 emma: In the seminar we'll listen to recordings of Cornish, whose last traditional speakers died more than two centuries ago, and which now has several hundred fluent ones again. Please bring headphones.
 --
-? What is the main topic of the lecture? | Languages that have been revived | Languages that are disappearing | The origin of Hebrew ~ languages that came back
-? What did Ben-Yehuda do when a word was missing? | He created one. | He borrowed it from English. | He avoided the topic. ~ so he invented them
+? What is the main topic of the lecture? | Languages that have been revived | Languages that are disappearing | Languages used only in prayer ~ languages that came back
+? What did Ben-Yehuda do when a word was missing? | He created one. | He borrowed one. | He avoided it. ~ so he invented them
 ? Who taught in the Hawaiian nursery school? | Grandparents | University students | Parents ~ with the grandparents as teachers
-? What does the lecturer think is essential? | Using the language in everyday family life | A strong law | A lot of money ~ used for scolding children and telling jokes
-? What does she think about changes in a revived language? | They are a sign of life. | They should be corrected. | They are caused by schools. ~ All languages change in the mouths of children
+? What does the lecturer think is essential? | Using it in daily family life | Having the support of a strong law | Raising enough money early on ~ used for scolding children and telling jokes
+? What does she think about changes in a revived language? | They show that the language is alive. | They ought to be corrected. | They are caused by schools. ~ All languages change in the mouths of children
 = In the early eighties fewer than ___ children spoke Hawaiian. | fifty / 50 ~ fewer than fifty children
 = Some older speakers say that the young ones have an English ___. | melody ~ the melody is English
 = Students should bring ___ to the seminar. | headphones ~ Please bring headphones

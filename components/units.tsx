@@ -1,6 +1,6 @@
 "use client";
 import { Archive, ArchiveRestore, Eye, EyeOff, Pencil, RotateCcw, Trash2, Trophy } from "lucide-react";
-import { useState } from "react";
+import { useState, type ReactNode } from "react";
 import { api, tr } from "@/lib/client";
 import { LEVELS, type Cefr } from "@/lib/levels";
 import type { Unit } from "@/lib/words";
@@ -28,6 +28,16 @@ export function UnitMenu({ u, reload, onClose }: { u: UnitRow; reload(): Promise
   return <Menu title={tr(u.title)} acts={acts} onClose={onClose} />;
 }
 
+/** Unitlar tartibi: o'qituvchiniki, dasturdagilari hafta bo'yicha, keyin qo'shimchalari */
+export function UnitGroups<T extends Pick<Unit, "id" | "title" | "n" | "own">>({ list, row }: { list: T[]; row(u: T, title: string, week: string): ReactNode }) {
+  const own = list.filter((u) => u.own), plan = list.filter((u) => u.n), extra = list.filter((u) => !u.own && !u.n);
+  return <>
+    {own.length > 0 && <div className="list">{own.map((u) => row(u, tr(u.title), ""))}</div>}
+    {plan.length > 0 && <section className="stack"><h2>{tr("12 haftalik dastur")}</h2><div className="list">{plan.map((u) => row(u, tr("{n}-unit. {title}", { n: u.n!, title: tr(u.title) }), `${tr("{n}-hafta", { n: Math.ceil(u.n! / 2) })}, `))}</div></section>}
+    {extra.length > 0 && <section className="stack"><div className="tight"><h2>{tr("Qo'shimcha so'zlar")}</h2><p className="small mute">{tr("Dasturdan tashqari, istagan payt o'rganiladi.")}</p></div><div className="list">{extra.map((u) => row(u, tr(u.title), ""))}</div></section>}
+  </>;
+}
+
 /** O'qituvchi: so'z unitlari ro'yxati */
 export function UnitList() {
   const { go } = useShell();
@@ -37,8 +47,8 @@ export function UnitList() {
   return <>
     <LevelChips value={level} onChange={setLevel} />
     <button className="btn full" onClick={() => go({ name: "unit", level })}>{tr("{level} uchun yangi unit", { level })}</button>
-    <Slide at={LEVELS.indexOf(level)}>{!list ? fallback : list.length ? <div className="list">{list.map((u, i) => <HoldItem key={u.id} title={tr("{n}-unit. {title}", { n: i + 1, title: tr(u.title) })} sub={tr("{n} ta so'z", { n: u.count })} onMenu={() => setMenu(u)}
-      right={u.hidden ? <span className="tag">{tr("Berkitilgan")}</span> : u.own ? <span className="tag">{tr("O'zingizniki")}</span> : u.edited ? <span className="tag">{tr("O'zgartirilgan")}</span> : null} onClick={() => go({ name: "unit", id: u.id })} />)}</div> : <p className="card mute">{tr("Bu darajada hali unit yo'q.")}</p>}</Slide>
+    <Slide at={LEVELS.indexOf(level)}>{!list ? fallback : list.length ? <UnitGroups list={list} row={(u, title, week) => <HoldItem key={u.id} title={title} sub={week + tr("{n} ta so'z", { n: u.count })} onMenu={() => setMenu(u)}
+      right={u.hidden ? <span className="tag">{tr("Berkitilgan")}</span> : u.own ? <span className="tag">{tr("O'zingizniki")}</span> : u.edited ? <span className="tag">{tr("O'zgartirilgan")}</span> : null} onClick={() => go({ name: "unit", id: u.id })} />} /> : <p className="card mute">{tr("Bu darajada hali unit yo'q.")}</p>}</Slide>
     {menu && <UnitMenu u={menu} reload={reload} onClose={() => setMenu(undefined)} />}
   </>;
 }

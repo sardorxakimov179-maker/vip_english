@@ -51,10 +51,10 @@ E The bicycle prepared the way for its own rival. Cyclists demanded smoother roa
 
 F Today, as cities struggle with traffic and dirty air, the old machine is being discovered once more. Planners who removed bicycle lanes a generation ago are now painting them back.
 --
-? Why did the first two-wheeled machine have no lasting success? | It was mocked and forbidden in some places. | It was too expensive. | The inventor stopped making it. ~ several cities banned it
-? What was the advantage of a larger front wheel? | Greater distance with each turn | More comfort on stones | A lower price ~ travel further with each turn of the pedals
-? What was special about Starley's design? | It looked much like today's bicycles. | It had air-filled tyres. | It was made of wood. ~ almost identical to that of a modern bicycle
-? According to paragraph E, how did cyclists help cars? | They wanted better roads. | They bought the first cars. | They opposed horses. ~ Cyclists demanded smoother roads
+? Why did the first two-wheeled machine have no lasting success? | It was mocked and even banned. | It cost more than a horse. | Its inventor soon lost interest. ~ several cities banned it
+? What was the advantage of a larger front wheel? | Going further with each turn | Feeling safer on stone streets | Costing far less to produce ~ travel further with each turn of the pedals
+? What was special about Starley's design? | Its shape was close to today's. | Its tyres were filled with air. | It had larger wheels than before. ~ almost identical to that of a modern bicycle
+? According to paragraph E, how did cyclists help cars? | They wanted better roads. | They bought the first cars. | They gave up their workshops. ~ Cyclists demanded smoother roads
 T High-wheeled bicycles were popular with elderly people. | False ~ mainly used by athletic young men
 T Dunlop became richer than Starley. | Not Given
 T Women's clothing changed partly because of the bicycle. | True ~ It also changed what they wore
@@ -81,8 +81,8 @@ alice: We're behind the fish market, opposite the lighthouse. Please be here by 
 --
 ? How many people are going on the trip? | 14 | 12 | 40 ~ Fourteen altogether
 ? What is NOT included in the price? | A guide | Helmets | Locks ~ that's an extra sixty pounds
-? Why does the woman recommend the railway line? | It is flat. | It has the best views. | It is the shortest. ~ completely flat
-? When will the customer lose the deposit? | If he cancels too late | If a bike is damaged | If it rains ~ Otherwise I'm afraid we keep it
+? Why does the woman recommend the railway line? | It is flat. | It is by the sea. | It is very short. ~ completely flat
+? When will the customer lose the deposit? | If he cancels too late | If a bike comes back damaged | If the weather is bad ~ Otherwise I'm afraid we keep it
 = An electric bike costs ___ pounds a day. | 32 / thirty-two ~ electric ones are thirty-two
 = Large groups get ___ per cent off. | 15 / fifteen ~ fifteen per cent off the total
 = The customer's surname is ___. | Lindgren ~ Peter Lindgren
@@ -190,7 +190,7 @@ be due to: according to a schedule. The report is due to appear in June.
 ? He's so careless. He ___ to break it. | is bound | is about | is unlikely ~ certain → is bound to
 ? Hurry up! The shop is about ___. | to close | closing | close ~ be about + to
 ? This time next week we ___ on a beach. | will be lying | will have lain | lie ~ this time next week → will be lying
-? The new law is ___ to come into force in January. | due | bound for | about ~ schedule → due to
+? The new law is ___ to come into force in January. | due | planning | willing ~ schedule → due to
 ? It's ___ that robots will replace all teachers. | unlikely | not probably | impossibly ~ it's unlikely that
 = By the time you arrive, we will ___ finished eating. | have
 = Prices are ___ to rise again. Most experts think so. (like) | likely
@@ -207,11 +207,11 @@ E This does not mean that the idea is worthless. In places where land is scarce 
 
 F Perhaps the real mistake was to ask one technology to do everything. The farms of the future will probably be a mixture: open fields for our bread, glass houses for our tomatoes, and shelves of pink light for the salad in between.
 --
-? What do supporters of vertical farms claim? | They will feed many city people by about 2050. | They will replace every field. | They are cheap to build. ~ by the middle of the century
-? Why don't vertical farms need pesticides? | Insects can't enter. | The plants grow too fast. | The light kills insects. ~ since insects cannot get in
-? What is the main disadvantage of vertical farms? | The cost of energy | A lack of workers | The quality of the food ~ The short answer is energy
-? Why are salad leaves suitable for indoor farms? | They grow fast and sell for a high price. | They need no light. | They last for months. ~ they are light, grow quickly and are sold at a high price
-? What does the writer conclude? | Different methods should be combined. | Vertical farms have failed. | Fields will disappear. ~ will probably be a mixture
+? What do supporters of vertical farms claim? | They could feed many city people. | They will soon replace most fields. | They cost very little to build. ~ by the middle of the century
+? Why don't vertical farms need pesticides? | The buildings keep insects out. | The plants grow too fast. | The light kills insects. ~ since insects cannot get in
+? What is the main disadvantage of vertical farms? | The cost of all the electricity | The lack of skilled workers | The taste of the food ~ The short answer is energy
+? Why are salad leaves suitable for indoor farms? | They grow fast and sell well. | They need hardly any light. | They stay fresh for months. ~ they are light, grow quickly and are sold at a high price
+? What does the writer conclude? | Different methods should be combined. | Vertical farms have already failed. | Open fields will slowly disappear. ~ will probably be a mixture
 T All the water in a vertical farm is recycled. | False ~ Most of the water that plants release is collected
 T Some large vertical farming companies closed after 2022. | True ~ several well-known companies
 T People in Singapore prefer indoor vegetables. | Not Given
@@ -226,11 +226,11 @@ daniel: Whichever job you choose, we ask you to come for at least three hours a 
 daniel: At the moment we've got plenty of people for the weekends. What we really need is help on Tuesday mornings, when the biggest delivery arrives.
 daniel: If you're interested, please take a yellow form from the table. The green ones are for people who want to give money. We're happy with both, of course!
 --
-? How does Colin feel about the two millionth meal? | He has mixed feelings. | He is only proud. | He is surprised. ~ I wish we weren't needed at all
-? Why do supermarkets give away the apples? | They are the wrong size. | They are bad. | They are too expensive. ~ a box of apples in the wrong size
-? Who can work as a driver? | People over 25 | Anyone with a van | People who live nearby ~ you need to be over twenty-five
-? Which job does Colin find the most difficult? | The welcome desk | Driving | Sorting ~ That's the hardest one, in my opinion
-? When is help needed most? | On Tuesday mornings | At weekends | In the evenings ~ What we really need is help on Tuesday mornings
+? How does Colin feel about the two millionth meal? | He has mixed feelings. | He is simply proud. | He is rather surprised. ~ I wish we weren't needed at all
+? Why do supermarkets give away the apples? | They are the wrong size. | They are too old to sell. | They were grown nearby. ~ a box of apples in the wrong size
+? Who can work as a driver? | People over 25 | Anyone with a van | Local people only ~ you need to be over twenty-five
+? Which job does Colin find the most difficult? | The welcome desk | Driving the van | Sorting the food ~ That's the hardest one, in my opinion
+? When is help needed most? | On Tuesday mornings | On Saturday afternoons | On weekday evenings ~ What we really need is help on Tuesday mornings
 = About a ___ of the food comes from the public. | fifth ~ About a fifth comes from the public
 = Volunteers should stay for at least ___ months. | six / 6 ~ a minimum of six months
 = People who want to volunteer should take a ___ form. | yellow ~ take a yellow form
@@ -363,11 +363,11 @@ E What can be done? The most effective advice is also the least exciting: listen
 
 F And if all this fails? Simply ask. Many people pretend for years that they know a neighbour's name because they are embarrassed to admit that they have forgotten it. The neighbour, in all probability, has the same problem.
 --
-? What do psychologists believe about forgotten names? | They were often never stored at all. | They show a serious illness. | They return after a few hours. ~ there was never anything to remember
-? What does the experiment with people in a circle show? | We listen badly just before we speak. | We remember the first speaker best. | Groups remember more than individuals. ~ bad at remembering what was said just before their own turn
-? Why is the job “baker” easier to remember than the name? | It is connected with other ideas. | It is a shorter word. | It was repeated more often. ~ brings with it flour, warm bread and early mornings
-? Why does the writer mention a sofa? | To show that most words can be replaced | To give an example of a silly picture | To describe the party ~ the conversation continues
-? What strengthens memory most? | Trying to recall the information | Reading it again | Writing it down ~ Pulling information out of memory strengthens it
+? What do psychologists believe about forgotten names? | They never got into memory. | They show a growing illness. | They come back after a few hours. ~ there was never anything to remember
+? What does the experiment with people in a circle show? | We listen badly before speaking. | We remember the first speaker best. | Groups remember more than individuals. ~ bad at remembering what was said just before their own turn
+? Why is the job “baker” easier to remember than the name? | It calls up other ideas. | It is easier to pronounce. | It was repeated more often. ~ brings with it flour, warm bread and early mornings
+? Why does the writer mention a sofa? | To show that most words have substitutes | To give an example of a silly picture | To describe the room where the party is ~ the conversation continues
+? What strengthens memory most? | Trying to recall something | Reading it several times | Writing it down at once ~ Pulling information out of memory strengthens it
 T People usually think about themselves when they meet someone. | True ~ we are usually thinking about ourselves
 T Women are better at remembering names than men. | Not Given
 T The writer advises readers to pretend that they remember. | False ~ Simply ask
@@ -391,11 +391,11 @@ emma: And we'd have to test them again a few days later, wouldn't we? Not just o
 isabella: Exactly. That's the part students usually forget. One more thing: get written permission from everyone who takes part. Without that, I can't accept your results.
 george: OK. I'll prepare the form tonight, and Hannah can record the words. She's got a much better voice than me!
 --
-? Why does Hannah reject Matt's topic? | Too many groups choose it. | It is too difficult. | There isn't enough research. ~ every group chooses that one
-? What does the tutor say about old articles? | They can still be used. | They should be avoided. | They are hard to find. ~ Old doesn't mean useless
-? What is Matt's condition for agreeing? | They do an experiment. | They work separately. | They change the date. ~ as long as we can do our own small experiment
-? What does the tutor think of the number 100? | It isn't realistic. | It is too small. | It is perfect. ~ Be realistic
-? What do students usually forget, according to the tutor? | To test people again later | To record the words | To choose two groups ~ That's the part students usually forget
+? Why does Hannah reject Matt's topic? | It is too common. | It is too difficult. | It lacks good research. ~ every group chooses that one
+? What does the tutor say about old articles? | They can still be used. | They should be avoided. | They are hard to obtain. ~ Old doesn't mean useless
+? What is Matt's condition for agreeing? | They run an experiment. | They work separately. | They change the date. ~ as long as we can do our own small experiment
+? What does the tutor think of the number 100? | It isn't realistic. | It is rather small. | It is about right. ~ Be realistic
+? What do students usually forget, according to the tutor? | Testing people again later | Recording the foreign words | Choosing two equal groups ~ That's the part students usually forget
 = The experiment will use ___ foreign words. | ten / 10 ~ the same ten foreign words
 = The tutor suggests using ___ people. | twenty-four / 24 ~ Twenty-four would be fine
 = Everyone who takes part must give written ___. | permission ~ get written permission from everyone
@@ -517,11 +517,11 @@ E For a long time it was assumed that a placebo could only work through a lie. A
 
 F None of this means that doctors should hand out sugar pills. A person with a serious disease who trusts an empty tablet may lose valuable time. The lesson is perhaps a simpler one. Medicine is not only what is in the bottle. It is also the voice, the attention and the hope that come with it, and those cost very little.
 --
-? What did Beecher notice during the war? | Some injured soldiers needed fewer painkillers than expected. | Soldiers preferred sugar pills. | Many soldiers refused medicine. ~ asked for less pain relief than he expected
-? What was missing from the early studies? | A group with no treatment | Enough patients | A real medicine ~ no group that receives nothing at all
-? For which problem is a placebo LEAST likely to work? | An infection caused by bacteria | Anxiety | Tiredness ~ It cannot repair a broken leg or kill bacteria
-? What does paragraph D say about price? | Pills that cost more seem to work better. | Cheap pills are more popular. | Price has no effect. ~ Expensive tablets seem more powerful than cheap ones
-? What was surprising about the 2010 study? | Patients knew the pills contained no medicine. | The patients were doctors. | The pills cured the disease completely. ~ clearly described as containing no medicine
+? What did Beecher notice during the war? | Some injured men wanted little pain relief. | Many soldiers preferred pills to injections. | Sugar pills were often given by mistake. ~ asked for less pain relief than he expected
+? What was missing from the early studies? | An untreated group | A large number of patients | A genuine medicine ~ no group that receives nothing at all
+? For which problem is a placebo LEAST likely to work? | A bacterial infection | Constant tiredness | Serious anxiety ~ It cannot repair a broken leg or kill bacteria
+? What does paragraph D say about price? | Costly pills seem to work better. | Cheap pills are chosen more often. | The price makes no real difference. ~ Expensive tablets seem more powerful than cheap ones
+? What was surprising about the 2010 study? | Patients knew the pills were empty. | The pills cured the disease completely. | The patients were doctors themselves. ~ clearly described as containing no medicine
 T Beecher's estimate is now considered too low. | False ~ Beecher's figure was too high
 T The doctor's behaviour can influence how patients feel. | True ~ The behaviour of the doctor matters too
 T The Harvard study was repeated in several countries. | Not Given
@@ -537,11 +537,11 @@ george: He ordered everyone to wash their hands in a strong chlorine solution. W
 george: You'd think that he would have become a hero. But he couldn't explain why it worked, because nobody knew about bacteria yet. Many doctors were insulted by the idea that their hands were dirty. And Semmelweis didn't help himself. He should have published his results at once, but he waited until 1861, and he wrote angry letters to anyone who disagreed.
 george: He died in 1865, only forty-seven years old. Not long afterwards, the work of Pasteur and Lister proved that he had been right.
 --
-? Who worked in the first clinic? | Doctors and students | Midwives | Priests ~ the work was done by doctors and medical students
-? What happened when the priest stopped ringing the bell? | Nothing changed. | Fewer women died. | The women complained. ~ nothing changed
-? What gave Semmelweis the answer? | The death of a friend | A letter from Pasteur | A dream ~ a friend of his died
-? Why did many doctors reject his idea? | They felt insulted. | It was too expensive. | They had tried it before. ~ Many doctors were insulted
-? What mistake does the lecturer say Semmelweis made? | He published too late. | He washed his hands too rarely. | He trusted his students. ~ He should have published his results at once
+? Who worked in the first clinic? | Doctors and students | Midwives and students | Doctors and priests ~ the work was done by doctors and medical students
+? What happened when the priest stopped ringing the bell? | It made no difference to the number of deaths. | Fewer mothers died. | The women complained. ~ nothing changed
+? What gave Semmelweis the answer? | A friend's death | A letter from Pasteur | A visit to another clinic ~ a friend of his died
+? Why did many doctors reject his idea? | They felt insulted. | It cost too much. | They had tried it before. ~ Many doctors were insulted
+? What mistake does the lecturer say Semmelweis made? | He published too late. | He ignored the priest. | He trusted his students. ~ He should have published his results at once
 = In the doctors' clinic about one mother in ___ died. | ten / 10 ~ about one mother in ten died
 = Staff had to wash their hands in a strong ___ solution. | chlorine ~ a strong chlorine solution
 = Deaths in the first clinic fell to about ___ per cent. | two / 2 ~ about two per cent
@@ -671,10 +671,10 @@ E What saved the language was the classroom. Alarmed by its disappearance, a gro
 
 F La Gomera is not alone. Whistled forms of speech have been recorded in more than seventy places, from the mountains of northern Turkey to the forests of Mexico. Almost all of them have one thing in common: steep hills or thick trees. They have become valuable to brain scientists too. Speech is mostly processed in the left half of the brain, but one study carried out in Turkey found that people listening to whistled language used both halves equally.
 --
-? Why did people on La Gomera begin to whistle? | The land made communication difficult. | They wanted to copy birds. | Speaking was forbidden. ~ its deep valleys make walking slow
-? What is Silbo based on? | Spoken Spanish | A set of fixed signals | The songs of birds ~ It is Spanish itself
-? How do listeners deal with words that sound the same? | They use the context. | They ask for a repeat. | They use hand signs. ~ listeners must rely on context
-? Why did some parents not want their children to whistle? | It reminded them of being poor. | It was too loud. | It harmed their Spanish. ~ associating it with poverty
+? Why did people on La Gomera begin to whistle? | Walking between places was slow. | Speaking Spanish was forbidden. | They enjoyed copying the birds. ~ its deep valleys make walking slow
+? What is Silbo based on? | The Spanish language | A set of fixed signals | The songs of local birds ~ It is Spanish itself
+? How do listeners deal with words that sound the same? | They use the context. | They ask for a repeat. | They watch the hands. ~ listeners must rely on context
+? Why did some parents not want their children to whistle? | They linked it with poverty. | They found it much too loud. | They thought it harmed their Spanish. ~ associating it with poverty
 T La Gomera is the largest of the Canary Islands. | False ~ one of the smaller Canary Islands
 T Silbo has been taught in the island's schools since 1999. | True ~ every child on La Gomera has studied Silbo
 T Tourists can take lessons in Silbo. | Not Given
@@ -703,9 +703,9 @@ emma: Then I'll introduce you this week. We start at a quarter to seven, but new
 daniel: So half past six. Thanks, Ruth!
 --
 ? What is Youssef's first language? | Arabic | French | Italian ~ Arabic is my first language
-? What is Youssef training to be? | An architect | A photographer | A teacher ~ I'm training to be an architect
-? What happens after an hour? | People change tables. | The meeting ends. | A film is shown. ~ Then everybody changes tables
-? Why will Fiona be a good partner? | She is moving to Morocco. | She speaks French. | She likes politics. ~ she's moving to Morocco in the spring
+? What is Youssef training to be? | An architect | A photographer | A librarian ~ I'm training to be an architect
+? What happens after an hour? | People change tables. | The meeting finishes. | Hot drinks are served. ~ Then everybody changes tables
+? Why will Fiona be a good partner? | She is moving to Morocco. | She speaks good French. | She enjoys cycling too. ~ she's moving to Morocco in the spring
 = Youssef's family name is ___. | Amrani ~ Youssef Amrani
 = Ten evenings cost ___ pounds. | 35 / thirty-five ~ thirty-five pounds for ten evenings
 = Youssef should arrive on Thursday at half past ___. | six / 6 ~ So half past six
@@ -830,11 +830,11 @@ E Mobile phones have changed the picture. They fill empty time so well that some
 
 F What is certain is that we remember the end best. A pleasant last minute can rescue an unpleasant half-hour. Perhaps this is the real reason why so many shops put the sweets next to the till.
 --
-? How did the airport solve its problem? | By making passengers walk further | By hiring more workers | By giving free magazines ~ moved the arrival gates further away
-? Why are mirrors placed next to lifts? | To make waiting feel shorter | To make the space look bigger | For safety ~ People checking their hair do not check their watches
-? What do theme parks often do? | Show waiting times that are too long | Hide the waiting time | Offer free food ~ these are often a little too long
-? What is the main advantage of a single line for all tills? | It is fair. | It looks shorter. | It is always faster. ~ nobody who came later can be served first
-? According to paragraph F, what matters most? | How the wait ends | How the wait begins | How many people are waiting ~ we remember the end best
+? How did the airport solve its problem? | By making the walk longer | By hiring even more workers | By handing out magazines ~ moved the arrival gates further away
+? Why are mirrors placed next to lifts? | To make waiting feel shorter | To make the space look bigger | To help people move safely ~ People checking their hair do not check their watches
+? What do theme parks often do? | Display times that are too long | Keep the waiting time secret | Give drinks to people in line ~ these are often a little too long
+? What is the main advantage of a single line for all tills? | It is fair to everybody in it. | It looks short. | It is always faster. ~ nobody who came later can be served first
+? According to paragraph F, what matters most? | How the wait ends | How the wait begins | How long the queue is ~ we remember the end best
 T Hiring more workers stopped the complaints at Houston. | False ~ The complaints continued
 T With four queues, there is a 25 per cent chance that yours is the fastest. | True ~ only one in four
 T All researchers agree that phones have made us more patient. | False ~ Others warn that the opposite may be true
@@ -848,11 +848,11 @@ isabella: Many of you asked us to open earlier. I'm afraid we can't afford to do
 isabella: Some of you have accused us of getting rid of old books. I'd like to answer that. It's true that we've removed about nine thousand books this year, but none of them had been borrowed since 2009. We offered them to schools first, and the rest will be sold next month for fifty pence each. The money will pay for new audiobooks.
 isabella: Finally, the garden behind the building. It's been closed since the wall fell down in the storm. The repairs have cost more than we expected, but it should be ready by Easter. We're looking for volunteers to plant some trees, so please see me afterwards if you've got a spade!
 --
-? What can visitors do at the new machines? | Borrow and return books | Order coffee | Read newspapers ~ borrow and return books at six new machines
-? Where will the newspaper room be? | On the second floor | On the ground floor | In the garden ~ moving to the second floor
-? What change in opening hours is planned? | Earlier opening on Saturdays | Earlier opening every day | Later closing on Sundays ~ we'll open at eight on Saturdays
-? Which books were removed? | Those nobody had borrowed for years | All the old ones | Damaged ones ~ none of them had been borrowed since 2009
-? Why is the garden closed? | A wall fell down. | Trees are being planted. | There isn't enough money. ~ the wall fell down in the storm
+? What can visitors do at the new machines? | Borrow and return books | Order books from schools | Listen to new audiobooks ~ borrow and return books at six new machines
+? Where will the newspaper room be? | On the second floor | On the ground floor | Next to the garden ~ moving to the second floor
+? What change in opening hours is planned? | Opening earlier on Saturdays | Opening earlier on weekdays | Closing later on Saturdays ~ we'll open at eight on Saturdays
+? Which books were removed? | Books nobody had borrowed | Books with damaged pages | Books bought before 2009 ~ none of them had been borrowed since 2009
+? Why is the garden closed? | Part of a wall has come down. | Trees are being planted. | The money has run out. ~ the wall fell down in the storm
 = The old books will cost ___ pence each. | 50 / fifty ~ fifty pence each
 = The money from the sale will be spent on new ___. | audiobooks ~ pay for new audiobooks
 = The garden should be ready by ___. | Easter ~ ready by Easter
@@ -964,7 +964,7 @@ whoever, whatever, wherever: it doesn't matter who, what or where. Take whatever
 ? There were thirty guests, most of ___ I had never met. | whom | who | them ~ most of + whom (people)
 ? He tried on five jackets, none of ___ fitted him. | which | them | that ~ none of + which (things)
 ? ___ surprised me most was her calm voice. | What | That | Which ~ the thing that → what
-? The person ___ whom you should speak is Mr Hall. | to | that | with who ~ speak to → to whom
+? The person ___ whom you should speak is Mr Hall. | to | that | who ~ speak to → to whom
 ? You can sit ___ you like. | wherever | whatever | whoever ~ any place → wherever
 ? That's the reason ___ I called you. | why | which | because ~ the reason why
 ? All ___ I want is some peace and quiet. | that | what | which it ~ all that
@@ -984,10 +984,10 @@ E The most famous protest, however, took place in India. Under British rule, Ind
 F Today salt is cheap, and doctors worry that we eat too much of it. Only a small part of what is produced goes into food. Most of it is used by the chemical industry, or thrown onto icy roads in winter, a use that would have astonished a camel driver in the Sahara.
 --
 ? How does salt protect food? | It removes water. | It keeps food cold. | It adds minerals. ~ It draws water out of the food
-? What does the writer say about Salzburg? | Its name is connected with salt. | It had no churches. | It was built by soldiers. ~ means “salt castle”
-? Why was salt a good thing to tax? | Everybody needed it. | It was easy to carry. | Only rich people bought it. ~ everyone had to buy it
-? What was the effect of the French salt tax? | It led to smuggling. | It made salt disappear. | It ended the revolution. ~ made a living by smuggling salt
-? How did Gandhi break the law? | By picking up salt from the beach | By walking to Dandi | By refusing to pay for a ticket ~ picked up a handful of salty mud
+? What does the writer say about Salzburg? | Its name refers to salt. | Its mines have run out of salt. | Its churches were built by miners. ~ means “salt castle”
+? Why was salt a good thing to tax? | Nobody could live without buying it. | It was easy to carry. | Only the rich bought it. ~ everyone had to buy it
+? What was the effect of the French salt tax? | It led to smuggling. | It raised very little money. | It emptied many villages. ~ made a living by smuggling salt
+? How did Gandhi break the law? | By picking up salty mud | By walking without a permit | By refusing to leave the beach ~ picked up a handful of salty mud
 T Camels are no longer used to carry salt anywhere. | False ~ are still made today
 T Gandhi started his walk with seventy-eight people. | True ~ with seventy-eight followers
 T The British changed the law immediately after the walk. | Not Given
@@ -1013,11 +1013,11 @@ alice: That's far too long. Nobody reads two hundred words standing up. Sixty at
 lewis: Sixty? OK. That'll be harder than writing the long ones.
 alice: It always is. Now, the opening is on the third of May, so I'd like to see the final texts by the twentieth of April.
 --
-? Why didn't they choose the umbrella? | Old ones would be difficult to find. | It has a boring history. | The tutor didn't like it. ~ we'd have trouble finding old ones
-? What is the main idea of the exhibition? | Many people are needed to make a simple object. | Pencils are better than computers. | Old objects are beautiful. ~ a simple thing depends on hundreds of people
-? What does the tutor warn them about? | Showing too much | Choosing the wrong age group | Spending too much money ~ If you try to show everything, visitors will get lost
-? What will Bella's uncle provide? | Copies of old pencils | A pencil from 1880 | Maps ~ he's promised us some copies
-? What does the tutor say about the texts? | They must be much shorter. | They need more facts. | They are perfect. ~ That's far too long
+? Why didn't they choose the umbrella? | Old ones are hard to find. | It has a rather dull history. | It is too large to display. ~ we'd have trouble finding old ones
+? What is the main idea of the exhibition? | Simple things need many people. | Old objects are often beautiful. | Handmade things last the longest. ~ a simple thing depends on hundreds of people
+? What does the tutor warn them about? | Trying to show too many things | Choosing the wrong age group | Spending too much money ~ If you try to show everything, visitors will get lost
+? What will Bella's uncle provide? | Good copies of old papers | A pencil from 1880 | Several old maps ~ he's promised us some copies
+? What does the tutor say about the texts? | They must be shorter. | They need more facts. | They are too simple. ~ That's far too long
 = The visitors will mostly be ___ aged nine to twelve. | schoolchildren ~ Mostly schoolchildren
 = Each text should have ___ words at the most. | sixty / 60 ~ Sixty at the most
 = The final texts must be ready by the twentieth of ___. | April ~ by the twentieth of April
@@ -1146,11 +1146,11 @@ E The human side is no less complicated. Tourists who come to see the wolves are
 
 F The lesson of Yellowstone, perhaps, is not that one animal can repair a landscape. It is that some things are far easier to break than to mend. A wolf can be shot in a second. Its absence may last for a century.
 --
-? Why had the original wolves been killed? | They were seen as dangerous. | They had a disease. | They were hunted for their fur. ~ considered them a danger to be removed
-? What had happened to the beavers before 1995? | They had almost vanished. | They had eaten all the willows. | They had been moved to Canada. ~ which had almost disappeared
-? What is the scientists' criticism of the popular story? | It ignores other changes. | It was invented by farmers. | It is too long. ~ wolves were not the only change
-? Why haven't the willows recovered in some places? | Their roots can't reach the water. | Bears eat them. | The winters are too cold. ~ could no longer reach the water
-? What must farmers do to receive money? | Show that a wolf killed the animal | Move their farms | Stop shooting wolves ~ prove that the killer was a wolf
+? Why had the original wolves been killed? | They were seen as a threat. | They were carrying a disease. | Their fur was worth a lot. ~ considered them a danger to be removed
+? What had happened to the beavers before 1995? | They had almost vanished. | They had eaten all the willows. | They had moved up to Canada. ~ which had almost disappeared
+? What is the scientists' criticism of the popular story? | It leaves out other changes in the park. | It was made up by farmers. | It lacks any human interest. ~ wolves were not the only change
+? Why haven't the willows recovered in some places? | The water is too far down. | Bears eat the young trees. | The winters are now too cold. ~ could no longer reach the water
+? What must farmers do to receive money? | Show that a wolf was to blame | Move their animals further away | Agree not to shoot any wolves ~ prove that the killer was a wolf
 T Thirty-one wolves were released on the same day. | False ~ released over two winters
 T Wolf tourism brings money to the region. | True ~ spend tens of millions of dollars a year
 T Most local farmers want the wolves to be removed again. | Not Given
@@ -1164,10 +1164,10 @@ lily: Now, there's a common misunderstanding here. The vault doesn't belong to o
 lily: Has it ever been used? Yes. In 2015, scientists from a research centre that used to be in Aleppo, in Syria, asked for some of their seeds back. Because of the war, they could no longer work in their own building. They planted the seeds in Lebanon and Morocco, grew new ones, and two years later returned some of them to the mountain.
 lily: The vault isn't perfect. In 2016 unusually warm weather melted some of the ice, and water ran into the entrance tunnel. No seeds were damaged, but the tunnel had to be rebuilt with waterproof walls. It was an uncomfortable reminder that nowhere on the planet is completely safe from climate change.
 --
-? Why do farmers grow only a few varieties of wheat? | They give the most food. | They taste the best. | They resist all diseases. ~ those produce the most food
-? Who owns the seeds in the vault? | The countries that send them | Norway | The United Nations ~ only that country may take it out
-? Why did the scientists from Aleppo need their seeds? | They couldn't work in Syria any more. | Their seeds had been stolen. | They wanted to sell them. ~ they could no longer work in their own building
-? What happened in 2016? | Water entered the tunnel. | The seeds were destroyed. | The electricity failed. ~ water ran into the entrance tunnel
+? Why do farmers grow only a few varieties of wheat? | They produce more food than the others. | They taste better than others. | They can resist any disease. ~ those produce the most food
+? Who owns the seeds in the vault? | The countries that sent them | The government of Norway | A group of seventeen hundred banks ~ only that country may take it out
+? Why did the scientists from Aleppo need their seeds? | They had lost their workplace. | Their own seeds had been stolen. | They wanted to sell new varieties. ~ they could no longer work in their own building
+? What happened in 2016? | Water entered the tunnel. | Some seeds were destroyed. | The electricity failed twice. ~ water ran into the entrance tunnel
 = The vault was opened in February ___. | 2008 ~ opened in February 2008
 = The seeds are kept at minus ___ degrees. | 18 / eighteen ~ at minus eighteen degrees
 = The lecturer compares the vault to a ___ in a bank. | safe ~ It works like a safe in a bank
@@ -1300,11 +1300,11 @@ E Others reply that the comparison is unfair. No novel ever changed its next cha
 
 F In the meantime, the most effective defences are surprisingly low-tech. People who leave the phone in another room, turn off all but the most important notifications or set the screen to black and white report that they use it less. None of this requires great strength of character. What it requires is one small decision, made once, instead of a hundred decisions made every day.
 --
-? What did old media and modern apps have in common? | They earned money by selling attention. | They were free. | They knew their users well. ~ they gather people's attention and sell it to advertisers
-? What makes advertising on apps especially valuable? | Detailed knowledge of behaviour | Users' real names | The large screens ~ It is this information, rather than your name
-? Why is the end of a book page mentioned? | It gives readers a moment to stop. | It makes books boring. | It was invented by Raskin. ~ a natural place to stop
-? Why do we check our phones so often? | Interesting messages are rare and unpredictable. | All messages are interesting. | We are afraid of losing them. ~ most of them are not, and one occasionally is
-? What criticism of the studies is mentioned? | They don't prove cause and effect. | They are too old. | They only ask adults. ~ often fail to show which causes which
+? What did old media and modern apps have in common? | They sold people's attention. | They were free of charge. | They knew every user well. ~ they gather people's attention and sell it to advertisers
+? What makes advertising on apps especially valuable? | Knowing how users behave | Knowing users' real names | Having larger, brighter screens ~ It is this information, rather than your name
+? Why is the end of a book page mentioned? | It gives readers a moment to stop. | It makes books seem boring. | It was Raskin's first idea. ~ a natural place to stop
+? Why do we check our phones so often? | Rewards come unpredictably. | All our messages are interesting. | We are afraid of losing them. ~ most of them are not, and one occasionally is
+? What criticism of the studies is mentioned? | Cause and effect are unclear. | The research is out of date. | Only adults were questioned. ~ often fail to show which causes which
 T Aza Raskin is proud of the endless page. | False ~ he regrets what it has done to people
 T Radio was also criticised when it was new. | True ~ radio in the 1930s
 T France's rule led to better exam results. | Not Given
@@ -1331,10 +1331,10 @@ isabella: Last question. Would you like to receive the results? I'd need your em
 lewis: Why not? It's gordon, dot, pike, at, fastpost, dot, com. Pike is spelled P, I, K, E.
 isabella: Thank you very much. You'll hear from me at the beginning of July.
 --
-? How long does the man actually use his phone each day? | Over three hours | One hour | Half an hour ~ Three hours and ten minutes
-? What does he mostly do on his phone? | Watches football videos | Reads maps | Talks to his wife ~ It's football that takes up most of my time
+? How long does the man actually use his phone each day? | Over three hours | About one hour | About half an hour ~ Three hours and ten minutes
+? What does he mostly do on his phone? | Watches old matches | Looks at road maps | Talks to his daughter ~ It's football that takes up most of my time
 ? Where does his phone stay at night? | In the kitchen | In the bedroom | In the car ~ leave it in the kitchen at night
-? What would he like to change? | Using the phone during dinner | Using the phone at work | Buying a new phone ~ stop looking at it during dinner
+? What would he like to change? | Using it during dinner | Using it while driving | Using it in bed at night ~ stop looking at it during dinner
 = The man works as a bus ___. | mechanic ~ I'm a bus mechanic
 = Only ___ per cent of people do the same at night. | eleven / 11 ~ Only eleven per cent
 = The man's surname is ___. | Pike ~ Pike is spelled
@@ -1449,7 +1449,7 @@ Too many linking words make an essay heavy. Do not start every sentence with one
 ? ___ being a doctor, she writes novels. | Besides | Moreover | In addition ~ besides + ing
 ? ___ nobody had a key, we waited outside. | Since | Therefore | Despite ~ reason → since
 ? He failed three subjects, ___ maths, physics and French. | namely | such | thus ~ exactly these → namely
-? The storm destroyed the bridge, ___ cutting off the village. | thus | so that | therefore of ~ thus + ing
+? The storm destroyed the bridge, ___ cutting off the village. | thus | so that | because ~ thus + ing
 = Large cities ___ as Tokyo have excellent public transport. | such
 = On the one hand it is cheap; on the other ___, it is far from the centre. | hand
 @R Why skyscrapers move | 19
@@ -1465,11 +1465,11 @@ E Safety, however, is rarely the problem. A modern tower can move by half a metr
 
 F There is one group whose comfort nobody asks about. Window cleaners, hanging outside on ropes, simply stop work when the wind gets too strong. They know better than anyone that the building is alive.
 --
-? Why aren't tall buildings made completely stiff? | It would cost too much. | It is forbidden. | They would be ugly. ~ so heavy and expensive that nobody could afford it
-? What does the wind do when it meets a tower? | It pulls the building from side to side. | It pushes it into the ground. | It becomes weaker. ~ the building is pulled from side to side
-? Why does the writer mention a child on a swing? | To explain how movement can grow | To describe a playground on a roof | To show that towers are safe ~ goes higher when pushed at the right moment
-? What is the advantage of the Shanghai Tower's shape? | Less steel was needed. | It has more rooms. | It was faster to build. ~ thus saving a great deal of steel
-? Why do hotel guests notice the movement more than office workers? | They are often lying down. | They stay on higher floors. | They are more nervous. ~ a person lying in bed notices movements
+? Why aren't tall buildings made completely stiff? | It would cost too much. | It is against the law. | It would look too heavy. ~ so heavy and expensive that nobody could afford it
+? What does the wind do when it meets a tower? | It pulls it from side to side. | It presses it into the ground. | It loses most of its strength. ~ the building is pulled from side to side
+? Why does the writer mention a child on a swing? | To explain how movement can grow | To describe a playground on a roof | To show that tall towers are safe ~ goes higher when pushed at the right moment
+? What is the advantage of the Shanghai Tower's shape? | It needed less steel. | It has room for more flats. | It could be built faster. ~ thus saving a great deal of steel
+? Why do hotel guests notice the movement more than office workers? | They are often lying down. | They sleep on higher floors. | They are not used to towers. ~ a person lying in bed notices movements
 T The Burj Khalifa has the same width from bottom to top. | False ~ becomes narrower in steps as it rises
 T The ball in Taipei 101 can be seen by visitors. | True ~ visitors can see a golden steel ball
 T The Shanghai Tower is more expensive than Taipei 101. | Not Given
@@ -1484,11 +1484,11 @@ lewis: After that we'll go right up to the roof garden. The view is wonderful, b
 lewis: From the fourth floor to the ninth there's a hotel, and from the eleventh to the seventeenth there are flats. We won't visit those, as people are already living there.
 lewis: A few practical points. The toilets are behind the reception desk. You may take photographs everywhere except on the tenth floor. And if you hear a deep creaking sound, please don't panic. Wood makes a little noise when the temperature changes. We engineers rather like it. The hotel guests, I'm told, need a night to get used to it.
 --
-? What does Martin say about wood and fire? | Thick wood burns slowly. | Wood never burns. | Steel is safer than wood. ~ thick pieces of wood burn slowly
-? What is on the ground floor? | An exhibition | A hotel | A café ~ there's a small exhibition
-? What might stop the group from visiting the roof garden? | Strong wind | Rain | Building work ~ we aren't allowed to open the door
-? Where is photography not allowed? | On the tenth floor | In the roof garden | At the reception ~ everywhere except on the tenth floor
-? What causes the creaking sound? | Changes in temperature | The lift | The wind ~ when the temperature changes
+? What does Martin say about wood and fire? | Thick pieces of wood burn very slowly. | Treated wood never burns. | Steel is safer than wood. ~ thick pieces of wood burn slowly
+? What is on the ground floor? | An exhibition | A hotel lobby | A small café ~ there's a small exhibition
+? What might stop the group from visiting the roof garden? | Strong wind | Heavy rain | Building work ~ we aren't allowed to open the door
+? Where is photography not allowed? | On the tenth floor | In the roof garden | At the reception desk ~ everywhere except on the tenth floor
+? What causes the creaking sound? | Changes in temperature | Movement of the lifts | Strong gusts of wind ~ when the temperature changes
 = The building is ___ metres high. | 85 / eighty-five ~ eighty-five metres high
 = The building has two separate ___. | staircases ~ two separate staircases
 = The hotel begins on the ___ floor. | fourth / 4th ~ From the fourth floor to the ninth
@@ -1624,10 +1624,10 @@ E How much does practice explain? A review of eighty-eight studies, published in
 
 F None of this is a reason to stop practising. Few people who practise well fail to improve. But it might be a reason to be kinder to ourselves, and to spend less time counting hours and more time noticing what goes wrong in them.
 --
-? What did the Berlin study show about the best violinists? | They had practised much more than the others. | They had started earlier than the others. | They had better teachers. ~ considerably more than the merely good ones
-? Why did Gladwell's rule become popular? | It suggested that anyone could succeed. | It was easy to test. | Ericsson supported it. ~ nobody needs to be born a genius
-? Which is NOT a feature of deliberate practice? | It is relaxing. | It focuses on weaknesses. | It gives quick feedback. ~ It is also tiring and seldom enjoyable
-? Why don't most drivers improve? | They stop when they are good enough. | They don't drive enough. | They are afraid. ~ we stop improving as soon as we are good enough
+? What did the Berlin study show about the best violinists? | They had practised far more. | They had started much earlier. | They had had better teachers. ~ considerably more than the merely good ones
+? Why did Gladwell's rule become popular? | It gave everyone hope. | It was easy to test. | Ericsson supported it. ~ nobody needs to be born a genius
+? Why don't most drivers improve? | They settle for good enough. | They don't drive very often. | They are afraid of accidents. ~ we stop improving as soon as we are good enough
+? Which is NOT a feature of deliberate practice? | It feels pleasant and relaxing. | It targets weaknesses. | It gives quick feedback. ~ It is also tiring and seldom enjoyable
 ? In which area did practice explain the least? | Education | Music | Chess ~ In education the figure was only four per cent
 T All of the best violinists had practised for ten thousand hours by the age of twenty. | False ~ Half of the best violinists had not reached that number
 T Many of the best violinists slept during the day. | True ~ many of them took a nap in the afternoon
@@ -1658,10 +1658,10 @@ daniel: Me too. We could write them on the board, in three short lines.
 george: Excellent. I'll visit you again on the twelfth of November. I'll be sitting at the back, as usual, and I'll bring my watch!
 --
 ? How long did Daniel explain the rules? | Seven minutes | Two minutes | Three minutes ~ It was seven
-? What does Priya suggest they could have done? | Shown the game | Written a longer text | Skipped the game ~ We could have shown them
-? Why did the tutor like the way Priya treated the boy? | She found out how he was thinking. | She gave him the right answer. | She made him laugh. ~ I asked him how he'd got it
-? What was the problem with the group work? | Only one person worked in each group. | The groups were too noisy. | There wasn't enough time. ~ one person did everything and the rest just watched
-? What will they improve next time? | Their instructions | The group work | The game ~ I'd say the instructions
+? What does Priya suggest they could have done? | Shown the game | Written a longer text | Shortened the game ~ We could have shown them
+? Why did the tutor like the way Priya treated the boy? | She explored his thinking. | She gave him a second chance. | She made the others laugh. ~ I asked him how he'd got it
+? What was the problem with the group work? | Most of the work was left to one person. | The groups were far too noisy. | There wasn't enough time for it. ~ one person did everything and the rest just watched
+? What will they improve next time? | Their instructions | Their group work | Their timing ~ I'd say the instructions
 = The boy had misread the question, but his ___ was right. | calculation ~ his calculation was right
 = They will write the instructions on the board in ___ short lines. | three / 3 ~ in three short lines
 = The next visit is on the twelfth of ___. | November ~ on the twelfth of November
@@ -1772,7 +1772,7 @@ Careful claims: tend to, appear to, may, is likely to. “This suggests” is sa
 ? Which is more formal? | A large number of children were absent. | Lots of kids weren't there. | A lot of kids didn't come. ~ children, a large number of
 ? The company failed. → The ___ of the company surprised experts. | failure | failing of | fail ~ fail → failure
 ? Older people ___ to vote more often than younger ones. | tend | intend | are tended ~ tend to = usually do
-? The results ___ that exercise improves sleep, but more research is needed. | suggest | prove completely | know ~ careful claim → suggest
+? The results ___ that exercise improves sleep, but more research is needed. | suggest | prove | know ~ careful claim → suggest
 ? They decided to build a new road. → Their ___ to build a new road was criticised. | decision | deciding | decide ~ decide → decision
 ? ___ is often argued that zoos are cruel. | It | There | This ~ it is argued that
 ? There is a ___ for more research in this area. | need | needing | necessary ~ there is a need for
@@ -1791,11 +1791,11 @@ E The achievement has attracted visitors from all over the world, but its limits
 
 F Hermansen himself is cautious about giving advice. What can be copied, he suggests, is not the technology but the method. Begin with what people already care about, let them own the solution, and drink a great deal of coffee together.
 --
-? What did Samsø win in 1997? | The chance to carry out the project | A large sum of money | Free turbines ~ little more than the right to try
-? How did the islanders react at first? | They weren't enthusiastic. | They were angry. | They were excited. ~ the first reaction was polite silence
-? How did Hermansen persuade people? | He talked about money, jobs and ownership. | He explained climate science. | He showed them other islands. ~ he spoke about money and jobs
-? Why were there few complaints about the turbines? | They belonged to local people. | They were silent. | They stood far from the island. ~ belonged to people whom everybody knew
-? Why does paragraph E mention a city of ten million? | To show that the model has limits | To compare prices | To describe the visitors ~ its limits deserve attention
+? What did Samsø win in 1997? | The chance to try | A large sum of money | A set of free turbines ~ little more than the right to try
+? How did the islanders react at first? | They showed little interest. | They protested angrily. | They were immediately excited. ~ the first reaction was polite silence
+? How did Hermansen persuade people? | By talking about local benefits | By explaining climate science clearly | By showing them other islands ~ he spoke about money and jobs
+? Why were there few complaints about the turbines? | Many of the owners were local people. | They made no noise at all. | They stood far out at sea. ~ belonged to people whom everybody knew
+? Why does paragraph E mention a city of ten million? | To show the model's limits | To compare energy prices | To explain where visitors come from ~ its limits deserve attention
 T Before the project, Samsø used mostly oil and coal power. | True ~ depended almost entirely on oil
 T The turbines in the sea provide the electricity for the ferry. | False ~ to balance the fuel still burned by cars, tractors and the ferry
 T The population of Samsø has grown since 1997. | Not Given
@@ -1810,11 +1810,11 @@ emma: Antiseptics, on the other hand, fought an enemy that was invisible. If a p
 emma: So here's the pattern. Ideas spread fast when the problem is visible and the solution helps the person who has to do the work. They spread slowly when the problem is hidden and the reward comes later, or goes to somebody else.
 emma: Think about that when we discuss climate change next week. And how do slow ideas spread in the end? Not through posters or punishments. Studies suggest that they spread from person to person, through conversations with somebody you trust. So for your homework, I'd like you to find one slow idea in your own community and to interview two people about it.
 --
-? What do the two medical ideas have in common? | Both were good. | Both spread quickly. | Both were invented in Boston. ~ just as good
-? How long did anaesthesia take to spread? | About seven years | A generation | Two weeks ~ Within about seven years
-? Why did surgeons like anaesthesia? | It made their work easier. | It was cheap. | It killed germs. ~ It made his own day better
-? What was a disadvantage of antiseptics for surgeons? | They hurt their hands. | They smelled bad. | They were expensive. ~ burned the surgeons' hands
-? How do slow ideas finally spread, according to the lecturer? | Through personal contact | Through posters | Through punishment ~ they spread from person to person
+? What do the two medical ideas have in common? | Both were useful. | Both spread quickly. | Both came from Boston. ~ just as good
+? How long did anaesthesia take to spread? | About seven years | About two weeks | About a generation ~ Within about seven years
+? Why did surgeons like anaesthesia? | It made their own job easier. | It cost almost nothing to use. | It killed dangerous germs. ~ It made his own day better
+? What was a disadvantage of antiseptics for surgeons? | They hurt their hands. | They smelled terrible. | They ruined their coats. ~ burned the surgeons' hands
+? How do slow ideas finally spread, according to the lecturer? | Through personal contact | Through clever posters | Through strict punishment ~ they spread from person to person
 = Lister published his method in ___. | 1867 ~ published his method in 1867
 = Antiseptics fought an enemy that was ___. | invisible ~ an enemy that was invisible
 = Students have to interview ___ people for homework. | two / 2 ~ interview two people about it

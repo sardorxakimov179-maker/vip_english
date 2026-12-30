@@ -88,7 +88,7 @@ Butunlay bo'sh qoldirilgan qism darsda chiqmaydi. Fikringiz o'zgarsa, shu sahifa
 - **Guruhlar → guruh** da har o'quvchining darajasi va haftasi, **o'quvchi** sahifasida qaysi haftalari tugagani ko'rinadi. Darajasini shu yerda o'zingiz ham o'zgartirasiz.
 - **Testlar** bo'limida mashqlar haftalarga ajratilgan. Istalganini uyga vazifa qilib berasiz, hali yopiq haftadagisini ham.
 - O'zingiz qo'shgan testlar o'quvchida **Qo'shimcha mashqlar** bo'lib chiqadi.
-- Dasturdan oldingi eski tayyor mashqlar **Testlar → Arxiv** da turadi, kerak bo'lsa qaytarasiz.
+- **Testlar → So'zlar** da ham unitlar hafta tartibida turadi, qo'shimchalari pastda alohida.
 
 ## 9. Test va so'z qo'shish
 Bu qo'llanma ilovaning o'zida ham bor: **Testlar** bo'limining pastida **Qo'llanma**.
@@ -145,10 +145,21 @@ Logo ilova bilan birga keladi: `public/logo.jpg`. Yangi versiya chiqqach, siz il
 
 Keyin boshqa rasm qo'ysangiz, ilova unga tegmaydi.
 
-## Botni boshqa ustozga berish
-1. Ustoz botni ochib, **Profil** dagi Telegram ID raqamini sizga yuboradi.
-2. Vercel'da `TEACHER_ID` qiymatini o'sha raqamga almashtiring va **Redeploy** qiling. Ikkalangiz ham o'qituvchi bo'lsangiz, raqamlarni vergul bilan yozing: `111,222`.
-3. Vergul bilan yozilgan o'qituvchilar bir xil guruh, test va natijalarni ko'radi. Har biriga alohida kerak bo'lsa, alohida bot, Vercel loyihasi va baza ochiladi.
+## Yangi admin (o'qituvchi) qo'shish
+Admin BotFather'da emas, **vercel.com** saytida qo'shiladi.
+
+1. Yangi ustoz Telegram'da botni ochib, **Start** va **Ilova** ni bosadi. **Profil** ning pastidagi **Telegram ID** raqamini sizga yuboradi.
+2. O'zingizning raqamingizni ham oling: u ham sizning **Profil** ingizda turadi.
+3. [vercel.com](https://vercel.com) ga kiring va **vip-english** loyihasini oching.
+4. Chapdagi menyudan **Environment Variables** ga kiring (ko'rinmasa, **Settings** ichida). `TEACHER_ID` yonidagi uch nuqtani bosib, **Edit** ni tanlang.
+5. Value joyiga ikkala raqamni vergul bilan yozing: `111,222`. Birinchisi o'zingizniki bo'lsin. Eski qiymat ko'rinmasa ham, ikkalasini qaytadan yozavering. **Save** ni bosing.
+6. **Deployments** bo'limida eng yuqoridagi deploy yonidagi uch nuqtani bosib, **Redeploy** ni tanlang va 2–3 daqiqa kuting.
+7. Yangi ustoz ilovani yopib, qayta ochadi. Pastda **Testlar** va **Guruhlar** chiqsa, tayyor.
+
+- O'z raqamingizni o'chirib qo'ysangiz, ilova sizni o'quvchi deb biladi. Raqamni qayta yozib, **Redeploy** qilsangiz, hammasi tiklanadi: guruh va natijalar yo'qolmaydi.
+- Adminni olib tashlash: `TEACHER_ID` dan uning raqamini o'chirib, **Redeploy** qiling.
+- Hamma admin bir xil guruh, test va natijalarni ko'radi, o'zgartira va o'chira oladi. Faqat ishongan odamingizni qo'shing. Har ustozga alohida guruhlar kerak bo'lsa, alohida bot, Vercel loyihasi va baza ochiladi.
+- Vercel'dagi **Members** yoki GitHub'dagi ruxsatlar bunga aloqador emas: ularni hech kimga bermang.
 
 Kitobdan faqat foydalanishga haqqingiz bor so'z va testlarni kiriting. Ilovada kiritganlaringiz ochiq GitHub'ga chiqmaydi, bazada turadi.
 

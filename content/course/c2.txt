@@ -30,10 +30,10 @@ few if any, little if any, seldom if ever: Few, if any, survived.
 ? The journey was ___ but comfortable. We slept on the floor! | anything | nothing | all ~ anything but = not at all
 ? “It is not uncommon for students to feel nervous” means that this is ___. | fairly usual | very rare | impossible ~ not un- = fairly
 ? I've cancelled the trip. ___ I didn't want to go, but I'm ill. | Not that | No that | Not as ~ not that = it isn't because
-? By midnight the street was all ___ empty. Only one man was left. | but | of | so ~ all but = almost
+? By midnight the street was all ___ empty. Only one man was left. | but | except | so ~ all but = almost
 ? He seldom, if ___, apologises. | ever | never | any ~ seldom if ever
 ? Which is the most natural? | I don't suppose you've seen my keys? | I suppose you haven't seen my keys? | I suppose not you've seen my keys? ~ the negative moves to suppose
-? Winning twice in a row is no ___ achievement. | small | great | little of ~ no small = big
+? Winning twice in a row is no ___ achievement. | small | great | minor ~ no small = big
 = Few, if ___, of the passengers knew what had happened. | any
 = “Has anybody called?” “Not that I ___ of.” | know
 @R The man who could not forget | 22
@@ -49,14 +49,14 @@ E Not that oblivion is innocent. Regimes have been only too glad to help it alon
 
 F Shereshevsky is reported to have found, eventually, a method of his own. He discovered that a list would stay away if he simply did not want it to appear. Luria, who recorded everything, was unable to explain how it worked.
 --
-? What does the detail about Luria's suit illustrate? | The memories came with everything that surrounded them. | Luria dressed badly. | Shereshevsky was interested in fashion. ~ together with the colour of the suit
-? Why did Shereshevsky have difficulty understanding stories? | He was overwhelmed by details. | He forgot the beginning. | He didn't know the language. ~ a flood of details that swept the meaning away
-? What is the point of the example of the dog in paragraph C? | Thinking requires ignoring differences. | Dogs have better memories. | Research on animals is unreliable. ~ one has to disregard the thousand respects
-? How has the relation between remembering and forgetting changed? | Remembering has become effortless. | People forget more than before. | Archives have become less important. ~ It now takes more effort to delete a photograph than to keep it
-? What is the writer's attitude to the ruling of 2014? | Fairly sympathetic | Strongly hostile | Indifferent ~ a punishment should at some point be over
+? What does the detail about Luria's suit illustrate? | Everything around the moment stayed too. | Clothes interested him more than numbers. | Luria chose his suits with unusual care. ~ together with the colour of the suit
+? Why did Shereshevsky have difficulty understanding stories? | The details drowned the sense. | The opening slipped his mind. | The language was foreign to him. ~ a flood of details that swept the meaning away
+? What is the point of the example of the dog in paragraph C? | Thinking means ignoring differences. | Animals forget more slowly than people. | Some creatures can't be recognised twice. ~ one has to disregard the thousand respects
+? How has the relation between remembering and forgetting changed? | Remembering has become effortless. | Forgetting has become more frequent. | Archives have lost their importance. ~ It now takes more effort to delete a photograph than to keep it
+? What is the writer's attitude to the ruling of 2014? | Broadly in favour | Strongly opposed to it | Wholly indifferent ~ a punishment should at some point be over
 ? Which paragraph warns that forgetting can be misused? | E | C | D | F ~ Regimes have been only too glad to help it along
 T Shereshevsky knew all the languages in which he learned verses. | False ~ verses in languages the man did not understand
-T Burning the lists helped Shereshevsky to forget them. | False ~ It did not help
+T Shereshevsky tried to get rid of lists by burning them. | True ~ In despair he wrote them down on paper and burned it
 T Luria's book about Shereshevsky was forbidden in his own country. | Not Given
 = The Spaniard's ___ had been paid long before the case. | debts ~ whose debts, long since paid
 @L Interview: The archivist who destroys | 10
@@ -72,10 +72,10 @@ alice: Do digital files make it easier?
 lewis: People assume so. If anything, it's harder. A letter from 1600 can be read by anyone with good eyes and a bit of patience. I've got disks from 1991 that I can't open at all, let alone read. Paper forgets slowly. Computers forget overnight.
 --
 ? What does Conrad compare a complete archive to? | A warehouse | A library | A museum ~ just a warehouse
-? What does the example of the letters to the poorhouse show? | Experts can misjudge what will be valuable. | Poor people wrote badly. | Account books are never useful. ~ Today's historians would swap every one of those account books
-? Why does he call the use of a random sample humbling? | It means trusting luck more than his own judgement. | It takes too much time. | It was suggested by a historian. ~ chance may be a better judge than you are
-? Why would the complaints about the bus have been valuable? | They contained the voices of servants. | They described the first bus route. | They mentioned famous people. ~ maids used to complain about that bus
-? What does he mean by “Computers forget overnight”? | Digital files can suddenly become unreadable. | Computers are switched off at night. | Emails are deleted daily. ~ I've got disks from 1991 that I can't open at all
+? What does the example of the letters to the poorhouse show? | Experts can misjudge what matters. | The poor seldom wrote clearly enough. | Old account books have no real value. ~ Today's historians would swap every one of those account books
+? Why does he call the use of a random sample humbling? | It trusts luck over expertise. | It takes far longer than choosing. | A historian had to suggest it. ~ chance may be a better judge than you are
+? Why would the complaints about the bus have been valuable? | They let servants be heard. | They described the first bus route. | They named some famous passengers. ~ maids used to complain about that bus
+? What does he mean by “Computers forget overnight”? | Files may suddenly be unreadable. | Machines are switched off at night. | Old emails are deleted every day. ~ I've got disks from 1991 that I can't open at all
 = The county keeps about ___ per cent of its files. | three / 3 ~ We keep about three per cent
 = Every ___ file is kept at random. | fiftieth / 50th ~ Every fiftieth file
 = The complaints were turned into packing ___. | material ~ turned them into packing material
@@ -180,14 +180,14 @@ shall: a duty in laws and contracts: The tenant shall pay…
 
 dare: How dare you! I daren't ask. I dare say = probably.
 --
-? I've pushed and pushed, but the drawer ___ open. | won't | doesn't need | shouldn't ~ refuses → won't
+? I've pushed and pushed, but the drawer ___ open. | won't | needn't | shouldn't ~ refuses → won't
 ? You ___ have told me you were a vegetarian! I've cooked beef. | might | may | must ~ reproach → might have
-? He ___ be clever, but he has no friends. | may | shall | needs ~ may …, but = although
+? He ___ be clever, but he has no friends. | may | shall | need ~ may …, but = although
 ? You ___ have bought milk. We've got three bottles. | needn't | mustn't | couldn't ~ did it, not necessary → needn't have
-? It is strange that she ___ have forgotten her own birthday. | should | would to | shall ~ strange that … should
+? It is strange that she ___ have forgotten her own birthday. | should | would | shall ~ strange that … should
 ? ___ you interrupt me all the time? It's so annoying! | Must | May | Shall ~ irritation → must you
 ? “The buyer ___ pay within ten days,” says the contract. | shall | might | dare ~ legal duty → shall
-? How ___ you speak to me like that! | dare | can dare to | should ~ how dare you
+? How ___ you speak to me like that! | dare | can | should ~ how dare you
 = I didn't ___ to queue, because I had booked online. | need / have
 = As a child she ___ spend whole days in the library. (past habit) | would
 @R The tail of the rat | 22
@@ -203,11 +203,11 @@ E Various remedies have been put forward. One may use several indicators at once
 
 F In the end, the officials in Hanoi abolished the reward, and the breeders, it is assumed, released their stock. Whether the number of rats was greater afterwards than before is not recorded. Nobody, it seems, had been counting the rats.
 --
-? Why did the officials ask only for the tails? | The bodies were considered unhygienic. | The tails were valuable. | The bodies were too heavy. ~ for reasons of hygiene
-? What did the inspector find on the edge of the city? | Places where rats were bred | A new sewer | Dead rats ~ an inspector discovered farms
-? Why does the writer say the story has “the clarity of a fable”? | It shows a general truth simply. | It is probably invented. | It is about animals only. ~ What could be counted was tails
-? What does the phrase “certain crimes were never committed” imply? | Police reclassified crimes to improve their figures. | Crime had fallen. | Criminals had been lying. ~ judged by the number of crimes solved
-? What do the lamp and the whip in paragraph D stand for? | Information and pressure | Truth and lies | Rich and poor hospitals ~ As a lamp it is indispensable
+? Why did the officials ask only for the tails? | The bodies were a health risk. | The tails could be sold again. | The bodies were awkward to carry. ~ for reasons of hygiene
+? What did the inspector find on the edge of the city? | Rats being bred | A second sewer | Hunters in hiding ~ an inspector discovered farms
+? Why does the writer say the story has “the clarity of a fable”? | It makes a general truth plain. | It was almost certainly invented. | It has animals as its heroes. ~ What could be counted was tails
+? What does the phrase “certain crimes were never committed” imply? | Records were altered to look better. | Crime had fallen faster than expected. | Some of the victims had been lying. ~ judged by the number of crimes solved
+? What do the lamp and the whip in paragraph D stand for? | Information and pressure | Honesty and deceit | Wealth and poverty ~ As a lamp it is indispensable
 ? Which paragraph gives an argument in favour of measuring? | D | B | C | F ~ patients paid for that ignorance with their lives
 T Strathern expressed the principle more briefly than Goodhart. | True ~ pithier wording of the anthropologist Marilyn Strathern
 T The writer claims that people always have to lie in order to improve figures. | False ~ In none of these cases need anybody lie
@@ -222,11 +222,11 @@ lewis: Why does it work? One explanation is what psychologists call reactance. T
 lewis: But let me add a word of caution, since this is a course on evidence. We've all heard of the cases in which hiding failed. By definition, we've never heard of those in which it succeeded. For every Streisand there may be a thousand letters from lawyers that did precisely what they were meant to do, quietly. So when someone tells you that censorship never works, ask them how they would know.
 lewis: For Thursday, please find one example of this effect from before 1900, and be ready to defend it in three minutes. Not in five. I shall be counting.
 --
-? Why had the photographs been taken? | To record changes to the coast | To show the houses of stars | To sell to newspapers ~ to document the erosion of the shore
-? What was the result of the legal action? | The singer had to pay his costs. | The picture was removed. | The photographer paid a fine. ~ The judge ordered her to pay his legal costs
-? What does “Banned in Boston” show? | The effect existed before the internet. | Boston had good publishers. | Books were cheaper in New York. ~ it's anything but new
-? What does the speaker mean by “a ban is information”? | It suggests that something is worth seeing. | It must be published. | It explains the rules. ~ it must be worth seeing
-? What is the lecturer's warning? | We don't hear about successful attempts to hide things. | Censorship never works. | Lawyers often lie. ~ we've never heard of those in which it succeeded
+? Why had the photographs been taken? | To record coastal change | To show where stars live | To sell to a newspaper ~ to document the erosion of the shore
+? What was the result of the legal action? | The singer had to pay his costs. | The picture had to be taken down. | The photographer was fined. ~ The judge ordered her to pay his legal costs
+? What does “Banned in Boston” show? | The effect predates the internet. | Boston had the strictest publishers. | Books were cheaper in New York. ~ it's anything but new
+? What does the speaker mean by “a ban is information”? | It hints at something worth seeing. | It has to be announced in public. | It makes the rules clear to everyone. ~ it must be worth seeing
+? What is the lecturer's warning? | Successful cover-ups go unnoticed. | Censorship is bound to fail in the end. | Lawyers' letters are seldom honest. ~ we've never heard of those in which it succeeded
 = Before the case, the photograph had been downloaded ___ times. | six / 6 ~ downloaded exactly six times
 = Psychologists explain the effect by a feeling called ___. | reactance ~ what psychologists call reactance
 = Students must defend their example in ___ minutes. | three / 3 ~ defend it in three minutes
@@ -353,12 +353,12 @@ E Machines have lately become astonishingly good at this. For a hotel booking or
 
 F It is customary to lament what is lost in translation. It is less often remarked how much is found there. Most of us have never read a line of Tolstoy, Homer or the Arabian Nights that was written by its author. If translation is a kind of betrayal, as the Italian proverb has it, it is one to which we owe the greater part of what we have read.
 --
-? What do some scholars believe about Saint Jerome? | He chose the word deliberately. | He couldn't read Hebrew. | He had seen the statue. ~ he knew perfectly well what he was doing
-? What did Khrushchev's words actually mean? | His system would survive longer. | He was planning a war. | He would attend a funeral. ~ we shall outlast you
-? Why are the Russian words for “blue” mentioned? | To show that languages divide the world differently | To praise Russian | To show a common mistake ~ Words do not come in pairs
-? What is the disadvantage of a novel with many footnotes? | People may not finish it. | It is disrespectful. | It is less accurate. ~ apt to be left on the bedside table
-? What does the example of the aunt show? | Translators sometimes need details the author never decided. | Translators don't read carefully. | Authors dislike translators. ~ there is no way of leaving it unsaid
-? What is the writer's final view of translation? | We owe it most of our reading. | It is a crime. | Machines will replace it. ~ we owe the greater part of what we have read
+? What do some scholars believe about Saint Jerome? | He chose the word on purpose. | He had little knowledge of Hebrew. | He had seen an earlier statue. ~ he knew perfectly well what he was doing
+? What did Khrushchev's words actually mean? | His system would last longer. | His army was ready to strike. | His guests were invited to a funeral. ~ we shall outlast you
+? Why are the Russian words for “blue” mentioned? | Languages carve up the world differently. | Russian is richer than other languages. | Colour words cause the commonest mistakes. ~ Words do not come in pairs
+? What is the disadvantage of a novel with many footnotes? | People may not finish it. | It shows the author no respect. | It drops much of the detail. ~ apt to be left on the bedside table
+? What does the example of the aunt show? | The author may never have decided. | Translators tend to read too fast. | Authors resent being questioned. ~ there is no way of leaving it unsaid
+? What is the writer's final view of translation? | We owe most of our reading to it. | It can never be fully forgiven. | It will soon be left to machines. ~ we owe the greater part of what we have read
 T Khrushchev was speaking to journalists. | False ~ speaking to Western ambassadors in Moscow
 T The writer thinks machines are useful for practical texts. | True ~ few will mourn the old way of doing things
 T Michelangelo later regretted the horns. | Not Given
@@ -386,11 +386,11 @@ emma: Then he'll be the first to understand. Write to him tonight, before we sen
 daniel: “It'll Pass.” I must say, I wish I'd thought of it. Six weeks, and it was my own line!
 emma: That's what colleagues are for. They read what you've actually written.
 --
-? Why doesn't Ralph want to use “Longing”? | It would give the wrong impression of the play. | It is too long. | It isn't in the dictionary. ~ people will expect a love story
-? Why does he reject the Russian word as a title? | It would make the play seem distant. | Nobody can pronounce it. | It has been used before. ~ This is foreign, and you won't understand it
-? Where does the final title come from? | From Ralph's own translation of the last scene | From the dictionary | From the director ~ In the last scene the old woman just says
-? What does the woman mean by “translating the moment”? | Expressing the same feeling in natural words | Translating quickly | Changing the story ~ has said exactly those words
-? What will Ralph do tonight? | Contact the author's grandson | Call the printer | Rewrite the second act ~ Write to him tonight
+? Why doesn't Ralph want to use “Longing”? | It would raise false expectations. | It would look too long on a poster. | It isn't in the dictionary he uses. ~ people will expect a love story
+? Why does he reject the Russian word as a title? | It would make the play feel foreign. | It would be impossible to pronounce. | It had been used for an earlier play. ~ This is foreign, and you won't understand it
+? Where does the final title come from? | Ralph's own last scene | The director's suggestion | A Russian dictionary ~ In the last scene the old woman just says
+? What does the woman mean by “translating the moment”? | Using what people would really say | Working as fast as one can | Moving the story to another country ~ has said exactly those words
+? What will Ralph do tonight? | Write to the author's grandson | Call the people at the printer's | Rewrite the end of the second act ~ Write to him tonight
 = The theatre has ___ hundred seats. | four / 4 ~ We've got four hundred seats to fill
 = In the second act the husband sells the ___. | piano ~ when the husband sells the piano
 = They have to send the title to the printer by ___. | Wednesday ~ We've got until Wednesday
@@ -489,14 +489,14 @@ never to: They parted, never to meet again.
 
 Adjective after the noun: the people responsible, the best solution available, the members present. Compare: the people concerned (those it is about) and concerned people (worried people).
 --
-? He drove three hundred miles, ___ to find that the museum was closed. | only | just so | for ~ disappointing result → only to
-? ___ of losing her way, she stayed on the main road. | Afraid | Being fear | Frightening ~ afraid of … (she was afraid)
-? All those ___ in the scandal have resigned. | involved | involving | who involved ~ people (who were) involved
+? He drove three hundred miles, ___ to find that the museum was closed. | only | just | so ~ disappointing result → only to
+? ___ of losing her way, she stayed on the main road. | Afraid | Fearing | Frightening ~ afraid of … (she was afraid)
+? All those ___ in the scandal have resigned. | involved | involving | involve ~ people (who were) involved
 ? Any mistake, ___ small, must be reported. | however | whatever | how ~ however small
 ? “We spoke to the people concerned” means people who ___. | were affected by the matter | were worried | were careful ~ concerned after the noun
 ? The two brothers parted, ___ to see each other again. | never | not | no more ~ never to see
 ? ___ possible, use local materials. | Where | Which | That ~ where (it is) possible
-? The best solution ___ was also the cheapest. | available | availably | to available ~ adjective after the noun
+? The best solution ___ was also the cheapest. | available | availably | availability ~ adjective after the noun
 = She awoke ___ find that it had snowed. | to
 = Though ___ (a poor person), he was generous to everyone. (one word, adjective) | poor
 @R A hermit wanted | 22
@@ -512,15 +512,15 @@ E The objection hits home, and it applies, on reflection, to older stones as wel
 
 F And still we go, and still we fall silent among the broken walls. A complete building tells us what its owner wished us to think. A ruined one has stopped insisting. It leaves room for the visitor, who may put back the roof, the voices and the smell of soup as he pleases, and who walks out again, at closing time, oddly refreshed, into a street in which everything is still standing.
 --
-? What was unusual about the castle at Hagley? | It was built as a ruin. | It was destroyed in a war. | It was built by Walpole. ~ with its towers already broken
-? Why did Hamilton's hermit fail to earn his money? | He left his hut and went to a pub. | He cut his hair. | He spoke to a servant. ~ only to be discovered in the local inn
-? What did Diderot enjoy about ruins? | They made human worries seem small. | They were cheap to paint. | They reminded him of his youth. ~ our own troubles shrink to their proper size
-? What do former workers dislike about the pictures of Detroit? | Their loss is treated as something beautiful. | The pictures are too expensive. | The colours are false. ~ admiring the light that falls through the hole in somebody else's roof
-? What point does the writer make about the abbeys? | Their beauty hides an old act of violence. | They should be rebuilt. | They collapsed because of age. ~ They had been smashed
-? What advantage does a ruin have over a complete building, according to paragraph F? | It leaves space for the imagination. | It is safer. | It is open longer. ~ It leaves room for the visitor
-T Hamilton's hermit was allowed to talk to the servants. | False ~ He would neither speak to the servants
-T Walpole disapproved of the castle at Hagley. | False ~ remarked approvingly
+? What was unusual about the castle at Hagley? | It was built as a ruin. | It was wrecked in a war. | It was designed by Walpole. ~ with its towers already broken
+? Why did Hamilton's hermit fail to earn his money? | He was found in a pub. | He had cut his long hair. | He had spoken to a servant. ~ only to be discovered in the local inn
+? What did Diderot enjoy about ruins? | They put our worries in proportion. | They were inexpensive to paint. | They took him back to his childhood. ~ our own troubles shrink to their proper size
+? What do former workers dislike about the pictures of Detroit? | Their loss is turned into beauty. | The books are too dear for them. | The colours have been falsified. ~ admiring the light that falls through the hole in somebody else's roof
+? What point does the writer make about the abbeys? | Their charm conceals past violence. | They deserve to be rebuilt at last. | Age alone brought them down. ~ They had been smashed
+? What advantage does a ruin have over a complete building, according to paragraph F? | It leaves room for imagination. | It costs nothing to look after. | It stays open to visitors longer. ~ It leaves room for the visitor
+T Walpole was pleased with the castle at Hagley. | True ~ remarked approvingly
 T The books about Detroit were published by former factory workers. | Not Given
+T Hamilton's hermit was allowed to talk to the servants. | False ~ He would neither speak to the servants
 = The hermit was to receive seven hundred pounds after ___ years. | seven / 7 ~ live for seven years in a hut
 @L Talk: Places without people | 10
 daniel: Good evening. I photograph places that people have left. Schools, mostly, and railway stations, and once a ship. I'm usually introduced as somebody who breaks into buildings, so let me say at once that I've never broken into anything. I write letters. It takes me, on average, five months to get permission, and about four hours to take the pictures.
@@ -531,11 +531,11 @@ daniel: Next to each photograph I now hang a sentence of theirs. Not an explanat
 daniel: Are the pictures worse? Some critics think so. One of them wrote that I'd exchanged art for social work. He may have a point. They certainly don't sell as well; people don't care to have a stranger's sorrow above the sofa.
 daniel: But the woman from Leeds came to the next exhibition. She walked round twice. And then she said, “Better,” and put on her coat. I've had awards that meant less.
 --
-? How does the speaker enter abandoned buildings? | With official permission | By climbing fences | With the help of the police ~ It takes me, on average, five months to get permission
-? Why was the elderly woman critical of the picture? | It ignored the life that had filled the room. | It showed her coat. | It was badly lit. ~ I'd photographed everything except what it was
+? How does the speaker enter abandoned buildings? | With official permission | By climbing over a fence | In the company of the police ~ It takes me, on average, five months to get permission
+? Why was the elderly woman critical of the picture? | It ignored the life of the room. | It showed something that was hers. | It had been taken in poor light. ~ I'd photographed everything except what it was
 ? What do former workers look at? | The floor | The light | The ceiling ~ People who worked there look down
-? What does the station master's sentence show? | His old routine is still part of him. | He dislikes trains. | The trains are always late. ~ I still can't sit down until the six fifteen has gone
-? How does the speaker react to the critic's comment? | He admits that there may be some truth in it. | He finds it ridiculous. | He is deeply hurt. ~ He may have a point
+? What does the station master's sentence show? | His old routine lives on in him. | He is glad to be rid of the trains. | The evening train was always late. ~ I still can't sit down until the six fifteen has gone
+? How does the speaker react to the critic's comment? | He grants that it may be fair. | He dismisses it as ridiculous. | He is still deeply hurt by it. ~ He may have a point
 = The exhibition in 2011 took place in ___. | Leeds ~ an exhibition in Leeds in 2011
 = The woman had taught at the school for ___ years. | twenty-nine / 29 ~ taught there for twenty-nine years
 = Now each photograph is shown together with a ___. | sentence ~ I now hang a sentence of theirs
@@ -652,7 +652,7 @@ while/whilst at the beginning = although: While I sympathise, I cannot help.
 --
 ? ___ as I admire her work, I find her difficult as a person. | Much | Even | Such ~ much as = although … very much
 ? For ___ his experience, he made a beginner's mistake. | all | much | every ~ for all = in spite of
-? She isn't shy. If ___, she talks too much. | anything | something | not ~ if anything = rather the opposite
+? She isn't shy. If ___, she talks too much. | anything | something | nothing ~ if anything = rather the opposite
 ? He read the instructions three times but was ___ the wiser. | none | nothing | no ~ none the wiser
 ? It will be hard, if ___ impossible, to find a replacement. | not | even | so ~ if not = perhaps even
 ? His silence was all the ___ worrying because he usually never stops talking. | more | most | much ~ all the more
@@ -673,12 +673,12 @@ E Much as one would like to leave it there, the matter is not closed. In 2015 a 
 
 F All the same, the discovery has done some good that does not depend on its being true of everyone. Doctors report that patients are visibly relieved to hear of it. They sleep no longer than before, but they mind less. That, as anyone who has lain awake worrying about lying awake will confirm, is a good half of the cure.
 --
-? Why didn't the girl explain the phrase “first sleep”? | Everybody knew what it meant. | She was too young. | The judge interrupted her. ~ nobody in the room needed an explanation
-? How did people regard the time between their two sleeps? | As a normal part of the night | As an illness | As a punishment ~ The interval was not regarded as an affliction
-? What does Ekirch suggest about people who wake at three? | They may be following an old pattern. | They should see a doctor. | They drink too much coffee. ~ they may merely be old-fashioned
-? What did Wehr's experiment show? | Long darkness led to sleep in two parts. | People need fourteen hours of sleep. | Darkness causes anxiety. ~ their sleep had settled into two blocks
-? How do Siegel's results challenge the theory? | People without electric light slept in one stretch. | They slept much longer than city people. | They went to bed at dusk. ~ their members slept in a single stretch
-? What is the benefit of the discovery mentioned in paragraph F? | People worry less about waking up. | People sleep longer. | Doctors prescribe fewer pills. ~ They sleep no longer than before, but they mind less
+? Why didn't the girl explain the phrase “first sleep”? | Everybody knew what it meant. | She was too frightened to speak. | The judge chose to interrupt her. ~ nobody in the room needed an explanation
+? How did people regard the time between their two sleeps? | As a normal part of the night | As the symptom of an illness | As a time of fear and danger ~ The interval was not regarded as an affliction
+? What does Ekirch suggest about people who wake at three? | They may follow an old pattern. | They should consult a doctor. | They stay up too late at night. ~ they may merely be old-fashioned
+? What did Wehr's experiment show? | Long darkness split sleep in two. | Adults need fourteen hours' sleep. | Darkness makes people anxious. ~ their sleep had settled into two blocks
+? How do Siegel's results challenge the theory? | Life without lamps brought unbroken sleep. | People there slept far longer than we do. | People there went to bed as soon as it got dark. ~ their members slept in a single stretch
+? What is the benefit of the discovery mentioned in paragraph F? | People worry less about waking. | People sleep an hour longer. | Doctors prescribe fewer pills. ~ They sleep no longer than before, but they mind less
 T Ekirch found the expression only in English texts. | False ~ in English, French, Italian and Latin
 T Paris was the first city to light its streets by public order. | True ~ Paris became the first city in the world
 T Wehr's volunteers were paid for each night. | Not Given
@@ -697,11 +697,11 @@ george: My wife asks me that every Christmas. The pay's a little better, but it 
 isabella: Has anything changed over the years?
 george: The light. We used to have a lamp on the desk and that was it. Now there are screens everywhere, and every machine has its own little green eye. A lady of ninety-one told me last week that it was like sleeping in an airport. So I hung a towel over the monitor. Strictly forbidden, of course. She slept till six.
 --
-? Why did Patrick begin working nights? | The hospital needed staff for a short time. | He needed more money. | He couldn't sleep. ~ They were short of people for a month
-? What does he mean by “It makes them honest”? | At night patients express their real fears. | Patients admit their mistakes. | Doctors tell the truth at night. ~ will ask me whether I think he's going to die
-? How does he deal with difficult questions? | He asks what the patient thinks. | He calls a doctor. | He changes the subject. ~ I ask him what he thinks
-? Why did he stop driving home? | He once fell asleep at a traffic light. | He sold his car. | The train is faster. ~ I woke up at a green light
-? What does he like most about the night? | The calm presence with patients | The better pay | The empty roads ~ At night you're simply there
+? Why did Patrick begin working nights? | The hospital was short of staff. | The pay was a great deal better. | He had always slept badly at night. ~ They were short of people for a month
+? What does he mean by “It makes them honest”? | Patients voice their real fears. | Patients admit to their mistakes. | Doctors stop hiding the truth. ~ will ask me whether I think he's going to die
+? How does he deal with difficult questions? | He asks what the patient thinks. | He sends for the doctor on duty. | He changes the subject with a joke. ~ I ask him what he thinks
+? Why did he stop driving home? | He had nodded off at the wheel. | He could no longer afford the car. | The train got him home sooner. ~ I woke up at a green light
+? What does he like most about the night? | Simply being there for people | Earning a little more money | Having the roads to himself ~ At night you're simply there
 = Patrick has worked nights for ___ years. | seventeen / 17 ~ worked nights for seventeen years
 = The old lady compared the ward to an ___. | airport ~ like sleeping in an airport
 = He covered the monitor with a ___. | towel ~ I hung a towel over the monitor
@@ -802,13 +802,13 @@ A long object moves back: He explained to us the reasons for his decision to lea
 
 Preparatory there: There remains one question. There seems to be a mistake. There is thought to be…
 --
-? She made ___ clear that she wouldn't come back. | it | that | this is ~ make it clear that
+? She made ___ clear that she wouldn't come back. | it | that | this ~ make it clear that
 ? I take ___ that you've read the contract. | it | so | for ~ I take it that = I suppose
 ? There ___ one problem to be solved. | remains | remain | remaining ~ there remains + singular
 ? It's no use ___ about it now. | worrying | to worry | worry ~ it's no use + ing
 ? He took it for ___ that somebody would pay. | granted | given | sure ~ take it for granted
-? We owe ___ to the victims to find out the truth. | it | this | that is ~ owe it to sb to do
-? Which sentence sounds most natural? | It surprised everyone that she had won. | That she had won surprised it everyone. | It surprised that she had won everyone. ~ long clause at the end
+? We owe ___ to the victims to find out the truth. | it | this | that ~ owe it to sb to do
+? Which sentence sounds most natural? | It surprised everyone that she had won. | Everyone it surprised that she had won. | It surprised that she had won everyone. ~ long clause at the end
 ? ___ seems to be nobody at home. | There | It | That ~ there seems to be
 = See to ___ that nobody enters the room. | it
 = I find ___ hard to believe that he is seventy. | it
@@ -825,12 +825,12 @@ E Our ways of treating them have not kept up with our admiration. In 2021 the Br
 
 F It may be that we find it easier to respect a mind in proportion as it resembles our own. If so, the octopus sets us an examination of an unusual sort. It asks not how intelligent it is, but how good we are at recognising intelligence when it does not have a face like ours.
 --
-? What did the aquarium staff say about Inky? | His escape fitted his character. | He had been unhappy. | He had tried to escape before. ~ Inky, they said, had always been the curious one
-? Why does the writer mention the oyster and the snail? | To show how unusual the octopus is among its relatives | To list what octopuses eat | To describe the first animals ~ we are dealing with an exception
-? What is remarkable about the nerve cells of an octopus? | Most of them are not in its head. | There are more than in a dog. | They stop working at night. ~ some two thirds of the octopus's are in its arms
-? What does the image of the “staff” illustrate? | The independence of the arms | The work of the aquarium | The weakness of the brain ~ leaves the details to the staff
-? What puzzles biologists? | A short, lonely life with a large brain | The colour of the animal | The loss of an arm ~ Why build so costly an instrument for so short a concert
-? How is the loss of the shell connected with intelligence? | Without protection the animals had to be clever. | The shell had contained the brain. | Shells were too heavy to carry. ~ they had either to be clever or to be eaten
+? What did the aquarium staff say about Inky? | His escape was in character. | He had been unhappy for weeks. | He had tried it once before. ~ Inky, they said, had always been the curious one
+? Why does the writer mention the oyster and the snail? | To show how exceptional the octopus is | To list what the octopus likes to eat | To describe the earliest sea creatures ~ we are dealing with an exception
+? What is remarkable about the nerve cells of an octopus? | Most lie outside its head. | There are more than in a dog. | They rest while it is asleep. ~ some two thirds of the octopus's are in its arms
+? What does the image of the “staff” illustrate? | How independent the arms are | How the aquarium is organised | How weak the animal's brain is ~ leaves the details to the staff
+? What puzzles biologists? | A big brain in a short life | A body that changes colour | An arm that grows back again ~ Why build so costly an instrument for so short a concert
+? How is the loss of the shell connected with intelligence? | Defenceless animals had to be clever. | The shell had protected the brain. | Heavy shells had slowed their thinking. ~ they had either to be clever or to be eaten
 T Our common ancestor with the octopus probably had a shell. | False ~ probably some sort of flattened worm
 T British law now takes the suffering of octopuses into account. | True ~ included octopuses among the animals
 T The staff later found Inky in the sea. | Not Given
@@ -844,11 +844,11 @@ emma: Now, it's customary to tell this as a story about a stupid horse. I take t
 emma: The effect has left its mark on the way we do science. It's the reason why, when a new medicine is tested, neither the patient nor the doctor should know who's been given the real one. And there remains a warning for all of us who teach. If your students keep giving you the answer you were hoping for, do have a look at your eyebrows.
 emma: Von Osten, by the way, never accepted the result. He died in 1909, a bitter man. And Hans was sold, and changed hands several times. What became of him, nobody knows.
 --
-? Why was it unlikely that Hans's owner was cheating? | The horse could answer without him. | He was a teacher. | He was very rich. ~ even when his master wasn't there
-? What was special about Pfungst's approach? | He looked for conditions in which the horse failed. | He trained another horse. | He asked harder questions. ~ Under what conditions does the horse stop being clever
-? How did Hans know when to stop tapping? | He noticed tiny movements of people's heads. | He could count to twelve. | He heard a sound. ~ the head came up by perhaps a millimetre or two
-? What is the lecturer's opinion of Hans? | He had a remarkable gift of observation. | He was a stupid animal. | He really understood fractions. ~ he was brilliant at something else
-? What modern practice is connected with this story? | Testing medicines without anyone knowing who gets them | Using animals in schools | Paying volunteers ~ neither the patient nor the doctor should know
+? Why was it unlikely that Hans's owner was cheating? | The horse managed without him. | He was a respected schoolteacher. | He had refused to have Hans tested. ~ even when his master wasn't there
+? What was special about Pfungst's approach? | He asked when the horse failed. | He trained a second horse himself. | He set much harder questions. ~ Under what conditions does the horse stop being clever
+? How did Hans know when to stop tapping? | By noticing tiny head movements | By counting quietly up to twelve | By listening for a sound ~ the head came up by perhaps a millimetre or two
+? What is the lecturer's opinion of Hans? | He was a gifted observer. | He was an ordinary, stupid horse. | He truly understood fractions. ~ he was brilliant at something else
+? What modern practice is connected with this story? | Blind testing of medicines | Teaching children with animals | Paying volunteers in experiments ~ neither the patient nor the doctor should know
 = The commission that examined Hans had ___ members. | thirteen / 13 ~ A commission of thirteen
 = When the questioner knew the answer, Hans was right about ___ times out of ten. | nine / 9 ~ about nine times out of ten
 = Von Osten died in ___. | 1909 ~ He died in 1909
@@ -961,12 +961,12 @@ If I had studied medicine, I would be a doctor now. (past → present)
 
 as long as, so long as, only if, even if, whether or not.
 --
-? If we ___ to catch the train, we must leave now. | are | will | have been ~ aim → be to
+? If we ___ to catch the train, we must leave now. | are | will | were ~ aim → be to
 ? ___ more money, the team could have built a better model. | Given | Giving | Provided that ~ given = if they had had
 ? If I ___ so lazy, I would have learned the piano years ago. | weren't | hadn't | am not ~ permanent quality → weren't
-? To hear him talk, you'd ___ he had won the war alone. | think | thought | be thinking that of ~ you would think
+? To hear him talk, you'd ___ he had won the war alone. | think | have thought | thinking ~ you would think
 ? Take some cash ___ they don't accept cards. | in case | if | unless ~ as a precaution → in case
-? You should go to the party, if ___ to say hello. | only | just for | even ~ if only to
+? You should go to the party, if ___ to say hello. | only | just | even ~ if only to
 ? If she had taken that job, she ___ in Paris now. | would be living | would have lived | lived ~ past condition → present result
 ? One more mistake ___ you're fired! | and | or | if ~ X and Y = if X, then Y
 = Put on your coat, or ___ you'll catch a cold. | else
@@ -984,15 +984,15 @@ E Later work has gone some way towards establishing what. Too many options are a
 
 F There is a further irony in all this. The tale of the twenty-four jams had itself won out against dozens of rival findings, most of them more complicated and hence less popular. We had been offered a wide range of possible truths about human choice. Confronted with so much variety, we took the one with the prettiest label.
 --
-? What was the main result of the jam experiment? | People bought more when there were fewer jams. | People preferred expensive jams. | More people stopped at the small table. ~ thirty per cent bought a jar
-? According to Schwartz, how do people feel after choosing from many options? | Less content | More independent | More relaxed ~ are less satisfied with the result
-? Why did managers like the idea? | It allowed them to cut costs. | It increased the number of products. | It was difficult to understand. ~ they could save money by offering less
-? What did the analysis of 2010 show? | On average there was hardly any effect. | The jam experiment had been invented. | More choice is always better. ~ an average effect of virtually zero
-? When is a large choice a problem? | When people don't yet know what they want | When the products are cheap | When they shop alone ~ if one has no idea what one likes
-? What is ironic, according to paragraph F? | We chose the simplest story from many. | The jam had a pretty label. | Scientists don't like jam. ~ we took the one with the prettiest label
-T Iyengar and Lepper only tested jam. | False ~ had tested other goods as well
-T The bigger table attracted fewer visitors. | False ~ The larger table attracted more people
+? What was the main result of the jam experiment? | People bought more from the smaller range. | People were drawn to the dearest jams. | More people stopped at the smaller table. ~ thirty per cent bought a jar
+? According to Schwartz, how do people feel after choosing from many options? | Less content | More independent | Better informed ~ are less satisfied with the result
+? Why did managers like the idea? | It allowed them to cut costs. | It let them sell more brands. | It had been proved many times. ~ they could save money by offering less
+? What did the analysis of 2010 show? | Hardly any effect on average | Clear signs of a fraud | More sales with more choice ~ an average effect of virtually zero
+? When is a large choice a problem? | When people are unsure of their taste | When the products are very cheap | When people go shopping alone ~ if one has no idea what one likes
+? What is ironic, according to paragraph F? | We picked the simplest story of many. | We judged the jam by its label alone. | Scientists have grown tired of the subject. ~ we took the one with the prettiest label
+T More people stopped at the larger table than at the smaller one. | True ~ The larger table attracted more people
 T Schwartz changed his opinion after 2010. | Not Given
+T Iyengar and Lepper only tested jam. | False ~ had tested other goods as well
 = Scheibehenne's team combined the results of ___ experiments. | fifty / 50 ~ pooled the results of fifty experiments
 @L Interview: Three dishes | 10
 alice: You're listening to Table Talk. My guest has just been given an award for a restaurant with a menu the size of a bus ticket. Leonie Marsh, there are three main courses on it. Why three?
@@ -1010,14 +1010,14 @@ lily: My daughter would laugh at that. I've got eleven kinds of mustard. And it 
 alice: And what's on tonight?
 lily: Lamb. Some things you never get over.
 --
-? What is Leonie's “honest” reason for a short menu? | She couldn't manage more to a high standard. | She likes freedom. | It saves paper. ~ Because I couldn't do four well
-? What was the problem with the long menu? | Guests let the waiter decide. | It was difficult to print. | The dishes were too similar. ~ in the end the waiter was choosing for them anyway
-? Why did she begin with only a few dishes the second time? | She had very little equipment. | Guests had asked for it. | A journalist had advised it. ~ I had eight tables and one cooker
-? How does she treat guests who can't eat any of the dishes? | She prepares something different. | She sends them away. | She offers them a discount. ~ Then we cook something else
-? What does she say about her own character? | She needs limits because she isn't good at them. | She is naturally sensible. | She is a quick decision-maker. ~ I'm a person who needs them
+? What is Leonie's “honest” reason for a short menu? | She couldn't do more of them well. | She wanted to give her guests freedom. | She hoped to save on printing. ~ Because I couldn't do four well
+? What was the problem with the long menu? | Guests left the choice to the waiter. | The printer kept making mistakes in it. | Many of the dishes were much the same. ~ in the end the waiter was choosing for them anyway
+? Why did she begin with only a few dishes the second time? | She had very little equipment. | Her guests had asked for it. | A journalist had suggested it. ~ I had eight tables and one cooker
+? How does she treat guests who can't eat any of the dishes? | She cooks something else. | She turns them away. | She gives them a discount. ~ Then we cook something else
+? What does she say about her own character? | Limits don't come naturally to her. | She has been sensible since childhood. | She makes up her mind very quickly. ~ I'm a person who needs them
 = Her first restaurant closed after ___ months. | fourteen / 14 ~ In fourteen months
-= At home she has eleven kinds of ___. | mustard ~ eleven kinds of mustard
 = Her new restaurant started with ___ tables. | eight / 8 ~ I had eight tables and one cooker
+= At home she has eleven kinds of ___. | mustard ~ eleven kinds of mustard
 @W Task 2: More choice, better life? | 270 | 40
 Write about the following topic:
 
@@ -1113,9 +1113,9 @@ Phrases: on the verge of, in the wake of, for the sake of, by dint of (because o
 --
 ? They were deprived ___ food and sleep. | of | from | with ~ deprive sb of
 ? The discovery is often attributed ___ his wife. | to | for | by ~ attribute sth to
-? She is committed to ___ the forest. | protecting | protect | the protect of ~ to is a preposition → ing
+? She is committed to ___ the forest. | protecting | protect | protected ~ to is a preposition → ing
 ? His version is at odds ___ the evidence. | with | to | from ~ at odds with
-? He bought the land with a view to ___ a hotel. | building | build | have built ~ with a view to + ing
+? He bought the land with a view to ___ a hotel. | building | build | built ~ with a view to + ing
 ? The company was on the ___ of collapse. | verge | side | wake ~ on the verge of
 ? His speech was completely devoid ___ humour. | of | from | in ~ devoid of
 ? The claim was rejected on the ___ that it was late. | grounds | reasons | bases ~ on the grounds that
@@ -1134,12 +1134,12 @@ E The remedies are cheap, and many police forces have adopted them. The officer 
 
 F Cotton and Thompson met after his release. She asked whether he could ever forgive her; he said that he already had. They became friends, wrote a book together and travelled round the country arguing for the reform of the law. She has said that for a long time it was still his face that appeared in her nightmares. She knew that it had not been him. Her memory had not been informed.
 --
-? What influenced the students' estimates of speed? | The verb in the question | The length of the film | The kind of car ~ with the verb “smashed” or “contacted”
-? How does paragraph B describe memory? | As something rebuilt each time | As an exact recording | As something that improves with age ~ put together afresh each time it is wanted
-? What was unfair about the line of seven men? | Only one of them had been in the photographs. | They all looked alike. | Cotton wasn't there. ~ Cotton was the only one who had also been among the photographs
-? Why did Thompson become so certain? | Each step strengthened the first choice. | She had seen new evidence. | Cotton confessed. ~ Every step after that
-? Why shouldn't the officer know who the suspect is? | He might influence the witness without words. | He might tell a journalist. | He might arrest him too early. ~ he cannot give anything away by a glance
-? What does the last sentence of the text mean? | Knowing the truth didn't change the picture in her mind. | She never learned the truth. | She had forgotten the event. ~ it was still his face that appeared in her nightmares
+? What influenced the students' estimates of speed? | The verb in the question | The length of the film | The colour of the cars ~ with the verb “smashed” or “contacted”
+? How does paragraph B describe memory? | As something rebuilt each time | As an exact recording of events | As something that improves with age ~ put together afresh each time it is wanted
+? What was unfair about the line of seven men? | Only one face was already familiar. | The men looked too much alike. | The guilty man stood in the middle. ~ Cotton was the only one who had also been among the photographs
+? Why did Thompson become so certain? | Each step confirmed the first. | She was shown new evidence. | Cotton confessed to the crime. ~ Every step after that
+? Why shouldn't the officer know who the suspect is? | He could give a hint unawares. | He might talk to a journalist. | He might make an arrest too early. ~ he cannot give anything away by a glance
+? What does the last sentence of the text mean? | The truth didn't alter the picture in her mind. | She was never told who the real attacker was. | She had managed to forget the whole event. ~ it was still his face that appeared in her nightmares
 T Some students remembered broken glass that had not been in the film. | True ~ almost a third remembered it
 T Thompson recognised the guilty man when she saw him in court. | False ~ had declared that she had never seen before
 T Cotton received money from the state after his release. | Not Given
@@ -1153,11 +1153,11 @@ lewis: What Dror hadn't told them was this. The prints had nothing to do with Ma
 lewis: So the finger hadn't changed, and the expert hadn't changed. What had changed was the story. Now, please don't go home and say that fingerprints are worthless. Errors like this are rare, and mostly occur when the print is of poor quality. But a judgement is a judgement, even if it's made with a magnifying glass. The cure isn't better eyes. It's to keep the story away from the person who's doing the looking, for as long as possible.
 lewis: I sometimes think about that when I'm marking your essays. That's why I ask you to put your names on the back.
 --
-? Why was the American lawyer suspected? | Experts connected a fingerprint with him. | He had been to Madrid. | A witness had seen him. ~ The match was described as one hundred per cent certain
-? What did the Spanish police think? | The print belonged to someone else. | The print was too old. | The FBI was right. ~ in their view, it wasn't his finger
-? What was the trick in Dror's experiment? | The experts were shown prints they had already judged. | The prints were not human. | The experts were given the same finger twice. ~ They were from the experts' own files
-? What conclusion does the lecturer draw? | Background information can influence judgement. | Fingerprints should be banned. | Experts need better eyesight. ~ What had changed was the story
-? Why must students write their names on the back? | So that he can mark without prejudice | So that nobody loses an essay | So that there is more space ~ keep the story away from the person who's doing the looking
+? Why was the American lawyer suspected? | A fingerprint was linked to him. | He had just returned from Madrid. | A witness had picked him out. ~ The match was described as one hundred per cent certain
+? What did the Spanish police think? | It was someone else's print. | It was too old to be useful. | It matched the FBI's man. ~ in their view, it wasn't his finger
+? What was the trick in Dror's experiment? | The experts had judged the prints before. | The prints had been made by a machine. | The two prints came from the same finger. ~ They were from the experts' own files
+? What conclusion does the lecturer draw? | Background stories sway judgement. | Fingerprints should no longer be used. | Experts ought to have their eyes tested. ~ What had changed was the story
+? Why must students write their names on the back? | So that he marks without bias | So that no essay gets lost | So that there is more space ~ keep the story away from the person who's doing the looking
 = The fingerprint was found on a plastic ___. | bag ~ On a plastic bag
 = Mayfield received ___ million dollars. | two / 2 ~ two million dollars
 = Only ___ of the five examiners still said that the prints matched. | one / 1 ~ Only one maintained
@@ -1265,11 +1265,11 @@ so … as to, such … as to (formal): He was so kind as to help me.
 --
 ? He talked me ___ buying a car I didn't need. | into | out of | to ~ persuaded to do → talk into
 ? She elbowed her ___ to the front of the queue. | way | path | road ~ verb + her way
-? The noise is driving me ___! | mad | madly | to madness of ~ drive sb + adjective
+? The noise is driving me ___! | mad | madly | madness ~ drive sb + adjective
 ? Somebody left the tap ___, and the kitchen was flooded. | running | to run | run ~ leave + object + ing
 ? His family argued him out of ___ his job. | leaving | leave | to leave ~ out of + ing
 ? I ___ him to lend me his bicycle, though he wasn't keen. | got | had | made ~ got him to = persuaded
-? The film bored us to ___. | tears | cry | tear ~ fixed phrase: bore sb to tears
+? The film bored us to ___. | tears | cry | crying ~ fixed phrase: bore sb to tears
 ? He kicked the door ___. | open | opening | openly ~ verb + object + adjective
 = She worked her way ___ from cleaner to director. | up
 = Women ___ men in the class by three to one. (be more in number, one word: out…) | outnumber / outnumbered
@@ -1286,14 +1286,14 @@ E Economists like to speak of the long run, in which new occupations arise that 
 
 F In 1930 John Maynard Keynes predicted that by 2030 technology would have made us so productive that fifteen hours of work a week would suffice. About our productivity he was broadly right. It did not occur to him that, given the choice between more leisure and more things, we would work our way steadily towards the things.
 --
-? What does Bessen's research show? | Hardly any occupation has been completely replaced by machines. | Most jobs of 1950 still exist unchanged. | Lifts have become more dangerous. ~ the answer is one: the lift operator
-? Why were lift operators employed long after automatic lifts existed? | The public didn't trust the new lifts. | The machines were too expensive. | A law required it. ~ Passengers would step inside, see nobody at the controls and step out again
-? What effect did the strike of 1945 have? | It made automatic lifts more popular. | It raised the operators' wages. | It closed the offices for good. ~ Suddenly the driverless lift looked attractive
-? Why did the number of cashiers rise at first? | Banks opened more branches. | The cash machines often failed. | Customers refused to use machines. ~ the banks opened more of them
-? What does the example of the weavers show? | Lower prices can increase demand and employment. | Machines always destroy jobs. | People need only one set of clothes. ~ discovered that it would like three
-? What does the writer say about the Luddites? | They have been misunderstood. | They were afraid of all machines. | They were untrained workers. ~ Their quarrel was with owners
+? What does Bessen's research show? | Machines have hardly ever ended a job. | Most jobs of 1950 survive unchanged. | Lift operators were the last to be paid. ~ the answer is one: the lift operator
+? Why were lift operators employed long after automatic lifts existed? | People distrusted driverless lifts. | Driverless lifts cost far too much. | The law required somebody in the lift. ~ Passengers would step inside, see nobody at the controls and step out again
+? What effect did the strike of 1945 have? | It made automatic lifts welcome. | It raised the operators' wages. | It delayed the driverless lift. ~ Suddenly the driverless lift looked attractive
+? Why did the number of cashiers rise at first? | Banks opened more branches. | Cash machines often failed. | Customers avoided machines. ~ the banks opened more of them
+? What does the example of the weavers show? | Lower prices can create more work. | Machines always destroy employment. | People need only one set of clothes. ~ discovered that it would like three
+? What does the writer say about the Luddites? | They have been misunderstood. | They feared all machinery. | They had never learned a trade. ~ Their quarrel was with owners
 T The average American bank branch had thirteen cashiers before the cash machine. | False ~ manage with thirteen cashiers instead of twenty
-T Keynes was mistaken about the growth of productivity. | False ~ About our productivity he was broadly right
+T Keynes was largely right about the growth of productivity. | True ~ About our productivity he was broadly right
 T Keynes himself worked fifteen hours a week. | Not Given
 = According to paragraph D, a machine rarely takes over a whole job, but rather a ___. | task ~ it takes over a task
 @L Discussion: The letter | 10
@@ -1317,14 +1317,14 @@ isabella: No. Tell her about the shoe. In the letter it was one line, I suppose?
 daniel: It was the Schubert. I'd played it as if I were hammering nails. He threw the shoe, and then he hopped across the room on one foot and played it for me himself. And I cried.
 isabella: You see? No machine knows about the hopping.
 --
-? Why is Marcus troubled? | He was thanked for a letter that he hadn't really written. | He forgot to write a letter. | His letter made the widow angry. ~ I didn't write it
-? Why does the woman mention cards with poems? | To suggest that using other people's words is common | To recommend a shop | To criticise poetry ~ people have always done that
-? How does Marcus see the difference between a card and his letter? | With a card, nobody is misled. | A card is cheaper. | A card is more personal. ~ everybody can see that you've bought it
-? What does he feel he failed to give? | His time and grief | Money | A better poem ~ that empty hour was the only thing I had to give her
-? What does the woman advise him to do? | Write a personal story in his own words | Confess everything | Visit the widow ~ Tell her the whole story
+? Why is Marcus troubled? | He was praised for words that weren't his. | He never answered the widow's letter. | His letter had hurt the widow's feelings. ~ I didn't write it
+? Why does the woman mention cards with poems? | To suggest that borrowed words are common | To recommend something for next time | To complain about bad poetry ~ people have always done that
+? How does Marcus see the difference between a card and his letter? | A card deceives nobody. | A card costs less. | A card is more personal. ~ everybody can see that you've bought it
+? What does he feel he failed to give? | His time and his grief | A gift for the children | A better piece of music ~ that empty hour was the only thing I had to give her
+? What does the woman advise him to do? | Tell the story in his own way | Confess what he has done | Visit the widow in person ~ Tell her the whole story
+= The teacher died in ___. | March ~ my old piano teacher died in March
 = The piano teacher always smelled of ___. | peppermint ~ always smelled of peppermint
 = Marcus had been playing a piece by ___. | Schubert ~ It was the Schubert
-= The teacher died in ___. | March ~ my old piano teacher died in March
 @W Task 2: Machines and work | 270 | 40
 Write about the following topic:
 
@@ -1423,13 +1423,13 @@ The choice of word shows an attitude: claim (perhaps not true), point out (a fac
 She claimed that… and She pointed out that… are not the same.
 --
 ? Which sentence suggests that the writer does NOT believe the man? | He claimed that he was ill. | He pointed out that he was ill. | He mentioned his illness. ~ claim = perhaps not true
-? The ___ doctor turned out to have no training at all. | self-styled | well-known for | alleging ~ self-styled = he calls himself so
+? The ___ doctor turned out to have no training at all. | self-styled | well-known | long-serving ~ self-styled = he calls himself so
 ? In 1960 she met the man who ___ to become her husband. | was | had | would ~ future in the past: was to
 ? He is ___ to have hidden the money, but nothing has been proved. | alleged | alleging | claim ~ be alleged to
 ? They were to ___ met in May, but the war broke out. | have | had | be ~ were to have + third form = it didn't happen
 ? Which is the most polite request? | I was wondering if you could help me. | I want you to help me. | I wonder you help me. ~ distance = politeness
 ? Which phrase is correct? | In my opinion, it is unfair. | According to me, it is unfair. | According to my opinion, it is unfair. ~ according to is used for others
-? The article quotes a ___ actor who works in a café until his career begins. | would-be | so-called to | has-been-to ~ would-be = hoping to be
+? The article quotes a ___ actor who works in a café until his career begins. | would-be | has-been | so-called ~ would-be = hoping to be
 = He ___ admitted, after hours of questions, that he had lied. (verb: at last, unwillingly: “f… ”) | finally
 = The ship is reported to ___ sunk last night. | have
 @R Homecomings | 22
@@ -1445,12 +1445,12 @@ E Technology, some had hoped, would offer a way out. One can now produce a copy 
 
 F Perhaps the most telling detail in the Icelandic story concerns the losers. Many Danish scholars had fought against the return and flown their flags at half mast on the day the ship sailed. A generation later their successors were working with colleagues in Reykjavik on joint editions of the same manuscripts, more closely than ever before. It had been feared that a relationship would end when the books were gone. What had ended was merely a possession.
 --
-? What was brought to Reykjavik in 1971? | Two medieval books | A warship | A collection of flags ~ two books
-? What does the writer say about the labels in museums? | They had become more honest, but nothing else had changed. | They are full of errors. | They are written by Nigerians. ~ candour on the label was all that was offered
-? Why is the bicycle mentioned? | To argue that the giver has no say in what happens next | To compare prices | To show that small thefts matter less ~ not usually consulted about who may ride it
-? What does paragraph D say about people who disagree? | They may agree completely about the facts. | They know little history. | They defend the burning of the city. ~ people who agree on every fact may part company
-? What does the writer think of copies as a solution? | The argument also works against the museums. | They are too expensive. | Visitors would be angry. ~ the solution can be read in both directions
-? What happened after the manuscripts had been returned? | Cooperation between scholars improved. | Contact between the countries ended. | The books were lost. ~ more closely than ever before
+? What was brought to Reykjavik in 1971? | Two medieval books | A Danish warship | A set of old flags ~ two books
+? What does the writer say about the labels in museums? | They grew honest, but that was all. | They are still full of errors. | They were written by Nigerians. ~ candour on the label was all that was offered
+? Why is the bicycle mentioned? | To argue that givers have no say afterwards | To compare what the objects would cost today | To show that small thefts matter less ~ not usually consulted about who may ride it
+? What does paragraph D say about people who disagree? | They may share all the facts. | They seldom know much history. | They defend what was done to Benin. ~ people who agree on every fact may part company
+? What does the writer think of copies as a solution? | It could be turned against museums. | It is likely to cost too much. | It would make visitors angry. ~ the solution can be read in both directions
+? What happened after the manuscripts had been returned? | Scholars worked together more closely. | Contact between the countries ceased. | Several of the books were damaged. ~ more closely than ever before
 T A court had ordered Denmark to give up the manuscripts. | False ~ no court had ordered it to part with them
 T Elgin claimed that he had been given permission. | True ~ taken with permission
 T The Oba has put the returned works on public display. | Not Given
@@ -1475,10 +1475,10 @@ emma: And what would you say?
 george: I'd say that my grandfather would turn in his grave. And then I'd say that he was a carpenter, and he'd want to know how those ribs were fastened. Oh, put it to the vote. But I want to be there when they open it.
 --
 ? What is Hugh's first argument for keeping the canoe? | The museum paid for it. | It is too fragile to move. | It was a gift. ~ My feeling is that it was bought
-? Why does the receipt trouble one of the members? | The price took advantage of people in need. | It is a forgery. | It has no date. ~ In a year when they were starving
-? Why isn't it enough for the community to visit the museum? | They have to take the canoe apart. | The journey is too expensive. | They want to sail in it. ~ They'd have to take it apart
-? What does the community offer in return? | A newly built canoe | Money | An old document ~ They've even offered us the first
-? What finally changes Hugh's attitude? | His curiosity about how the canoe was built | His granddaughter's phone call | A legal argument ~ he'd want to know how those ribs were fastened
+? Why does the receipt trouble one of the members? | The sellers were desperate. | It turned out to be a forgery. | It doesn't bear a date. ~ In a year when they were starving
+? Why isn't it enough for the community to visit the museum? | The canoe must be taken apart. | The journey would be too expensive. | They want to go sailing in it. ~ They'd have to take it apart
+? What does the community offer in return? | A new canoe | A sum of money | An old document ~ They've even offered us the first
+? What finally changes Hugh's attitude? | Curiosity about how it was made | A phone call from his granddaughter | Doubts about whether it was legal ~ he'd want to know how those ribs were fastened
 = The canoe was bought for eleven shillings and a sack of ___. | flour ~ Eleven shillings and a sack of flour
 = The last man who knew how to build it died in ___. | 1974 ~ The last man who knew died in 1974
 = Hugh's grandfather was a ___. | carpenter ~ he was a carpenter
@@ -1598,14 +1598,14 @@ The past as distance: It's time we went. I wondered whether…
 
 The form changes the meaning: The bus stopped / The bus was stopping. I read the book (and finished it) / I was reading it (perhaps I didn't finish).
 --
-? Why ___ so difficult today? You're usually so easy-going. | are you being | are you | have you being ~ temporary behaviour → being
+? Why ___ so difficult today? You're usually so easy-going. | are you being | are you | have you been ~ temporary behaviour → being
 ? He ___ always borrowing money from me. It's so annoying! | is | has | does ~ always + continuous
 ? By next spring she ___ here for twenty years. | will have been working | will be working | works ~ duration up to a future point
 ? Your eyes are red. Have you been ___? | crying | cried | cry ~ activity with a visible result
 ? Which sentence tells us that the book was finished? | I read the book last night. | I was reading the book last night. | I've been reading the book. ~ simple past = complete
 ? ___ you be using the printer this afternoon? | Will | Do | Are ~ polite question about plans
 ? When I was a child, I ___ afraid of the dark. | used to be | would be | was used to be ~ state → used to
-? She ___ her lawyer tomorrow at ten. | is seeing | sees usually | has seen ~ arranged meeting
+? She ___ her lawyer tomorrow at ten. | is seeing | sees | has seen ~ arranged meeting
 = The boat was ___ when they reached it, so they managed to save it. (sink) | sinking
 = By midnight they ___ been driving for fifteen hours. | had / will have
 @R Four minutes and thirty-three seconds | 22
@@ -1621,14 +1621,14 @@ E What such campaigners are defending is not silence either. A healthy forest is
 
 F Rooms like the one at Harvard have been improved since. The quietest of them measure below zero on the scale of decibels, which means that they are quieter than the threshold of human hearing. Visitors are often eager to try them, and often equally eager to come out. Hearing their own joints move and their own eyelids close, they discover what Cage discovered. There is no such thing as silence. There is only the question of what we have been failing to hear.
 --
-? What did Cage realise in the room at Harvard? | Complete silence doesn't exist for a living person. | The engineer was lying. | Modern music has no future. ~ Until I die there will be sounds
-? What did the audience hear at the concert in Woodstock? | Natural sounds and their own voices | A piano played very softly | A recording of rain ~ raindrops on the roof
-? What is a common misunderstanding of Cage's piece? | That it consists of silence | That it is very long | That it was written by Tudor ~ regularly described as four and a half minutes of silence
-? How did Hempton hope to protect a large area? | By keeping one tiny spot quiet | By building a wall | By moving to the forest ~ the aircraft must avoid the sky for many miles around it
-? How does traffic affect birds? | They lose the finer parts of their song. | They stop singing. | They sing at night. ~ the subtler parts of the song are the first to be given up
-? What does “below zero” mean in paragraph F? | Too quiet for people to hear anything | Extremely cold | Dangerous for the ears ~ quieter than the threshold of human hearing
+? What did Cage realise in the room at Harvard? | Life is never wholly silent. | The engineer had been lying. | Modern music has no future. ~ Until I die there will be sounds
+? What did the audience hear at the concert in Woodstock? | Nature and one another | A piano played very softly | A recording of heavy rain ~ raindrops on the roof
+? What is a common misunderstanding of Cage's piece? | That it consists of silence | That it lasts for many hours | That it was written by Tudor ~ regularly described as four and a half minutes of silence
+? How did Hempton hope to protect a large area? | By keeping one tiny spot quiet | By having a high wall put up | By buying land from the navy ~ the aircraft must avoid the sky for many miles around it
+? How does traffic affect birds? | Their song loses its finer parts. | They stop singing altogether. | They sing only during the night. ~ the subtler parts of the song are the first to be given up
+? What does “below zero” mean in paragraph F? | Too quiet for people to hear | Too cold for people to stay in | Too loud for people to bear ~ quieter than the threshold of human hearing
 T The engineer's explanation is considered completely accurate today. | False ~ may not have been altogether correct
-T The navy has stopped its flights near Hempton's stone. | False ~ has been less obliging
+T Some airlines were willing to respect Hempton's square inch. | True ~ Some airlines agreed
 T Tudor played other pieces on the same evening. | Not Given
 = Cage's piece was divided into three ___. | movements ~ the beginnings and ends of three movements
 @L Lecture: The day the ocean went quiet | 10
@@ -1639,14 +1639,14 @@ alice: You may laugh. It's a serious business. Droppings contain stress hormones
 alice: Only years later did somebody think of putting the two sets of data side by side. During those few days, the low-frequency noise had fallen by six decibels. And the level of stress hormones in the whales had dropped as well. In the following years, with the ships back, there was no such drop in September. It was the first evidence that the noise of ships may cause chronic stress in whales.
 alice: Now, I'm always telling you that one case isn't a proof, and I'm telling you again today. It was a small sample, collected by chance. But it raises an awkward thought. We'd been asking ourselves for years why the whales were behaving oddly. They had been living, all that time, next to a motorway. It took a catastrophe on land for anyone to hear it.
 --
-? Why does the lecturer compare sound with light? | Sea animals depend on sound as we depend on light. | Both travel at the same speed. | Whales are blind. ~ it's what light is for us
-? What made the events of September 2001 useful for research? | Shipping almost stopped. | More scientists were available. | The whales left the bay. ~ there were hardly any large vessels for several days
-? How was the whales' stress measured? | By analysing their droppings | By taking blood | By counting their calls ~ Droppings contain stress hormones
-? When was the connection discovered? | Years after the data had been collected | During the same week | Before the ships returned ~ Only years later
-? How certain is the lecturer about the result? | She points out its limits. | She calls it a proof. | She doubts the data. ~ one case isn't a proof
-= The noise in the bay had fallen by six ___. | decibels ~ fallen by six decibels
+? Why does the lecturer compare sound with light? | Sea animals rely on it as we do on light. | It moves through water as fast as light. | Whales have lost their sight completely. ~ it's what light is for us
+? What made the events of September 2001 useful for research? | Shipping almost stopped. | More scientists came to help. | The whales left the bay. ~ there were hardly any large vessels for several days
+? How was the whales' stress measured? | By analysing droppings | By taking blood samples | By counting their calls ~ Droppings contain stress hormones
+? When was the connection discovered? | Years after the event | Within the same week | Before the ships returned ~ Only years later
+? How certain is the lecturer about the result? | She points out its limits. | She regards it as final proof. | She thinks the data are wrong. ~ one case isn't a proof
 = A right whale can weigh ___ tonnes. | fifty / 50 ~ an animal that weighs fifty tonnes
 = The droppings were found with the help of ___. | dogs ~ They even had dogs on board
+= The noise in the bay had fallen by six ___. | decibels ~ fallen by six decibels
 @W Task 2: A right to quiet | 270 | 40
 Write about the following topic:
 
@@ -1756,9 +1756,9 @@ Moderation: use few ornaments. Where there is no thought, rhetoric is only noise
 ? “Who wouldn't want to live in peace?” What kind of question is this? | A rhetorical question | A request for information | An indirect question ~ the answer is clear
 ? A surgeon who has just worked for twenty hours says, “I'm a bit tired.” This is an example of ___. | understatement | repetition | comparison ~ saying less than the truth
 ? “We shall not wait. We shall not beg. We shall not give up.” Which device is used? | Repetition of the beginning | A rhetorical question | Understatement ~ the same words at the beginning
-? Which version puts the emphasis on “money”? | What they wanted was money. | Money they had a lot, and time. | They wanted money for years. ~ the key word at the end
+? Which version puts the emphasis on “money”? | What they wanted was money. | They wanted money for years. | They had wanted money, among other things. ~ the key word at the end
 ? Not by force ___ by patience did he win their trust. | but | than | and ~ not … but
-? “It is easier to begin than ___.” Which ending is parallel? | to finish | finishing | the finish of it ~ to begin … to finish
+? “It is easier to begin than ___.” Which ending is parallel? | to finish | finishing | the finish ~ to begin … to finish
 ? Which ending is the most effective after a long, slow sentence? | Then the lights went out. | Then, as one might have expected in the circumstances, the lights went out. | The lights, which were old, then went out. ~ a short sentence has force
 = To err is human; to ___, divine. | forgive
 = She was brave, honest and ___ (kindness, adjective). | kind
@@ -1775,14 +1775,14 @@ E We are brought up to think differently. A task is a thing to be ticked off, an
 
 F This last example may be of particular interest to anyone who has read as far as this. There are words in your own mother tongue that you will never meet, and jokes in it that you will never get. The person who speaks a foreign language perfectly does not exist; there are only people who have stopped, and people who have not. If something keeps knocking, that is no cause for despair. It is the sound of a thing that is still alive.
 --
-? What did Zeigarnik's experiment suggest? | Interrupted tasks are remembered better. | Waiters have exceptional memories. | People prefer easy tasks. ~ they recalled the interrupted tasks far better
-? What was the purpose of Hemingway's advice? | To make it easier to continue the next day | To write shorter books | To surprise the reader ~ The well, he explained, must never be emptied
-? Why was Gaudí taken for a beggar? | Because of his clothes | Because he asked for money | Because he slept in a church ~ so shabbily dressed
-? What does the writer suggest about the endings composed for Schubert's symphony? | They aren't really needed. | They are better than the original. | They are forbidden. ~ applauded politely and not missed
-? What do a friendship, a garden and a language have in common? | They can't be completed. | They require money. | They are easily forgotten. ~ things that have no end by nature
-? What is the main message of the last paragraph? | Not knowing everything is a sign that learning goes on. | Only native speakers are perfect. | It is time to stop studying. ~ people who have stopped, and people who have not
+? What did Zeigarnik's experiment suggest? | Interruption helps memory. | Waiters have exceptional minds. | Easy tasks are the most popular. ~ they recalled the interrupted tasks far better
+? What was the purpose of Hemingway's advice? | To make starting again easier | To keep the books short | To give the reader a surprise ~ The well, he explained, must never be emptied
+? Why was Gaudí taken for a beggar? | He was poorly dressed. | He had asked for money. | He slept in a church. ~ so shabbily dressed
+? What does the writer suggest about the endings composed for Schubert's symphony? | Nobody really needs them. | They surpass the original. | They ought to be forbidden. ~ applauded politely and not missed
+? What do a friendship, a garden and a language have in common? | They can never be completed. | They cost a good deal of money. | They are easily forgotten. ~ things that have no end by nature
+? What is the main message of the last paragraph? | Gaps are a sign of being alive to a language. | Only native speakers know a language perfectly. | There comes a time to stop studying. ~ people who have stopped, and people who have not
 T All later studies have confirmed Zeigarnik's result. | False ~ Later attempts to repeat the result have had mixed success
-T Schubert died soon after he had begun his third movement. | False ~ he had six more years to live
+T Schubert lived for several years after he had laid the symphony aside. | True ~ he had six more years to live
 T Gaudí met Kurt Lewin in Berlin. | Not Given
 = Gaudí was knocked down by a ___. | tram ~ knocked down by a tram in Barcelona
 @L Speech: The last lesson | 10
@@ -1795,14 +1795,14 @@ george: I was forty before I learned it myself. I moved to a village in Portugal
 george: So here is my homework, and I'm afraid there's no deadline. Go out and be corrected by five-year-olds. Be wrong in as many countries as you can. And if, one day, somebody stands in front of you, looking for a word, with that look on their face, wait. Don't finish the sentence for them. Wait. And have a biscuit ready.
 george: Thank you. That was three minutes and fifty seconds. Go and eat something.
 --
-? What mistake did one student make in the first week? | He confused two words. | He asked for the wrong tea. | He came to the wrong room. ~ meaning “a kitchen”
-? What moment does the speaker consider most important? | When a learner continues without knowing a word | When a learner passes an exam | When a learner makes no mistakes ~ I don't know what it's called, but
-? Why didn't he speak during his first months in Portugal? | He was embarrassed about his mistakes. | He didn't like the village. | Nobody talked to him. ~ I was ashamed of making mistakes
-? What did the baker's daughter teach him? | To accept being corrected | To bake biscuits | To speak without an accent ~ She corrected me every morning
-? What does he ask his students to do for others who are learning? | Give them time to find their words | Finish their sentences | Correct them severely ~ Don't finish the sentence for them
+? What mistake did one student make in the first week? | He mixed up two words. | He was given the wrong tea. | He came to the wrong room. ~ meaning “a kitchen”
+? What moment does the speaker consider most important? | Going on without the right word | Passing the first real exam | Speaking without any mistakes ~ I don't know what it's called, but
+? Why didn't he speak during his first months in Portugal? | He was ashamed of his mistakes. | He took no interest in the village. | He had been told not to. ~ I was ashamed of making mistakes
+? What did the baker's daughter teach him? | To accept being corrected | To bake his own biscuits | To speak without an accent ~ She corrected me every morning
+? What does he ask his students to do for others who are learning? | Give them time to find their words | Finish their sentences politely | Correct them with great severity ~ Don't finish the sentence for them
 = The speaker was ___ when he learned this lesson himself. | forty / 40 ~ I was forty before I learned it myself
-= The homework has no ___. | deadline ~ there's no deadline
 = The girl gave him a ___ every morning. | biscuit ~ then gave me a biscuit
+= The homework has no ___. | deadline ~ there's no deadline
 @W Task 2: What is education for? | 280 | 40
 Write about the following topic:
 

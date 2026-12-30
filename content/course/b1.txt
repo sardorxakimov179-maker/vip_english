@@ -26,7 +26,7 @@ State verbs (know, have, be, like) do not take the continuous: I've known her fo
 
 With a finished time (yesterday, in 2019, when I was a child) use the past simple.
 --
-? You look exhausted. ___? | Have you been running | Did you ran | Do you run ~ activity we can see → have been running
+? You look exhausted. ___? | Have you been running | Have you ran | Do you run ~ activity we can see → have been running
 ? I ___ four chapters so far. | have read | have been reading | read ~ number → have read
 ? How long ___ English? | have you been learning | are you learning | do you learn ~ how long + have been + ing
 ? We ___ each other since primary school. | have known | have been knowing | know ~ know: no -ing
@@ -49,10 +49,10 @@ Halima is now sixty-four and has been teaching evening classes for women over fi
 
 Scientists who study the brain agree that learning something difficult is good for older people. But Halima doesn't talk about science. “People say you can't learn when you are old,” she says. “I think that you get old when you stop learning.” The armchair, by the way, is in the corridor. Her cat has been sleeping in it.
 --
-? What did Halima's children expect her to do at sixty? | Relax more | Find a new job | Buy a computer ~ her children expected her to slow down
-? Why did she choose programming? | She wanted to understand how programs work. | She needed more money. | Her children asked her to. ~ I wanted to know what was inside
-? What did the notebooks show her? | She was making new mistakes, not old ones. | She was making more mistakes. | She was too slow. ~ almost stopped repeating the mistakes
-? Why do most women come to her classes? | To understand younger people | To get a better job | To meet each other ~ listening to their grandchildren's words
+? What did Halima's children expect her to do at sixty? | Take life more easily | Train as an accountant | Give computer lessons ~ her children expected her to slow down
+? Why did she choose programming? | To see how programs work inside | To help her children with their work | To earn more than she did before ~ I wanted to know what was inside
+? What did the notebooks show her? | Her old mistakes were disappearing. | She was making more mistakes each month. | Her notes were too long to be useful. ~ almost stopped repeating the mistakes
+? Why do most women come to her classes? | To understand their grandchildren | To find a job that pays better | To build an app for their shop ~ listening to their grandchildren's words
 T Other students thought Halima was the teacher. | True ~ thought she was the teacher
 T The water app was more popular than the market app. | False ~ That one was less successful
 T Halima earns a lot of money from her evening classes. | Not Given
@@ -73,10 +73,10 @@ lewis: Perfect. My name's Adam Whitlock. That's W, H, I, T, L, O, C, K.
 alice: Thank you, Adam. Please bring some photo identification with you, and a towel. We used to give out towels, but we've stopped doing that.
 lewis: No problem. See you on Thursday.
 --
-? Why has the man gained weight? | He has been working at home. | He has been ill. | He has been eating out. ~ working from home for two years
-? Which membership does he prefer? | The daytime one | The full one | The student one ~ the daytime one sounds better
-? What is the problem with the pool? | The roof is being repaired. | The water is too cold. | It is only for full members. ~ We've been repairing the roof
-? What does every new member have? | A meeting with a trainer | A health check | A free towel ~ a short meeting with a trainer
+? Why has the man gained weight? | He works from home. | He was ill for two years. | He eats in restaurants a lot. ~ working from home for two years
+? Which membership does he prefer? | The daytime one | The full-time one | The weekend one ~ the daytime one sounds better
+? What is the problem with the pool? | The roof is being repaired. | The water isn't warm enough. | It is only for full members. ~ We've been repairing the roof
+? What does every new member have? | A talk with a trainer | A free health check | A towel with their name ~ a short meeting with a trainer
 = The daytime membership costs ___ pounds a month. | 22 / twenty-two ~ twenty-two pounds
 = The meeting is on Thursday at ___. | 10.15 / 10:15 / ten fifteen ~ Thursday at ten fifteen
 = He should bring photo identification and a ___. | towel ~ and a towel
@@ -176,11 +176,11 @@ If the order is clear, the past simple is enough: She locked the door and left.
 In a story: past simple for main events, past continuous for the background, past perfect for what came earlier.
 --
 ? When we got to the cinema, the film ___. We missed the first ten minutes. | had started | started | was starting ~ film first → had started
-? I couldn't pay because I ___ my wallet at home. | had left | left always | was leaving ~ left first, then couldn't pay
+? I couldn't pay because I ___ my wallet at home. | had left | have left | was leaving ~ left first, then couldn't pay
 ? She ___ never flown before, so she was nervous. | had | has | was ~ before that moment → had never flown
-? By the time the police arrived, the thieves ___. | had escaped | escaped always | have escaped ~ by the time + had escaped
+? By the time the police arrived, the thieves ___. | had escaped | have escaped | were escaping ~ by the time + had escaped
 ? He opened the letter, read it and ___ it on the table. | put | had put | was putting ~ opened, read, put
-? The ground was white because it ___ during the night. | had snowed | snowed since | has snowed ~ snow first → had snowed
+? The ground was white because it ___ during the night. | had snowed | has snowed | snows ~ snow first → had snowed
 ? After he ___ his homework, he went out. | had finished | has finished | finishes ~ after + had finished
 ? I was tired because I ___ well. | hadn't slept | haven't slept | didn't slept ~ earlier → hadn't slept
 = When I got home, my sister had already ___ dinner. (cook) | cooked
@@ -198,11 +198,11 @@ A museum offered Margaret forty-five thousand euros. Her family had expected her
 
 “I'd looked at that sea every morning for twenty-six years,” she says. “I didn't want to sell a friend.” Above her cooker there is now a poster of the same painting. It cost her nine euros in the museum shop.
 --
-? How did the painting come into the family? | Margaret's aunt bought it cheaply. | Colm found it at a market. | The artist gave it to them. ~ bought it at a market
-? Why was Margaret going to throw it away? | She was going to redecorate the kitchen. | She hated it. | It was broken. ~ she was going to paint the kitchen
-? What had Margaret thought the two letters were? | Dirt | A date | A shopping list ~ always thought were dirt
-? What did the cleaning show? | A boat with a woman | A second signature | A ship from the 1870s ~ a small rowing boat with a woman in it
-T Eliza Horne was very famous in her lifetime. | Not Given
+? How did the painting come into the family? | An aunt bought it cheaply. | Colm found it at a market. | The artist was a relative. ~ bought it at a market
+? Why was Margaret going to throw it away? | She was repainting the room. | She had never liked the picture. | There was writing on the back. ~ she was going to paint the kitchen
+? What had Margaret thought the two letters were? | Dirt on the surface | A date | Old paint ~ always thought were dirt
+? What did the cleaning show? | A woman in a boat | A second signature | A ship from the 1870s ~ a small rowing boat with a woman in it
+T Eliza Horne had worked as a sailor before she became a painter. | Not Given
 T Margaret sold the painting to the museum. | False ~ lend the painting to the museum for free
 T Margaret has a copy of the painting in her kitchen now. | True ~ a poster of the same painting
 = It took ___ months to clean the picture. | four / 4 ~ a specialist four months
@@ -222,11 +222,11 @@ george: I know. Her family had known my grandmother for years. When I finally ar
 emma: So it was lucky that you'd missed your plane!
 george: Exactly. But next time I'm buying an old alarm clock. One with a battery!
 --
-? Why didn't the alarms work? | There had been no electricity. | He had set the wrong time. | He had lost his phone. ~ The electricity had gone off in the night
+? Why didn't the alarms work? | The power had gone off. | He had set the wrong time. | He had lost his phone. ~ The electricity had gone off in the night
 ? How much extra did he have to pay? | £140 | £114 | £40 ~ another hundred and forty pounds
-? Why had the woman missed the flight? | She had left her passport in a café. | She had woken up late. | Her taxi was late. ~ left her passport in a café
-? What did he discover about the woman? | Her family knew his grandmother. | She was a teacher. | They were cousins. ~ Her family had known my grandmother for years
-? What did her family show him? | Old photographs | Their boat | A letter ~ photos of my grandmother as a teenager
+? Why had the woman missed the flight? | Her passport was in a café. | Her alarm hadn't gone off. | Her taxi had broken down. ~ left her passport in a café
+? What did he discover about the woman? | Her family knew his grandmother. | She had a house in his village. | She had taught his grandmother. ~ Her family had known my grandmother for years
+? What did her family show him? | Some old photos | A fishing boat | Family letters ~ photos of my grandmother as a teenager
 = He stayed at the family's house for ___ days. | two / 2 ~ I spent two days
 @W A story: the message | 100 | 20
 Your teacher has asked you to write a story. It must begin with this sentence:
@@ -332,7 +332,7 @@ He must have forgotten. She might have missed the bus. You can't have seen him!
 ? Nobody is answering. They must ___ out. | have gone | gone | went ~ must + have + gone
 ? The road is wet. It ___ have rained during the night. | must | can't | mustn't ~ evidence → must have
 ? You can't ___ Ali yesterday. He has been abroad for a month. | have seen | saw | see ~ can't + have + seen
-? Listen to that noise! The neighbours must ___ a party. | be having | having | have had been ~ now → must be having
+? Listen to that noise! The neighbours must ___ a party. | be having | having | to have ~ now → must be having
 ? Don't throw that box away. It ___ be useful one day. | could | can't | must not ~ perhaps → could
 = He didn't come to the meeting. He might have ___ about it. (forget) | forgotten
 = That man ___ be her father. He's only twenty-five! (impossible) | can't / cannot
@@ -349,10 +349,10 @@ At about four in the afternoon, a small rubber boat came round the rocks. In it 
 
 They had walked for hours in the wrong direction before they returned to their rubber boat. Their only question was simple: “Is the coffee still warm?”
 --
-? What was unusual about the boat? | It was going round in a circle. | It was moving very fast. | It was full of money. ~ moving slowly in a circle
-? Why did people think it wasn't a robbery? | Nothing had been taken. | The boat was old. | They heard the radio. ~ nothing had been stolen
-? What was the café owner's theory? | The couple had argued. | The couple had drowned. | The couple had been attacked. ~ They must have had an argument
-? What had really happened? | The boat had moved while they were swimming. | They had sold the boat. | The engine had broken. ~ While they were swimming
+? What was unusual about the boat? | It was going in circles. | It was moving very fast. | It had no name on it. ~ moving slowly in a circle
+? Why did people think it wasn't a robbery? | Nothing had been taken. | The door was still locked. | The radio was still playing. ~ nothing had been stolen
+? What was the café owner's theory? | The couple had argued. | The couple had drowned. | Somebody had attacked them. ~ They must have had an argument
+? What had really happened? | The boat had drifted away. | The couple had sold the boat. | The engine had stopped working. ~ While they were swimming
 T The weather was bad that morning. | False ~ the weather had been perfect
 T The fisherman received a reward from the couple. | Not Given
 T Mr Kovač believed he had put the anchor down. | True ~ We thought we had put the anchor down
@@ -376,8 +376,8 @@ daniel: Or about her lunch!
 --
 ? Where was the bag found? | On a tram | At a pool | At a school ~ on the number twelve tram
 ? Why do they think the owner had been swimming? | The towel was wet. | There was a pool ticket. | The book was wet. ~ a wet towel
-? What makes them sure the owner is a teacher? | The marked exam papers | The library card | The lunch box ~ exam papers with red marks
-? Why can't the man take the bag to the owner? | It is against the rules. | He has no time. | He doesn't know the school. ~ That's the rule
+? What makes them sure the owner is a teacher? | Some marked exam papers | The name on a library card | The cartoon on a lunch box ~ exam papers with red marks
+? Why can't the man take the bag to the owner? | It is against the rules. | He hasn't got enough time. | He doesn't know the school. ~ That's the rule
 = The owner's name was on a ___ card. | library ~ There's a library card
 = The man is collecting his daughter at half past ___. | three / 3 ~ half past three
 @W A strange photograph | 110 | 20
@@ -480,7 +480,7 @@ If it rained in the desert, people would dance. (imaginary)
 ? She ___ happier if she changed her job. | would be | will be | was ~ would + be
 ? If my brother ___ taller, he could play basketball. | were | is | would be ~ if + were
 ? If we ___ in the city, we wouldn't have a garden. | lived | live | would live ~ if + lived
-? You ___ feel better if you slept more. | might | will | can to ~ might = perhaps would
+? You ___ feel better if you slept more. | might | will | must ~ might = perhaps would
 ? If the weather ___ good tomorrow, we'll have a picnic. It looks sunny. | is | were | would be ~ real possibility → is
 = If I ___ his number, I would call him. (know) | knew
 = I ___ do that if I were you. It's dangerous! (would + not) | wouldn't / would not
@@ -497,10 +497,10 @@ Of course, there are limits. People are less likely to help when they are in a h
 
 So the next time your phone dies, don't walk for an hour looking for your hotel. Ask. The worst answer you could get is “no”, and you probably won't hear it very often.
 --
-? What do the volunteers in the experiment usually get wrong? | They think fewer people will help. | They ask too many people. | They ask in the wrong way. ~ strangers say yes far more often than we expect
-? According to the text, why do people often say yes? | Saying no would make them feel rude. | They want something back. | They have a lot of time. ~ If she said no, she would feel rude
-? How do people usually feel after helping? | Better | Annoyed | Tired ~ improves our mood
-? What should you do if you need help in a crowd? | Speak to one particular person | Shout as loudly as possible | Wait for an expert ~ You should point at one person
+? What do the volunteers in the experiment usually get wrong? | How willing people are to help | How many streets they must visit | How rude the strangers will be ~ strangers say yes far more often than we expect
+? According to the text, why do people often say yes? | Refusing would feel rude. | They hope for something in return. | They are not very busy. ~ If she said no, she would feel rude
+? How do people usually feel after helping? | In a better mood | A little annoyed | Rather tired ~ improves our mood
+? What should you do if you need help in a crowd? | Look at one person and ask them | Shout as loudly as possible | Wait for someone trained ~ You should point at one person
 T Volunteers guess a number that is about two times too high. | True ~ twice as high as the real number
 T People are more likely to help when they are in a hurry. | False ~ less likely to help when they are in a hurry
 T Women help strangers more often than men. | Not Given
@@ -521,9 +521,9 @@ lily: Good advice! So, Ben, what will you do?
 lewis: I'll invite him for a coffee tomorrow and talk about the monthly plan. But he's paying for the coffee!
 --
 ? How much did Ben lend his friend? | £200 | £20 | £120 ~ two hundred pounds
-? Why hasn't Ben asked for the money? | He is worried about their friendship. | He doesn't need it. | He has forgotten. ~ he might think I didn't trust him
-? What does Grace advise? | Ask him now | Wait a little longer | Find a new friend ~ I wouldn't wait any longer
-? What did Mr Patel use to do? | Work in a bank | Teach | Work for a radio station ~ used to work in a bank
+? Why hasn't Ben asked for the money? | He may hurt his friend's feelings. | He doesn't need the money now. | He can't find his friend's number. ~ he might think I didn't trust him
+? What does Grace advise? | Ask him now | Wait until the end of the month | Look for a better friend ~ I wouldn't wait any longer
+? What did Mr Patel use to do? | Work in a bank | Teach at a school | Present a radio show ~ used to work in a bank
 ? Whose idea will Ben follow? | Mr Patel's | Grace's | Nobody's ~ talk about the monthly plan
 = Ben lent the money in ___. (month) | March ~ in March
 @W Advice column | 110 | 20
@@ -632,7 +632,7 @@ The passive is common in science, news and descriptions of processes, such as IE
 ? My phone ___ while I was swimming. | was stolen | stole | has stolen ~ past passive → was stolen
 ? I'm going to have my eyes ___. | tested | test | testing ~ have + eyes + tested
 ? Paper ___ from wood. | is made | makes | is making ~ fact → is made
-? The letter ___ yet. | hasn't been sent | hasn't sent | isn't being send ~ yet → hasn't been sent
+? The letter ___ yet. | hasn't been sent | hasn't sent | wasn't send ~ yet → hasn't been sent
 = This photo was ___ by my grandfather in 1965. (take) | taken
 = We had our roof ___ last summer. (repair) | repaired
 @R The second life of a coffee cup | 12
@@ -646,10 +646,10 @@ Some people say that the real answer is much simpler. In several cities, custome
 
 “Recycling is good,” says the café's manager, “but the best cup is the one that never has to be recycled. Mine has been used every day for eleven years. It was given to me by my daughter, and it says ‘World's Loudest Dad’.”
 --
-? Why is there plastic inside a paper cup? | To stop the paper getting soft | To keep the coffee hot | To make the cup look better ~ the hot coffee would turn the paper soft
-? What happens in the tank of water? | The plastic separates from the paper. | The cups are painted. | The paper is dried. ~ the plastic comes away from the paper
+? Why is there plastic inside a paper cup? | To keep the paper firm | To keep the coffee hot | To make printing easier ~ the hot coffee would turn the paper soft
+? What happens in the tank of water? | The two materials separate. | The cups lose their colour. | The paper is pressed flat. ~ the plastic comes away from the paper
 ? What is made from the plastic? | Plant pots | New cups | Shopping bags ~ used to make plant pots
-? Why is transport expensive? | The cups need a lot of space. | The factory is far away. | The cups are heavy. ~ empty cups take up a lot of space
+? Why is transport expensive? | The cups take up a lot of room. | The factory is in another country. | The cups are heavy when they are wet. ~ empty cups take up a lot of space
 T Most customers know that the cups are difficult to recycle. | False ~ most customers believe that they can be recycled easily
 T The company in England was started by students. | Not Given
 T The manager has had the same cup for eleven years. | True ~ used every day for eleven years
@@ -665,8 +665,8 @@ isabella: A new café is being built at the moment, so I'm sorry, but drinks can
 --
 ? What must visitors take off? | Rings | Shoes | Glasses ~ Watches and rings must be taken off
 ? What was made first at the factory? | Cough sweets | Milk chocolate | Cakes ~ only cough sweets were made here
-? Why won't they stay long in Room One? | It is very hot. | It is very noisy. | It is too small. ~ It's very hot in there
-? What makes the chocolate smooth? | Mixing it for a long time | Adding more sugar | Cooling it quickly ~ mixed for up to three days
+? Why won't they stay long in Room One? | The machines make it very hot. | It is very noisy. | It is too small. ~ It's very hot in there
+? What makes the chocolate smooth? | Being mixed for a long time | A lot of sugar | Quick cooling ~ mixed for up to three days
 = The factory was opened in ___. (year) | 1911 ~ opened in 1911
 = Each worker decorates around ___ chocolates a day. | 900 / nine hundred ~ around nine hundred chocolates
 = Visitors get a ___ per cent discount in the shop today. | twenty / 20 ~ a twenty per cent discount
@@ -772,12 +772,12 @@ Orders: “Sit down!” → He told me to sit down. “Don't wait.” → She to
 
 say and tell: said (that)…, told me (that)….
 --
-? “I'm hungry.” → She said she ___ hungry. | was | is been | has ~ am → was
-? “I'll phone you.” → He said he ___ me. | would phone | will phoned | phones ~ will → would
+? “I'm hungry.” → She said she ___ hungry. | was | were | has ~ am → was
+? “I'll phone you.” → He said he ___ me. | would phone | phones | would phoned ~ will → would
 ? She ___ me that the shop was closed. | told | said | asked ~ told + me
 ? “Where is the station?” → He asked me where ___. | the station was | was the station | is the station ~ asked where + the station was
 ? “Do you speak French?” → She asked ___ French. | if I spoke | did I speak | do I speak ~ asked if + I spoke
-? “Don't touch it!” → He told me ___ it. | not to touch | to not touched | don't touch ~ told me + not to touch
+? “Don't touch it!” → He told me ___ it. | not to touch | to don't touch | don't touch ~ told me + not to touch
 ? “We have finished.” → They said that they ___. | had finished | have been finished | would finish ~ have finished → had finished
 ? “I can't come tomorrow.” → She said she couldn't come the ___ day. | next | last | before ~ tomorrow → the next day
 = “I live in Rome.” → He said he ___ in Rome. (live) | lived
@@ -798,9 +798,9 @@ Since then Tara has visited nine schools to talk about false news. She always gi
 And the neighbour's dog? He is fine. He had been asleep under the bed the whole time.
 --
 ? What did the school do? | It ended lessons early. | It closed for a week. | It called the police. ~ lessons would finish early
-? What made Tara suspicious? | There was no snow in the photo. | The bear was too small. | The supermarket was closed. ~ why was there no snow in the photo
-? Why did the building look right? | The same company had shops in other countries. | The photo had been changed. | It was taken in the same town. ~ the same international chain
-? Why did the boy post the photo? | As a joke for his friends | To become famous | To close the school ~ make his friends laugh
+? What made Tara suspicious? | The weather looked wrong. | The bear was much too small. | The supermarket was closed. ~ why was there no snow in the photo
+? Why did the building look right? | It was part of the same chain. | Someone had changed the photo. | It was in the next town. ~ the same international chain
+? Why did the boy post the photo? | To make his friends laugh | To become famous online | To have a day off school ~ make his friends laugh
 T Some people claimed they had seen the bear. | True ~ they had seen the bear themselves
 T Tara's article was read by more people than the photo. | False ~ It was read by about three hundred people
 T The boy was punished by the police. | Not Given
@@ -822,9 +822,9 @@ alice: Ha! I'll tell them. What's the best number to call you on?
 lewis: The kitchen phone. It's extension four one six.
 --
 ? Why hasn't the fish arrived? | The van broke down. | The driver was ill. | Nobody ordered it. ~ his van had broken down
-? What does Marco want to do? | Serve chicken instead | Cancel the dinner | Buy fish at a market ~ enough chicken in the fridge
+? What does Marco want to do? | Serve chicken instead | Cancel the wedding dinner | Buy fish at the market ~ enough chicken in the fridge
 ? Who has to agree to the change? | The bride | The driver | The baker ~ someone has to ask the bride first
-? What happened last time? | Something was put on the cake. | The cake was late. | The cake was too small. ~ we had a very flat cake
+? What happened last time? | The cake was damaged. | The cake arrived late. | The cake was too small. ~ we had a very flat cake
 = There will be ___ guests at the dinner. | 85 / eighty-five ~ Eighty-five guests
 = The bakery is on ___ Street. | Mill ~ on Mill Street
 = The kitchen extension number is ___. | 416 / four one six ~ extension four one six
@@ -952,10 +952,10 @@ It hasn't worked everywhere. A restaurant owner in the same street tried doing t
 
 What do Oskar's workers do on Fridays? Some look after their children, one is learning to fly, and Mina sleeps. And Oskar? “I'm not very good at resting,” he admits. “I usually come to the office. It's wonderfully quiet.”
 --
-? What was the condition for the shorter week? | Doing the same amount of work | Earning less money | Working longer days ~ they had to finish the same amount of work
-? What did the team discover? | They lost a lot of time every day. | They needed more people. | They worked too fast. ~ lost almost ninety minutes in meetings
-? What happened between nine and eleven? | Nobody could disturb others. | All meetings took place. | Emails were answered. ~ nobody was allowed to interrupt anyone else
-? Why did the idea fail in the restaurant? | The work can only be done when it is open. | The owner didn't like it. | The workers became ill. ~ If the kitchen is closed, there's no dinner
+? What was the condition for the shorter week? | Doing the same amount of work | Earning a little less money | Starting earlier each morning ~ they had to finish the same amount of work
+? What did the team discover? | Most of their time went on small things. | They needed more designers. | They were working too fast. ~ lost almost ninety minutes in meetings
+? What happened between nine and eleven? | Everyone worked undisturbed. | The daily meetings took place. | People answered their emails. ~ nobody was allowed to interrupt anyone else
+? Why did the idea fail in the restaurant? | Its work depends on being open. | The owner never really wanted it. | The cooks became ill more often. ~ If the kitchen is closed, there's no dinner
 T The employees earned less after the change. | False ~ the same salary for four days
 T Workers were ill less often after the change. | True ~ had fallen by almost half
 T Oskar's company plans to try a three-day week. | Not Given
@@ -978,9 +978,9 @@ emma: Yes. Is there any training?
 george: There is. The first two weeks are training, with full pay. We'll phone you on Friday with our decision.
 --
 ? How did the woman travel to the interview? | By bike | By bus | On foot ~ I came by bike
-? What job did she do last summer? | Hotel receptionist | Tour guide | Taxi driver ~ at the reception desk
-? What did she do for the family? | She found another hotel for them. | She gave them her room. | She called their relatives. ~ I called six other hotels until I found one
-? What will happen on Wednesdays? | She can leave early. | She won't work. | She will start late. ~ leave at five thirty on Wednesdays
+? What job did she do last summer? | Reception work | Cleaning rooms | Driving a taxi ~ at the reception desk
+? What did she do for the family? | She found them a room elsewhere. | She let them sleep near her desk. | She phoned some of their relatives. ~ I called six other hotels until I found one
+? What will happen on Wednesdays? | She can leave early. | She won't have to work. | She can start later. ~ leave at five thirty on Wednesdays
 = The woman speaks ___ languages. | three / 3 ~ I speak three languages
 = The first two weeks are ___. | training ~ The first two weeks are training
 = They will phone her on ___. | Friday ~ phone you on Friday
@@ -1107,10 +1107,10 @@ Now things are changing. Lin Mei's son, who studied design in the capital, has m
 
 “People come here to make a wish,” he says. “Nobody wishes for a dirty forest.”
 --
-? What was the original purpose of the lanterns? | To show that it was safe to return | To frighten robbers | To celebrate the harvest ~ a lantern was sent up as a signal
+? What was the original purpose of the lanterns? | To say the village was safe | To frighten robbers away | To ask for a good harvest ~ a lantern was sent up as a signal
 ? What colour would someone choose for health? | Red | Yellow | Orange ~ Red is for health
-? What does Lin Mei say about grandparents? | They make wishes for others. | They ask for money. | They don't write wishes. ~ only ask for things for other people
-? What is special about the new lantern? | It leaves nothing behind. | It is cheaper. | It flies higher. ~ burns up completely before it reaches the ground
+? What does Lin Mei say about grandparents? | Their wishes are for others. | They mostly ask for health. | They rarely write anything. ~ only ask for things for other people
+? What is special about the new lantern? | It leaves nothing behind when it lands. | It is cheaper than others. | It flies higher than others. ~ burns up completely before it reaches the ground
 T Farmers used to hide from robbers in the mountains. | True ~ hide in the mountains from robbers
 T All the shops in the village sell the new lantern. | False ~ Some shops refuse to sell it
 T Visitors must buy a ticket to enter the village. | Not Given
@@ -1130,9 +1130,9 @@ daniel: Ha ha! And what about your own wedding, Alice?
 isabella: Mine was very quiet. We had twelve guests and a picnic on a beach, which was exactly what we wanted. The only problem was the wind. It took my hat, and we never saw it again.
 --
 ? How many countries has Alice studied? | More than forty | Fourteen | Ten ~ more than forty countries
-? What do the German couple have to do? | Clean up the broken plates | Break the plates | Buy new plates ~ clean everything up together
-? What can the tree be used for later? | Building a house | Making furniture for sale | Lighting a fire ~ build a house for their children
-? What is the idea of the Scottish custom? | Marriage can be difficult. | Food brings luck. | Friends are important. ~ If you can survive that, you can survive marriage
+? What do the German couple have to do? | Clean up together | Break the plates | Cook for their friends ~ clean everything up together
+? What can the tree be used for later? | Building a house | Making a wedding bed | Lighting a fire ~ build a house for their children
+? What is the idea of the Scottish custom? | Marriage can be hard. | Dirt brings good luck. | Friends come first. ~ If you can survive that, you can survive marriage
 = There were ___ guests at Alice's wedding. | twelve / 12 ~ We had twelve guests
 = The wind took Alice's ___. | hat ~ It took my hat
 @W An invitation to a festival | 110 | 20
@@ -1238,14 +1238,14 @@ I wish I had told him the truth.
 should have + third form: it was a good idea, but it didn't happen.
 You should have called me. I shouldn't have eaten so much.
 --
-? If you had told me, I ___ you. | would have helped | would help | had helped ~ would have + helped
+? If you had told me last week, I ___ you. | would have helped | will help | had helped ~ would have + helped
 ? If we ___ earlier, we wouldn't have missed the train. | had left | left | would have left ~ if + had left
 ? I wish I ___ a bigger flat. This one is too small. | had | have | had had ~ now → wish + had
 ? I wish I ___ so rude to her yesterday. | hadn't been | wasn't being | haven't been ~ past → hadn't been
 ? You ___ have seen a doctor last week. Now it's worse. | should | must | would ~ should have seen
-? If it hadn't rained, we ___ in the garden. | would have eaten | would eat | ate ~ would have + eaten
+? If it hadn't rained, we ___ in the garden. | would have eaten | will eat | ate ~ would have + eaten
 ? I wish I ___ play the piano. | could | can | will ~ wish + could
-? She ___ have driven so fast. It was dangerous. | shouldn't | mustn't | wouldn't to ~ shouldn't have driven
+? She ___ have driven so fast. It was dangerous. | shouldn't | mustn't | don't ~ shouldn't have driven
 = If he had looked, he would have ___ the car. (see) | seen
 = I wish I ___ brought an umbrella. Now I'm wet! | had / 'd
 @R The road not taken | 12
@@ -1263,10 +1263,10 @@ After sixty interviews, I noticed something. Nobody wished that they had worked 
 
 When I finished the series, I phoned an old school friend. We hadn't talked since we were eighteen. She answered on the second ring.
 --
-? What did most people regret? | Things they hadn't done | Things they had said | Money they had lost ~ the things that they didn't do
-? Why didn't Vera take the job? | Her father was against it. | She was ill. | She was afraid of the sea. ~ ships were no place for a woman
+? What did most people regret? | Chances they hadn't taken | Mistakes they had made at work | Money they had lost ~ the things that they didn't do
+? Why didn't Vera take the job? | Her father was against it. | She had just got married. | She was afraid of the sea. ~ ships were no place for a woman
 ? How long did Pavel and his brother not speak? | Nineteen years | Two years | Five years ~ They didn't speak for nineteen years
-? How does Rosa feel about her mistakes? | They also brought her good things. | They destroyed her life. | She can't remember them. ~ I would never have learned to cook
+? How does Rosa feel about her mistakes? | They also brought good things. | They made her life much harder. | They were her husbands' fault. ~ I would never have learned to cook
 T The writer interviewed sixty people. | True ~ interviewing sixty older people
 T Many people wished they had worked more. | False ~ Nobody wished that they had worked more
 T Vera later became a teacher. | Not Given
@@ -1287,8 +1287,8 @@ lewis: I don't know. The results come out on the twenty-fourth. If I'd practised
 emma: Well, you can't change it. Come on, let's get some ice cream.
 lewis: OK. But if I fail, I'm going to change to the drums!
 --
-? Why was Dan late? | He went to the wrong place. | He overslept. | He missed the bus. ~ I went to the wrong building
-? What happened during the second piece? | He forgot the music. | His phone rang. | He played too fast. ~ I couldn't remember what came next
+? Why was Dan late? | He went to the wrong place. | He had slept too long again. | He had to wait for a bus. ~ I went to the wrong building
+? What happened during the second piece? | He couldn't remember the music. | His phone started ringing. | The examiner stopped him. ~ I couldn't remember what came next
 ? Where was his music? | At home | In the old hall | In his bag ~ left it on the kitchen table
 ? What was the examiner like? | Kind | Angry | Bored ~ She was really nice
 = Dan arrived ___ minutes late. | twelve / 12 ~ I arrived twelve minutes late
@@ -1422,9 +1422,9 @@ The changes have brought problems too. Due to its new popularity, the area is no
 Joan, who is eighty-three, doesn't mind the crowds. “I waited fifty years to open that window,” she says. “I'm not going to complain about a few people eating sandwiches.”
 --
 ? Why did people keep their windows closed? | Because of the smell | Because of the noise | Because of the insects ~ The smell was so bad
-? Why were there still no fish after the factories closed? | The river was too straight and fast. | The water was too warm. | People caught them all. ~ no quiet places where fish can lay their eggs
-? How did the council react at first? | It refused. | It gave money. | It planted trees. ~ they refused twice
-? Why were trees planted? | To keep the water cool | To hide the factories | To attract tourists ~ in order to keep the water cool
+? Why were there still no fish after the factories closed? | The river was too straight. | The water was too warm. | Too many boats used it. ~ no quiet places where fish can lay their eggs
+? How did the council react at first? | It didn't want to pay. | It gave some money. | It lent some machines. ~ they refused twice
+? Why were trees planted? | To keep the water cool | To hide the old factories | To attract more visitors ~ in order to keep the water cool
 T Nine hundred people lost their jobs when the factories closed. | True ~ almost nine hundred people lost their jobs
 T The otter was seen before any fish returned. | False ~ The first fish were seen three years later
 T The group received money from the government. | Not Given
@@ -1437,10 +1437,10 @@ alice: The second problem is something you can't see. In spite of regular repair
 alice: Finally, gardens. Water your plants early in the morning or late in the evening. At midday, half of the water disappears into the air before it reaches the roots.
 alice: On the table by the door there are free shower clocks. They're small, blue and shaped like a duck. Please take one, but only one, so that there are enough for everybody!
 --
-? Why is the speaker giving this talk? | The summer has been very dry. | Water prices have risen. | A new lake has opened. ~ because of the very dry summer
+? Why is the speaker giving this talk? | There has been little rain. | The price of water has risen. | A new lake has just opened. ~ because of the very dry summer
 ? Where is most water used at home? | In the bathroom | In the kitchen | In the garden ~ The biggest user in your home is the bathroom
-? Why is water lost under the streets? | The pipes are old. | The streets are too hot. | Trees drink it. ~ because the pipes are so old
-? When should people water their gardens? | Early or late in the day | At midday | Once a week ~ early in the morning or late in the evening
+? Why is water lost under the streets? | The pipes are old and broken. | The streets get too hot. | Tree roots drink it. ~ because the pipes are so old
+? When should people water their gardens? | Before or after the heat | When the sun is highest | Whenever the soil looks dry ~ early in the morning or late in the evening
 = The lake is only ___ per cent full. | forty-one / 41 ~ forty-one per cent full
 = A modern toilet uses ___ litres. | six / 6 ~ A modern one uses six
 = The free clocks are shaped like a ___. | duck ~ shaped like a duck
@@ -1562,10 +1562,10 @@ Finally, write it down. After a phone call, note the date, the time and the name
 
 And when something is good? Say that too. The same manager told me that in eleven years she had received thousands of complaints and only six letters of thanks. “I still have all six,” she said. “They're on my fridge.”
 --
-? When should you complain about food? | Before you finish it | After you have paid | The next day ~ before you have eaten most of it
-? Why should you say “I know this isn't your fault”? | The person will want to help you. | It is always true. | It makes the call shorter. ~ the other person will be on your side
-? Who got the free rooms? | Polite guests | Angry guests | Rich guests ~ the ones who asked nicely
-? What do many customers forget to do? | Say what they want | Describe the problem | Say hello ~ never explain what would make them happy
+? When should you complain about food? | Before you finish it | Once you have paid | When you get home ~ before you have eaten most of it
+? Why should you say “I know this isn't your fault”? | They will want to help you. | They will give you a discount. | They will call the manager. ~ the other person will be on your side
+? Who got the free rooms? | Polite guests | Angry guests | Regular guests ~ the ones who asked nicely
+? What do many customers forget to do? | Say what they would like to happen | Describe the problem | Give their phone number ~ never explain what would make them happy
 T Writing down details helps you if you need to call again. | True ~ you will sound serious
 T The manager received more thanks than complaints. | False ~ only six letters of thanks
 T The manager works for a travel company now. | Not Given
@@ -1589,7 +1589,7 @@ isabella: How about Wednesday at a quarter past five?
 daniel: That's fine. Do I need to bring anything?
 isabella: Just your passport and a letter from your employer. We'll meet at the main entrance. There are two doors, so please don't go to the blue one. That's the garage.
 --
-? What is wrong with the website? | The price is old. | The address is wrong. | The flat isn't free. ~ that's an old price
+? What is wrong with the website? | It still shows last year's price. | The address is wrong. | The photo is missing. ~ that's an old price
 ? What isn't included in the rent? | Electricity | Heating | Water ~ but not electricity
 ? Why won't the neighbour mind the piano? | She teaches music. | She can't hear well. | She works at night. ~ the lady downstairs is a music teacher
 ? What is happening in the flat now? | The kitchen is being painted. | The heating is being repaired. | Somebody is moving in. ~ The kitchen is being painted
@@ -1703,7 +1703,7 @@ Proportion: twice as many as, three times as much as, half of, the majority of, 
 ? There was a sharp increase ___ the number of visitors. | in | of | by ~ increase in + what
 ? We saw a rise ___ five degrees. | of | by | to ~ a rise of + number
 ? The number of students rose ___ between 2010 and 2015. | steadily | steady | steadiness ~ rose + adverb
-? There was a ___ fall in prices in May. | slight | slightly | slightest of ~ adjective + fall
+? There was a ___ fall in prices in May. | slight | slightly | slightness ~ adjective + fall
 ? Twice as ___ people came this year as last year. | many | much | more ~ people → twice as many as
 ? The figure ___ stable at 40 per cent for ten years. | remained | rose | was remained ~ no change → remained stable
 = Prices ___ sharply last year, from $50 to $20. (fall) | fell
@@ -1722,9 +1722,9 @@ What had happened? “People had learned to cook,” says Dr Ines Ferreira, who 
 One number has hardly changed in fifteen years. Around one worker in ten says that they had no lunch at all. “We always hope that this figure will go down,” says Dr Ferreira. “It never does. In every city, somebody is always saying, ‘I'll eat later.’”
 --
 ? How often did the researchers ask the question? | Every five years | Every year | Every ten years ~ the same question every five years
-? What was the main reason for shorter lunches in 2015? | Too much work | High prices | Bad food ~ the most common answer was
-? What did the researchers expect to happen in 2020? | A further rise in takeaway food | More restaurant meals | Longer lunch breaks ~ expected takeaway food to continue growing
-? What happened after people returned to the office? | Many still brought food from home. | They went back to restaurants. | They stopped eating lunch. ~ the figure didn't fall back
+? What was the main reason for shorter lunches in 2015? | Too much work | Higher prices | Bad canteen food ~ the most common answer was
+? What did the researchers expect to happen in 2020? | More food to take home or to work | More restaurant meals | Longer lunch breaks ~ expected takeaway food to continue growing
+? What happened after people returned to the office? | Many still brought their own food. | Most went back to restaurants. | The canteens became popular again. ~ the figure didn't fall back
 T In 2010 most workers brought lunch from home. | False ~ About a quarter had brought food from home
 T Some companies replaced their canteens with kitchens. | True ~ opened simple kitchens
 T Women skip lunch more often than men. | Not Given
@@ -1740,10 +1740,10 @@ lewis: The biggest surprise was dried apricots. Nobody bought them in the first 
 lily: Altogether we've made a profit of three hundred and forty pounds. Half of it will go to the school library, and the other half to an animal hospital.
 lewis: Thank you. We've got some apricots for you at the back of the room!
 --
-? Why did sales rise in October? | They put up posters. | They lowered the prices. | They sold more fruit. ~ we'd put up posters
+? Why did sales rise in October? | They had put up posters. | They had lowered the prices. | They had started selling fruit. ~ we'd put up posters
 ? What caused the fall in November? | A long queue | High prices | A school holiday ~ the queue was too long
-? What happened when they stopped selling chocolate on two days? | Sales fell a little. | Sales fell sharply. | Sales doubled. ~ they fell only slightly
-? How did they make apricots popular? | They gave some away. | They made them cheaper. | They made a poster. ~ we gave away some free ones
+? What happened when they stopped selling chocolate on two days? | Sales fell a little. | Sales fell sharply. | Sales nearly doubled. ~ they fell only slightly
+? How did they make apricots popular? | They let people try them for free. | They made them cheaper. | They put up a poster. ~ we gave away some free ones
 = In December they sold ___ items a day. | 110 / one hundred and ten ~ one hundred and ten
 = They made a profit of ___ pounds. | 340 / three hundred and forty ~ a profit of three hundred and forty pounds
 = Half of the money will go to the school ___. | library ~ to the school library

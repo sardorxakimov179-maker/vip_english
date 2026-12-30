@@ -150,7 +150,7 @@ With names use 's: Lola's book.
 ? We ___ got a lesson today. | haven't | hasn't | aren't ~ we → haven't got
 ? ___ your sister got a car? | Has | Have | Is ~ your sister = she → has
 ? This is my aunt. ___ name is Zarina. | Her | His | Their ~ aunt = she → her
-? The children are in the garden with ___ dog. | their | his | our friends ~ children = they → their
+? The children are in the garden with ___ dog. | their | his | they ~ children = they → their
 ? This is ___ bag. | Malika's | Malikas | of Malika ~ Malika + 's
 ? I've got a brother. ___ name is Otabek. | His | Her | Its ~ brother = he → his
 = My parents ___ got a small shop. (have) | have
@@ -186,9 +186,9 @@ george: It's my grandmother's dog. His name is Max. He's very old, but he's very
 --
 ? What is Kate's job? | Teacher | Cook | Student ~ She's a teacher
 ? Who has got glasses? | Ben's father | Ben's mother | Ben's sister ~ man with the glasses
-? What has the father got in the city? | A restaurant | A school | A shop ~ got a restaurant
-? How old is Lucy? | Nineteen | Ninety | Nine ~ She's nineteen
-? Whose dog is Max? | The grandmother's | Lucy's | Ben's ~ my grandmother's dog
+? What has the father got in the city? | A restaurant | A music school | A shop ~ got a restaurant
+? How old is Lucy? | Nineteen | Thirty-nine | Nine ~ She's nineteen
+? Whose dog is Max? | The grandmother's | Her brother Ben's | Lucy's ~ my grandmother's dog
 = Lucy has got long ___. | hair ~ beautiful long hair
 @W My family | 30 | 10
 Write about your family. Write 5 or 6 sentences.
@@ -315,7 +315,7 @@ lily: Yes. The school is in the next street. It's five minutes from here.
 daniel: Great! I like it.
 --
 ? How many bedrooms are there? | Three | Two | Five ~ three bedrooms
-? What is in the garden? | Two apple trees | A garage | A big table ~ two apple trees
+? What is in the garden? | Two apple trees | A table and four chairs | A garage ~ two apple trees
 ? What isn't there? | A garage | A garden | A fridge ~ there isn't
 ? Where is the school? | In the next street | Next to the garden | In the same street ~ in the next street
 ? Does the man like the house? | Yes, he does. | No, he doesn't. | He doesn't say. ~ I like it
@@ -424,8 +424,8 @@ Bek finishes work at ten in the morning. He goes home, has a big breakfast and s
 ? How does he go to work? | By bicycle | By bus | On foot ~ on his bicycle
 ? When does the shop open? | At six | At ten | At eight ~ the shop opens
 ? What does Bek do in the afternoon? | He plays with his children. | He makes bread. | He goes to bed. ~ plays with his children
-T Bek works alone. | False ~ with his friend Sanjar
 T Bek likes the quiet streets. | True ~ he likes that
+T Bek works alone. | False ~ with his friend Sanjar
 = Bek sleeps for ___ hours after breakfast. | five / 5 ~ sleeps for five hours
 @L What do you do every day? | 5
 isabella: What do you do, Mark?
@@ -441,11 +441,11 @@ lewis: No, only on Mondays and Thursdays. My wife finishes work at five, and we 
 isabella: Do you watch TV in the evening?
 lewis: Not really. I read a book and go to bed at ten.
 --
-? What is Mark's job? | He is a bus driver. | He is a cook. | He is a teacher. ~ bus driver
+? What is Mark's job? | He is a bus driver. | He is an English teacher. | He is a cook. ~ bus driver
 ? What time does he get up? | At five | At six | At two ~ get up at five
-? What does he have for breakfast? | A sandwich and tea | Eggs and coffee | Nothing ~ sandwich and tea
-? When does he go to the gym? | On Mondays and Thursdays | Every day | At the weekend ~ Mondays and Thursdays
-? What does he do in the evening? | He reads a book. | He watches TV. | He works. ~ I read a book
+? What does he have for breakfast? | A sandwich and tea | Eggs, bread and coffee | Nothing ~ sandwich and tea
+? When does he go to the gym? | On Mondays and Thursdays | On Saturdays and Sundays | Every day ~ Mondays and Thursdays
+? What does he do in the evening? | He reads a book. | He watches football. | He works. ~ I read a book
 = Mark's wife finishes work at ___. | five / 5 ~ finishes work at five
 @W My day | 35 | 10
 Write about a normal day in your life. Write 6 or 7 sentences.
@@ -572,7 +572,7 @@ lewis: I'm a student. Great! Thank you.
 --
 ? What time does the club open? | At seven | At ten | At six ~ from seven in the morning
 ? What time does it close on Sundays? | At six | At ten | At half past five ~ closes at six
-? When are the swimming lessons? | Tuesdays and Fridays | Wednesdays | Sundays ~ Tuesdays and Fridays
+? When are the swimming lessons? | Tuesdays and Fridays | Wednesdays and Sundays | Every morning ~ Tuesdays and Fridays
 ? When is the tennis class always full? | In summer | In winter | At the weekend ~ always full in summer
 = The tennis class is on ___ evenings. | Wednesday ~ on Wednesday evenings
 = For students the price is ___ pounds. | twenty / 20 ~ For students it's twenty
@@ -658,7 +658,7 @@ Negative: Don't + verb. Don't run!
 ? I'm sorry, I ___ hear you. It's very noisy here. | can't | can | don't can ~ can + not → can't
 ? ___ you speak French? | Can | Do | Are ~ can + you + speak
 ? Can he ride a horse? Yes, he ___. | can | does | is ~ Can he? Yes, he can.
-? ___ open the door! There is a big dog outside. | Don't | Not | Can't you ~ don't + open
+? ___ open the door! There is a big dog outside. | Don't | Not | Doesn't ~ don't + open
 ? ___ left at the bank. | Turn | Turns | Turning ~ turn left
 ? ___ I sit here, please? | Can | Do | Am ~ can I + sit
 ? Fish can ___, but they can't walk. | swim | swims | swimming ~ can + swim
@@ -693,9 +693,9 @@ emma: Bus five, not fifteen. Thank you very much!
 daniel: You're welcome. Have a good day.
 --
 ? Where does the woman want to go? | To the station | To the airport | To the park ~ looking for the train station
-? Where does she turn left? | At the supermarket | At the bank | At the park ~ turn left at the supermarket
+? Where does she turn left? | At the supermarket | At the bank next to the park | At the school ~ turn left at the supermarket
 ? What is next to the station? | The post office | The bank | The supermarket ~ next to the post office
-? Why does she want to take the bus? | Her bag is heavy. | It is raining. | She is late. ~ a heavy bag
+? Why does she want to take the bus? | Her bag is heavy. | It is raining hard. | She is late. ~ a heavy bag
 = The walk to the station is about ___ minutes. | ten / 10 ~ about ten minutes
 = The bus stop is in front of the ___. | bank ~ in front of the bank
 @W What I can do | 40 | 12
@@ -788,7 +788,7 @@ We do not usually use like, know, want and need with -ing: I want tea.
 ? My father ___ in a bank. He is at work every day. | works | is working now | working ~ every day → works
 ? They ___ watching TV. They are doing their homework. | aren't | don't | isn't ~ they + aren't + watching
 ? She is ___ a letter to her friend. | writing | writeing | writting ~ write → writing
-? I ___ some water, please. | want | am wanting | wanting ~ want: no -ing
+? I ___ a new bike for my birthday. | want | am wanting | wanting ~ want: no -ing
 ? ___ Tom running in the park now? | Is | Does | Are ~ is + Tom + running
 = We are ___ in the garden. (sit) | sitting
 = I can't talk now. I ___ dinner. (cook) | am cooking / 'm cooking
@@ -831,9 +831,9 @@ isabella: Bye, Peter. Have you got the present?
 george: Yes, I have. It's a watch.
 --
 ? Where is Peter? | At the station | At home | In the garage ~ I'm at the station
+? What is the weather like at the station? | Cold and rainy | Hot and sunny | Cold and dry ~ and it's cold
 ? What is Peter's mother doing? | Making a cake | Washing the car | Waiting for a train ~ I'm making a cake
 ? Who is washing the car? | Peter's father | Peter's mother | Molly ~ He's washing the car
-? What is the weather like at the station? | Cold and rainy | Hot and sunny | Cold and dry ~ and it's cold
 = The train is ___ minutes late. | twenty / 20 ~ twenty minutes late
 = Molly's present is a ___. | watch ~ It's a watch
 @W What is happening? | 40 | 12
@@ -917,7 +917,7 @@ We can count containers: a bottle of water, a cup of tea, a kilo of apples.
 ? There isn't ___ sugar in my tea. | any | some | many ~ isn't + any
 ? How ___ apples do you want? | many | much | any ~ apples: 1, 2, 3 → many
 ? How ___ is this jacket? | much | many | some ~ how much = price
-? Would you like ___ cake? | some | any | many ~ would you like + some
+? Would you like ___ cake? | some | many | an ~ would you like + some
 ? We need ___ rice for dinner. | some | a | many ~ rice: some rice
 ? Are there ___ bananas in the kitchen? | any | much | a ~ are there + any
 ? I drink a ___ of water every morning. | bottle | loaf | kilo ~ a bottle of water
@@ -1213,8 +1213,8 @@ daniel: Oh, I didn't do much. I cleaned my flat and watched a football match.
 --
 ? Who did Laura go with? | Her sister | Her uncle | A friend ~ with my sister
 ? How did they travel? | By train | By car | By bus ~ went by train
-? Where did they stay? | At her uncle's house | In a hotel | At the lake ~ stayed with my uncle
-? What did they do on Sunday? | They stayed at home. | They walked. | They swam. ~ so we stayed at home
+? Where did they stay? | At her uncle's house | In a hotel near the lake | On a farm ~ stayed with my uncle
+? What did they do on Sunday? | They stayed at home. | They swam in the lake. | They walked. ~ so we stayed at home
 = On Saturday they walked for ___ hours. | five / 5 ~ walked for five hours
 = The man cleaned his ___. | flat ~ cleaned my flat
 @W My weekend | 45 | 12
@@ -1325,8 +1325,8 @@ Portown is the biggest city in the country. It is noisier than Lakeside, and it 
 “Lakeside is better for my money,” says Emir, “but Portown is better for my free time. I am twenty-three and I don't have children. Maybe I can live in Lakeside when I am older!”
 --
 ? Which city has got cheaper flats? | Lakeside | Portown | They are the same. ~ flats are cheaper there
-? Which city is warmer? | Portown | Lakeside | They are the same. ~ It is warmer too
 ? What is the oldest in the country? | Portown's theatre | Lakeside's cinema | Portown's football team ~ the oldest theatre
+? Which city is warmer? | Portown | Lakeside | They are the same. ~ It is warmer too
 ? Which city does Emir probably choose now? | Portown | Lakeside | He doesn't want the job. ~ live in Lakeside when I am older
 T The people in Lakeside are friendlier. | True ~ people are friendlier
 T Winters in Lakeside are short. | False ~ the winters are longer
@@ -1345,7 +1345,7 @@ isabella: Black, white and blue. Blue is the most popular.
 george: OK. I'd like the Moon, please. In black.
 --
 ? Which phone is smaller? | The Star | The Moon | They are the same. ~ The Star is smaller
-? Why does the man need a good camera? | He takes photos of his children. | He is an artist. | He travels a lot. ~ photos of my children
+? Why does the man need a good camera? | He takes photos of his children. | He travels to a lot of countries. | He is an artist. ~ photos of my children
 ? How much is the Moon? | £350 | £200 | £250 ~ three hundred and fifty
 ? Which colour do most people buy? | Blue | Black | White ~ Blue is the most popular
 = The Moon's battery works for ___ days. | two / 2 ~ works for two days
@@ -1477,9 +1477,9 @@ emma: Fantastic. Is your sister going to come too?
 lewis: No, she isn't. She's going to study for an exam.
 --
 ? What day is the concert? | Saturday | Sunday | Friday ~ Saturday evening
-? Where are they going to eat? | At an Italian restaurant | In the park | At Emma's house ~ At the Italian restaurant
+? Where are they going to eat? | At an Italian restaurant | In a café near the park | At Emma's house ~ At the Italian restaurant
+? What is Emma going to do in the afternoon? | Help her mother | Study for an exam | Sleep ~ help my mum
 ? What time are they going to meet? | At half past six | At six | At half past seven ~ Is half past six OK
-? What is Emma going to do in the afternoon? | Help her mother | Study | Sleep ~ help my mum
 = The concert tickets are ___. | free ~ They're free
 = The man's sister is going to study for an ___. | exam ~ study for an exam
 @W My plans | 50 | 15

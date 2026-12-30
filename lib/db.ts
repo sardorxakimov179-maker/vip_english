@@ -124,9 +124,11 @@ async function init() {
       where not tests.edited and (tests.title,tests.skill,tests.level,tests.minutes,tests.content,tests.sort,tests.cefr)
         is distinct from (excluded.title,excluded.skill,excluded.level,excluded.minutes,excluded.content,excluded.sort,excluded.cefr)`,
       [JSON.stringify(tests.map(({ id, title, skill, level, minutes, content, cefr }, sort) => ({ id, title, skill, level, minutes, content, cefr, sort })))]);
-    // Dastur birinchi marta kelganda eski tayyor testlar arxivga o'tadi. O'qituvchi keyin qaytarsa, qayta arxivlanmaydi.
+    // Dasturdan oldingi tayyor testlar endi yo'q. Ishlatilmagani o'chadi, vazifa yoki natijasi borlari arxivda qoladi. O'qituvchi arxivdan qaytargani va tahrirlaganiga tegilmaydi.
     if ((await c.query("insert into meta values('course','1') on conflict do nothing returning key")).rowCount)
       await c.query("update tests set archived=true where source='seed' and id !~ $1", [COURSE_ID.source]);
+    await c.query(`delete from tests t where source='seed' and id !~ $1 and not edited and (archived or status='deleted')
+      and not exists(select 1 from attempts where test_id=t.id) and not exists(select 1 from assignments where test_id=t.id)`, [COURSE_ID.source]);
     await c.query("insert into meta values('version',$1) on conflict(key) do update set value=$1", [version]);
     await c.query("commit");
   } catch (e) { await c.query("rollback").catch(() => {}); throw e; } finally { c.release(); }

@@ -157,9 +157,9 @@ Actions one after another are all past simple: He opened the door, looked around
 ? I ___ a shower when the phone rang. | was having | had | am having ~ was having + rang
 ? While they ___ football, it started to snow. | were playing | played | was playing ~ while + were playing
 ? She ___ her leg while she was skiing. | broke | was breaking | breaks ~ broke + was skiing
-? What ___ at eight o'clock last night? | were you doing | did you | you were doing ~ at eight o'clock → were you doing
+? What ___ at eight o'clock last night? | were you doing | are you doing | you were doing ~ at eight o'clock → were you doing
 ? He took his keys, ___ the door and left. | locked | was locking | locks ~ took, locked, left
-? The sun ___ when we woke up. | was shining | shone always | shines ~ was shining + woke up
+? The sun ___ when we woke up. | was shining | is shining | shines ~ was shining + woke up
 ? ___ I was cooking, my sister was laying the table. | While | Then | During ~ while + was cooking
 ? I didn't hear you because I ___ to music. | was listening | listen | were listening ~ I + was listening
 = We ___ in the park when we met our teacher. (run) | were running
@@ -177,10 +177,10 @@ She gave us hot soup and let us call our parents. In the morning her son drove u
 --
 ? What was the weather like in the morning? | Sunny | Foggy | Rainy ~ The sun was shining
 ? What were the friends doing when the fog came? | Having lunch | Swimming in a lake | Sleeping ~ eating our lunch
-? Why couldn't they call anyone? | There was no signal and one battery was dead. | They left their phones at home. | They didn't know the number. ~ My phone had no signal
+? Why couldn't they call anyone? | Their phones didn't work there. | They had left their phones at home. | They didn't know any numbers. ~ My phone had no signal
 ? What did they follow? | A goat | A light | A woman ~ goat with a bell
 T The goat walked for about an hour. | True ~ for almost an hour
-T The old woman was angry with the friends. | False ~ gave us hot soup
+T The old woman gave the friends something to eat. | True ~ gave us hot soup
 T They went home on the same day. | False ~ In the morning her son drove us home
 = The goat's name is ___. | Bella ~ Ah, Bella
 @L The night the lights went out | 6
@@ -202,8 +202,8 @@ isabella: What a story!
 ? What was he carrying? | Shopping | Flowers | A computer ~ two bags of shopping
 ? How did Mrs Green feel? | She wasn't afraid. | She was ill. | She was angry. ~ she wasn't afraid at all
 ? What was Mrs Green's job when she was young? | Dancer | Teacher | Cook ~ She was a dancer
-= They were in the lift for ___ minutes. | fifty / 50 ~ Fifty minutes
 = They ate bread, cheese and ___. | strawberries ~ bread, cheese and strawberries
+= They were in the lift for ___ minutes. | fifty / 50 ~ Fifty minutes
 @W A strange day | 70 | 15
 Write a story for your school magazine. Begin with this sentence:
 
@@ -292,7 +292,7 @@ Too and very are different. It's very hot, but I like it. It's too hot, I can't 
 ? She isn't ___ to stay at home alone. | old enough | enough old | too old ~ old + enough
 ? We don't have ___ chairs for all the guests. | enough | too | as ~ enough + chairs
 ? The train is ___ faster than the bus. | much | very | too ~ much + faster
-? The market is ___ expensive than the supermarket. | less | as | fewer than ~ less + expensive + than
+? The market is ___ expensive than the supermarket. | less | as | fewer ~ less + expensive + than
 ? The soup is ___ hot to eat. Wait a minute. | too | very much | enough ~ too hot to eat
 = Your car is as ___ as mine. (fast) | fast
 = The coffee isn't hot ___. Can you heat it again? | enough
@@ -311,9 +311,9 @@ She didn't. Today she makes twelve kinds of cheese and sells them to restaurants
 ? What did she do during her first visit to the village? | She made cheese. | She worked in a bank. | She looked for a house. ~ helped her friend to make cheese
 ? What was a problem after she moved? | The internet was slow. | Her friend left. | She couldn't find milk. ~ the internet wasn't fast enough
 ? What did some villagers think? | That she wouldn't stay | That she was rich | That she was a doctor ~ She will go back before winter
-T Nilufar earns more now than before. | False ~ She earns less
-T She sells her cheese to restaurants. | True ~ sells them to restaurants
 T The nearest hospital is in the village. | False ~ forty kilometres away
+T She sells her cheese to restaurants. | True ~ sells them to restaurants
+T Nilufar earns more now than before. | False ~ She earns less
 = Nilufar makes ___ kinds of cheese. | twelve / 12 ~ makes twelve kinds
 @L Finding a new home | 6
 daniel: So, Anna, which flat did you like better?
@@ -331,7 +331,7 @@ alice: Hmm. And there's a park behind it. I could go running in the morning.
 daniel: That sounds perfect.
 alice: OK, you're right. I'll call them this afternoon.
 --
-? What is good about the first flat? | It is near Anna's office. | It is quiet. | It has a big kitchen. ~ near my office
+? What is good about the first flat? | It is near Anna's office. | It is very quiet at night. | It has a large kitchen. ~ near my office
 ? What was wrong with the kitchen? | It was too small. | It was old. | It was dirty. ~ the kitchen was too small
 ? What does the second flat have? | A balcony | A modern kitchen | A garage ~ it's got a balcony
 ? Which flat does Anna choose? | The second | The first | Neither of them ~ take the second one
@@ -450,10 +450,10 @@ Bettina doesn't earn much money, but companies often pay for her travel and her 
 
 Has she found her perfect job? “Yes, I have,” she smiles. “I'm a writer. But I needed eighty jobs to learn that.”
 --
-? Why did Bettina start her project? | She didn't know what job she wanted. | She needed money quickly. | Her friends asked her to do it. ~ she didn't know what she wanted to do
+? Why did Bettina start her project? | She had no plan for her future. | She needed a lot of money quickly. | Her friends asked her to do it. ~ she didn't know what she wanted to do
 ? What has Bettina never been? | A doctor | A model | A bus driver ~ never worked as a doctor
 ? What was wrong with the fish factory? | The smell | The noise | The long hours ~ I still remember the smell
-? What did she like about the clock shop? | It was quiet and she heard stories. | She earned a lot. | She worked with children. ~ told me wonderful stories
+? What did she like about the clock shop? | The quiet and the stories | The good pay and long holidays | Working with children ~ told me wonderful stories
 T Bettina earns a lot of money from her jobs. | False ~ doesn't earn much money
 T Companies often pay for her room. | True ~ pay for her travel and her room
 T She wrote a book last year. | True ~ Last year she wrote a book
@@ -592,7 +592,7 @@ The shop hasn't made any money yet, because everyone who works there is a volunt
 ? Why are some shop owners unhappy? | They have fewer customers. | They pay more rent. | The shop is too noisy. ~ they have lost customers
 T Fatima expected thousands of visitors. | False ~ I thought a few students would come
 T The people who work there get no money. | True ~ everyone who works there is a volunteer
-T Fatima pays the rent herself. | False ~ The town council pays the rent
+T Fatima doesn't pay the rent herself. | True ~ The town council pays the rent
 = The football team needed new ___. | boots ~ They needed new boots
 @L Good news, bad news | 6
 emma: Hi, Paul! I haven't seen you for ages. How are things?
@@ -710,13 +710,13 @@ going to + verb:
 Present continuous: an arrangement with a time or place: I'm meeting Dina at six tomorrow.
 --
 ? A: This bag is so heavy! B: Wait, I ___ you. | will help | am going to help | am helping ~ decision now → will
-? Look out! That tree ___! | is going to fall | will fall maybe | falls ~ we can see it → is going to
-? We ___ to Istanbul on Friday. I've got the tickets. | are flying | will fly maybe | fly always ~ arrangement → are flying
+? Look out! That tree ___! | is going to fall | has fallen | fall ~ we can see it → is going to
+? We ___ to Istanbul on Friday. I've got the tickets. | are flying | flew | flying ~ arrangement → are flying
 ? I think people ___ on Mars one day. | will live | are living | live ~ prediction → will
 ? I promise I ___ anyone your secret. | won't tell | don't tell | am not telling ~ promise → won't
-? My sister ___ be a doctor. She decided last year. | is going to | will to | goes to ~ plan → is going to
-? What ___ you do if you miss the bus? | will | are | do going to ~ will + you + do
-? I ___ my dentist at three o'clock tomorrow. | am seeing | see always | seeing ~ arrangement → am seeing
+? My sister ___ be a doctor. She decided last year. | is going to | will to | going to ~ plan → is going to
+? What ___ you do if you miss the bus? | will | are | have ~ will + you + do
+? I ___ my dentist at three o'clock tomorrow. | am seeing | seeing | saw ~ arrangement → am seeing
 = Don't worry, everything ___ be fine. (prediction) | will / 'll
 = They ___ going to sell their car. (not) | aren't / are not
 @R Homes of tomorrow | 9
@@ -732,8 +732,8 @@ Will we be happier in these homes? Dr Suzuki isn't certain. “A clever house wo
 ? What will thirty families in Osaka share? | A kitchen and a garden | Their bedrooms | A robot ~ share one big kitchen
 ? What does Omar say about robots? | They will help old people first. | They will do all the cooking. | They will replace doctors. ~ robots will help old people first
 ? What does one woman do for Nura? | She makes tea. | She finds its socks. | She calls the doctor. ~ makes tea for it
-T Omar thinks robots are good at finding small things. | False ~ it can't find your left sock
 T The building in Osaka is already open. | False ~ We are opening it next spring
+T Omar thinks robots are good at finding small things. | False ~ it can't find your left sock
 T Dr Suzuki thinks that neighbours are important. | True ~ Good neighbours will
 = Nura is being tested in ___ homes. | forty / 40 ~ this month in forty homes
 @L Planning a birthday | 6
@@ -753,7 +753,7 @@ alice: Perfect. Will it rain, do you think?
 george: It's June! But I'll bring some umbrellas, just in case.
 --
 ? How old will Grandad be? | 80 | 18 | 90 ~ eightieth birthday
-? Why don't they choose a restaurant? | Grandad thinks they are loud. | It is too expensive. | It is closed. ~ they're too loud
+? Why don't they choose a restaurant? | Grandad doesn't like the noise. | They are much too expensive. | They are all full on that day. ~ they're too loud
 ? Where will the party be? | In the village hall | At their house | In Scotland ~ What about the village hall
 ? What is the woman making as a present? | A photo book | A pie | A music video ~ a book of old family photos
 = Aunt Jane is arriving on the ___ of June. | nineteenth / 19th ~ arriving on the nineteenth
@@ -844,7 +844,7 @@ Past of both: had to. I had to walk home yesterday.
 Question: Do you have to get up early? What should I do?
 --
 ? You look tired. You ___ go to bed earlier. | should | mustn't | don't have to ~ advice → should
-? You ___ use your phone during the exam. It isn't allowed. | mustn't | don't have to | shouldn't to ~ not allowed → mustn't
+? You ___ use your phone during the exam. It isn't allowed. | mustn't | don't have to | must ~ not allowed → mustn't
 ? It's free, so you ___ pay. | don't have to | mustn't | should ~ not necessary → don't have to
 ? My father ___ start work at six every day. | has to | have to | must to ~ he + has to
 ? We missed the last bus, so we ___ walk home. | had to | must | have to ~ past → had to
@@ -872,13 +872,13 @@ Dear Doctor,
 Your advice worked! I slept eight hours a night and I passed all five exams. But now I have a new problem. My mother read your letter too, and now I have to walk with her every evening!
 Jamshid
 --
-? What is Jamshid's main problem? | He doesn't sleep enough. | He is lazy. | He has failed his exams. ~ you are tired
+? What is Jamshid's main problem? | He sleeps too little. | He is a lazy student. | He has failed his exams. ~ you are tired
 ? What does the brain do during sleep? | It saves information. | It stops working. | It forgets things. ~ it saves new information
 ? When can Jamshid drink coffee? | Before lunch | In the evening | Never ~ shouldn't have any after lunch
 ? What should he do if the headaches continue? | See a doctor | Take medicine | Study less ~ you must see your own doctor
 T Dr Lena says he must stop drinking coffee completely. | False ~ You don't have to stop drinking coffee
 T Jamshid passed his exams. | True ~ I passed all five exams
-T Jamshid's mother didn't read the letter. | False ~ My mother read your letter too
+T Jamshid's mother read the letter too. | True ~ My mother read your letter too
 = Dr Lena recommends a ___-minute walk. | thirty / 30 ~ A thirty-minute walk
 @L At the doctor's | 6
 isabella: Good morning, Mr Hall. What's the matter?
@@ -897,7 +897,7 @@ isabella: You mustn't sit for a long time, so I think you should stay at home th
 daniel: All right. Do I have to come back?
 isabella: Yes, please come and see me next Thursday.
 --
-? How did Mr Hall hurt his back? | He carried a washing machine. | He fell down the stairs. | He was driving all day. ~ carried a washing machine
+? How did Mr Hall hurt his back? | He lifted something heavy. | He fell down the stairs. | He sat in his taxi all day. ~ carried a washing machine
 ? What does the doctor give him? | Some cream | Aspirin | A letter for his boss ~ give you some cream
 ? What should he do every day? | Walk a little | Stay in bed | Drive his taxi ~ walk a little every day
 ? What mustn't he do for a month? | Lift heavy things | Work | Walk ~ mustn't lift anything heavy
@@ -1003,7 +1003,7 @@ Facts: If + present, present. If you heat ice, it melts.
 ? I'll call you when I ___ at the airport. | arrive | will arrive | arrived ~ when + arrive
 ? ___ you eat breakfast, you'll be hungry before lunch. | Unless | If | When ~ unless = if you don't
 ? We won't go to the beach if it ___ cold. | is | will be | isn't ~ if + is
-? If you mix red and yellow, you ___ orange. | get | will got | got ~ fact → get
+? If you mix red and yellow, you ___ orange. | get | getting | got ~ fact → get
 ? Wait here ___ I come back. | until | if | unless ~ until + come
 ? What will you do if you ___ your phone? | lose | will lose | lost ~ if + lose
 = If they don't invite me, I ___ go. (will + not) | won't / will not
@@ -1021,11 +1021,11 @@ So what can we learn? If you want your children to wait, you should first keep y
 --
 ? What happens if the child waits? | He gets two sweets. | He gets a toy. | He can leave the room. ~ I will give you two
 ? What did some children do while they were waiting? | They sang songs. | They called their parents. | They drew pictures. ~ They sang songs
-? What did the scientists do years later? | They studied the same children again. | They tested the parents. | They gave the children more sweets. ~ found the same children again
-? Why do some children eat the sweet immediately? | They think there may be nothing later. | They don't understand the rule. | They aren't hungry. ~ Maybe later there won't be any
+? What did the scientists do years later? | They met the same children again. | They did the test with the parents. | They gave the children more sweets. ~ found the same children again
+? Why do some children eat the sweet immediately? | There may be nothing later. | They don't understand the rule. | They don't like waiting alone. ~ Maybe later there won't be any
+T All the children waited for fifteen minutes. | False ~ Many children ate the sweet at once
 T Newer studies agree completely with the old ones. | False ~ it isn't so simple
 T It is easier to wait if you don't look at the sweet. | True ~ The children who looked away did better
-T All the children waited for fifteen minutes. | False ~ Many children ate the sweet at once
 = Parents should keep their ___. | promises ~ keep your own promises
 @L If the weather is good | 6
 lily: OK, everyone, this is the plan for our school trip tomorrow. Please listen carefully.
@@ -1039,7 +1039,7 @@ lily: We'll be back at about five. If the bus is late, I'll send your parents a 
 ? What time does the bus leave? | At eight | At a quarter to eight | At half past seven ~ leave at eight o'clock exactly
 ? Where will they have lunch on a sunny day? | At the top of the mountain | In a café | On the bus ~ have our lunch there
 ? Where will they go if it rains? | To a museum | To the cinema | Home ~ visit the Science Museum
-? Why shouldn't students wear sandals? | They will have problems walking. | The museum doesn't allow them. | It will be cold. ~ If you wear sandals
+? Why shouldn't students wear sandals? | The walk will be difficult. | The museum doesn't allow them. | It will be very cold. ~ If you wear sandals
 = The museum ticket costs ___ pounds. | four / 4 ~ four pounds for the ticket
 = They will be back at about ___. | five / 5 ~ be back at about five
 @W A deal with your parents | 80 | 15
@@ -1133,8 +1133,8 @@ a little + uncountable: a little time.
 too many cars, too much noise: more than we want.
 --
 ? I bought a shirt and a hat. ___ shirt was cheap. | The | A | An ~ second time → the
-? She goes to ___ by bus. | school | the school every | a school ~ go to school
-? My brother plays ___ guitar in a band. | the | a few | an ~ play the guitar
+? My little brother goes to ___ at half past eight. | bed | the bed | a bed ~ go to bed: no article
+? My brother plays ___ guitar in a band. | the | an | any ~ play the guitar
 ? ___ is good for children. | Milk | The milks | A milk ~ in general → milk
 ? We only have ___ time, so let's hurry. | a little | a few | many ~ a little + time
 ? There are ___ eggs in the fridge, enough for a cake. | a few | a little | much ~ a few + eggs
@@ -1154,8 +1154,8 @@ Lina saved three hundred and eighty euros. But she says that money wasn't the mo
 Will she do it again? “Yes, every January,” she says. “And I still use the notebook. I write the thing down and wait a week. Usually I forget about it.”
 --
 ? What could Lina buy during the thirty days? | Bus tickets | Coffee to take away | Clothes ~ food, medicine and bus tickets
-? Why did she start the project? | She didn't know where her money went. | She lost her job. | She wanted to buy a car. ~ I didn't know where it went
-? What did she do when she wanted something? | She wrote it in a notebook. | She asked her sister. | She put it in an app. ~ she wrote it down instead
+? Why did she start the project? | Her money kept disappearing. | She had just lost her job. | She wanted to buy a new car. ~ I didn't know where it went
+? What did she do when she wanted something? | She wrote it in a notebook. | She asked her sister to buy it. | She put it on a list in an app. ~ she wrote it down instead
 ? How many things on her list did she still want? | Two | Forty-one | Thirty ~ she only wanted two of them
 T Lina bought the boots on day three. | False ~ when I remembered
 T She thinks the money was the best result. | False ~ money wasn't the most important result
@@ -1283,7 +1283,7 @@ Use to for a purpose: I went to the shop to buy milk. (not “for to buy”)
 ? I enjoy ___ to music in bed. | listening | to listen | listen ~ enjoy + ing
 ? We decided ___ a taxi. | to take | taking | take ~ decide + to
 ? She is very good at ___ languages. | learning | to learn | learn ~ at + ing
-? He went to the station ___ his aunt. | to meet | for to meet | meeting ~ purpose → to meet
+? He went to the station ___ his aunt. | to meet | for meet | for meeting ~ purpose → to meet
 ? Have you finished ___ that book? | reading | to read | read ~ finish + ing
 ? I hope ___ you again soon. | to see | seeing | see ~ hope + to
 ? Do you mind ___ the window? | closing | to close | close ~ mind + ing
@@ -1301,7 +1301,7 @@ In six months Yusuf could speak to anybody. In two years he was one of the best 
 
 He is thirty now, and he teaches Dutch to people who have just arrived in the country. On the first day he always takes his students to a lift. “Don't be afraid of making mistakes,” he tells them. “The doors will open in one minute, and you can try again with someone new.”
 --
-? Why did Yusuf hate school at first? | He couldn't understand the language. | The other children were rude. | It was too far. ~ I understood nothing
+? Why did Yusuf hate school at first? | He didn't know the language. | The other children were rude. | It was too far from home. ~ I understood nothing
 ? What did the old man teach him first? | Numbers | Vegetables | The weather ~ said the numbers in Dutch
 ? How long did Yusuf stay in the lift each day? | An hour | Six months | A few minutes ~ He stayed there for an hour
 ? Who gave him a hot meal? | A cook | A nurse | The old man ~ A cook from the fifteenth floor
@@ -1329,8 +1329,8 @@ george: Of course. I'll tell Mrs Lee to expect you.
 ? Which activity does she hate? | Running | Gardening | Playing the piano ~ I hate running
 ? What does the garden club do with the vegetables? | Gives them to old people | Sells them | Cooks them ~ give them to old people
 ? What day does she choose? | Thursday | Monday | Saturday ~ On Thursdays
-= She needs to bring old clothes and ___. | gloves ~ a pair of gloves
 = The photography club is having an exhibition in ___. | May ~ an exhibition in May
+= She needs to bring old clothes and ___. | gloves ~ a pair of gloves
 @W My free time | 80 | 15
 An English magazine wants to know how young people spend their free time. Write 80–100 words.
 
@@ -1425,7 +1425,7 @@ We can leave it out when it is the object: The film I saw was great.
 ? That's the girl ___ brother is in my class. | whose | who | which ~ her brother → whose
 ? The cake ___ was delicious. | you made | which you made it | who you made ~ the cake (which) you made
 ? A library is a place ___ you can borrow books. | where | which | who ~ place → where
-? The dog ___ bit me belongs to our neighbour. | that | who's | where ~ dog → that / which
+? The dog ___ bit me belongs to our neighbour. | that | whose | where ~ dog → that / which
 ? Which sentence is correct? | The man who I met is Greek. | The man which I met is Greek. | The man who I met him is Greek. ~ the man who I met
 = The people ___ live upstairs are very noisy. (who / which) | who / that
 = Do you remember the restaurant ___ we had lunch? (where / which) | where
@@ -1444,12 +1444,12 @@ You can't walk in this museum: you have to swim. An artist whose father taught h
 So next time somebody says that museums are boring, tell them about the axe!
 --
 ? Who started the museum in Zagreb? | Two artists | A writer | An inventor ~ two artists who ended their relationship
-? What do people send to the Zagreb museum? | Things that remind them of an old love | Money | Paintings ~ remind them of an old love
+? What do people send to the Zagreb museum? | Objects from an old relationship | Money for people with no home | Paintings of the people they love ~ remind them of an old love
 ? What can visitors do in Osaka? | Design their own cup | Meet the inventor | Cook for others ~ design your own cup
 ? How can you see the museum in Cancún without diving? | From a special boat | On TV | From the beach ~ a boat which has a glass floor
 T The noodles in a cup were invented in Mexico. | False ~ which were invented in Japan
-T The statues under the sea look the same every year. | False ~ the statues change every year
 T Some of the statues look like local people. | True ~ people who live in the area
+T The statues under the sea don't look the same every year. | True ~ the statues change every year
 = The inventor of the noodles worked in a small ___ house. | wooden ~ small wooden house
 @L A walk round the old town | 6
 daniel: Good morning, everybody, and welcome to the old town. My name's Oliver, and I'm the guide who will be with you for the next two hours.
@@ -1571,13 +1571,13 @@ Next, the green beans are put in big bags and sent by ship to other countries. T
 
 There is an old story about how coffee was discovered. Long ago in Ethiopia, a boy called Kaldi used to look after goats. One day he saw that his goats were dancing! They were eating red fruits from a small tree. Kaldi tried some, and he couldn't sleep all night. Is the story true? Nobody knows. But if your goat starts dancing, check what it is eating.
 --
-? Where does most coffee grow? | In warm, wet countries | In cold countries | In dry deserts ~ where it is warm and wet
+? Where does most coffee grow? | In warm, wet places | In cold, high mountains | In hot, dry deserts ~ where it is warm and wet
 ? How are most coffee fruits picked? | By hand | By machine | By goats ~ usually picked by hand
 ? What happens after the seeds are washed? | They are dried in the sun. | They are cooked. | They are sent by ship. ~ washed and dried in the sun
 ? When does coffee get its famous smell? | When it is roasted | When it is picked | When it is washed ~ the famous smell appears
+T One coffee fruit usually has two seeds. | True ~ there are usually two seeds
 T Before they are roasted, the beans are green. | True ~ they are green, and they smell like grass
 T We know for certain that Kaldi's story is true. | False ~ Nobody knows
-T One coffee fruit usually has two seeds. | True ~ there are usually two seeds
 = Kaldi used to look after ___. | goats ~ used to look after goats
 @L Grandma's school days | 6
 emma: Grandma, I have to write about how schools have changed. Can I ask you some questions?

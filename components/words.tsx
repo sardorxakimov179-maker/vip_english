@@ -8,11 +8,12 @@ import { Count, LevelCard, Mascot, Meter, Ring, confetti, sparks } from "./fx";
 import { Places, type Rating } from "./rating";
 import { OwnLevel } from "./student";
 import { Item, LevelChips, Slide, useData, useKept, useRun, useShell } from "./ui";
+import { UnitGroups } from "./units";
 
 interface Data {
   level: Cefr; learned: number; all: Word[];
   session: (Word & { box: number | null; also: string[] })[];
-  units: { id: string; title: string; count: number; seen: number; learned: number; score: number | null }[];
+  units: { id: string; title: string; n: number | null; own: boolean; count: number; seen: number; learned: number; score: number | null }[];
 }
 interface UnitData { id: string; title: string; level: Cefr; words: (Word & { box: number | null })[]; best: number | null; rating: Rating }
 const shuffle = <T,>(a: T[]) => { const r = [...a]; for (let i = r.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [r[i], r[j]] = [r[j], r[i]]; } return r; };
@@ -31,10 +32,10 @@ export function Units() {
     <div className="tight"><h1>{tr("So'zlar")}</h1><p className="mute">{tr("Unitni tanlang: so'zlarini yodlang, keyin 60 soniyalik o'yinda sinang.")}</p></div>
     <div className="stack"><LevelChips value={level} onChange={setLevel} />
       {level && <LevelCard level={level} value={all ? (did / all) * 100 : 0} note={data ? tr("{n}/{total} so'z yodlangan", { n: did, total: all }) : "…"}>{home.data && <OwnLevel level={level} own={home.data.level} top={home.data.top} userId={home.data.me.id} onDone={home.reload} />}</LevelCard>}</div>
-    <Slide at={level ? LEVELS.indexOf(level) : 0}>{!data ? fallback : data.units.length ? <div className="list">{data.units.map((u, i) =>
-      <Item key={u.id} title={tr("{n}-unit. {title}", { n: i + 1, title: tr(u.title) })} sub={u.seen ? tr("{n} ta so'z, {seen} tasi boshlangan, {learned} tasi yodlangan", { n: u.count, seen: u.seen, learned: u.learned }) : tr("{n} ta so'z", { n: u.count })}
+    <Slide at={level ? LEVELS.indexOf(level) : 0}>{!data ? fallback : data.units.length ? <UnitGroups list={data.units} row={(u, title, week) =>
+      <Item key={u.id} title={title} sub={week + (u.seen ? tr("{n} ta so'z, {seen} tasi boshlangan, {learned} tasi yodlangan", { n: u.count, seen: u.seen, learned: u.learned }) : tr("{n} ta so'z", { n: u.count }))}
         right={(u.score !== null || u.learned === u.count) && <span className="tags">{u.learned === u.count && <span className="tag good"><Check size={14} aria-hidden />{tr("Yodlandi")}</span>}{u.score !== null && <span className="tag num"><Timer size={14} aria-hidden />{tr("O'yin: {n}", { n: u.score })}</span>}</span>}
-        onClick={() => go({ name: "unit", id: u.id })} />)}</div> : <p className="card mute">{tr("Bu darajada hali unit yo'q.")}</p>}</Slide>
+        onClick={() => go({ name: "unit", id: u.id })} />} /> : <p className="card mute">{tr("Bu darajada hali unit yo'q.")}</p>}</Slide>
   </>;
 }
 
