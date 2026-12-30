@@ -172,6 +172,7 @@ mark { color: inherit; font-weight: 650; padding: 1px 3px; margin: 0 -1px; borde
 .paint { display: flex; flex-wrap: wrap; gap: 6px; } .paint button { min-height: 40px; padding: 6px 11px; border-radius: 10px; background: color-mix(in srgb, var(--c, transparent) 28%, var(--soft)); font-weight: 600; transition: background-color .2s, transform .12s; } .paint button:active { transform: scale(.94); }
 .paint .h, .part.h { --c: var(--h); } .paint .v, .part.v { --c: var(--v); } .part.s { --c: var(--s); }
 .part { display: grid; grid-template-columns: minmax(126px, 36%) 1fr 36px; gap: 6px; align-items: center; } .part .icon-btn { width: 36px; } .part select { padding: 11px 2px 11px 8px; border-left: 5px solid var(--c, var(--line)); }
+.row.float .btn { padding-inline: 10px; white-space: nowrap; }
 .edit-row + .edit-row { border-top: 1px solid var(--line); padding-top: 16px; }
 button.card.row { width: 100%; }
 
