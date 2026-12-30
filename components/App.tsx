@@ -12,6 +12,7 @@ import { RatingPage } from "./rating";
 import type { Cefr } from "@/lib/levels";
 import { Attempt } from "./attempt";
 import { Formulas, Lesson } from "./lesson";
+import { LessonEdit } from "./lesson-edit";
 import { ChatScreen } from "./chat";
 import { Clean } from "./clean";
 import { LevelUp, Splash } from "./fx";
@@ -88,7 +89,7 @@ function Main({ role, home, reload }: { role: Role; home: HomeData; reload(): Pr
     home: <TeacherHome />, tests: <Tests forStudent={view.forStudent as Pupil | undefined} />, groups: <Groups />, clean: <Clean />, profile: <TeacherProfile />, group: <Group id={id} />,
     student: <StudentPage id={String(view.id)} group={view.group as { id: number; name: string } | undefined} />, assignment: <Assignment id={id} />, newTest: <NewTest forStudent={view.forStudent as Pupil | undefined} />, guide: <Guide />,
     unit: <UnitPage id={view.id as string | undefined} level={view.level as Cefr | undefined} />, archive: <ArchivePage />, rating: <RatingPage role={role} unit={view.unit as string | undefined} title={view.title as string | undefined} />,
-    editor: <Editor key={String(view.id)} id={String(view.id)} edit={!!view.edit} forStudent={view.forStudent as Pupil | undefined} />, attempt: <Attempt id={id} role={role} />, lesson: <Lesson id={String(view.id)} preview />,
+    editor: <Editor key={String(view.id)} id={String(view.id)} edit={!!view.edit} forStudent={view.forStudent as Pupil | undefined} />, attempt: <Attempt id={id} role={role} />, lesson: <Lesson id={String(view.id)} preview />, lessonEdit: <LessonEdit id={String(view.id)} />,
   }[view.name] : {
     home: <StudentHome />, practice: <Course />, week: <WeekPage level={view.level as Cefr} n={view.n as number} />, stats: <StudentStats />, chat: <ChatScreen />, profile: <Profile />, rating: <RatingPage role={role} />,
     units: <Units />, unit: <UnitHome id={String(view.id)} />, words: <Words unit={view.unit as string | undefined} />, game: <Game id={String(view.id)} />, attempt: <Attempt id={id} role={role} />,

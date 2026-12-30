@@ -12,8 +12,9 @@ import { soonPurged } from "./clean";
 import { estimateBand, gradeAnswers, validBand, wordCount } from "./grade";
 import { isLang, say, type Lang } from "./i18n";
 import { addSignals, assess } from "./integrity";
-import { isLesson, youtubeId } from "./lesson";
-import { LESSONS } from "./lessons";
+import { youtubeId } from "./lesson";
+import { DraftError, fromDraft } from "./lesson-edit";
+import { LESSONS, dropVoices, lessonOf, voices } from "./lessons";
 import { LEVELS, isLevel, type Cefr } from "./levels";
 import { isAuto, type Skill, type TestContent } from "./types";
 import { WEEK, board, ranking } from "./rating";
@@ -48,8 +49,8 @@ const SINCE = "a.due_at > coalesce(m.joined_at,'-infinity')";
 // Uyga vazifa shu o'quvchiga tegishlimi
 const MINE = `(a.user_id=$1 or exists(select 1 from members m where m.user_id=$1 and m.group_id=a.group_id and ${SINCE}))`;
 // Berilgan vazifalar: nechta o'quvchiga tegishli (guruhdan chiqqan bo'lsa ham topshirgani sanaladi) va nechtasi topshirgan
-/** O'qituvchining o'z grammatika testiga video qo'yilgan bo'lsa, oldidan u ko'rsatiladi. Dasturdagi testlarning darsi ID'sidan bilinadi. */
-const HAS_VIDEO = "(t.skill='grammar' and coalesce(t.video,'')<>'') as video";
+/** O'qituvchining o'z grammatika testiga dars yozilgan yoki video qo'yilgan bo'lsa, oldidan u ochiladi. Dasturdagi testlarning darsi ID'sidan bilinadi. */
+const HAS_LESSON = "(t.skill='grammar' and (coalesce(t.video,'')<>'' or t.lesson is not null)) as lesson";
 const GIVEN = `select a.id,a.due_at,t.title,t.skill,coalesce(g.name,u.name) as target,
   case when a.user_id is not null then 1 else (select count(*)::int from (select m.user_id from members m where m.group_id=a.group_id and ${SINCE}
     union select user_id from attempts where assignment_id=a.id and status<>'in_progress') z) end as total,
@@ -152,7 +153,7 @@ async function writingData(id: number, lang: Lang) {
 const both: Record<string, Action> = {
   async attempt({ id }, { me }) {
     const [a] = await q(`select a.id,a.user_id,a.test_id,a.assignment_id,a.status,a.content,a.answers,a.correct,a.total,a.marks,a.ai_review,
-      a.band,a.comment,a.seconds,a.signals,a.checked,a.submitted_at,t.title,t.skill,t.cefr,t.level,t.minutes,u.name as student,
+      a.band,a.comment,a.seconds,a.signals,a.checked,a.submitted_at,t.title,t.skill,t.cefr,t.level,t.minutes,${HAS_LESSON},u.name as student,
       (s.id is not null and a.submitted_at>s.due_at) as late,
       (select coalesce(json_agg(question order by question),'[]') from recordings where attempt_id=a.id) as recordings
       from attempts a join tests t on t.id=a.test_id join users u on u.id=a.user_id left join assignments s on s.id=a.assignment_id where a.id=$1`, [int(id)]);
@@ -171,12 +172,12 @@ const both: Record<string, Action> = {
   async rating({ last, unit }, { me }) { return board(me, !!last, unit ? String(unit) : undefined); },
   /** Grammatika mavzusining darsi: formula, misollar, kichik topshiriqlar va video. Test vaqtiga kirmaydi. */
   async lesson({ id }, { me }) {
-    const t = need((await q(`select id,title,cefr,minutes,video,content->>'passage' as rule,content->>'passageEn' as rule_en,coalesce(jsonb_array_length(content->'questions'),0) as questions
-      from tests where id=$1 and skill='grammar' and status<>'deleted'`, [String(id)]))[0]), l = LESSONS[t.id];
-    const [[seen], [hw]] = await Promise.all([q("select done from lessons where user_id=$1 and test_id=$2", [me.id, t.id]),
+    const t = need((await q(`select id,title,cefr,minutes,video,lesson,content->>'passage' as rule,content->>'passageEn' as rule_en,coalesce(jsonb_array_length(content->'questions'),0) as questions
+      from tests where id=$1 and skill='grammar' and status<>'deleted'`, [String(id)]))[0]), l = lessonOf(t), ready = LESSONS[t.id]?.video ?? null;
+    const [say, [seen], [hw]] = await Promise.all([voices(l ? [l] : []), q("select done from lessons where user_id=$1 and test_id=$2", [me.id, t.id]),
       q(`select a.id from assignments a where ${MINE} and a.test_id=$2 and a.due_at > now() and not exists(select 1 from attempts x where x.assignment_id=a.id and x.user_id=$1 and x.status<>'in_progress') order by a.due_at limit 1`, [me.id, t.id])]);
-    return { id: t.id, title: t.title, level: t.cefr, minutes: t.minutes, questions: t.questions, rule: (me.lang === "en" && t.rule_en) || t.rule || "", lesson: l ? { ...l, video: undefined } : null,
-      video: t.video === null ? l?.video ?? null : t.video ? { id: t.video } : null, changed: t.video !== null && !!l?.video, done: !!seen?.done, assignment: hw?.id ?? null };
+    return { id: t.id, title: t.title, level: t.cefr, minutes: t.minutes, questions: t.questions, rule: (me.lang === "en" && t.rule_en) || t.rule || "", lesson: l ? { ...l, video: undefined } : null, voices: say, edited: !!t.lesson, builtin: !!LESSONS[t.id],
+      video: t.video === null ? ready : t.video ? { id: t.video } : null, changed: t.video !== null && !!ready, done: !!seen?.done, assignment: hw?.id ?? null };
   },
   /** Darsga ketgan vaqt. Oldingi yozuvdan keyin haqiqatda o'tgan vaqtdan ortig'i sanalmaydi. */
   async lessonDone({ id, seconds, done }, { me }) {
@@ -188,10 +189,11 @@ const both: Record<string, Action> = {
     if (add) await q(`insert into activity values($1,${TODAY},'grammar',$2) on conflict(user_id,day,skill) do update set seconds=activity.seconds+$2`, [me.id, add]);
     return {};
   },
-  /** Darajadagi hamma mavzuning formulalari bitta ro'yxatda */
+  /** Darajadagi hamma mavzuning formulalari bitta ro'yxatda. O'qituvchining o'z testiga yozgan darsi ham kiradi. */
   async formulas({ level }) {
-    const rows = await q("select id,title from tests where cefr=$1 and id ~ '-g$' and source='seed' and status<>'deleted' order by id", [needLevel(level)]);
-    return rows.filter((t) => isLesson(t.id) && LESSONS[t.id]).map((t) => ({ ...t, forms: LESSONS[t.id].forms }));
+    const rows = await q(`select id,title,lesson from tests where cefr=$1 and skill='grammar' and status<>'deleted' and (source='seed' or lesson is not null and status='published' and not archived) order by source<>'seed',id`, [needLevel(level)]);
+    const all = rows.map((t) => ({ id: t.id, title: t.title, l: lessonOf(t) })).filter((t) => t.l?.forms.length), say = await voices(all.map((t) => ({ forms: t.l!.forms, uses: [], build: [] })));
+    return all.map(({ l, ...t }) => ({ ...t, forms: l!.forms, voices: say }));
   },
   /** Til va ko'rinish. Bot xabarlari ham shu tilda boradi. */
   async prefs({ lang, theme }, { me }) {
@@ -205,7 +207,7 @@ const student: Record<string, Action> = {
     const [u] = await q("select target_band,level,coalesce(top,level) as top,week from users where id=$1", [me.id]);
     const [groups, homework, open, st, c, days, week] = await Promise.all([
       q("select g.id,g.name from groups g join members m on m.group_id=g.id where m.user_id=$1 order by g.name", [me.id]),
-      q(`select a.id,a.test_id,a.due_at,a.note,t.title,t.skill,t.minutes,${HAS_VIDEO},x.id as attempt_id,x.status,x.band,x.correct,x.total
+      q(`select a.id,a.test_id,a.due_at,a.note,t.title,t.skill,t.minutes,${HAS_LESSON},x.id as attempt_id,x.status,x.band,x.correct,x.total
          from assignments a join tests t on t.id=a.test_id left join attempts x on x.assignment_id=a.id and x.user_id=$1
          where ${MINE} and (x.id is not null or a.due_at > now()-interval '30 days')
          order by x.submitted_at desc nulls first, a.due_at < now(), abs(extract(epoch from a.due_at-now())) limit 60`, [me.id]), // muddati yaqini, keyin kechikkani, oxirida topshirilgani
@@ -311,7 +313,7 @@ const student: Record<string, Action> = {
   },
   /** O'qituvchi qo'shgan (yoki arxivdan qaytargan) testlar: dasturdan tashqari mashqlar */
   async tests({ level }, { me }) {
-    return q(`select t.id,t.title,t.skill,t.cefr,t.level,t.minutes,t.source,${HAS_VIDEO},coalesce(jsonb_array_length(t.content->'questions'),0) as questions,
+    return q(`select t.id,t.title,t.skill,t.cefr,t.level,t.minutes,t.source,${HAS_LESSON},coalesce(jsonb_array_length(t.content->'questions'),0) as questions,
       (select max(band) from attempts where test_id=t.id and user_id=$1 and status='graded') as best,
       (select max(round(100.0*correct/total))::int from attempts where test_id=t.id and user_id=$1 and total>0) as percent,
       (select count(*)::int from attempts where test_id=t.id and user_id=$1 and status<>'in_progress') as tries
@@ -506,6 +508,15 @@ const teacher: Record<string, Action> = {
     need((await q("update tests set video=$2 where id=$1 and skill='grammar' and status<>'deleted' returning id", [String(id), v]))[0]);
     return {};
   },
+  /** Dars matni. `reset`: tayyor dars asl holiga qaytadi, o'z testida esa dars olib tashlanadi. */
+  async lessonSave({ id, draft, reset }) {
+    if (isFinal(String(id))) throw new AppError("Topilmadi.", 404);
+    let l = null;
+    if (!reset) try { l = fromDraft(draft); } catch (e) { if (e instanceof DraftError) throw new AppError(e.text, 400, e.vars); throw e; }
+    need((await q("update tests set lesson=$2 where id=$1 and skill='grammar' and status<>'deleted' returning id", [String(id), l && JSON.stringify(l)]))[0]);
+    await dropVoices();
+    return {};
+  },
   /** O'zgartirilgan tayyor testni ilova bilan kelgan holiga qaytaradi */
   async testReset({ id }) {
     const t = need(seedTests().find((x) => x.id === id), "Bu tayyor test emas.");
@@ -516,8 +527,8 @@ const teacher: Record<string, Action> = {
   /** Tahrirlanadigan nusxa: asli o'zgarmaydi, yuklangan audio ham o'tadi */
   async testCopy({ id }, { me }) {
     const nid = `t-${randomUUID()}`;
-    const r = await q(`insert into tests(id,title,skill,cefr,level,minutes,source,status,content,video)
-      select $2,left(title,180)||$3,skill,cefr,level,minutes,'own','draft',content,video from tests where id=$1 and status<>'deleted' returning id`, [id, nid, ` ${say(me.lang, "(nusxa)")}`]);
+    const r = await q(`insert into tests(id,title,skill,cefr,level,minutes,source,status,content,video,lesson)
+      select $2,left(title,180)||$3,skill,cefr,level,minutes,'own','draft',content,video,lesson from tests where id=$1 and status<>'deleted' returning id`, [id, nid, ` ${say(me.lang, "(nusxa)")}`]);
     need(r[0]);
     await q("insert into audio select $2,mime,data from audio where test_id=$1", [id, nid]);
     return { id: nid };

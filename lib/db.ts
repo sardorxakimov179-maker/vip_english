@@ -94,6 +94,10 @@ alter table users add column if not exists top text;
 alter table users add column if not exists week int;
 -- O'qituvchi tanlagan YouTube videosi: null = tayyori, '' = videosiz
 alter table tests add column if not exists video text;
+-- O'qituvchi o'zgartirgan dars matni: null = tayyori (content/lessons.json)
+alter table tests add column if not exists lesson jsonb;
+-- Darsdagi yangi gaplarga o'qituvchi yozgan ovoz. id gapning o'zidan chiqadi (lib/lesson.ts dagi sayId).
+create table if not exists voices(id text primary key, mime text not null, data bytea not null, at timestamptz not null default now());
 create table if not exists lessons(
   user_id bigint not null references users(id) on delete cascade, test_id text not null,
   done boolean not null default false, at timestamptz not null default now(), primary key(user_id, test_id));

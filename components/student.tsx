@@ -8,7 +8,7 @@ import { Mascot, Meter, confetti, levelColor } from "./fx";
 import { LangPick, Settings, ThemeButton, ThemePick } from "./settings";
 import { Item, Score, SkillTile, Stats, Steps, setKept, steps, useData, useOpen, useRefresh, useRun, useShell } from "./ui";
 
-interface Homework { id: number; test_id: string; due_at: string; note: string; title: string; skill: Skill; minutes: number; video: boolean; attempt_id: number | null; status: string | null; band: number; correct: number; total: number }
+interface Homework { id: number; test_id: string; due_at: string; note: string; title: string; skill: Skill; minutes: number; lesson: boolean; attempt_id: number | null; status: string | null; band: number; correct: number; total: number }
 const first = (name: string) => name.split(" ")[0];
 
 /** Yangi daraja eslab qolinadi, Mashqlar va So'zlar ham shu darajadan ochiladi */

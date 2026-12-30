@@ -66,6 +66,15 @@ Har bir grammatika mavzusi uzun matn bilan emas, qisqa dars bilan boshlanadi (5 
 
 Darsdan keyin test boshlanadi. Uni ishlayotganda formula tepada turadi, uzun qoida "Batafsil qoida" ostida. Hamma formulalar **Mashqlar → Formulalar** da bitta ro'yxatda.
 
+**Dars matnini o'zgartirish**
+1. **Testlar** da grammatika mavzusini oching va **Darsni tahrirlash** ni bosing.
+2. Kerakli qismni oching: savol, formula, qachon ishlatiladi, xato, gap tuzish yoki gapirish. Maydonlardagi matnni o'zgartiring.
+3. Misoldagi so'zni bossangiz, rangi almashadi: sariq yordamchi so'z, pushti fe'l.
+4. **Ko'rib chiqish** da dars o'quvchida qanday chiqishini ko'rasiz. Yoqsa, **Saqlash** ni bosing: shundan keyingina o'quvchilar ko'radi.
+5. Yangi gap yozgan bo'lsangiz, tepada **Yangi gaplar ovozi** chiqadi. Mikrofonni bosib, gapni o'zingiz o'qing. Yozmasangiz, Android telefonlarda shu gap ovozsiz chiqadi.
+
+Butunlay bo'sh qoldirilgan qism darsda chiqmaydi. Fikringiz o'zgarsa, shu sahifaning pastida **Darsni asl holiga qaytarish** bor. O'zingiz qo'shgan grammatika testiga ham **Dars yozish** orqali dars qo'shasiz.
+
 **Videoni almashtirish:** **Testlar** da grammatika mavzusini oching, **Dars va video** joyiga YouTube havolasini qo'ying. Havolani YouTube'da **Ulashish → Havolani nusxalash** orqali olasiz. O'zingiz qo'shgan grammatika testiga ham video qo'yish mumkin. Videolar YouTube'da turadi: egasi videosini o'chirsa, ilovada ham ochilmaydi, shunda boshqasini qo'yasiz. Faqat C2 ning 9-haftasida video yo'q: aynan shu mavzuga mosi topilmadi.
 
 **Keyingi darajaga chiqish**

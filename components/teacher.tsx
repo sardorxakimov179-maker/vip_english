@@ -201,15 +201,17 @@ interface EditorProps { t: Test; forStudent?: Pupil; reload(): Promise<void> }
 const Dots = ({ onClick }: { onClick(): void }) => <button className="icon-btn" aria-haspopup="dialog" aria-label={tr("Boshqa amallar")} onClick={onClick}><EllipsisVertical size={22} aria-hidden /></button>;
 
 /** Grammatika testidan oldin ochiladigan dars va uning videosi */
-function LessonCard({ id }: { id: string }) {
+/** `dirty`: testda saqlanmagan o'zgarish bor, boshqa ekranga o'tilsa yo'qoladi */
+function LessonCard({ id, dirty }: { id: string; dirty?: boolean }) {
   const { go, toast } = useShell();
   const { data, reload } = useData<LessonData>("lesson", { id });
   const [url, setUrl] = useState(""), [busy, run] = useRun();
   const put = (input: object, msg: string) => run(async () => { await api("testVideo", { id, ...input }); setUrl(""); await reload(); toast(msg); });
   if (!data) return null;
-  const v = data.video;
+  const v = data.video, open = (name: string) => (dirty ? toast(tr("Avval testdagi o'zgarishlarni saqlang.")) : go({ name, id }));
   return <section className="card stack"><h2>{tr("Dars va video")}</h2>
-    {data.lesson && <button className="btn soft full" onClick={() => go({ name: "lesson", id })}><Eye size={18} aria-hidden />{tr("Darsni ko'rish")}</button>}
+    {data.lesson && <button className="btn soft full" onClick={() => open("lesson")}><Eye size={18} aria-hidden />{tr("Darsni ko'rish")}</button>}
+    <button className="btn soft full" onClick={() => open("lessonEdit")}>{data.lesson ? <><Pencil size={18} aria-hidden />{tr("Darsni tahrirlash")}</> : <><Plus size={18} aria-hidden />{tr("Dars yozish")}</>}</button>
     <p className={v ? "" : "mute"}>{v ? <><b>{v.title ?? tr("Siz qo'ygan video")}</b>{v.by && <span className="mute">, {v.by}</span>}</> : tr("Video qo'yilmagan.")}</p>
     {v && <div className="row wrap" style={{ gap: "0 20px" }}><button className="link small" onClick={() => openLink(`https://www.youtube.com/watch?v=${v.id}`)}>{tr("Videoni ochish")}</button><button className="link small" style={{ color: "var(--bad)" }} disabled={busy} onClick={() => put({ url: "" }, tr("Video olib tashlandi."))}>{tr("Olib tashlash")}</button></div>}
     {data.changed && <button className="link small" disabled={busy} onClick={() => put({ reset: true }, tr("Tayyor video qaytarildi."))}>{tr("Tayyor videoni qaytarish")}</button>}
@@ -278,7 +280,7 @@ function EditForm({ t, reload, onReset, forStudent }: EditorProps & { onReset():
           <label className="field">{tr("Namuna javob (ixtiyoriy)")}<textarea rows={6} lang="en" value={c.model ?? ""} onChange={(e) => edit({ model: e.target.value })} /><small>{tr("O'quvchi uni faqat topshirgandan keyin ko'radi.")}</small></label></>}
         {t.skill === "speaking" && <label className="field">{tr("Part 2 kartasi (ixtiyoriy)")}<textarea lang="en" value={c.cue ?? ""} onChange={(e) => edit({ cue: e.target.value })} /></label>}
       </section>
-      {t.skill === "grammar" && !isFinal(t.id) && <LessonCard id={t.id} />}
+      {t.skill === "grammar" && !isFinal(t.id) && <LessonCard id={t.id} dirty={dirty} />}
       {t.skill !== "writing" && <section className="stack"><h2>{tr("Savollar")}</h2>
         {qs.map((q, i) => <div key={i} className="card stack">
           <div className="row between"><h3>{tr("{n}-savol", { n: i + 1 })}</h3><button className="icon-btn" aria-label={tr("{n}-savolni o'chirish", { n: i + 1 })} onClick={() => edit({ questions: qs.filter((_, k) => k !== i) })}><Trash2 size={18} /></button></div>

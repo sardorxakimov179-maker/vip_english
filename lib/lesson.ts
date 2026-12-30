@@ -5,12 +5,13 @@ export type Part = ["s" | "h" | "v" | "o", string, string?];
 /** `ex` ichida *yordamchi so'z* va _fe'l_ ajratib ko'rsatiladi */
 export interface Form { sign?: "+" | "-" | "?"; tab?: Two; parts: Part[]; ex: string; tr: string }
 export interface Video { id: string; title?: string; by?: string; lang?: "uz" | "en" }
+/** Tayyor darslarda hamma qism bor. O'qituvchi bo'sh qoldirgan qism darsda chiqmaydi. */
 export interface LessonText {
-  hook: { ask: Two; options: string[]; answer: string; why: Two };
+  hook?: { ask: Two; options: string[]; answer: string; why: Two };
   forms: Form[]; uses: (Two & { ex: string; tr: string })[];
-  slip: { wrong: string; right: string; why: Two };
+  slip?: { wrong: string; right: string; why: Two };
   build: { uz: string; answers: string[]; words: string[] }[];
-  speak: Two & { sample: string }; video?: Video;
+  speak?: Two & { sample: string }; video?: Video;
 }
 
 export const plain = (s: string) => s.replace(/[*_]/g, "");
@@ -22,7 +23,7 @@ export function sayId(text: string) {
 }
 export const sayUrl = (text: string) => `/audio/say/${sayId(text)}.mp3`;
 /** Darsda eshittiriladigan hamma gaplar */
-export const spoken = (l: LessonText) => [...new Set([...l.forms.map((f) => f.ex), ...l.uses.map((u) => u.ex), l.slip.right, ...l.build.map((b) => b.answers[0]), l.speak.sample].map(plain))];
+export const spoken = (l: LessonText) => [...new Set([...l.forms.map((f) => f.ex), ...l.uses.map((u) => u.ex), l.slip?.right ?? "", ...l.build.map((b) => b.answers[0]), l.speak?.sample ?? ""].map(plain).filter(Boolean))];
 
 /** Dasturdagi grammatika mashqi: oldidan dars ochiladi */
 export const isLesson = (id: string) => /^[abc][12]-\d\d-g$/.test(id);

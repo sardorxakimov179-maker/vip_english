@@ -16,6 +16,7 @@ import { courseId, isFinal } from "../lib/course-id";
 import { examOf, nextLevel } from "../lib/course";
 import { isAuto } from "../lib/types";
 import { isLesson, plain, sayId, spoken, youtubeId } from "../lib/lesson";
+import { DraftError, chunks, fromDraft, mark, retype, toDraft, unmark, type Draft } from "../lib/lesson-edit";
 import { LESSONS } from "../lib/lessons";
 
 const TOKEN = "123:test";
@@ -162,7 +163,7 @@ test("darslar: har grammatika mavzusida bor, topshiriqlari yechiladi, ovozlari j
   const files = new Map<string, string>();
   for (const [id, l] of Object.entries(LESSONS)) {
     assert.ok(l.forms.length && l.forms.every((f) => f.parts.length && (f.sign || f.tab)), id);
-    assert.ok(l.uses.length >= 2 && l.hook.options.includes(l.hook.answer) && l.slip.right !== l.slip.wrong, id);
+    assert.ok(l.uses.length >= 2 && l.hook && l.hook.options.includes(l.hook.answer) && l.speak && l.slip && l.slip.right !== l.slip.wrong, id);
     for (const b of l.build) for (const a of b.answers) {
       const left = [...b.words];
       for (const w of a.slice(0, -1).split(" ")) { const i = left.indexOf(w); assert.ok(i >= 0, `${id}: ${a} (${w})`); left.splice(i, 1); }
@@ -182,4 +183,44 @@ test("darslar: har grammatika mavzusida bor, topshiriqlari yechiladi, ovozlari j
 test("YouTube havolasi: hamma ko'rinishi taniladi, boshqa sayt o'tmaydi", () => {
   for (const u of ["https://youtu.be/dQw4w9WgXcQ?si=x", "https://www.youtube.com/watch?app=desktop&v=dQw4w9WgXcQ&t=5s", "m.youtube.com/watch?v=dQw4w9WgXcQ", " https://youtube.com/shorts/dQw4w9WgXcQ ", "https://www.youtube.com/embed/dQw4w9WgXcQ"]) assert.equal(youtubeId(u), "dQw4w9WgXcQ", u);
   for (const u of ["", "salom", "https://vimeo.com/1", "https://youtube.com.x.uz/watch?v=dQw4w9WgXcQ", "javascript:alert(1)", "https://youtu.be/dQw4w9WgXcQQQ", "https://www.youtube.com/@BBC"]) assert.equal(youtubeId(u), null, u);
+});
+
+test("dars tahriri: tayyor darslar maydonlarga o'tib, o'zgarmay qaytadi", () => {
+  for (const [id, l] of Object.entries(LESSONS)) {
+    const back = fromDraft(toDraft(l)), sort = (x: string[]) => [...x].sort();
+    assert.deepEqual(back.forms, l.forms, id); assert.deepEqual(back.uses, l.uses, id); assert.deepEqual(back.slip, l.slip, id); assert.deepEqual(back.speak, l.speak, id);
+    assert.deepEqual({ ...back.hook, options: sort(back.hook!.options) }, { ...l.hook, options: sort(l.hook!.options) }, id);
+    assert.deepEqual(back.build.map((b) => ({ ...b, words: sort(b.words) })), l.build.map((b) => ({ ...b, words: sort(b.words) })), id);
+    assert.deepEqual(new Set(spoken(back)), new Set(spoken(l)), id);
+  }
+});
+
+test("dars tahriri: bo'sh qism tashlanadi, chalasi aytiladi, gap tartibga solinadi", () => {
+  const empty = toDraft(null), base = (p: Partial<Draft>): Draft => ({ ...empty, ...p });
+  const fails = (p: Partial<Draft>, block: string, vars?: object) => assert.throws(() => fromDraft(base(p)), (e) => e instanceof DraftError && e.block === block && (!vars || JSON.stringify(e.vars) === JSON.stringify(vars)));
+  fails({}, "forms"); assert.throws(() => fromDraft({} as Draft), DraftError); assert.throws(() => fromDraft(null as unknown as Draft), DraftError);
+  const b = (uz: string, answer: string, extra = "", other = "") => ({ uz, answer, extra, other });
+  const l = fromDraft(base({ build: [b("Men uydaman", " i  am at home ", "is, AM, , is, was"), b("", "")] }));
+  assert.equal(l.build.length, 1); assert.deepEqual(l.build[0].answers, ["I am at home."]); assert.deepEqual([...l.build[0].words].sort(), ["I", "am", "at", "home", "is", "was"]);
+  assert.ok(!l.hook && !l.slip && !l.speak && !l.forms.length);
+  // Ekran oxirgi bitta belgini olib tashlab so'zlarga ajratadi: shunda ham yechilsin
+  for (const s of ["Wow, it works!!", "Really?!", "He said \"go now.\"", "Wait a minute…", "it's 5 p.m.", "Are you ok ?"]) {
+    let x; try { x = fromDraft(base({ build: [b("a", s, "zzz")] })).build[0]; } catch { continue; }
+    const left = [...x.words]; for (const w of x.answers[0].slice(0, -1).split(" ")) { const i = left.indexOf(w); assert.ok(i >= 0, `${s}: ${x.answers[0]} (${w}) ${x.words}`); left.splice(i, 1); }
+    assert.deepEqual(left, ["zzz"], s); assert.match(x.answers[0], /[^.!?\s][.!?]$/, s);
+  }
+  fails({ build: [b("a", "one two"), b("b", "one")] }, "build", { n: 2 }); fails({ build: [b("a", "I often go", "", "Often I go there")] }, "build", { n: 1 });
+  fails({ hook: { ...empty.hook, ask: { uz: "Nima?", en: "" }, answer: "a", wrong: ["a", " "] } }, "hook"); fails({ slip: { ...empty.slip, right: "Ok." } }, "slip"); fails({ speak: { uz: "x", en: "", sample: "" } }, "speak");
+  const f = { kind: "+" as const, tab: { uz: "", en: "" }, parts: [["s", "ega"], ["zz", "x"], ["v", " "]] as never, ex: "she *is* _going home", tr: "U uyga ketyapti" };
+  const [g] = fromDraft(base({ forms: [f] })).forms; assert.deepEqual(g, { sign: "+", parts: [["s", "ega", "subject"], ["o", "x"]], ex: "She *is* _going home_.", tr: "U uyga ketyapti" });
+  fails({ forms: [f, { ...f, kind: "#" }] }, "forms", { n: 2 }); assert.equal(fromDraft(base({ hook: { ask: { uz: "Savol", en: "" }, answer: "a", wrong: ["b"], why: { uz: "", en: "" } } })).hook!.ask.en, "Savol");
+});
+
+test("dars tahriri: gap yozilganda so'zlar rangi joyida qoladi", () => {
+  const type = (ex: string, to: string) => mark(retype(unmark(ex), to));
+  assert.equal(type("I *didn't* _see_ him.", "I *didn't* _see_ her."), "I *didn't* _see_ her."); assert.equal(type("She _works_ here.", "She _works_ in a bank here."), "She _works_ in a bank here.");
+  assert.equal(type("She _work_ here.", "She works here."), "She _works_ here."); assert.equal(type("She _works_.", ""), ""); assert.equal(type("", "Hi *there*_"), "Hi there");
+  assert.equal(type("I *have never* _eaten_ sushi.", "I have really never eaten sushi."), "I *have really never* _eaten_ sushi."); assert.equal(type("*Did* you _eat_?", "*Did* you both _eat_?"), "*Did* you both _eat_?");
+  for (const l of Object.values(LESSONS)) for (const x of [...l.forms, ...l.uses]) assert.equal(mark(unmark(x.ex)), x.ex);
+  assert.deepEqual(chunks("I'll go, isn't it?").map((c) => "I'll go, isn't it?".slice(c.at, c.end)), ["I", "'ll", "go,", "isn't", "it?"]);
 });

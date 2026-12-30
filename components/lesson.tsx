@@ -1,39 +1,69 @@
 "use client";
 import { ArrowRight, ChevronLeft, Mic, Play, RotateCcw, Snail, Square, Volume2 } from "lucide-react";
-import { Fragment, useCallback, useEffect, useRef, useState, type ReactNode } from "react";
+import { Fragment, createContext, useCallback, useContext, useEffect, useRef, useState, type ReactNode } from "react";
 import { louder, meter, openMic, recorder } from "@/lib/audio";
-import { api, buzz, openLink, pick, tr, usePrefs } from "@/lib/client";
+import { api, buzz, media, openLink, pick, tr, usePrefs } from "@/lib/client";
 import { key } from "@/lib/i18n";
-import { sayUrl, type Form, type LessonText, type Video } from "@/lib/lesson";
+import { plain, sayId, sayUrl, type Form, type LessonText, type Video } from "@/lib/lesson";
 import type { Cefr } from "@/lib/levels";
 import { Mascot, Meter, confetti, sparks } from "./fx";
 import { LevelChips, Seg, Slide, setKept, useData, useKept, useRun, useShell } from "./ui";
 
 export interface LessonData {
   id: string; title: string; level: Cefr; minutes: number; questions: number; rule: string; lesson: LessonText | null; video: Video | null;
+  /** Tayyor ovozi yo'q gaplar: o'qituvchi ovoz yozgan bo'lsa true */
+  voices: Record<string, boolean>;
+  /** Dars matnini o'qituvchi yozgan; tayyori ham bor */
+  edited: boolean; builtin: boolean;
   /** O'qituvchi tayyor videoni almashtirgan yoki olib tashlagan */
   changed: boolean; done: boolean; assignment: number | null;
 }
 
 /* ---------- ovoz ---------- */
 
-let now: { el: HTMLAudioElement; off(): void } | undefined;
-const hush = () => { const x = now; now = undefined; x?.el.pause(); x?.off(); };
-function play(url: string, off: () => void, rate = 1) {
+let now: { stop(): void; off(): void } | undefined;
+const hush = () => { const x = now; now = undefined; x?.stop(); x?.off(); };
+/** O'qituvchi yozgan ovozlar: ruxsat bilan yuklanadi, shuning uchun oldindan olib turiladi */
+const own = new Map<string, Promise<string>>();
+const fetchOwn = (id: string) => {
+  const has = own.get(id); if (has) return has;
+  const p = media(`/api/say?id=${id}`).then((b) => URL.createObjectURL(b)); p.catch(() => own.delete(id)); own.set(id, p); return p;
+};
+/** Ovoz qayta yozildi: eskisi boshqa eshitilmasin */
+export const forgetOwn = (id: string) => { own.delete(id); };
+const OWN = "own:", PHONE = "phone:";
+/** `src`: audio manzili, own: o'qituvchi yozgan ovoz, phone: gapni telefonning o'zi o'qiydi */
+function play(src: string, off: () => void, slow?: boolean) {
   hush();
-  const el = new Audio(url), end = () => { if (now?.el === el) hush(); };
-  now = { el, off }; el.playbackRate = rate; el.onended = end; el.onerror = end;
-  el.play().catch(end);
+  const me = { stop() {}, off }, end = () => { if (now === me) hush(); }; now = me;
+  if (src.startsWith(PHONE)) {
+    const u = new SpeechSynthesisUtterance(src.slice(PHONE.length)); u.lang = "en-US"; u.rate = slow ? .6 : .9; u.onend = u.onerror = end;
+    me.stop = () => { u.onend = u.onerror = null; speechSynthesis.cancel(); }; speechSynthesis.speak(u); return;
+  }
+  const el = new Audio(), go = (url: string) => { if (now !== me) return; el.src = url; el.playbackRate = slow ? .7 : 1; el.play().catch(end); };
+  me.stop = () => el.pause(); el.onended = end; el.onerror = end;
+  if (src.startsWith(OWN)) fetchOwn(src.slice(OWN.length)).then(go, end); else go(src);
+}
+/** Ekrandagi gaplardan qaysilarining tayyor ovozi yo'qligi */
+export const Voices = createContext<Record<string, boolean>>({});
+/** Gapning ovozi. Android'dagi Telegram gapni o'zi o'qiy olmaydi: unda yozilmagan ovoz o'rniga hech narsa chiqmaydi (null). */
+function useSay() {
+  const v = useContext(Voices);
+  return (text: string) => { const id = sayId(text), rec = v[id]; return rec === undefined ? sayUrl(text) : rec ? OWN + id : "speechSynthesis" in window ? PHONE + plain(text) : null; };
 }
 function Sound({ url, label, slow, children }: { url: string; label: string; slow?: boolean; children?: ReactNode }) {
   const [on, setOn] = useState(false);
-  return <button type="button" className={`say${on ? " on" : ""}`} aria-label={label} onClick={() => { if (on) return hush(); setOn(true); play(url, () => setOn(false), slow ? .7 : 1); }}>{children ?? <Volume2 size={20} aria-hidden />}</button>;
+  useEffect(() => { if (url.startsWith(OWN)) fetchOwn(url.slice(OWN.length)).catch(() => {}); }, [url]);
+  return <button type="button" className={`say${on ? " on" : ""}`} aria-label={label} onClick={() => { if (on) return hush(); setOn(true); play(url, () => setOn(false), slow); }}>{children ?? <Volume2 size={20} aria-hidden />}</button>;
 }
-const Say = ({ text }: { text: string }) => <Sound url={sayUrl(text)} label={tr("Eshitish")} />;
+export function Say({ text, slow }: { text: string; slow?: boolean }) {
+  const src = useSay()(text);
+  return src && <Sound key={src} url={src} slow={slow} label={slow ? tr("Sekin eshitish") : tr("Eshitish")}>{slow && <Snail size={20} aria-hidden />}</Sound>;
+}
 
-/** Ovoz yozib, o'zini eshitish. Yozuv faqat telefonda turadi, serverga yuborilmaydi. */
-/** `tight`: joy tor, qayta yozish tugmasida faqat belgi qoladi */
-function Voice({ max, tight }: { max: number; tight?: boolean }) {
+/** Ovoz yozib, o'zini eshitish. O'quvchining yozuvi faqat telefonda turadi, serverga yuborilmaydi.
+ *  `tight`: joy tor, qayta yozish tugmasida faqat belgi qoladi. `onBlob`: o'qituvchi darsdagi gapni yozyapti, ovoz saqlanadi. */
+export function Voice({ max, tight, label, onBlob }: { max: number; tight?: boolean; label?: string; onBlob?(b: Blob): void }) {
   const { toast } = useShell();
   const [on, setOn] = useState(false), [url, setUrl] = useState<string>(), [left, setLeft] = useState(max), [level, setLevel] = useState(0);
   const mr = useRef<MediaRecorder>(undefined), clean = useRef<() => void>(undefined), made = useRef<string>(undefined), gone = useRef(false), lock = useRef(false);
@@ -53,8 +83,9 @@ function Voice({ max, tight }: { max: number; tight?: boolean }) {
       r.onstop = async () => {
         clean.current?.(); if (gone.current) return;
         setOn(false);
-        const u = URL.createObjectURL(await louder(new Blob(parts, { type: r.mimeType })));
+        const b = await louder(new Blob(parts, { type: r.mimeType })), u = URL.createObjectURL(b);
         if (gone.current) return URL.revokeObjectURL(u);
+        onBlob?.(b);
         if (made.current) URL.revokeObjectURL(made.current);
         made.current = u; setUrl(u);
       };
@@ -64,7 +95,7 @@ function Voice({ max, tight }: { max: number; tight?: boolean }) {
   };
   return <div className="stack" style={{ gap: 8 }}>
     <div className="row">
-      <button type="button" className={`btn sm${tight && url && !on ? "" : " grow"}${on ? " danger" : " soft"}`} aria-label={tight && url && !on ? tr("Yana aytish") : undefined} onClick={() => (on ? stop() : void start())}>{on ? <><Square size={16} aria-hidden />{tr("To'xtatish")} <span className="num">{left}</span></> : <><Mic size={18} aria-hidden />{!url ? tr("Aytish") : !tight && tr("Yana aytish")}</>}</button>
+      <button type="button" className={`btn sm${tight && url && !on ? "" : " grow"}${on ? " danger" : " soft"}`} aria-label={tight && url && !on ? tr("Yana aytish") : undefined} onClick={() => (on ? stop() : void start())}>{on ? <><Square size={16} aria-hidden />{tr("To'xtatish")} <span className="num">{left}</span></> : <><Mic size={18} aria-hidden />{!url ? label ?? tr("Aytish") : !tight && tr("Yana aytish")}</>}</button>
       {url && !on && <Sound key={url} url={url} label={tr("Ovozimni eshitish")}><span className="row small" style={{ gap: 6 }}><Play size={18} aria-hidden />{tr("Ovozim")}</span></Sound>}
     </div>
     {on && <Meter fast value={level * 100} color="var(--good)" />}</div>;
@@ -76,7 +107,7 @@ function Voice({ max, tight }: { max: number; tight?: boolean }) {
 const Rich = ({ s }: { s: string }) => <span lang="en">{s.split(/(\*[^*]+\*|_[^_]+_)/).map((x, i) => (x[0] === "*" || x[0] === "_") && x.length > 2 ? <mark key={i} className={x[0] === "*" ? "h" : "v"}>{x.slice(1, -1)}</mark> : x)}</span>;
 const Line = ({ ex, uz }: { ex: string; uz: string }) => <div className="line"><div className="tight grow"><p className="ex"><Rich s={ex} /></p><p className="small mute">{uz}</p></div><Say text={ex} /></div>;
 
-function Formula({ f }: { f: Form }) {
+export function Formula({ f }: { f: Pick<Form, "parts"> }) {
   const en = usePrefs().lang === "en";
   return <p className="formula" lang="en">{f.parts.map(([role, text, tr2], i) => <Fragment key={i}>{i > 0 && text !== "→" && f.parts[i - 1][1] !== "→" && <i>+</i>}
     {text === "→" ? <ArrowRight size={18} aria-label={tr("aylanadi")} /> : <span className={role}>{en ? tr2 ?? text : text}</span>}</Fragment>)}</p>;
@@ -105,19 +136,20 @@ function Legend({ forms }: { forms: Form[] }) {
 /** Testdagi qoida: uzun matn o'rniga formula, to'liq qoida bosilganda ochiladi */
 export function Rule({ id, text }: { id: string; text: string }) {
   const { data, error } = useData<LessonData>("lesson", { id }, true);
-  if (!data && !error) return null;
-  const forms = data?.lesson?.forms;
+  if (!data && (!error || !text)) return null;
+  const forms = data?.lesson?.forms.length ? data.lesson.forms : undefined;
+  if (!forms && !text) return null;
   return <details className="card" open><summary><b>{forms ? tr("Formula") : tr("Qoida")}</b></summary>
-    <div className="stack" style={{ marginTop: 12, gap: 16 }}>{forms ? <><FormulaList forms={forms} /><Full text={text} /></> : <div className="passage">{text}</div>}</div></details>;
+    <div className="stack" style={{ marginTop: 12, gap: 16 }}>{forms ? <><FormulaList forms={forms} />{text && <Full text={text} />}</> : <div className="passage">{text}</div>}</div></details>;
 }
 const Full = ({ text }: { text: string }) => <details><summary className="small"><b>{tr("Batafsil qoida")}</b></summary><div className="passage" style={{ marginTop: 8, fontSize: 16 }}>{text}</div></details>;
 
 /** Darajadagi hamma formulalar: istagan payt qarab olish uchun */
 export function Formulas({ level: init }: { level: Cefr }) {
   const [level, setLevel] = useKept<Cefr>("formulas-level", init);
-  const { data, fallback } = useData<{ id: string; title: string; forms: Form[] }[]>("formulas", { level }, true);
+  const { data, fallback } = useData<{ id: string; title: string; forms: Form[]; voices: Record<string, boolean> }[]>("formulas", { level }, true);
   return <><div className="stack"><h1>{tr("Formulalar")}</h1><LevelChips value={level} onChange={setLevel} /></div>
-    {!data ? fallback : <div className="stack" key={level}>{data.map((t, i) => <details key={t.id} className="card"><summary><b><span className="num">{i + 1}.</span> {tr(t.title)}</b></summary><div style={{ marginTop: 14 }}><FormulaList forms={t.forms} full /></div></details>)}</div>}</>;
+    {!data ? fallback : <div className="stack" key={level}>{data.map((t, i) => <details key={t.id} className="card"><summary><b><span className="num">{i + 1}.</span> {tr(t.title)}</b></summary><div style={{ marginTop: 14 }}><Voices value={t.voices}><FormulaList forms={t.forms} full /></Voices></div></details>)}</div>}</>;
 }
 
 /* ---------- topshiriqlar ---------- */
@@ -133,12 +165,12 @@ function Choice({ options, answer, why, onDone }: { options: string[]; answer: s
 function Build({ b, onDone }: { b: LessonText["build"][number]; onDone(ok: boolean): void }) {
   const [used, setUsed] = useState<number[]>([]), [tries, setTries] = useState(0), [state, setState] = useState<"" | "right" | "wrong">(""), [msg, setMsg] = useState("");
   const box = useRef<HTMLDivElement>(null), end = b.answers[0].slice(-1), answers = b.answers.map((a) => a.slice(0, -1).split(" "));
-  const text = used.map((i) => b.words[i]);
+  const text = used.map((i) => b.words[i]), src = useSay()(b.answers[0]), listen = () => { if (src) play(src, () => {}); };
   const check = () => {
     const best = answers.map((a) => { let n = 0; while (n < text.length && a[n] === text[n]) n++; return { n, full: n === a.length && n === text.length }; }).sort((x, y) => Number(y.full) - Number(x.full) || y.n - x.n)[0];
-    if (best.full) { setState("right"); setMsg(""); buzz("success"); sparks(box.current); play(sayUrl(b.answers[0]), () => {}); return onDone(tries === 0); }
+    if (best.full) { setState("right"); setMsg(""); buzz("success"); sparks(box.current); listen(); return onDone(tries === 0); }
     buzz("error"); setTries(tries + 1);
-    if (tries) { setState("wrong"); play(sayUrl(b.answers[0]), () => {}); return onDone(false); }
+    if (tries) { setState("wrong"); listen(); return onDone(false); }
     setUsed(used.slice(0, best.n)); setMsg(best.n ? tr("Shu yergacha to'g'ri. Davomini qayta tuzing.") : tr("Boshidan tuzing. Birinchi so'z katta harf bilan yozilgan."));
   };
   return <>
@@ -160,17 +192,25 @@ function VideoCard({ v, title, onOpen }: { v: Video; title: string; onOpen(): vo
 
 /* ---------- dars ---------- */
 
+/** Darsda bor qismlar: o'qituvchi bo'sh qoldirgani chiqmaydi */
 type Kind = "hook" | "forms" | "uses" | "video" | "slip" | "build" | "repeat" | "speak" | "end";
-const stepsOf = (d: LessonData): [Kind, number][] => [...(d.lesson ? [["hook", 0], ["forms", 0], ["uses", 0]] : []), ...(d.video ? [["video", 0]] : []),
-  ...(d.lesson ? [["slip", 0], ...d.lesson.build.map((_, i) => ["build", i]), ["repeat", 0], ["speak", 0]] : []), ["end", 0]] as [Kind, number][];
+function stepsOf({ lesson: l, video }: LessonData): [Kind, number][] {
+  const one = (k: Kind, has: unknown): [Kind, number][] => (has ? [[k, 0]] : []);
+  return [...one("hook", l?.hook), ...one("forms", l?.forms.length), ...one("uses", l?.uses.length), ...one("video", video), ...one("slip", l?.slip),
+    ...(l?.build ?? []).map((_, i): [Kind, number] => ["build", i]), ...one("repeat", l?.uses.length), ...one("speak", l?.speak), ["end", 0]];
+}
 
 /** Testdan oldingi qisqa dars. `preview`: o'qituvchi ko'ryapti. */
 export function Lesson({ id, assignment, preview }: { id: string; assignment?: number; preview?: boolean }) {
   const { data, fallback } = useData<LessonData>("lesson", { id }, true);
-  return data ? <Cards d={data} assignment={assignment} preview={preview} /> : fallback;
+  // O'qituvchi darsni o'zgartirgan bo'lsa, saqlab qo'yilgan eskisi o'rniga yangisi boshidan chiziladi
+  return data ? <Voices value={data.voices}><Cards key={JSON.stringify([data.lesson, data.video])} d={data} assignment={assignment} preview={preview} /></Voices> : fallback;
 }
 
-function Cards({ d, assignment, preview }: { d: LessonData; assignment?: number; preview?: boolean }) {
+/** Saqlanmagan darsni ko'rib chiqish */
+export const Preview = ({ d, onClose }: { d: LessonData; onClose(): void }) => <Voices value={d.voices}><Cards d={d} preview onClose={onClose} /></Voices>;
+
+function Cards({ d, assignment, preview, onClose }: { d: LessonData; assignment?: number; preview?: boolean; onClose?(): void }) {
   const { go, back } = useShell(), spot = `lesson-${d.id}`;
   const [all] = useState(() => stepsOf(d)), last = all.length - 1;
   const [i, setI] = useKept<number>(spot, d.done && !preview ? last : 0), [tab, setTab] = useState(0);
@@ -193,11 +233,11 @@ function Cards({ d, assignment, preview }: { d: LessonData; assignment?: number;
   }, [log]);
 
   const at = Math.min(i, last), [kind, n] = all[at], l = d.lesson!, quiz = kind === "hook" || kind === "slip" || kind === "build", open = !quiz || at in marks;
-  const forms = d.lesson ? groups(l.forms) : [], [slip] = useState(() => (d.lesson ? [l.slip.right, l.slip.wrong].sort() : []));
+  const forms = d.lesson ? groups(l.forms) : [], [slip] = useState(() => (d.lesson?.slip ? [d.lesson.slip.right, d.lesson.slip.wrong].sort() : []));
   const move = (to: number) => { hush(); film.current = false; setTab(0); setI(to); window.scrollTo(0, 0); if (to === last) { setFresh(true); void log(true); const got = Object.values(marks); if (got.filter(Boolean).length >= Math.max(1, got.length * .8)) confetti(); } };
   const next = () => { if (kind === "forms" && tab < forms.length - 1) { hush(); setTab(tab + 1); window.scrollTo(0, 0); } else move(at + 1); };
   const mark = (ok: boolean) => { if (!(at in marks)) setMarks({ ...marks, [at]: ok }); };
-  const test = () => preview ? back() : run(async () => {
+  const test = () => preview ? (onClose ?? back)() : run(async () => {
     await log(at === last);
     const { id: a } = await api<{ id: number }>("start", { testId: d.id, assignmentId: assignment ?? d.assignment ?? undefined });
     setKept(spot, last); back(); go({ name: "attempt", id: a });
@@ -211,9 +251,10 @@ function Cards({ d, assignment, preview }: { d: LessonData; assignment?: number;
       <div className="story" role="progressbar" aria-label={tr("Dars")} aria-valuemin={1} aria-valuemax={all.length} aria-valuenow={at + 1}>{all.map((_, k) => <i key={k} className={k <= at ? "on" : ""} />)}</div>
       {at < last && <button className="link small" disabled={busy} onClick={() => void test()}>{preview ? tr("Yopish") : tr("Mashqqa o'tish")}</button>}</div></div>
     <Slide at={at * 10 + tab}>
+      {at === 0 && kind !== "hook" && kind !== "end" && <span className="small mute">{tr(d.title)}</span>}
       {kind === "hook" && <><div className="tight"><span className="small mute">{d.level}, {tr("qisqa dars")}</span><h2>{tr(d.title)}</h2></div>
-        <div className="talk"><Mascot size={92} /><p className="bubble">{pick(l.hook.ask)}</p></div>
-        <Choice key={at} options={l.hook.options} answer={l.hook.answer} why={pick(l.hook.why)} onDone={mark} /></>}
+        <div className="talk"><Mascot size={92} /><p className="bubble">{pick(l.hook!.ask)}</p></div>
+        <Choice key={at} options={l.hook!.options} answer={l.hook!.answer} why={pick(l.hook!.why)} onDone={mark} /></>}
       {kind === "forms" && <><h1>{tr("Formula")}</h1>
         {forms.length > 1 && (forms.every((g) => g.sign) ? <Seg label={tr("Formula")} value={String(tab)} options={forms.map((g, k) => [String(k), <><Sign s={g.sign} />{g.name}</>] as const)} onChange={(k) => setTab(Number(k))} />
           : <div className="chips wrap" style={{ flexWrap: "wrap" }} role="group" aria-label={tr("Formula")}>{forms.map((g, k) => <button key={k} className="chip" aria-pressed={k === tab} onClick={() => setTab(k)}>{g.name}</button>)}</div>)}
@@ -221,19 +262,19 @@ function Cards({ d, assignment, preview }: { d: LessonData; assignment?: number;
         <Legend forms={forms[tab].forms} /></>}
       {kind === "uses" && <><h1>{tr("Qachon ishlatiladi?")}</h1><div className="stack">{l.uses.map((u, k) => <div key={u.ex} className="card stack"><div className="row"><span className="place" aria-hidden>{k + 1}</span><h3>{pick(u)}</h3></div><Line ex={u.ex} uz={u.tr} /></div>)}</div></>}
       {kind === "video" && <><div className="tight"><h1>{tr("Video darslik")}</h1><p className="mute">{tr("Xohlasangiz ko'ring, xohlasangiz davom eting.")}</p></div><VideoCard v={d.video!} title={tr(d.title)} onOpen={() => { film.current = true; }} /></>}
-      {kind === "slip" && <><div className="tight"><span className="small mute">{tr("Ko'p uchraydigan xato")}</span><h1>{tr("Qaysi biri to'g'ri?")}</h1></div><Choice key={at} options={slip} answer={l.slip.right} why={pick(l.slip.why)} onDone={mark} /></>}
+      {kind === "slip" && <><div className="tight"><span className="small mute">{tr("Ko'p uchraydigan xato")}</span><h1>{tr("Qaysi biri to'g'ri?")}</h1></div><Choice key={at} options={slip} answer={l.slip!.right} why={pick(l.slip!.why)} onDone={mark} /></>}
       {kind === "build" && <><span className="small mute num">{tr("Gap tuzing, {n}/{total}", { n: n + 1, total: l.build.length })}</span><Build key={at} b={l.build[n]} onDone={mark} /></>}
       {kind === "repeat" && <><div className="tight"><h1>{tr("Tinglang va takrorlang")}</h1><p className="mute">{tr("Ovozingiz hech kimga yuborilmaydi.")}</p></div>
-        <div className="stack">{l.uses.map((u) => <div key={u.ex} className="card stack"><p className="ex"><Rich s={u.ex} /></p><div className="row"><Say text={u.ex} /><Sound slow url={sayUrl(u.ex)} label={tr("Sekin eshitish")}><Snail size={20} aria-hidden /></Sound><div className="grow"><Voice max={10} tight /></div></div></div>)}</div></>}
-      {kind === "speak" && <><div className="tight"><span className="small mute">{tr("Endi o'zingiz gapiring")}</span><h1>{pick(l.speak)}</h1></div>
+        <div className="stack">{l.uses.map((u) => <div key={u.ex} className="card stack"><p className="ex"><Rich s={u.ex} /></p><div className="row"><Say text={u.ex} /><Say slow text={u.ex} /><div className="grow"><Voice max={10} tight /></div></div></div>)}</div></>}
+      {kind === "speak" && <><div className="tight"><span className="small mute">{tr("Endi o'zingiz gapiring")}</span><h1>{pick(l.speak!)}</h1></div>
         <div className="card stack"><Voice max={45} /></div>
-        <details className="card"><summary><b>{tr("Namunani ko'rish")}</b></summary><div className="line" style={{ marginTop: 12 }}><p className="ex grow" lang="en">{l.speak.sample}</p><Say text={l.speak.sample} /></div></details></>}
+        <details className="card"><summary><b>{tr("Namunani ko'rish")}</b></summary><div className="line" style={{ marginTop: 12 }}><p className="ex grow" lang="en">{l.speak!.sample}</p><Say text={l.speak!.sample} /></div></details></>}
       {kind === "end" && <>
         <section className="hero"><div className="row between"><div className="tight grow">{fresh && <span className="mute">{tr("Dars tugadi")}</span>}<h1>{fresh ? tr("Barakalla!") : tr(d.title)}</h1>
           {fresh && score.length > 0 && <p className="mute">{tr("{total} ta topshiriqdan {n} tasi birinchi urinishda to'g'ri.", { n: good, total: score.length })}</p>}</div><span className="pop"><Mascot size={92} happy={fresh} /></span></div>
           <button className="btn full" disabled={busy} onClick={() => void test()}>{preview ? tr("Yopish") : tr("Mashqni boshlash")}</button>
           {!preview && <p className="small mute">{tr("{n} savol, {m} daqiqa", { n: d.questions, m: d.minutes })}</p>}</section>
-        {d.lesson && <section className="card stack"><h2>{tr("Eslab qoling")}</h2><FormulaList forms={l.forms} /></section>}
+        {forms.length > 0 && <section className="card stack"><h2>{tr("Eslab qoling")}</h2><FormulaList forms={l.forms} /></section>}
         {d.rule && <div className="card"><Full text={d.rule} /></div>}
         <button className="btn plain full" onClick={again}><RotateCcw size={18} aria-hidden />{tr("Darsni qaytadan ko'rish")}</button></>}
     </Slide>

@@ -16,7 +16,7 @@ import { noteLevel } from "./student";
 import { Confirm, FreeAi, IntegrityTag, Unsaved, useData, useRun, useShell } from "./ui";
 
 interface A {
-  id: number; user_id: string; test_id: string; assignment_id: number | null; status: "in_progress" | "submitted" | "graded"; content: TestContent;
+  id: number; user_id: string; test_id: string; assignment_id: number | null; lesson: boolean; status: "in_progress" | "submitted" | "graded"; content: TestContent;
   answers: Record<string, string>; correct: number | null; total: number | null; marks: Mark[] | null; ai_review: AiReview | null;
   band: number | null; comment: string | null; seconds: number; submitted_at: string; title: string; skill: Skill; level: string; minutes: number;
   student: string; late: boolean; integrity?: Integrity | null; recordings: number[]; ai?: boolean;
@@ -225,7 +225,7 @@ function Runner({ a, onSent, onDone }: { a: A; onSent(): void; onDone(): Promise
       <p className="small mute">{tr("O'zingiz bajaring. Ilovadan chiqish va matn qo'yish o'qituvchiga ko'rinadi.")}{practice && ` ${tr("Har javobni darhol tekshirib borishingiz mumkin.")}`}</p>
       {a.skill === "listening" && c.audio && <Player sticky url={audioUrl(a)} label={a.title} onPlaying={(v) => { playing.current = v; }} />}
       {!!c.tips?.length && <details className="card"><summary><b>{tr("Maslahatlar")}</b></summary><ul className="small" style={{ paddingLeft: 20, marginBottom: 0 }}>{c.tips.map((t) => <li key={t}>{t}</li>)}</ul></details>}
-      {c.passage && (a.skill === "grammar" ? <Rule id={a.test_id} text={c.passage} />
+      {(c.passage || a.lesson) && (a.skill === "grammar" ? <Rule id={a.test_id} text={c.passage ?? ""} />
         : <article className="card passage nocopy" lang="en">{c.passage}</article>)}
       {c.cue && <article className="card passage nocopy" lang="en">{c.cue}</article>}
 
@@ -365,7 +365,7 @@ function Result({ a, role, reload, sent }: { a: A; role: Role; reload(): Promise
       </>}
       {c.model && a.status !== "in_progress" && <details className="card"><summary><b>{tr("Namuna javob")}</b></summary><p className="passage" lang="en" style={{ marginTop: 12 }}>{c.model}</p></details>}
       {low && !course!.exam && <button className="btn full" disabled={busy} onClick={() => run(async () => { const r = await api("start", { testId: a.test_id }); back(); go({ name: "attempt", id: r.id }); })}>{tr("Qayta ishlash")}</button>}
-      {!teacher && isLesson(a.test_id) && a.status !== "in_progress" && <button className="btn soft full" onClick={() => { back(); go({ name: "lesson", id: a.test_id }); }}>{tr("Darsni qaytadan ko'rish")}</button>}
+      {!teacher && (isLesson(a.test_id) || a.lesson) && a.status !== "in_progress" && <button className="btn soft full" onClick={() => { back(); go({ name: "lesson", id: a.test_id }); }}>{tr("Darsni qaytadan ko'rish")}</button>}
 
       {teacher && a.status !== "in_progress" && !a.marks && <Grading a={a} reload={reload} />}
 

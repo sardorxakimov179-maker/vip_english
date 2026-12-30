@@ -11,7 +11,7 @@ import { LevelCard, Meter, confetti } from "./fx";
 import { OwnLevel } from "./student";
 import { Item, LevelChips, SkillTile, Slide, useData, useKept, useOpen, useRefresh, useShell } from "./ui";
 
-interface Extra { id: string; title: string; skill: Skill; minutes: number; questions: number; best: number | null; percent: number | null; tries: number; video: boolean }
+interface Extra { id: string; title: string; skill: Skill; minutes: number; questions: number; best: number | null; percent: number | null; tries: number; lesson: boolean }
 /** `open`: shu haftagacha ochiq, `own`: o'quvchining darajasi, `top`: yetib kelgan eng yuqori darajasi */
 interface Data { level: Cefr; own: Cefr; top: Cefr; open: number; current: number; done: number; total: number; weeks: Week[]; exam: Exam | null; extra: Extra[] }
 const Words = () => <span className="tile" style={{ background: "var(--main)" }} aria-hidden><Languages size={20} /></span>;

@@ -93,8 +93,8 @@ export function useRun() {
 /** Testni ochadi. Grammatikada oldin qisqa dars chiqadi, boshlangan ish esa qolgan joyidan davom etadi. */
 export function useOpen() {
   const { go } = useShell(), [busy, run] = useRun();
-  return [busy, (t: { id: string; video?: boolean; status?: string | null }, assignment?: number) => {
-    if ((isLesson(t.id) || t.video) && t.status !== "in_progress") return go({ name: "lesson", id: t.id, assignment });
+  return [busy, (t: { id: string; lesson?: boolean; status?: string | null }, assignment?: number) => {
+    if ((isLesson(t.id) || t.lesson) && t.status !== "in_progress") return go({ name: "lesson", id: t.id, assignment });
     void run(async () => go({ name: "attempt", id: (await api("start", { testId: t.id, assignmentId: assignment })).id }));
   }] as const;
 }
